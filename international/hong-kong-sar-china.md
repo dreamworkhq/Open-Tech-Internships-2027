@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **QIMA** | [AI Engineer - Internship (F/M)](https://jobs.smartrecruiters.com/QIMA/744000164004725-ai-engineer-internship-f-m-?oga=true) | Hong Kong, , Hong Kong |  | 1d |
+| **QIMA** | [AI Engineer - Internship (F/M)](https://jobs.smartrecruiters.com/QIMA/744000164004725-ai-engineer-internship-f-m-?oga=true) | Hong Kong, , Hong Kong |  | 2d |
 | **Schonfeld** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) | Hong Kong, Hong Kong |  | 14d |
 | **Schonfeld** | [2027 AI Forward Deployed Engineer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8311595) | Hong Kong, Hong Kong |  | 1mo |
 | **Foresea Technologies** | [Internship - AI Ops Builder & Automation](https://jobs.lever.co/foresea-technologies/d5224393-8814-4a1a-9f88-238698df83d9) | Hong Kong SAR |  | 1mo |

@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **QIMA** | [AI Engineer - Internship](https://jobs.smartrecruiters.com/QIMA/744000164005739-ai-engineer-internship?oga=true) | Cebu City, Central Visayas, Philippines |  | 1d |
+| **QIMA** | [AI Engineer - Internship](https://jobs.smartrecruiters.com/QIMA/744000164005739-ai-engineer-internship?oga=true) | Cebu City, Central Visayas, Philippines |  | 2d |
 | **Globe** | [Software Engineer & Systems Analyst Intern](https://globe.wd3.myworkdayjobs.com/GLB_Careers/job/11F-The-Globe-Tower/Software-Engineer---Systems-Analyst-Intern_R0000022137) | 11F The Globe Tower |  | 2d |
 | **Manulife** | [Full Stack Engineer Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Makati-City/Full-Stack-Engineer-Intern_JR26111273-1) | Makati City (Hybrid) |  | 5d |
 | **Western Digital** | [Intern - Data Analytics](https://jobs.smartrecruiters.com/WesternDigital/744000162620199-intern-data-analytics?oga=true) | Biñan City, LAGUNA, Philippines |  | 9d |

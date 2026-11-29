@@ -2,16 +2,16 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-11-29**
+**18 currently open roles** · Updated **2026-11-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-18) · 18 roles
+- [Engineering](#engineering-15) · 15 roles
 - [Other](#other-3) · 3 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (18)
+### Engineering (15)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
@@ -19,12 +19,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Thermo Fisher Scientific** | [Intern – Firmware Development](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Firmware-Development_R-01374048) | Brno, Czechia |  | 11d |
 | **Thermo Fisher Scientific** | [Sr. Intern – Python Developer for Digital Services](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Sr-Intern---Python-Developer-for-Digital-Services_R-01374102) | Brno, Czechia |  | 11d |
 | **Thermo Fisher Scientific** | [Sr. Intern – Python Developer for Machine Learning & Digital Services](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Sr-Intern---Python-Developer-for-Machine-Learning---Digital-Services_R-01374101-1) | Brno, Czechia |  | 11d |
-| **Thermo Fisher Scientific** | [Intern – Software Development](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Software-Development_R-01374072) | Brno, Czechia |  | 17d |
-| **Thermo Fisher Scientific** | [Intern – Software Test](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Software-Test_R-01374071-1) | Brno, Czechia |  | 17d |
 | **Apple** | [Internship - Software Development Intern - Core OS](https://jobs.apple.com/en-us/details/200694476/internship-software-development-intern-core-os?team=STDNT) | Prague |  | 17d |
 | **Aerospace** | [Intern - Hardware Engineer - SATCOM testing equipment (M/F/D)](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/128306) | Brno, Brno-Mesto, Czech Republic (Hybrid) |  | 18d |
-| **Thermo Fisher Scientific** | [Intern – Software Engineering (Python - image processing)](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Software-Development_R-01373992) | Brno, Czechia |  | 19d |
-| **Thermo Fisher Scientific** | [Intern - DevOps](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---DevOps_R-01374014-1) | Brno, Czechia |  | 19d |
+| **Thermo Fisher Scientific** | [Intern – Software Engineering (Python - image processing)](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Software-Development_R-01373992) | Brno, Czechia |  | 20d |
 | **Thermo Fisher Scientific** | [Intern – Systems Design Engineering](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Systems-Design-Engineering_R-01374041) | Brno, Czechia |  | 24d |
 | **Thermo Fisher Scientific** | [Intern – Systems Design Engineering (Vibration)](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Systems-Design-Engineering--Vibration-_R-01374039) | Brno, Czechia |  | 24d |
 | **Thales** | [Internship- Agentic AI to support Web UI and API testing](https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/STAGE---Agentic-AI-to-support-Web-UI-and-API-testing---H-F_R0344862) | Praha |  | 1mo |
@@ -38,7 +35,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Thermo Fisher Scientific** | [Sr Intern – Data Analytics & AI/ML, Service ability](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Sr-Intern---Data-Analytics---AI-ML--Service-ability_R-01374061) | Brno, Czechia |  | 19d |
+| **Thermo Fisher Scientific** | [Sr Intern – Data Analytics & AI/ML, Service ability](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Sr-Intern---Data-Analytics---AI-ML--Service-ability_R-01374061) | Brno, Czechia |  | 20d |
 | **Thermo Fisher Scientific** | [Intern - Data Analyst](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Brno-Czechia/Intern---Data-Analyst_R-01374008-1) | Brno, Czechia |  | 25d |
 | **Global Campus** | [Data Analyst - Intern - Financial Crime team](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Prague/Data-Analyst---Intern---Financial-Crime-team_768785WD) | Prague |  | 1mo |
 

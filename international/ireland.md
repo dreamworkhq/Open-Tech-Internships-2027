@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Globalizationpartners** | [Software Engineering Intern (6-Month Placement: January – June 2027)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) | Remote (Ireland (Remote-First)) |  | 3d |
+| **Globalizationpartners** | [Software Engineering Intern (6-Month Placement: January – June 2027)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) | Remote (Ireland (Remote-First)) |  | 4d |
 | **Apple** | [Software Engineering Intern, Apple Services - Dublin, Ireland](https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland?team=SFTWR) | Dublin |  | 10d |
 | **Sunlife** | [Software Delivery Internship Student](https://sunlife.wd3.myworkdayjobs.com/Experienced/job/Waterford-Waterford-Ireland/Software-Delivery-Internship-Student_JR00129727) | Waterford, Waterford, Ireland |  | 18d |
 | **AMD** | [2027 Analog & Mixed-Signal Design Intern](https://careers.amd.com/jobs/88848?lang=en-us) | Cork, Cork, Ireland |  | 22d |
@@ -38,7 +38,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **ServiceNow** | [Outbound Product Manager Intern](https://jobs.smartrecruiters.com/ServiceNow/744000162748649-outbound-product-manager-intern?oga=true) | Dublin, , Ireland |  | 9d |
 | **Amazon** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.amazon.jobs/en/jobs/10607897/sr-product-mgr-tech-intern-dublin) | IE, D, Dublin |  | 11d |
 | **Logitech** | [Data Science Intern (12-months contract)](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Data-Science-Intern_148685) | Cork, Ireland (Hybrid) |  | 12d |
-| **Honeywell** | [Intern Masters AI (m/f/d)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161883) | Dublin, Co. Dublin, Ireland |  | 16d |
+| **Honeywell** | [Intern Masters AI (m/f/d)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161883) | Dublin, Co. Dublin, Ireland |  | 17d |
 | **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship, DUB West](https://www.amazon.jobs/en/jobs/10576777/physical-security-specialist-intern-2027-internship-dub-west) | IE, Dublin |  | 1mo |
 
 <!-- TABLE_END -->

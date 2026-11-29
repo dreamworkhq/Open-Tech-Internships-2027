@@ -16,7 +16,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Analog Devices** | [Embedded Software Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/Embedded-Software-Engineering-Intern_R267002) | Turkey, Istanbul, Bilisim Vadisi |  | 16d |
-| **Novartis** | [Long Term IT Intern, AI & Power Platform](https://novartis.wd3.myworkdayjobs.com/Internal_Careers_for_Acquired_Entities/job/stanbul-Kurtky/Long-Term-IT-Intern--AI---Power-Platform_REQ-10091870) | İstanbul Kurtköy |  | 24d |
+| **Novartis** | [Long Term IT Intern, AI & Power Platform](https://novartis.wd3.myworkdayjobs.com/Internal_Careers_for_Acquired_Entities/job/stanbul-Kurtky/Long-Term-IT-Intern--AI---Power-Platform_REQ-10091870) | İstanbul Kurtköy |  | 25d |
 | **Analog Devices** | [RF Design Engineering Summer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/RF-Design-Engineering-Summer-Intern_R266999-1) | Turkey, Istanbul, Bilisim Vadisi |  | 25d |
 | **Analog Devices** | [RF Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/RF-Design-Engineering-Intern_R266998) | Turkey, Istanbul, Bilisim Vadisi |  | 25d |
 | **Amazon** | [Business Intelligence Engineer Internship Turkey](https://www.amazon.jobs/en/jobs/10579683/business-intelligence-engineer-internship-turkey) | TR, Istanbul |  | 1mo |

@@ -17,7 +17,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Keysight** | [Digital ASIC Design & DSP Internship](https://jobs.keysight.com/jobs/54295?lang=en-us) | Leuven, Leuven, Belgium |  | 10d |
-| **Keysight** | [R&D Software Engineer C++/Python Internship](https://jobs.keysight.com/jobs/54266?lang=en-us) | Gent, West Vlaanderen, Belgium |  | 11d |
+| **Keysight** | [R&D Software Engineer C++/Python Internship](https://jobs.keysight.com/jobs/54266?lang=en-us) | Gent, West Vlaanderen, Belgium |  | 12d |
 | **SQLI1** | [Software Testing & QA Internship](https://jobs.smartrecruiters.com/SQLI1/744000160904189-software-testing-qa-internship?oga=true) | Diepenbeek, Vlaanderen, Belgium |  | 14d |
 | **SQLI1** | [DevOps & Cloud Engineering Internship](https://jobs.smartrecruiters.com/SQLI1/744000160901719-devops-cloud-engineering-internship?oga=true) | Diepenbeek, Vlaanderen, Belgium |  | 14d |
 | **Robert Bosch NV/SA** | [Internship - Digitalization & AI for Wiper Blade Testing](https://europa.eu/eures/portal/jv-se/jv-details/YTZmZDY1NmEtMjdiNS00YmRhLTllM2MtYjc2YmY2MDI4YzdjIDM) | Flemish Brabant, Belgium |  | 16d |
@@ -41,7 +41,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Ogilvyuk** | [Intelligence Internship Opportunity](https://job-boards.greenhouse.io/sociallab/jobs/4744960005) | Brussels, Belgium |  | 3d |
-| **Sanofi** | [Data Visualization & Process Tooling Intern](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Data-Visualization---Process-Tooling-Intern_R2880422) | Gent |  | 4d |
+| **Sanofi** | [Data Visualization & Process Tooling Intern](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Data-Visualization---Process-Tooling-Intern_R2880422) | Gent |  | 5d |
 | **Jj** | [Internship - Integrated Data Analytics and Reporting](https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Internship---Integrated-Data-Analytics-and-Reporting_R-109909) | Beerse, Antwerp, Belgium (Hybrid) |  | 18d |
 | **Match Group** | [Data Science Internship](https://jobs.lever.co/matchgroup/72a9642b-a289-4c49-bc9b-53880c1dc870) | Ghent, Belgium (Hybrid) |  | 23d |
 | **Accenture** | [Internship – Data&AI Tech – as of February 2027](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Data-AI-Tech---as-of-February-2027_R00356309) | Brussels |  | 1mo |

@@ -28,7 +28,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Keysight** | [FPGA / RTL Design Engineering Intern (VHDL, Verilog, SystemVerilog) – B…](https://jobs.keysight.com/jobs/56457?lang=en-us) | Barcelona, Barcelona, Spain |  | 18d |
 | **Backmarket** | [Software Engineer Intern](https://jobs.ashbyhq.com/backmarket/09ecb805-3072-4e44-a66b-17c4bdb738f5) | Barcelona |  | 22d |
 | **Valeo** | [Product Technical Engineer Internship](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Product-Technical-Engineer-Internship_REQ2026077555) | Martos |  | 24d |
-| **Nexthink** | [Software Engineer (Intern)](https://jobs.smartrecruiters.com/Nexthink/744000159632929-software-engineer-intern-?oga=true) | Madrid, MD, Spain (Hybrid) |  | 24d |
+| **Nexthink** | [Software Engineer (Intern)](https://jobs.smartrecruiters.com/Nexthink/744000159632929-software-engineer-intern-?oga=true) | Madrid, MD, Spain (Hybrid) |  | 25d |
 | **Zurich Insurance** | [Big Data Developer Intern](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=137953) | Spain |  | 25d |
 | **Alliance** | [Generative AI & Software Engineering Intern](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Barcelona-ZF/Generative-AI---Software-Engineering-Intern_R00215499-1) | Barcelona ZF |  | 1mo |
 | **Nestlé** | [Spain Youth \| Internship IT - February/March 2027](https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=423996) | Spain |  | 1mo |
@@ -42,8 +42,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Morningstar** | [Data Analyst Intern - French speaker](https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Madrid/Data-Analyst-Intern---French-speaker_REQ-059247) | Madrid (Hybrid) |  | 5d |
-| **HP Inc.** | [Data & AI Intern - Intelligent Operations](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1) | Sant Cugat del Valles, Barcelona, Spain |  | 11d |
-| **HP Inc.** | [Data Science Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-1) | Sant Cugat del Valles, Barcelona, Spain |  | 16d |
+| **HP Inc.** | [Data & AI Intern - Intelligent Operations](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1) | Sant Cugat del Valles, Barcelona, Spain |  | 12d |
+| **HP Inc.** | [Data Science Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-1) | Sant Cugat del Valles, Barcelona, Spain |  | 17d |
 | **Amazon** | [Business Intelligence Intern Spain](https://www.amazon.jobs/en/jobs/10582415/business-intelligence-intern-spain) | ES, Madrid |  | 1mo |
 | **Papernest** | [Data Analyst Intern – English Speaking – BCN](https://papernest.wd502.myworkdayjobs.com/external_careers_global/job/Barcelona/Data-Analyst_JR100024-3) | Remote (Barcelona) |  | 1mo |
 
@@ -52,7 +52,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Lightbox Animation** | [Sets&Props Concept Artist Internship](https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship) | Remote |  | 5d |
-| **HP Inc.** | [Software & AI Product Management Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Software---AI-Product-Management-Intern_UNI4781-1) | Sant Cugat del Valles, Barcelona, Spain |  | 11d |
+| **HP Inc.** | [Software & AI Product Management Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Software---AI-Product-Management-Intern_UNI4781-1) | Sant Cugat del Valles, Barcelona, Spain |  | 12d |
 | **Axpo Group** | [Cybersecurity Engineer Intern (f/m/d)](https://axpogroup.teamtailor.com/jobs/8553354-cybersecurity-engineer-intern-f-m-d) | Madrid, Spain |  | 1mo |
 | **Zynga** | [Product Manager Intern - Socialpoint](https://job-boards.greenhouse.io/zyngacareers/jobs/6221172004) | Barcelona, Spain (Hybrid) |  | 1mo |
 

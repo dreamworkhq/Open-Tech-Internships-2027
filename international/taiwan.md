@@ -17,24 +17,24 @@ These roles are grouped by their posted work location. Check each listing for wo
 | --- | --- | --- | --- | --- |
 | **GlobalFoundries** | [Digital Design Intern (System IP Verification), Taiwan](https://gf.wd1.myworkdayjobs.com/External/job/TWN---Tai-wan---Hsinchu/Digital-Design-Intern--System-IP-Verification---Taiwan_JR-2604021) | TWN - T'ai-wan - Hsinchu |  | 6d |
 | **Nvidia** | [Product Test Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Product-Test-Engineer--RDSS-Intern-_JR2028595) | Taiwan, Hsinchu |  | 6d |
-| **Nvidia** | [Mixed Signal Design Engineer (RDSS intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-intern-_JR2030202) | 2 Locations |  | 8d |
-| **Nvidia** | [GPU Firmware Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959) | Taiwan, Taipei |  | 8d |
-| **Marvell Technology** | [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Analog-Design-Intern_2603750) | Hsinchu City |  | 10d |
-| **Marvell Technology** | [Hardware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Hardware-Engineer-Intern_2603824) | Taipei |  | 10d |
-| **Marvell Technology** | [Product Quality Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Product-Quality-Engineer-Intern_2604438) | Hsinchu City |  | 10d |
-| **Marvell Technology** | [Intern, Product and Testing Engineering (SiPho and Optical Module)](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619) | Hsinchu City |  | 10d |
-| **Marvell Technology** | [Intern, Firmware Engineer](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Intern--Firmware-Engineer_2604259) | Taipei |  | 10d |
-| **Marvell Technology** | [Hardware Validation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Hardware-Validation-Intern_2604167) | Hsinchu City |  | 10d |
-| **Marvell Technology** | [Software Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Software-Engineer-Intern_2604450) | Taipei |  | 10d |
-| **Marvell Technology** | [Hardware Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Hardware-Design-Intern_2604260) | Taipei |  | 10d |
-| **Google** | [Software Engineering Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/135021615204180678) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 11d |
-| **Google** | [Product Design Engineering Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/136501832733074118) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 11d |
-| **Google** | [Data Center Technician Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/87678293779587782) | Changhua, Dazhu Village, Xihu Township, Cha… |  | 11d |
-| **Google** | [Hardware Engineering Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/73308226560369350) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 11d |
-| **Google** | [Silicon Engineering Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/94500213674123974) | New Taipei, Banqiao District, New Taipei Ci… |  | 11d |
+| **Nvidia** | [Mixed Signal Design Engineer (RDSS intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-intern-_JR2030202) | 2 Locations |  | 9d |
+| **Nvidia** | [GPU Firmware Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959) | Taiwan, Taipei |  | 9d |
+| **Marvell Technology** | [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Analog-Design-Intern_2603750) | Hsinchu City |  | 11d |
+| **Marvell Technology** | [Hardware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Hardware-Engineer-Intern_2603824) | Taipei |  | 11d |
+| **Marvell Technology** | [Product Quality Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Product-Quality-Engineer-Intern_2604438) | Hsinchu City |  | 11d |
+| **Marvell Technology** | [Intern, Product and Testing Engineering (SiPho and Optical Module)](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619) | Hsinchu City |  | 11d |
+| **Marvell Technology** | [Intern, Firmware Engineer](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Intern--Firmware-Engineer_2604259) | Taipei |  | 11d |
+| **Marvell Technology** | [Hardware Validation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Hardware-Validation-Intern_2604167) | Hsinchu City |  | 11d |
+| **Marvell Technology** | [Software Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Software-Engineer-Intern_2604450) | Taipei |  | 11d |
+| **Marvell Technology** | [Hardware Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Hardware-Design-Intern_2604260) | Taipei |  | 11d |
+| **Google** | [Software Engineering Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/135021615204180678) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 12d |
+| **Google** | [Product Design Engineering Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/136501832733074118) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 12d |
+| **Google** | [Data Center Technician Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/87678293779587782) | Changhua, Dazhu Village, Xihu Township, Cha… |  | 12d |
+| **Google** | [Hardware Engineering Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/73308226560369350) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 12d |
+| **Google** | [Silicon Engineering Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/94500213674123974) | New Taipei, Banqiao District, New Taipei Ci… |  | 12d |
 | **Nvidia** | [Memory Silicon Validation Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/Memory-Silicon-Validation-Engineer--RDSS-Intern-_JR2029362) | Taiwan, Taipei |  | 12d |
 | **Nvidia** | [Product Engineer - Board (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Product-Engineer---Board--RDSS-Intern-_JR2024272) | Taiwan, Hsinchu |  | 13d |
-| **Appier** | [Software Engineer Intern, Ads Live Testing](https://job-boards.greenhouse.io/appier/jobs/8382372) | Taipei, Taiwan |  | 14d |
+| **Appier** | [Software Engineer Intern, Ads Live Testing](https://job-boards.greenhouse.io/appier/jobs/8382372) | Taipei, Taiwan |  | 15d |
 | **Nvidia** | [Technical Program Manager, Deep Learning Enterprise Server Software (RD…](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/Technical-Program-Manager--Deep-Learning-Enterprise-Server-Software--RDSS-Intern-_JR2029595) | Taiwan, Taipei |  | 18d |
 | **Nvidia** | [System Software Intern, Embedded Power Management - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Intern--Embedded-Power-Management---2027_JR2029153) | Taiwan, Taipei |  | 23d |
 | **Amazon** | [Cloud Hardware Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10598501/cloud-hardware-dev-engineer-intern) | TW, TPE, Taipei |  | 23d |
@@ -42,7 +42,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Logitech** | [AI-Assisted Materials Engineering Intern](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Hsinchu-Taiwan/AI-Assisted-Materials-Engineering-Intern_148667) | Hsinchu, Taiwan |  | 23d |
 | **Logitech** | [(Spring Internship) AI Application Intern, 2027](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Hsinchu-Taiwan/AI-Application-Intern--2027_148647-1) | Hsinchu, Taiwan (Hybrid) |  | 25d |
 | **DXC Technology** | [QA intern](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/TWN---TPE---TAIPEI/JAVA-intern_51591998) | TWN - TPE - TAIPEI (Hybrid) |  | 26d |
-| **Logitech** | [(Spring Internship) AI Automation Test Intern Engineer, 2027](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Hsinchu-Taiwan/AI-Automation-Test-Intern-Engineer_148639) | Hsinchu, Taiwan |  | 28d |
+| **Logitech** | [(Spring Internship) AI Automation Test Intern Engineer, 2027](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Hsinchu-Taiwan/AI-Automation-Test-Intern-Engineer_148639) | Hsinchu, Taiwan |  | 29d |
 | **Nvidia** | [System Level Product Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/System-Level-Product-Engineer--RDSS-Intern-_JR2024119) | Taiwan, Hsinchu |  | 1mo |
 | **Nvidia** | [Server Firmware Developer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/Server-Firmware-Developer--RDSS-Intern-_JR2028570) | Taiwan, Taipei |  | 1mo |
 | **Nvidia** | [Enterprise System Firmware Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/Enterprise-System-Firmware-Engineer--RDSS-Intern-_JR2026055) | Taiwan, Taipei |  | 1mo |

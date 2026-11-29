@@ -25,7 +25,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **MAS Holdings** | [Intern - Data Science & Analytics](https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22178) | Sri Lanka |  | 9d |
+| **MAS Holdings** | [Intern - Data Science & Analytics](https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22178) | Sri Lanka |  | 10d |
 | **Sysco** | [Intern - UX/UI Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---UX-UI-Engineering_R271758) | Sysco LABS - Sri Lanka |  | 1mo |
 
 <!-- TABLE_END -->
