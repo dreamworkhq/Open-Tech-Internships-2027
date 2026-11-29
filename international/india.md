@@ -2,129 +2,152 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**88 currently open roles** · Updated **2026-11-25**
+**111 currently open roles** · Updated **2026-11-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-58) · 58 roles
-- [Design](#design-12) · 12 roles
-- [Data Science](#data-science-9) · 9 roles
-- [Product](#product-5) · 5 roles
-- [Other](#other-4) · 4 roles
+- [Engineering](#engineering-66) · 66 roles
+- [Design](#design-16) · 16 roles
+- [Data Science](#data-science-12) · 12 roles
+- [Security](#security-9) · 9 roles
+- [Product](#product-8) · 8 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (58)
+### Engineering (66)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Analog Devices** | [Analog Design Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Analog-Design-Intern_R267604) | India, Bangalore, Nova |  | 0d |
-| **GE Vernova** | [Software Engineering Intern](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Software-Engineering-Intern_R5050069-1) | Hyderabad |  | 0d |
-| **Aerospace** | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/130027) | Bengaluru, Karnataka, India |  | 0d |
-| **Honeywell** | [Intern Bachelors Software Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161641) | Bengaluru, Karnataka, India |  | 0d |
-| **Increff** | [Intern - Platform Engineering](https://increff.zohorecruit.com/jobs/careers/603317000015207016) | Bengaluru, Karnataka, 560103, India |  | 0d |
-| **TILTAS Systems LLP** | [Web Developer Intern](https://uavmarketplace.zohorecruit.in/jobs/careers/159663000004696051) | Pune City, Maharashtra, 411001, India |  | 0d |
-| **Nvidia** | [System Software Engineering Intern - Spring 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/India-Bengaluru/System-Software-Engineering-Intern---Spring-2027_JR2030374-1) | India, Bengaluru |  | 1d |
-| **Finastra** | [Associate Software Engineering Intern - 8](https://finastra.wd3.myworkdayjobs.com/FINC/job/Pune/Associate-Software-Engineering-Intern---8_REQ1126_0038466) | Pune (Hybrid) |  | 1d |
-| **Honeywell Aerospace** | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/128736) | Bengaluru, Karnataka, India |  | 1d |
-| **Chicago Mercantile Exchange** | [Software Engineer - Intern](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/bangalore---bagmane-tridib/software-engineer---intern_35035) | Bangalore - Bagmane Tridib |  | 1d |
-| **Unriddle Technologies** | [Software Engineer Intern](https://dscribe.zohorecruit.in/jobs/careers/194929000001169048) | Shivamogga, Karnataka, 577201, India |  | 2d |
-| **Talent Tribe Consulting Interna…** | [Engineering Intern – Research & Data Analytics](https://talenttribeconsulting.zohorecruit.com/jobs/careers/719251000004336007) | Chennai, Tamil Nadu, 600002, India |  | 2d |
-| **Icertis** | [Intern - AI Engineering](https://iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7861) | Pune, Maharashtra, India |  | 3d |
-| **Kuku FM** | [QA Intern](https://app.pyjamahr.com/careers?company=KukuFM&job_id=430896&company_uuid=8B92017E1E) | Bangalore Urban, Karnataka, India |  | 3d |
-| **Zybisys Consulting Services Llp** | [QA Intern](https://zybisys.zohorecruit.in/jobs/careers/193752000003358413) | Tiruchirappalli, Tamil Nadu, 620001, India |  | 4d |
-| **Zebra** | [2027 (6 Month) Internship - (Bengaluru) Software Engineering](https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/bengaluru-india/xmlname-2027--6-month--internship----bengaluru--software-engineering_jr103237) | IND - Bengaluru, India (Hybrid) |  | 4d |
-| **OneSolve** | [Intern - Software Engineer (Nasik)](https://app.dover.com/apply/onesolve/7d381229-160b-4673-b724-5fd2a4cfb8a5) | Nashik, India |  | 4d |
-| **OneSolve** | [Intern - Software Engineer (Pune)](https://app.dover.com/apply/onesolve/e180e5cf-5711-44c2-9cb4-90eaab810123) | Pune, India |  | 4d |
-| **Honeywell** | [Intern Masters Embedded Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162870) | Pune, Maharashtra, India |  | 4d |
-| **Agoda** | [Software Engineer Internship 2027 (6 months) - India-based, Gurgaon off…](https://job-boards.greenhouse.io/agoda/jobs/6323041) | Gurgaon |  | 5d |
-| **Thermo Fisher Scientific** | [IT Intern](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/it-intern_r-01369754) | India - Bangalore - 5th floor, building no.… |  | 5d |
-| **Enveu** | [Devops Intern](https://enveu.keka.com/careers/jobdetails/170726) | Noida, India |  | 5d |
-| **Honeywell Aerospace** | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/129591) | Madurai, Tamil Nadu, India |  | 5d |
-| **Crowe** | [MSFT AI Business Solutions Technical Intern](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/MSFT-AI-Business-Solutions-Technical-Intern_R-71046) | Hyderabad Telangana India (Hybrid) |  | 8d |
-| **Deepwatchindia** | [Intern - Software Engineer](https://www.deepwatch.com/current-job-openings-india/?gh_jid=4651055005) | Bengalaru-KA, Hybrid (Hybrid) |  | 9d |
-| **Boeing** | [Software Engineer Intern](https://boeing.wd1.myworkdayjobs.com/INTERN/job/IND---Bangalore-India/Software-Engineer-Intern_JR2026529357) | IND - Bangalore, India |  | 11d |
-| **Honeywell** | [Intern Bachelors AI](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161528) | Bengaluru, Karnataka, India |  | 13d |
-| **Thales** | [Software Intern](https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Software-Intern_R0347867) | Bangalore |  | 14d |
-| **Thales** | [Embedded Software Intern](https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Embedded-Software-Intern_R0347902) | Bangalore |  | 14d |
-| **PayPal** | [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) | 2 Locations (Hybrid) |  | 16d |
-| **Revvity** | [Intern - Software Developer](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) | Mumbai |  | 20d |
-| **Karya** | [Research Engineering Intern, AI Evaluations](https://job-boards.greenhouse.io/karya/jobs/5469564008) | Bengaluru, India |  | 21d |
-| **Aerospace** | [Intern Bachelors Software Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127669) | Bengaluru, Karnataka, India |  | 21d |
-| **Enterpret** | [Machine Learning Intern](https://job-boards.greenhouse.io/enterpret/jobs/7723230003) | Bengaluru (Hybrid) |  | 22d |
-| **Meta** | [ASIC Engineer Intern, Physical Design](https://www.metacareers.com/profile/job_details/1823027662342331) | Bangalore, IndiaData CenterInfrastructureHa… |  | 28d |
-| **Honeywell** | [Intern (Bach) Data Engineering](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160486) | Bengaluru, Karnataka, India |  | 1mo |
+| **Ohmium** | [Intern - Stack Mechanical Design](https://ohmium.wd12.myworkdayjobs.com/ohmium_careers/job/bengaluru-india/intern---stack-mechanical-design_r-101115) | Bengaluru, India |  | 0d |
+| **Infusory Future Tech Labs** | [Android Developer Intern](https://infusory.zohorecruit.com/jobs/careers/762586000004585115) | Kochi, Kerala, 682032, India |  | 0d |
+| **Honeywell** | [Intern Bachelors Embedded Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161642) | Bengaluru, Karnataka, India |  | 1d |
+| **ID Tech Solutions** | [Application Tester Intern (Manual QA)](https://idsolutionsindia.zohorecruit.in/jobs/careers/91049000009400154) | Gurgaon, Haryana, 122016, India |  | 1d |
+| **Marriott** | [Information technology - Intern](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155507) | India |  | 1d |
+| **Johnson Controls** | [IT Intern](https://jci.wd5.myworkdayjobs.com/jci/job/bengaluru-karnataka-india/it-intern_wd30286318-1) | Bengaluru-Karnataka-India |  | 1d |
+| **Lokal App** | [Android Intern](https://apply.workable.com/lokal-app/j/735C37A03A/) | Bengaluru, Karnataka, India |  | 2d |
+| **Fampay** | [Backend Engineering Intern](https://jobs.lever.co/fampay/cf014ef0-218a-4041-a238-ff91c7b9a5bc) | Bengaluru |  | 2d |
+| **RentOk** | [Flutter Developer Intern](https://app.dover.com/apply/rentok-0ef01d90/f67882e9-cb43-4180-b32e-06ade84734a3) | Gurgaon, India | $37K–$50K | 2d |
+| **EKI Energy Services Limited** | [Intern \| Zoho Developer](https://enkingint.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=aUnyjlpadBy.9HV.@STGw3GAUnkE7bVo.a85bxdBEmQ-&jobid=410847000029901001&widgetid=410847000000072311&embedsource=CareerSite) | Indore, 452010, India |  | 2d |
+| **GE Vernova** | [Software Engineering Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/hyderabad/software-engineering-intern_r5050069-1) | Hyderabad TS IN 26 |  | 2d |
+| **Commerceiq** | [SDE - Intern ( UI )](https://job-boards.greenhouse.io/commerceiq/jobs/8217481003) | Bengaluru, Karnataka, India |  | 2d |
+| **Philips** | [Software Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114) | Chennai (ex Madras) |  | 2d |
+| **Interviewkickstart** | [Intern - Software Development Engineer (Backend)](https://jobs.ashbyhq.com/interview-kickstart/bf2a4802-4180-440b-b5bf-5f8058e69846) | Remote (Remote - India) |  | 3d |
+| **Rubrik** | [Software Engineer (UI) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | Bangalore |  | 3d |
+| **AMOL TECHNOLOGIES** | [Full Stack Developer Intern](https://jobs.smartrecruiters.com/AMOLTECHNOLOGIES/744000100366508-full-stack-developer-intern?oga=true) | Nashik, MH, India (Hybrid) |  | 3d |
+| **GE Vernova** | [Grid Automation Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/hyderabad/grid-automation-intern_r5058927-1) | Hyderabad |  | 3d |
+| **India’s first online school** | [Software QA Intern](https://21kschool.keka.com/careers/jobdetails/96792) | Bengaluru, India |  | 3d |
+| **India’s first online school** | [Software Developer Intern](https://21kschool.keka.com/careers/jobdetails/96794) | Bengaluru, India |  | 3d |
+| **Philips** | [Engineering Intern – Software Engineering](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/bangalore/engineering-intern---software-engineering_594338) | Bangalore - North Gate |  | 3d |
+| **Fruitbowl Digital** | [Shopify Developer Intern](https://app.pyjamahr.com/careers?company=FruitbowlDigital&job_id=432472&company_uuid=E81408CA1A) | Andheri, Maharashtra, India |  | 3d |
+| **Developer Bazaar Technologies** | [QA Tester (Intern)](https://jobs.recooty.com/developer-bazaar-technologies/qa-tester-de442) | Indore Madhya Pradesh India |  | 3d |
+| **Thermo Fisher Scientific** | [IT Intern](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/bangalore-india/it-intern_r-01369879) | India - Bangalore - 5th floor, building no.… |  | 3d |
+| **Analog Devices** | [Analog Design Intern](https://analogdevices.wd1.myworkdayjobs.com/external/job/india-bangalore-nova/analog-design-intern_r267604) | India, Bangalore, Nova |  | 3d |
+| **Honeywell Aerospace** | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/130027) | Bengaluru, Karnataka, India |  | 3d |
+| **Certa** | [Frontend Engineer - Internship](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) | Remote (India) |  | 3d |
+| **GE Vernova** | [Software Engineering Intern](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/Software-Engineering-Intern_R5050069-1) | Hyderabad |  | 3d |
+| **Honeywell** | [Intern Bachelors Software Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161641) | Bengaluru, Karnataka, India |  | 4d |
+| **Increff** | [Intern - Platform Engineering](https://increff.zohorecruit.com/jobs/careers/603317000015207016) | Bengaluru, Karnataka, 560103, India |  | 4d |
+| **TILTAS Systems LLP** | [Web Developer Intern](https://uavmarketplace.zohorecruit.in/jobs/careers/159663000004696051) | Pune City, Maharashtra, 411001, India |  | 4d |
+| **Finastra** | [Associate Software Engineering Intern - 8](https://finastra.wd3.myworkdayjobs.com/finc/job/pune/associate-software-engineering-intern---8_req1126_0038466) | Pune (Hybrid) |  | 4d |
+| **Zebra** | [2027 (6 Month) Internship - (Bengaluru) Software Engineering](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480) | Bengaluru, India (Hybrid) |  | 11d |
+| **Crowe** | [Data Analytics Developer Intern](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Noida-Uttar-Pradesh-India/Data-Analytics-Developer-Intern_R-71047) | Noida Uttar Pradesh India |  | 11d |
+| **Crowe** | [MSFT AI Business Solutions Technical Intern](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/MSFT-AI-Business-Solutions-Technical-Intern_R-71046) | Hyderabad Telangana India (Hybrid) |  | 11d |
+| **Deepwatchindia** | [Intern - Software Engineer](https://www.deepwatch.com/current-job-openings-india/?gh_jid=4651055005) | Bengalaru-KA, Hybrid (Hybrid) |  | 13d |
+| **Honeywell** | [Intern Bachelors AI](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161528) | Bengaluru, Karnataka, India |  | 17d |
+| **Thales** | [Software Intern](https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Software-Intern_R0347867) | Bangalore |  | 18d |
+| **Thales** | [Embedded Software Intern](https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Embedded-Software-Intern_R0347902) | Bangalore |  | 18d |
+| **PayPal** | [Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Bangalore-Karnataka-India/Software-Engineer-Intern_R0138921) | 2 Locations (Hybrid) |  | 20d |
+| **Revvity** | [Intern - Software Developer](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) | Mumbai |  | 23d |
+| **Karya** | [Research Engineering Intern, AI Evaluations](https://job-boards.greenhouse.io/karya/jobs/5469564008) | Bengaluru, India |  | 25d |
+| **Aerospace** | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127467) | Bengaluru, Karnataka, India |  | 25d |
+| **Enterpret** | [Machine Learning Intern](https://job-boards.greenhouse.io/enterpret/jobs/7723230003) | Bengaluru (Hybrid) |  | 25d |
+| **Meta** | [ASIC Engineer Intern, Physical Design](https://www.metacareers.com/profile/job_details/1823027662342331) | Bangalore, IndiaData CenterInfrastructureHa… |  | 1mo |
 | **Meta** | [ASIC Engineer Intern, Design Verification](https://www.metacareers.com/profile/job_details/1123459746795309) | Bangalore, IndiaInfrastructureData CenterHa… |  | 1mo |
 | **Airbus** | [Technical Data Analyst Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Technical-Data-Analyst-Intern_JR10449392) | Bangalore Area |  | 1mo |
+| **Airbus** | [System Design, modelling and Analysis : Internship](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/System-Design--modelling-and-Analysis---Internship_JR10447974) | Bangalore Area |  | 1mo |
 | **Meta** | [ASIC Engineer Intern, Design](https://www.metacareers.com/profile/job_details/1631077978652493) | Bangalore, IndiaData CenterInfrastructureHa… |  | 1mo |
 | **Meta** | [ASIC Engineer Intern - Infra Silicon Enablement](https://www.metacareers.com/profile/job_details/939474918844068) | Bangalore, IndiaData CenterInfrastructureHa… |  | 1mo |
 | **Marvell Technology** | [Research Intern (PhD), FPGA & Silicon Prototyping](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254) | Hyderabad |  | 1mo |
 | **Hackerrank** | [Software Development Engineer Intern](https://job-boards.greenhouse.io/hackerrank/jobs/8229735) | Onsite in Bangalore |  | 1mo |
-| **Merklescience** | [Software Engineer - Intern (Frontend)](https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2) | Bangalore |  | 1mo |
+| **Merklescience** | [Software Engineer - Intern (Frontend)](https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2) | Bangalore |  | 2mo |
 | **Hevodata** | [Associate Software Development Engineer (SDE) Intern](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a) | Bangalore, India |  | 2mo |
+| **Cloudsek** | [SDE Intern - Frontend](https://job-boards.greenhouse.io/cloudsek/jobs/6200261004) | Bengaluru, Karnataka, India (Hybrid) |  | 2mo |
 | **Google** | [Silicon Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | Bengaluru, Karnataka, India, Hyderabad, Tel… |  | 2mo |
 | **Google** | [Software Engineering PhD Intern, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/109976286780105414) | Bengaluru, Karnataka, India, Hyderabad, Tel… |  | 2mo |
 | **Galaxeye Space Solutions** | [Embedded Firmware Intern](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000000371331) | Bangalore North, India |  | 2mo |
 | **Galaxeye Space Solutions** | [AR/VR Developer Intern](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000004130931) | Bengaluru, India |  | 2mo |
 | **Galaxeye Space Solutions** | [Embedded Hardware Intern](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000000360243) | Bangalore North, India |  | 2mo |
 | **Rubrik** | [Software Engineer (CPD) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | Bangalore |  | 2mo |
-| **Rubrik** | [Software Engineer - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8166523?gh_jid=8166523) | Bangalore |  | 2mo |
-| **Nvidia** | [PhD Intern, AI ML in Wireless L1/L2 - Fall 2026](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423) | India, Bengaluru |  | 2mo |
+| **Nvidia** | [PhD Intern, AI ML in Wireless L1/L2 - Fall 2026](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423) | India, Bengaluru |  | 3mo |
 | **Instawork** | [Hardware Intern — Robotics & AI](https://job-boards.greenhouse.io/instawork/jobs/4706444006) | Bengaluru, Karnataka, India |  | 3mo |
 | **Enterpret** | [\[Backend, Onsite\] Software Engineering Intern](https://job-boards.greenhouse.io/enterpret/jobs/7847134003) | Bengaluru, Onsite |  | 3mo |
 | **Merklescience** | [Software Engineer(Intern)- Backend](https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28) | Bangalore (Hybrid) |  | 3mo |
 | **Valeo** | [Intern - AI](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319) | Chennai |  | 4mo |
-| **Stripe** | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8031833) | Bengaluru |  | 4mo |
 | **Drivetrain** | [Engineering Intern – Gen AI for FP&A Platform](https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc) | India (Hybrid) |  | 6mo |
 
-### Design (12)
+### Design (16)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **AtkinsRéalis** | [Intern](https://slihrms.wd3.myworkdayjobs.com/careers/job/ingurgaondlf-cyber-city/intern_r-155323-1) | IN.Gurgaon.DLF Cyber City |  | 0d |
-| **Paytm** | [Learning Experience Design Intern](https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80) | Noida, Uttar Pradesh |  | 1d |
-| **Team Pumpkin** | [Motion Design Intern](https://teampumpkin.keka.com/careers/jobdetails/147997) | Noida, India |  | 2d |
-| **BrainyBuzz Digital** | [Figma Designer Intern](https://app.pyjamahr.com/careers?company=blinkdigital&job_id=431219&company_uuid=2611FA870B) | Remote (India) |  | 2d |
-| **Team Pumpkin** | [Intern - Visual Design](https://teampumpkin.keka.com/careers/jobdetails/147922) | Mumbai, India |  | 3d |
-| **BrainyBuzz Digital** | [Junior eLearning Content Developer (Moodle LMS) – Intern 3 Months](https://app.pyjamahr.com/careers?company=blinkdigital&job_id=428538&company_uuid=2611FA870B) | India (Hybrid) |  | 3d |
-| **Game District** | [Game Design Intern](https://gamedistrict.applytojob.com/apply/l5FbQXUtAB/Game-Design-Intern) | Lahore, Punjab, Pakistan |  | 3d |
-| **Drishti** | [Video Editor cum Motion Graphic Intern](https://jobs.pitchnhire.com/groupdrishti.in/vedio-editor-cum-motion-graphic-intern/019ea5ca-a9d7-7ca7-9ea7-809a5a5c1c7d) | Noida, Uttar Pradesh, India |  | 3d |
-| **Landor** | [Springboard Internship - Creative 2D](https://boards.greenhouse.io/landor/jobs/8398450) | Delhi (Hybrid) |  | 5d |
-| **Media Arts Lab** | [Creative Intern](https://boards.greenhouse.io/mediaartslab/jobs/8946071002) | Mumbai, India |  | 7d |
-| **GalaxEye Space** | [UI/UX Design Intern — Product Design](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000006183057) | bangalore, India |  | 25d |
+| **Petpooja** | [Intern - Product Design](https://jobs.klimb.io/petpooja/6b06cae0c64f6416b13036a0) | Ahmedabad, Gujarat, India |  | 2d |
+| **Toddle** | [Intern, Product Designer](https://toddle.keka.com/careers/jobdetails/36030) | Bangalore, India |  | 2d |
+| **Exponent Energy** | [Graphic Design Intern](https://apply.workable.com/exponent-energy/j/D3B2175999/) | Bengaluru, Karnataka, India |  | 2d |
+| **VROUTES** | [Creative Intern – Video Editing](https://jobs.smartrecruiters.com/Vroutes/744000137808379-creative-intern-video-editing?oga=true) | Kokapet, TS, India |  | 3d |
+| **Garrett Advancing Motion** | [Graphics Design Intern](https://ehth.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/15312) | MADURAI, TAMIL NADU, India |  | 3d |
+| **Fruitbowl Digital** | [Videographer / Editor Intern](https://app.pyjamahr.com/careers?company=FruitbowlDigital&job_id=432471&company_uuid=E81408CA1A) | Andheri, Maharashtra, India |  | 3d |
+| **The Brand Bee** | [Social Media Design Intern](https://zimyo.work/recruit/career/details/MzAzNTk=/NzIwMg==) | Gurugram, Haryana, India |  | 3d |
+| **ViralChilly** | [Web Designer Intern](https://jobs.cvviz.com/viralchilly/job_87289_Web_Designer_Intern) | Jaipur, Rajasthan, India |  | 3d |
+| **Landor** | [Springboard Internship - Creative 2D](https://job-boards.greenhouse.io/landor/jobs/8398450) | Delhi (Hybrid) |  | 3d |
+| **Landor** | [Springboard Internship - Creative 2D](https://job-boards.greenhouse.io/landor/jobs/8349400) | Mumbai (Hybrid) |  | 3d |
+| **Landor** | [Springboard Internship - Architecture](https://job-boards.greenhouse.io/landor/jobs/8354827) | Mumbai (Hybrid) |  | 3d |
+| **Media Arts Lab** | [Creative Intern](https://job-boards.greenhouse.io/mediaartslab/jobs/8946071002) | Mumbai, India |  | 3d |
+| **AtkinsRéalis** | [Intern](https://slihrms.wd3.myworkdayjobs.com/careers/job/ingurgaondlf-cyber-city/intern_r-155323-1) | IN.Gurgaon.DLF Cyber City |  | 4d |
+| **Paytm** | [Learning Experience Design Intern](https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80) | Noida, Uttar Pradesh |  | 5d |
+| **GalaxEye Space** | [UI/UX Design Intern — Product Design](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000006183057) | bangalore, India |  | 29d |
 | **Council on Energy, Environment …** | [Editorial Design Intern](https://ceew.zohorecruit.in/jobs/Careers/12115000013401117) | New Delhi, India (Hybrid) |  | 2mo |
 
-### Data Science (9)
+### Data Science (12)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Iqvia** | [Intern](https://iqvia.wd1.myworkdayjobs.com/iqvia/job/bangalore-india/intern_r1581771) | Bangalore, India |  | 0d |
-| **London Stock Exchange Group** | [AI/ML Intern](https://lseg.wd3.myworkdayjobs.com/careers/job/ind-bangalore-towerermz-infin/ai-ml-intern_r0123143) | IND-Bangalore-TowerE,RMZ Infin |  | 0d |
-| **LSEG** | [AI/ML Intern](https://lseg.wd3.myworkdayjobs.com/Careers/job/IND-Bangalore-TowerERMZ-Infin/AI-ML-Intern_R0123143) | IND-Bangalore-TowerE,RMZ Infin |  | 1d |
-| **Amazon** | [Data Scientist I 6M Intern](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern) | IN, TN, Chennai |  | 1d |
-| **TravClan Technology India** | [Business Analyst Intern](https://travclan.turbohire.co/jobdescription/1eed132c-59c0-4bcd-b7de-a917b6b6c893) | Connaught place, Connaught Place, New Delhi… |  | 5d |
-| **Milliman** | [Healthcare Data Analyst-Intern](https://recruiting2.ultipro.com/mil1017/jobboard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/opportunitydetail?opportunityid=cfd542df-dc70-416e-be0c-5bf9eb977d0d) | Gurgaon, 122002, India |  | 5d |
-| **MSD** | [Digital Human Health Intern](https://msd.wd5.myworkdayjobs.com/searchjobs/job/ind---maharashtra---pune-wework/digital-human-health-intern_r427217-1) | IND - Maharashtra - Pune (Wework) (Hybrid) |  | 7d |
-| **MSD** | [Digital Human Health Intern](https://msd.wd5.myworkdayjobs.com/searchjobs/job/ind---telangana---hyderabad-hitec-city-raidurg/digital-human-health-intern_r427220-1) | IND - Telangana - Hyderabad (Hitec City Rai… (Hybrid) |  | 7d |
-| **Crowe** | [Data Analytics Developer Intern](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Noida-Uttar-Pradesh-India/Data-Analytics-Developer-Intern_R-71047) | Noida Uttar Pradesh India |  | 8d |
+| **Sabre** | [Intern](https://sabre.wd1.myworkdayjobs.com/confidential/job/bengaluru-karnataka-india/intern_jr108948) | India - Bangalore-Navigator Bldg |  | 1d |
+| **Wells Fargo Bank** | [2027 Quantitative Analytics Program Intern](https://wf.wd1.myworkdayjobs.com/wellsfargojobstargeted/job/bengaluru-india/xmlname-2027-quantitative-analytics-program-intern_r-583515) | 110380-IND-BENGALURU-INTL BLR Twr-1&2 CARNA… |  | 1d |
+| **Commerceiq** | [Data Scientist - Intern](https://job-boards.greenhouse.io/commerceiq/jobs/8215092003) | Bengaluru, Karnataka, India |  | 2d |
+| **Marsh McLennan** | [Intern - Data Science](https://mmc.wd1.myworkdayjobs.com/mmc/job/gurugram---dlf-building/intern---data-science_r_372792) | Gurugram - DLF Building (Hybrid) |  | 3d |
+| **Marsh McLennan** | [Intern - Data Science](https://mmc.wd1.myworkdayjobs.com/mmc/job/mumbai---hiranandani/intern---data-science_r_372795) | Mumbai - Hiranandani (Hybrid) |  | 3d |
+| **Sabre** | [Intern](https://sabre.wd1.myworkdayjobs.com/confidential/job/bengaluru-karnataka-india/intern_jr108997) | India - Bangalore-Explorer Bldg (Hybrid) |  | 3d |
+| **Amazon** | [Data Scientist I 6M Intern](https://amazon.jobs/jobs/10443572) | Chennai, Tamil Nadu, IND |  | 3d |
+| **Iqvia** | [Intern](https://iqvia.wd1.myworkdayjobs.com/iqvia/job/bangalore-india/intern_r1581771) | Bangalore, India |  | 4d |
+| **London Stock Exchange Group** | [AI/ML Intern](https://lseg.wd3.myworkdayjobs.com/careers/job/ind-bangalore-towerermz-infin/ai-ml-intern_r0123143) | IND-Bangalore-TowerE,RMZ Infin |  | 4d |
+| **Amazon** | [Data Scientist I 6M Intern](https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern) | IN, TN, Chennai |  | 5d |
+| **MSD** | [Digital Human Health Intern](https://msd.wd5.myworkdayjobs.com/searchjobs/job/ind---maharashtra---pune-wework/digital-human-health-intern_r427217-1) | IND - Maharashtra - Pune (Wework) (Hybrid) |  | 11d |
+| **MSD** | [Digital Human Health Intern](https://msd.wd5.myworkdayjobs.com/searchjobs/job/ind---telangana---hyderabad-hitec-city-raidurg/digital-human-health-intern_r427220-1) | IND - Telangana - Hyderabad (Hitec City Rai… (Hybrid) |  | 11d |
 
-### Product (5)
-
-| Company | Role | Location | Pay | Added |
-| --- | --- | --- | --- | --- |
-| **Codingal** | [Curriculum Developer Intern (Math)](https://app.dover.com/apply/codingal/54c8d022-36cc-4fff-bc60-b02f6af2477b) | Bengaluru, India |  | 4d |
-| **Codingal** | [Curriculum Developer Intern (English / ELA)](https://app.dover.com/apply/codingal/68c0ad2f-c0f3-4c52-a8a5-e777071e5817) | Bengaluru, India |  | 4d |
-| **Nudge** | [Product Operations Intern](https://nudge.keka.com/careers/jobdetails/88419) | Bengaluru, India |  | 5d |
-| **Globalizationpartners** | [Product Management Intern – AI & Analytics](https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003) | Remote (India (Remote-First)) |  | 7d |
-| **Rubrik** | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | Bangalore (Hybrid) |  | 21d |
-
-### Other (4)
+### Security (9)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Crowe** | [Risk Technology Intern](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Noida-Uttar-Pradesh-India/Risk-Technology-Intern_R-71055) | Noida Uttar Pradesh India |  | 8d |
-| **Crowe** | [Third Party Risk Intern](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/Third-Party-Risk-Intern_R-71043) | Hyderabad Telangana India |  | 8d |
+| **Cloudsek** | [Customer Threat Advisor - Intern (Offensive)](https://boards.greenhouse.io/cloudsek/jobs/6272366004) | Bengaluru, Karnataka, India |  | 0d |
+| **Airbus** | [Cyber Security Data Intern](https://ag.wd3.myworkdayjobs.com/airbus/job/bangalore-area/cyber-security-data-intern_jr10454573) | Bangalore (Airbus) |  | 1d |
+| **Johnson Controls** | [IT Intern](https://jci.wd5.myworkdayjobs.com/jci/job/bangalore-karnataka-india/it-intern_wd30286182) | Bangalore-Karnataka-India |  | 2d |
+| **Airbus** | [Cyber Security Data Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Cyber-Security-Data-Intern_JR10454573) | Bangalore Area |  | 2d |
+| **Honeywell** | [Intern Bachelors Cyber Sec](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163004) | Bengaluru, Karnataka, India |  | 3d |
+| **Crowe** | [Third Party Risk Intern](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/Third-Party-Risk-Intern_R-71043) | Hyderabad Telangana India |  | 11d |
+| **Airbus** | [Internship - Digital Security](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Digital-Security_JR10449628) | Bangalore Area |  | 1mo |
 | **Fampay** | [Security Engineer Intern](https://jobs.lever.co/fampay/bbbbbfd2-1855-4991-82d5-84ef57607c24) | Bengaluru |  | 2mo |
 | **Cloudsek** | [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | Bengaluru, Karnataka, India |  | 4mo |
+
+### Product (8)
+
+| Company | Role | Location | Pay | Added |
+| --- | --- | --- | --- | --- |
+| **Weekday AI** | [Product Development Intern](https://apply.workable.com/weekday-1/j/1193FF0CDC) | Hyderabad, Telangana, India |  | 0d |
+| **Upstox** | [Product Intern - CX](https://upstox.darwinbox.in/ms/candidatev2//careers/jobDetails/a6b0816a857382) | Umiya Business Bay I, Bangalore, Karnataka,… (Hybrid) |  | 0d |
+| **Petpooja** | [Intern - Product Analytics](https://jobs.klimb.io/petpooja/6b06cabf829c9457f847387e) | Ahmedabad, Gujarat, India |  | 2d |
+| **GoKwik GoKwik** | [Intern - AI Search & SEO](https://gokwik.keka.com/careers/jobdetails/171619) | Gurugram, India |  | 2d |
+| **Vizmo** | [Product Intern](https://vizmo.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=D9DfZkL4Fz6Kk9HKSPIzl3GAUnkE7bVo.a85bxdBEmQ-&jobid=499266000021853017&widgetid=499266000000072311&embedsource=CareerSite) | Bangalore North, 560002, India |  | 3d |
+| **Stable Money** | [Business Intern - CC](https://jobs.lever.co/stable-money1/0ad30e4b-eed9-4a48-9bfd-80479ad86771) | Bengaluru |  | 3d |
+| **Globalizationpartners** | [Product Management Intern – AI & Analytics](https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003) | Remote (India (Remote-First)) |  | 11d |
+| **Rubrik** | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) | Bangalore (Hybrid) |  | 25d |
 
 <!-- TABLE_END -->
