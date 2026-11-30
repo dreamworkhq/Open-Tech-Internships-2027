@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-11-29T00:17:35.073Z",
+  "generatedAt": "2026-11-30T00:56:07.955Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "crypto",
-  "count": 67,
+  "count": 62,
   "listings": [
+    {
+      "id": "439a5b67-6e35-4142-920d-73e657b8b6a0",
+      "title": "Governance Intern / Business Manager",
+      "company": "Bybit",
+      "companyDomain": "bybit.com",
+      "location": null,
+      "locationCountryCode": null,
+      "functionPrimary": "Operations",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-11-29T18:33:08.000Z",
+      "firstIndexedAt": "2026-11-29T19:15:44.741Z",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-governance-intern-business-manager"
+    },
     {
       "id": "6d36ab3c-fe3f-4cec-b56c-9a3a048b72b9",
       "title": "Binance Accelerator Program - Strategy Product Manager",
@@ -20,22 +36,6 @@
       "postedAt": "2026-11-26T16:02:43.000Z",
       "firstIndexedAt": "2026-11-26T16:49:04.635Z",
       "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5040940101"
-    },
-    {
-      "id": "b7941a4e-473a-45c2-b4eb-129ecbbca8c2",
-      "title": "Binance Accelerator Program - VIP User Operations",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong",
-      "locationCountryCode": "HK",
-      "functionPrimary": "Operations",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-05T01:10:04.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:32.310Z",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5017518101"
     },
     {
       "id": "01c3bc77-81b0-482a-8b7f-dcaafcf7d5a8",
@@ -84,22 +84,6 @@
       "postedAt": "2026-10-26T09:37:10.000Z",
       "firstIndexedAt": "2026-11-25T23:16:27.406Z",
       "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5015528101"
-    },
-    {
-      "id": "23041fb6-63fa-43ba-9518-2eea5119635b",
-      "title": "Binance Accelerator Program - User Growth - Lifecycle Operations",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong",
-      "locationCountryCode": "HK",
-      "functionPrimary": "Operations",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-27T02:40:17.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5013438101"
     },
     {
       "id": "2794e0c8-8a6c-4f3e-9b43-703521b61bcf",
@@ -278,22 +262,6 @@
       "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002254101"
     },
     {
-      "id": "762a3e58-5b5a-4e6c-a494-ea7d90758d2d",
-      "title": "Binance Accelerator Programme - Campaigns Operations, Binance Square",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong; Malaysia; Singapore; Taiwan",
-      "locationCountryCode": "TW",
-      "functionPrimary": "Operations",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-14T02:10:27.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002557101"
-    },
-    {
       "id": "912f79d8-6059-43ea-a7f3-2f4b81d75d9a",
       "title": "Binance Accelerator Program - CIS Growth Marketing",
       "company": "Binance",
@@ -454,22 +422,6 @@
       "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5044142101"
     },
     {
-      "id": "c4fadf62-af14-49ef-9b7f-02f3f28b6f1d",
-      "title": "Binance Accelerator Program - VIP Sales",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Brazil; Colombia; Mexico; United Arab Emirates; United Kingdom",
-      "locationCountryCode": "GB",
-      "functionPrimary": "Sales",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-14T10:25:14.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002283101"
-    },
-    {
       "id": "c6120b11-1f90-4b09-9046-52cf9a1c1118",
       "title": "Binance Accelerator Program - Social & Content",
       "company": "Binance",
@@ -484,22 +436,6 @@
       "postedAt": "2026-11-10T05:20:51.000Z",
       "firstIndexedAt": "2026-11-25T23:16:27.406Z",
       "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5026804101"
-    },
-    {
-      "id": "cbc4901e-abb8-4644-a41f-e7891700e4a1",
-      "title": "Binance Accelerator Program -Language Operations",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong",
-      "locationCountryCode": "HK",
-      "functionPrimary": "Operations",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-20T03:25:05.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5006615101"
     },
     {
       "id": "dc23b43c-1355-4a76-b00e-52b7c092a0a4",
@@ -689,7 +625,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-05T11:58:53.447Z",
+      "postedAt": "2026-11-06T00:36:47.713Z",
       "firstIndexedAt": "2026-11-05T15:28:25.030Z",
       "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Palaiseau/STAGE---Mise-en-oeuvre-de-la-crypto-PQC-pour-le-Data-Centric-Security--F-H-_R0344674"
     },
@@ -820,22 +756,6 @@
       "postedAt": "2026-09-09T09:57:37.000Z",
       "firstIndexedAt": "2026-09-09T15:30:43.343Z",
       "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4971692101"
-    },
-    {
-      "id": "1bb44a90-20df-4241-b362-17d3fa82b84a",
-      "title": "Security Operations Intern",
-      "company": "Skymavis",
-      "companyDomain": "skymavis.com",
-      "location": "Vietnam",
-      "locationCountryCode": "VN",
-      "functionPrimary": "Security",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-08-18T13:34:07.260Z",
-      "firstIndexedAt": "2026-08-19T06:45:51.826Z",
-      "url": "https://jobs.ashbyhq.com/skymavis/077388d7-385f-46e2-b7f0-e870deecd707"
     },
     {
       "id": "55340783-b58b-401e-93d7-fcf4d31b5436",
