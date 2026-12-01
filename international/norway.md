@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-11-29**
+**2 currently open roles** · Updated **2026-12-01**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Securitas** | [Intern utlysning: Heltid kveld/natt hos Meta](https://jobs.smartrecruiters.com/Securitas/744000159379229-intern-utlysning-heltid-kveld-natt-hos-meta?oga=true) | Oslo, Oslo, Norway |  | 3d |
-| **Securitas** | [Securitas søker vekter til datasenter i Stavanger (Intern)](https://jobs.smartrecruiters.com/Securitas/744000163441728-securitas-s-ker-vekter-til-datasenter-i-stavanger-intern-?oga=true) | Stavanger, Rogaland, Norway |  | 3d |
+| **Securitas** | [Intern utlysning: Heltid kveld/natt hos Meta](https://jobs.smartrecruiters.com/Securitas/744000159379229-intern-utlysning-heltid-kveld-natt-hos-meta?oga=true) | Oslo, Oslo, Norway |  | 4d |
+| **Securitas** | [Securitas søker vekter til datasenter i Stavanger (Intern)](https://jobs.smartrecruiters.com/Securitas/744000163441728-securitas-s-ker-vekter-til-datasenter-i-stavanger-intern-?oga=true) | Stavanger, Rogaland, Norway |  | 4d |
 
 <!-- TABLE_END -->

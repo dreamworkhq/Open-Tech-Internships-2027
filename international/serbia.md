@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**7 currently open roles** · Updated **2026-11-29**
+**7 currently open roles** · Updated **2026-12-01**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Synechron** | [Web Internship](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Novi-Sad/Web-Internship_JR1046418-1) | Novi Sad |  | 4d |
-| **Dentsuaegis** | [Software / Salesforce Developer intern](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Belgrade/Software---Salesforce-Developer-intern_R1137911-1) | Belgrade (Hybrid) |  | 6d |
+| **Synechron** | [Web Internship](https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Novi-Sad/Web-Internship_JR1046418-1) | Novi Sad |  | 5d |
+| **Dentsuaegis** | [Software / Salesforce Developer intern](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Belgrade/Software---Salesforce-Developer-intern_R1137911-1) | Belgrade (Hybrid) |  | 7d |
 | **Databricks** | [Software Engineering Intern (2027 Start) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) | Belgrade, Serbia |  | 1mo |
 | **Perplexity AI** | [Internship - Search Backend Infra Engineer](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) | Belgrade (Hybrid) |  | 6mo |
 | **Perplexity AI** | [Internship - Search Machine Learning Engineer](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) | Belgrade |  | 6mo |
@@ -25,7 +25,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Dentsuaegis** | [Digital Analytics & CDP Intern](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/SRB-Office-Belgrade-Bulevar-kralja-Aleksandra-28/Digital-Analytics---CDP-Intern_R1137818) | SRB-Office-Belgrade-Bulevar kralja Aleksand… (Hybrid) |  | 5d |
+| **Dentsuaegis** | [Digital Analytics & CDP Intern](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/SRB-Office-Belgrade-Bulevar-kralja-Aleksandra-28/Digital-Analytics---CDP-Intern_R1137818) | SRB-Office-Belgrade-Bulevar kralja Aleksand… (Hybrid) |  | 6d |
 | **Databricks** | [Product Management Intern (2027) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) | Belgrade, Serbia |  | 1mo |
 
 <!-- TABLE_END -->
