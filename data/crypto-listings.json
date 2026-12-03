@@ -1,10 +1,58 @@
 {
-  "generatedAt": "2026-12-02T15:43:43.631Z",
+  "generatedAt": "2026-12-03T20:07:19.906Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "crypto",
-  "count": 65,
+  "count": 67,
   "listings": [
+    {
+      "id": "96d03c98-cace-47b0-a876-70f32ed0b8ab",
+      "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+      "company": "Microsoft",
+      "companyDomain": "microsoft.com",
+      "location": "Redmond, Washington, United States",
+      "locationCountryCode": "US",
+      "functionPrimary": "Research",
+      "remoteType": "hybrid",
+      "salaryMin": 68280,
+      "salaryMax": 134520,
+      "salaryPeriod": "annual",
+      "postedAt": "2026-12-02T21:31:24.000Z",
+      "firstIndexedAt": "2026-12-03T02:38:40.236Z",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294"
+    },
+    {
+      "id": "af715e33-b327-48c0-b12a-1c7216d6245e",
+      "title": "Web3 Internship- Product Management Intern, OneSavie Lab",
+      "company": "AIFT",
+      "companyDomain": "aift.io",
+      "location": "Taipei, Taiwan",
+      "locationCountryCode": "TW",
+      "functionPrimary": "Product",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2023-12-07T01:47:39.000Z",
+      "firstIndexedAt": "2026-12-03T01:46:04.307Z",
+      "url": "https://job-boards.greenhouse.io/aift/jobs/5034883004"
+    },
+    {
+      "id": "bdf157a8-c825-439a-a39a-fd511dbd2340",
+      "title": "Web3 Internship- Software Engineering Intern, OneSavieLab",
+      "company": "AIFT",
+      "companyDomain": "aift.io",
+      "location": "Taipei, Taiwan",
+      "locationCountryCode": "TW",
+      "functionPrimary": "Engineering",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2023-12-07T01:40:30.000Z",
+      "firstIndexedAt": "2026-12-03T00:33:04.483Z",
+      "url": "https://job-boards.greenhouse.io/aift/jobs/5034882004"
+    },
     {
       "id": "0708735f-510e-48ed-b71c-e9b331760c0e",
       "title": "Crypto Legal Intern (Summer 2027)",
@@ -292,22 +340,6 @@
       "postedAt": "2026-10-14T09:54:32.000Z",
       "firstIndexedAt": "2026-11-25T23:16:27.406Z",
       "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002319101"
-    },
-    {
-      "id": "739efe7a-b231-4bb3-b98e-7f7aea7e64d3",
-      "title": "Binance Accelerator Program - Internal Audit (Technology)",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Hong Kong; Singapore; Taiwan; United Arab Emirates",
-      "locationCountryCode": "AE",
-      "functionPrimary": "Security",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-10-13T09:51:35.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5002254101"
     },
     {
       "id": "912f79d8-6059-43ea-a7f3-2f4b81d75d9a",
@@ -630,22 +662,6 @@
       "url": "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03"
     },
     {
-      "id": "0330a7d8-520e-4c55-91ba-e9e21e54a051",
-      "title": "Test Development Engineer Intern",
-      "company": "Bybit",
-      "companyDomain": "bybit.com",
-      "location": "Hong Kong SAR",
-      "locationCountryCode": "HK",
-      "functionPrimary": "Engineering",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-12T14:50:36.000Z",
-      "firstIndexedAt": "2026-11-13T07:10:56.935Z",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5034554101"
-    },
-    {
       "id": "fd036d95-eb75-4118-bc41-36cf6651e4d2",
       "title": "Mobile Development Engineer Intern",
       "company": "Bybit",
@@ -673,7 +689,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-05T15:36:25.189Z",
+      "postedAt": "2026-11-05T18:06:11.354Z",
       "firstIndexedAt": "2026-11-05T15:28:25.030Z",
       "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Palaiseau/STAGE---Mise-en-oeuvre-de-la-crypto-PQC-pour-le-Data-Centric-Security--F-H-_R0344674"
     },
@@ -772,6 +788,22 @@
       "postedAt": "2026-09-28T18:34:13.631Z",
       "firstIndexedAt": "2026-09-29T17:31:18.767Z",
       "url": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2"
+    },
+    {
+      "id": "aa313b93-91a3-43c1-a02d-08ac2362c644",
+      "title": "Test Development Engineer Intern",
+      "company": "Bybit",
+      "companyDomain": "bybit.com",
+      "location": "Hong Kong SAR",
+      "locationCountryCode": "HK",
+      "functionPrimary": "Engineering",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-09-09T07:33:09.000Z",
+      "firstIndexedAt": "2026-09-09T15:30:43.343Z",
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4971542101"
     },
     {
       "id": "e992f114-b27d-4bed-a249-8fe992a371fd",
