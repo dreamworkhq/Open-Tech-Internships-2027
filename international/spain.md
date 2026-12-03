@@ -2,35 +2,36 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**30 currently open roles** · Updated **2026-12-02**
+**31 currently open roles** · Updated **2026-12-03**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-19) · 19 roles
+- [Engineering](#engineering-20) · 20 roles
 - [Data Science](#data-science-6) · 6 roles
 - [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (19)
+### Engineering (20)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Esri** | [R&D Internship – Developer Technology](https://www.esri.com/careers/5298905007?gh_jid=5298905007) | Barcelona, ES |  | 0d |
-| **GE Vernova** | [Intern for: Characterization of Advanced Automation Applications on Uni…](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Intern-for--Characterization-of-Advanced-Automation-Applications-on-Universal-Controller-Platform_R5059839-2) | Zamudio |  | 5d |
-| **Keysight** | [Software Engineering Intern – Computer Science R&D](https://jobs.keysight.com/jobs/56610?lang=en-us) | Malaga, Malaga, Spain |  | 6d |
-| **Social Point** | [Software Engineer Intern - Two Dots](https://job-boards.greenhouse.io/spcareers/jobs/6223968004) | Barcelona, Spain (Hybrid) |  | 6d |
-| **Airbus** | [#Discover I 2027 Aircrafts In-Service & Components Data Management Inte…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Sevilla-Area/XMLNAME--Discover-I-2027-Aircrafts-In-Service---Components-Data-Management-Internship_JR10457878) | Sevilla Area |  | 15d |
-| **Analog Devices** | [Software Quality Assurance (SQA) Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Software-Quality-Assurance--SQA--Intern_R267320) | Spain, Valencia, Cortes Valencianas |  | 17d |
-| **Analog Devices** | [Product Applications Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Product-Applications-Intern_R267038) | Spain, Valencia, Cortes Valencianas |  | 18d |
-| **Airbus** | [#Discover I 2027-2028 Network and Storage Systems Intern – Mission-Crit…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Network-and-Storage-Systems-Intern---Mission-Critical-Data-Integration_JR10457486) | Getafe (Hybrid) |  | 19d |
-| **Airbus** | [#Discover I 2027-2028 Software Engineering DevOps, Test Automation & AI…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Software-Engineering-DevOps--Test-Automation---AI-Agents-Intern_JR10457634) | Getafe |  | 19d |
-| **Keysight** | [C++ Software Engineering Intern – Test Automation & CI/CD](https://jobs.keysight.com/jobs/56456?lang=en-us) | Barcelona, Barcelona, Spain |  | 21d |
-| **Keysight** | [FPGA / RTL Design Engineering Intern (VHDL, Verilog, SystemVerilog) – B…](https://jobs.keysight.com/jobs/56457?lang=en-us) | Barcelona, Barcelona, Spain |  | 21d |
-| **Backmarket** | [Software Engineer Intern](https://jobs.ashbyhq.com/backmarket/09ecb805-3072-4e44-a66b-17c4bdb738f5) | Barcelona |  | 25d |
-| **Valeo** | [Product Technical Engineer Internship](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Product-Technical-Engineer-Internship_REQ2026077555) | Martos |  | 27d |
-| **Nexthink** | [Software Engineer (Intern)](https://jobs.smartrecruiters.com/Nexthink/744000159632929-software-engineer-intern-?oga=true) | Madrid, MD, Spain (Hybrid) |  | 27d |
-| **Zurich Insurance** | [Big Data Developer Intern](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=137953) | Spain |  | 27d |
+| **Celonis** | [Intern AI & Management Consulting (Agentic Customer Journey)](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | Madrid, Spain (Hybrid) |  | 0d |
+| **Esri** | [R&D Internship – Developer Technology](https://www.esri.com/careers/5298905007?gh_jid=5298905007) | Barcelona, ES |  | 1d |
+| **GE Vernova** | [Intern for: Characterization of Advanced Automation Applications on Uni…](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Intern-for--Characterization-of-Advanced-Automation-Applications-on-Universal-Controller-Platform_R5059839-2) | Zamudio |  | 7d |
+| **Keysight** | [Software Engineering Intern – Computer Science R&D](https://jobs.keysight.com/jobs/56610?lang=en-us) | Malaga, Malaga, Spain |  | 7d |
+| **Social Point** | [Software Engineer Intern - Two Dots](https://job-boards.greenhouse.io/spcareers/jobs/6223968004) | Barcelona, Spain (Hybrid) |  | 7d |
+| **Airbus** | [#Discover I 2027 Aircrafts In-Service & Components Data Management Inte…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Sevilla-Area/XMLNAME--Discover-I-2027-Aircrafts-In-Service---Components-Data-Management-Internship_JR10457878) | Sevilla Area |  | 17d |
+| **Analog Devices** | [Software Quality Assurance (SQA) Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Software-Quality-Assurance--SQA--Intern_R267320) | Spain, Valencia, Cortes Valencianas |  | 18d |
+| **Analog Devices** | [Product Applications Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Product-Applications-Intern_R267038) | Spain, Valencia, Cortes Valencianas |  | 20d |
+| **Airbus** | [#Discover I 2027-2028 Network and Storage Systems Intern – Mission-Crit…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Network-and-Storage-Systems-Intern---Mission-Critical-Data-Integration_JR10457486) | Getafe (Hybrid) |  | 20d |
+| **Airbus** | [#Discover I 2027-2028 Software Engineering DevOps, Test Automation & AI…](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Software-Engineering-DevOps--Test-Automation---AI-Agents-Intern_JR10457634) | Getafe |  | 21d |
+| **Keysight** | [C++ Software Engineering Intern – Test Automation & CI/CD](https://jobs.keysight.com/jobs/56456?lang=en-us) | Barcelona, Barcelona, Spain |  | 22d |
+| **Keysight** | [FPGA / RTL Design Engineering Intern (VHDL, Verilog, SystemVerilog) – B…](https://jobs.keysight.com/jobs/56457?lang=en-us) | Barcelona, Barcelona, Spain |  | 22d |
+| **Backmarket** | [Software Engineer Intern](https://jobs.ashbyhq.com/backmarket/09ecb805-3072-4e44-a66b-17c4bdb738f5) | Barcelona |  | 26d |
+| **Valeo** | [Product Technical Engineer Internship](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/Product-Technical-Engineer-Internship_REQ2026077555) | Martos |  | 28d |
+| **Nexthink** | [Software Engineer (Intern)](https://jobs.smartrecruiters.com/Nexthink/744000159632929-software-engineer-intern-?oga=true) | Madrid, MD, Spain (Hybrid) |  | 28d |
+| **Zurich Insurance** | [Big Data Developer Intern](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=137953) | Spain |  | 28d |
 | **Nestlé** | [Spain Youth \| Internship IT - February/March 2027](https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=423996) | Spain |  | 1mo |
 | **Bitpanda** | [Intern, Data Engineering](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) | Barcelona, Spain (Hybrid) |  | 1mo |
 | **Datadog** | [Software Engineering Intern](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) | Madrid, Spain (Hybrid) |  | 2mo |
@@ -40,10 +41,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Airbus** | [#Discover I 2027-2028 Data Analytics for SA Internship](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492) | Getafe Area |  | 1d |
-| **Morningstar** | [Data Analyst Intern - French speaker](https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Madrid/Data-Analyst-Intern---French-speaker_REQ-059247) | Madrid (Hybrid) |  | 7d |
-| **HP Inc.** | [Data & AI Intern - Intelligent Operations](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1) | Sant Cugat del Valles, Barcelona, Spain |  | 14d |
-| **HP Inc.** | [Data Science Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-1) | Sant Cugat del Valles, Barcelona, Spain |  | 19d |
+| **Airbus** | [#Discover I 2027-2028 Data Analytics for SA Internship](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492) | Getafe Area |  | 2d |
+| **Morningstar** | [Data Analyst Intern - French speaker](https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Madrid/Data-Analyst-Intern---French-speaker_REQ-059247) | Madrid (Hybrid) |  | 9d |
+| **HP Inc.** | [Data & AI Intern - Intelligent Operations](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1) | Sant Cugat del Valles, Barcelona, Spain |  | 15d |
+| **HP Inc.** | [Data Science Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-1) | Sant Cugat del Valles, Barcelona, Spain |  | 20d |
 | **Amazon** | [Business Intelligence Intern Spain](https://www.amazon.jobs/en/jobs/10582415/business-intelligence-intern-spain) | ES, Madrid |  | 1mo |
 | **Papernest** | [Data Analyst Intern – English Speaking – BCN](https://papernest.wd502.myworkdayjobs.com/external_careers_global/job/Barcelona/Data-Analyst_JR100024-3) | Remote (Barcelona) |  | 2mo |
 
@@ -51,9 +52,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Applus IDIADA** | [Internship - Cybersecurity](https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164590089-internship-cybersecurity?oga=true) | Tarragona, CT, Spain (Hybrid) |  | 0d |
-| **Lightbox Animation** | [Sets&Props Concept Artist Internship](https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship) | Remote |  | 8d |
-| **HP Inc.** | [Software & AI Product Management Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Software---AI-Product-Management-Intern_UNI4781-1) | Sant Cugat del Valles, Barcelona, Spain |  | 14d |
+| **Applus IDIADA** | [Internship - Cybersecurity](https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164590089-internship-cybersecurity?oga=true) | Tarragona, CT, Spain (Hybrid) |  | 1d |
+| **Lightbox Animation** | [Sets&Props Concept Artist Internship](https://weworkremotely.com/remote-jobs/lightbox-animation-sets-props-concept-artist-internship) | Remote |  | 9d |
+| **HP Inc.** | [Software & AI Product Management Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Software---AI-Product-Management-Intern_UNI4781-1) | Sant Cugat del Valles, Barcelona, Spain |  | 15d |
 | **Axpo Group** | [Cybersecurity Engineer Intern (f/m/d)](https://axpogroup.teamtailor.com/jobs/8553354-cybersecurity-engineer-intern-f-m-d) | Madrid, Spain |  | 1mo |
 | **Zynga** | [Product Manager Intern - Socialpoint](https://job-boards.greenhouse.io/zyngacareers/jobs/6221172004) | Barcelona, Spain (Hybrid) |  | 1mo |
 

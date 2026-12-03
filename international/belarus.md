@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**3 currently open roles** · Updated **2026-12-02**
+**3 currently open roles** · Updated **2026-12-03**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Idt** | [Intern Full-Stack QA Engineer (JavaScript, TypeScript)](https://jobs.lever.co/idt/4f0bae4e-3dc8-4f20-91b5-ad5111b7c462) | Minsk (Hybrid) |  | 0d |
-| **Idt** | [Intern Full-Stack QA Engineer (Java)](https://jobs.lever.co/idt/5cfbf0b4-23fa-45bd-aede-a0bc66085d56) | Minsk (Hybrid) |  | 0d |
-| **Idt** | [Intern Manual QA Engineer](https://jobs.lever.co/idt/d2abaad1-34ad-41f3-a58b-92992aaaa3d8) | Minsk (Hybrid) |  | 0d |
+| **Idt** | [Intern Full-Stack QA Engineer (JavaScript, TypeScript)](https://jobs.lever.co/idt/4f0bae4e-3dc8-4f20-91b5-ad5111b7c462) | Minsk (Hybrid) |  | 1d |
+| **Idt** | [Intern Full-Stack QA Engineer (Java)](https://jobs.lever.co/idt/5cfbf0b4-23fa-45bd-aede-a0bc66085d56) | Minsk (Hybrid) |  | 1d |
+| **Idt** | [Intern Manual QA Engineer](https://jobs.lever.co/idt/d2abaad1-34ad-41f3-a58b-92992aaaa3d8) | Minsk (Hybrid) |  | 1d |
 
 <!-- TABLE_END -->
