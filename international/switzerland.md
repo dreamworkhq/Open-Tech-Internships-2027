@@ -2,24 +2,23 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**25 currently open roles** · Updated **2026-12-03**
+**26 currently open roles** · Updated **2026-12-04**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-21) · 21 roles
+- [Engineering](#engineering-22) · 22 roles
 - [Other](#other-4) · 4 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (21)
+### Engineering (22)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Biotechne** | [Software Engineering Intern](https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294) | Tolochenaz, Switzerland (Hybrid) | $29K | 0d |
-| **Sika Australia** | [ESG Digitalization Intern – Software & Data Engineering](https://jobs.smartrecruiters.com/SikaAG/744000157078341-esg-digitalization-intern-software-data-engineering?oga=true) | Zürich, ZH, Switzerland |  | 7d |
-| **Marvell Technology** | [Silicon Photonics Test & Characterisation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240) | CH - Adliswil |  | 18d |
-| **Nvidia** | [AI Compiler Intern, CUDA Tile IR - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069) | Switzerland, Zurich |  | 29d |
-| **Nestlé** | [Software Engineering Intern](https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=425626) | Switzerland |  | 1mo |
+| **Biotechne** | [Software Engineering Intern](https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294) | Tolochenaz, Switzerland (Hybrid) | $29K | 1d |
+| **Sika Australia** | [ESG Digitalization Intern – Software & Data Engineering](https://jobs.smartrecruiters.com/SikaAG/744000157078341-esg-digitalization-intern-software-data-engineering?oga=true) | Zürich, ZH, Switzerland |  | 8d |
+| **Marvell Technology** | [Silicon Photonics Test & Characterisation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240) | CH - Adliswil |  | 19d |
+| **Nvidia** | [AI Compiler Intern, CUDA Tile IR - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069) | Switzerland, Zurich |  | 1mo |
 | **Skydio** | [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a) | Zurich, Switzerland | $98K | 1mo |
 | **ELCA** | [Internship: AI-assisted diagnostic and solution recommendation engine](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2915) | Pully, Switzerland |  | 2mo |
 | **ELCA** | [Internship: AI-Powered Technology Radar](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2911) | Zurich, Switzerland |  | 2mo |
@@ -34,14 +33,16 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Lombardodier** | [Internship – AI Software Engineer - Contribution to the Design and Impl…](https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---Contribution-to-the-Design-and-Implementation-of-an-Agentic-Sandbox-Platform_R0007634) | Geneva |  | 2mo |
 | **Lombardodier** | [Internship – AI Software Engineer - AI-Driven Batch-to-Service Migratio…](https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---AI-Driven-Batch-to-Service-Migration-for-Securities-Settlement_R0007632) | Geneva |  | 2mo |
 | **Lombardodier** | [Internship – AI Engineer - AI-Powered CRM – Data Extraction & KYC Suppo…](https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Engineer---AI-Powered-CRM---Data-Extraction---KYC-Support_R0007640) | Geneva |  | 2mo |
+| **Lombardodier** | [Internship – AI Software Engineer - AI-Powered Non-Regression Test Case…](https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Non-Regression-Test-Case-Generation_R0007633) | Geneva |  | 2mo |
 | **Dialecticch** | [Blockchain Developer Intern](https://job-boards.eu.greenhouse.io/dialecticch/jobs/4851646101) | Zug, Switzerland |  | 6mo |
+| **Skydio** | [PhD Autonomy Engineer Intern - Computer Vision / Deep Learning Summer 2…](https://jobs.ashbyhq.com/skydio/611a7f87-bc4c-468f-976f-ecd33b731fa3) | Zurich, Switzerland (Hybrid) |  | 6mo |
 | **Snowflake** | [Software Engineer Intern - Zurich (2027)](https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b) | CH-Zurich-Observe |  | 6mo |
 
 ### Other (4)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Swissquote** | [Digital Designer Intern](https://jobs.smartrecruiters.com/Swissquote/744000161750331-digital-designer-intern?oga=true) | Gland, VD, Switzerland |  | 17d |
+| **Swissquote** | [Digital Designer Intern](https://jobs.smartrecruiters.com/Swissquote/744000161750331-digital-designer-intern?oga=true) | Gland, VD, Switzerland |  | 18d |
 | **Bosch** | [Internship - Global Product Management REF297536H](https://jobs.smartrecruiters.com/BoschGroup/744000152931867-internship-global-product-management-ref297536h?oga=true) | Solothurn/Zuchwil, , Switzerland |  | 2mo |
 | **Lombardodier** | [Internship – Data Engineer - Accelerating Adoption of Microsoft Fabric](https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Data-Engineer---Accelerating-Adoption-of-Microsoft-Fabric_R0007638) | Geneva |  | 2mo |
 | **Google** | [Data Science PhD Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/77684590197514950) | Zürich, Switzerland |  | 3mo |

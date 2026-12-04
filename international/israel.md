@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**10 currently open roles** · Updated **2026-12-03**
+**10 currently open roles** · Updated **2026-12-04**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Amazon** | [Data Engineer Intern](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) | IL, Tel Aviv (Hybrid) |  | 0d |
-| **Marvell Technology** | [Physical Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557) | Yokneam |  | 17d |
+| **Amazon** | [Data Engineer Intern](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) | IL, Tel Aviv (Hybrid) |  | 1d |
+| **Marvell Technology** | [Physical Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557) | Yokneam |  | 19d |
 | **Amazon** | [2027 Software Dev Engineer Intern - Tel-Aviv, Israel](https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel) | IL, Tel Aviv |  | 1mo |
 | **Amazon** | [2027 Software Dev Engineer Intern - Haifa, Israel](https://www.amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel) | IL, Haifa |  | 1mo |
 | **Marvell Technology** | [Design Verification- Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486) | IL - Petah Tikva |  | 1mo |
@@ -29,6 +29,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Microsoft** | [Security Research Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557042488?l=en_us&pg=1&pgSz=20&o=Recent) | Herzliya, Tel Aviv, Israel (Hybrid) |  | 11d |
+| **Microsoft** | [Security Research Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557042488?l=en_us&pg=1&pgSz=20&o=Recent) | Herzliya, Tel Aviv, Israel (Hybrid) |  | 12d |
 
 <!-- TABLE_END -->

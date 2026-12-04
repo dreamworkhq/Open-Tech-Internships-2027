@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**6 currently open roles** · Updated **2026-12-03**
+**6 currently open roles** · Updated **2026-12-04**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,9 +14,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **RedBull** | [Internship AI Product](https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product?oga=true) | Elsbethen, Salzburg, Austria | $30K | 4d |
-| **Microsoft** | [Solution Engineering INTERN - Security](https://apply.careers.microsoft.com/careers/job/1970393557106744?l=en_us&pg=1&pgSz=20&o=Recent) | Vienna, Wien, Austria |  | 5d |
-| **Apple** | [Cellular RF Receiver Silicon Validation Engineering Intern](https://jobs.apple.com/en-us/details/200688714/cellular-rf-receiver-silicon-validation-engineering-intern?team=HRDWR) | Linz | $34K–$51K | 16d |
+| **RedBull** | [Internship AI Product](https://jobs.smartrecruiters.com/RedBull/744000164026999-internship-ai-product?oga=true) | Elsbethen, Salzburg, Austria | $30K | 5d |
+| **Microsoft** | [Solution Engineering INTERN - Security](https://apply.careers.microsoft.com/careers/job/1970393557106744?l=en_us&pg=1&pgSz=20&o=Recent) | Vienna, Wien, Austria |  | 7d |
+| **Apple** | [Cellular RF Receiver Silicon Validation Engineering Intern](https://jobs.apple.com/en-us/details/200688714/cellular-rf-receiver-silicon-validation-engineering-intern?team=HRDWR) | Linz | $34K–$51K | 17d |
 | **Bitmovin** | [AI Intern - Product, Business & Marketing - Summer 2027 (AI & Beyond In…](https://bitmovin.com/careers/8916614002?gh_jid=8916614002) | Vienna; Klagenfurt; Berlin |  | 1mo |
 | **Bitmovin** | [Software Engineer Intern - Summer 2027 (AI & Beyond Incubator)](https://bitmovin.com/careers/8916523002?gh_jid=8916523002) | Vienna; Klagenfurt; Berlin |  | 1mo |
 | **Sentry** | [Software Engineer, Intern (Summer 2027)](https://jobs.ashbyhq.com/sentry/fa522ac5-fc9f-4ce1-a191-842496a235a2) | Vienna, Austria (Hybrid) | $43K | 2mo |
