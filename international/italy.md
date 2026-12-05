@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**53 currently open roles** · Updated **2026-12-04**
+**53 currently open roles** · Updated **2026-12-05**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,26 +16,26 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Gemmo** | [Forward-Deployed AI Engineer - Internship (ITS)](https://apply.workable.com/gemmo/j/811DA4C336) | Milan, Metropolitan City of Milan, Italy |  | 0d |
-| **External Career Page** | [Internship - Full Stack Software Developer](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Genova-Genova-Italy/Internship---Full-Stack-Software-Developer_JR00055222) | Genova, Genova, Italy (Hybrid) |  | 1d |
-| **Pirelli** | [Internship - Modeling Tools & Support Developer](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23717) | Italy |  | 7d |
-| **Doctolib** | [Software Engineer Intern - Fullstack (x/f/m) - Milano](https://jobs.ashbyhq.com/doctolib/19f389f4-1374-4c61-ae03-aae839f65bf4) | Milan (Hybrid) |  | 8d |
-| **Nebuly** | [Data Labeller (Arabic speaker, Internship)](https://jobs.ashbyhq.com/nebuly/5f0bec68-42d7-4fde-844d-27970a3e482d) | Remote (Italy) |  | 8d |
-| **Pirelli** | [Salesforce Developer - Internship](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23712) | Italy (Hybrid) |  | 9d |
-| **Pirelli** | [Internship - Product Technologist](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23701) | Italy |  | 14d |
-| **Analog Devices** | [Analog Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Design-Engineering-Intern_R268179) | Italy, Milan, Assago |  | 16d |
-| **Marvell Technology** | [Analog IC Design Engineer, Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779) | Pavia, Italy | $24K–$32K | 16d |
-| **Avanade** | [Front-end Developer Intern – Sitecore & AI Academy](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1) | Assago, Via del Mulino 11a |  | 18d |
-| **Accenture** | [Junior Data Engineer – Internship](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206) | Napoli |  | 18d |
-| **Analog Devices** | [Analog Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-Design-Engineering-Intern_R267031) | Italy, Catania |  | 19d |
-| **Marvell Technology** | [Firmware Engineering Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Firmware-Engineering-Intern_2603916-1) | Pavia, Italy | $24K–$32K | 19d |
-| **Ericsson** | [Junior IT Systems& Automation Intern RM](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=794642) | Rome, Italy |  | 21d |
-| **Ericsson** | [Junior IT Systems& Automation Intern MI](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=794621) | Milan, Italy |  | 21d |
-| **Ericsson** | [Network Technical Support & Automation Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=791858) | Rome, Italy |  | 21d |
-| **Analog Devices** | [Digital Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Digital-Design-Engineering-Intern_R268172) | Italy, Milan, Assago |  | 21d |
-| **Analog Devices** | [Mixed Signal Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Bari/Mixed-Signal-Design-Engineer-Intern_R268177) | Italy, Bari |  | 21d |
-| **Micron** | [Intern EDG - Robotics UM exploration](https://micron.wd1.myworkdayjobs.com/External/job/Vimercate-MB-Italy/Intern-EDG---Robotics-UM-exploration_JR114721) | Vimercate (MB), Italy |  | 24d |
-| **Micron** | [INTERN- DESIGN ENGINEER](https://micron.wd1.myworkdayjobs.com/External/job/Avezzano-AQ-Italy/INTERN--DESIGN-ENGINEER_JR117316) | Avezzano (AQ), Italy |  | 24d |
+| **Gemmo** | [Forward-Deployed AI Engineer - Internship (ITS)](https://apply.workable.com/gemmo/j/811DA4C336) | Milan, Metropolitan City of Milan, Italy |  | 1d |
+| **External Career Page** | [Internship - Full Stack Software Developer](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Genova-Genova-Italy/Internship---Full-Stack-Software-Developer_JR00055222) | Genova, Genova, Italy (Hybrid) |  | 2d |
+| **Pirelli** | [Internship - Modeling Tools & Support Developer](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23717) | Italy |  | 8d |
+| **Doctolib** | [Software Engineer Intern - Fullstack (x/f/m) - Milano](https://jobs.ashbyhq.com/doctolib/19f389f4-1374-4c61-ae03-aae839f65bf4) | Milan (Hybrid) |  | 9d |
+| **Nebuly** | [Data Labeller (Arabic speaker, Internship)](https://jobs.ashbyhq.com/nebuly/5f0bec68-42d7-4fde-844d-27970a3e482d) | Remote (Italy) |  | 9d |
+| **Pirelli** | [Salesforce Developer - Internship](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23712) | Italy (Hybrid) |  | 10d |
+| **Pirelli** | [Internship - Product Technologist](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23701) | Italy |  | 15d |
+| **Analog Devices** | [Analog Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Design-Engineering-Intern_R268179) | Italy, Milan, Assago |  | 17d |
+| **Marvell Technology** | [Analog IC Design Engineer, Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779) | Pavia, Italy | $24K–$32K | 17d |
+| **Avanade** | [Front-end Developer Intern – Sitecore & AI Academy](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Assago-Via-del-Mulino-11a/Front-end-Developer-Intern---Sitecore---AI-Academy_R00371685-1) | 3 Locations |  | 19d |
+| **Accenture** | [Junior Data Engineer – Internship](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206) | Napoli |  | 19d |
+| **Analog Devices** | [Analog Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-Design-Engineering-Intern_R267031) | Italy, Catania |  | 20d |
+| **Marvell Technology** | [Firmware Engineering Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Firmware-Engineering-Intern_2603916-1) | Pavia, Italy | $24K–$32K | 20d |
+| **Ericsson** | [Junior IT Systems& Automation Intern RM](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=794642) | Rome, Italy |  | 22d |
+| **Ericsson** | [Junior IT Systems& Automation Intern MI](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=794621) | Milan, Italy |  | 22d |
+| **Ericsson** | [Network Technical Support & Automation Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=791858) | Rome, Italy |  | 22d |
+| **Analog Devices** | [Digital Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Digital-Design-Engineering-Intern_R268172) | Italy, Milan, Assago |  | 22d |
+| **Analog Devices** | [Mixed Signal Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Bari/Mixed-Signal-Design-Engineer-Intern_R268177) | Italy, Bari |  | 22d |
+| **Micron** | [Intern EDG - Robotics UM exploration](https://micron.wd1.myworkdayjobs.com/External/job/Vimercate-MB-Italy/Intern-EDG---Robotics-UM-exploration_JR114721) | Vimercate (MB), Italy |  | 25d |
+| **Micron** | [INTERN- DESIGN ENGINEER](https://micron.wd1.myworkdayjobs.com/External/job/Avezzano-AQ-Italy/INTERN--DESIGN-ENGINEER_JR117316) | Avezzano (AQ), Italy |  | 25d |
 | **HPE** | [DevOps Intern (Undergraduate)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/DevOps-Intern--Undergraduate-_1213976) | Bolzano Vicentino, Vicenza, Italy (Hybrid) |  | 1mo |
 | **Axelera** | [Hardware Lab Engineer - Internship](https://jobs.ashbyhq.com/axelera/cac5f1c7-2eb7-4bfe-b67f-dfc23dc59c16) | Florence (on-site) (Hybrid) |  | 1mo |
 | **Pirelli** | [Internship - Maintenance, Automation & Robotics Engineer Settimo T.se P…](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23670) | Italy |  | 1mo |
@@ -62,8 +62,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Pirelli** | [Internship - Quality Data Analytics](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23735) | Italy |  | 0d |
-| **Livanova** | [Intern Data Science](https://livanova.wd5.myworkdayjobs.com/Search/job/Milano-Italy/Intern-Data-Science_JR-15016) | Milano, Italy |  | 3d |
+| **Pirelli** | [Internship - Quality Data Analytics](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23735) | Italy |  | 1d |
+| **Livanova** | [Intern Data Science](https://livanova.wd5.myworkdayjobs.com/Search/job/Milano-Italy/Intern-Data-Science_JR-15016) | Milano, Italy |  | 4d |
 | **Amazon** | [Business Intelligence Intern Italy](https://www.amazon.jobs/en/jobs/10579728/business-intelligence-intern-italy) | IT, Milan | $24K | 1mo |
 | **Pirelli** | [Internship Data Scientist](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23497) | Italy |  | 4mo |
 | **Global Campus** | [Data & AI Consultant - INTERNSHIP - Milano](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Data---AI-Consultant---INTERNSHIP---Milano_604836WD) | Milan |  | 4mo |
@@ -72,8 +72,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Doctolib** | [Product Marketing & UX/UI Intern (x/f/m) - Milan](https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f) | Milan (Hybrid) |  | 1d |
-| **Global Campus** | [SAP Security Intern - Brescia \[OTS\]](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD) | Brescia |  | 1d |
+| **Doctolib** | [Product Marketing & UX/UI Intern (x/f/m) - Milan](https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f) | Milan (Hybrid) |  | 2d |
+| **Global Campus** | [SAP Security Intern - Brescia \[OTS\]](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD) | Brescia |  | 2d |
 | **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573018/physical-security-specialist-intern-2027-internship) | IT, Milan |  | 1mo |
 | **Pirelli** | [Internship Product Tread Designer - Moto](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23491) | Italy |  | 4mo |
 | **Pirelli** | [Internship Digital Project Manager](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23299) | Italy |  | 5mo |

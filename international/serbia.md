@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**5 currently open roles** · Updated **2026-12-04**
+**5 currently open roles** · Updated **2026-12-05**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bosch** | [Data Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164734959-data-engineer-intern-?oga=true) | Šimanovci, Vojvodina, Serbia |  | 2d |
+| **Bosch** | [Data Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164734959-data-engineer-intern-?oga=true) | Šimanovci, Vojvodina, Serbia |  | 3d |
 | **Databricks** | [Software Engineering Intern (2027 Start) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) | Belgrade, Serbia |  | 2mo |
 | **Databricks** | [Product Management Intern (2027) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002) | Belgrade, Serbia |  | 2mo |
 | **Perplexity AI** | [Internship - Search Backend Infra Engineer](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) | Belgrade (Hybrid) |  | 7mo |

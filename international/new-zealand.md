@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**5 currently open roles** · Updated **2026-12-04**
+**5 currently open roles** · Updated **2026-12-05**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Linchpin Consulting** | [Graduate Internship](https://www.seek.co.nz/job/96267278) | Auckland CBD, Auckland |  | 1d |
+| **Linchpin Consulting** | [Graduate Internship](https://www.seek.co.nz/job/96267278) | Auckland CBD, Auckland |  | 2d |
 | **Entec Services** | [Summer Internship – AI & Business Innovation](https://www.seek.co.nz/job/96042507) | New Plymouth Central, Taranaki |  | 12d |
 | **Tencent** | [Game Backend Development Intern](https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/New-Zealand-Auckland/Game-Backend-Development-Intern_R106470) | New Zealand-Auckland |  | 3mo |
 | **Partly.Com** | [Data Science Intern/Graduate, NZ](https://jobs.ashbyhq.com/partly.com/89e575f0-c26d-4caf-beec-d98840eb2619) | Christchurch |  | 5mo |
