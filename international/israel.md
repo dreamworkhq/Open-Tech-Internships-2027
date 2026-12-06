@@ -2,12 +2,11 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**10 currently open roles** · Updated **2026-12-05**
+**9 currently open roles** · Updated **2026-12-06**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-9) · 9 roles
-- [Other](#other-1) · 1 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -15,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Amazon** | [Data Engineer Intern](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) | IL, Tel Aviv (Hybrid) |  | 2d |
-| **Marvell Technology** | [Physical Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557) | Yokneam |  | 20d |
+| **Amazon** | [Data Engineer Intern](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) | IL, Tel Aviv (Hybrid) |  | 3d |
+| **Marvell Technology** | [Physical Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557) | Yokneam |  | 21d |
 | **Amazon** | [2027 Software Dev Engineer Intern - Tel-Aviv, Israel](https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel) | IL, Tel Aviv |  | 1mo |
 | **Amazon** | [2027 Software Dev Engineer Intern - Haifa, Israel](https://www.amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel) | IL, Haifa |  | 1mo |
 | **Marvell Technology** | [Design Verification- Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Design-Verification--Intern_2604486) | IL - Petah Tikva |  | 1mo |
@@ -24,11 +23,5 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Google** | [Hardware/Silicon Engineering PhD Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/133355062935069382) | Tel Aviv, Israel |  | 3mo |
 | **Google** | [Part-Time Software Engineering PhD Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/74922616988541638) | Tel Aviv, Israel |  | 3mo |
 | **HPE** | [Backend Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Herzliya-Israel/Backend-Intern_1211019-1) | Herzliya, Israel (Hybrid) |  | 3mo |
-
-### Other (1)
-
-| Company | Role | Location | Pay | Added |
-| --- | --- | --- | --- | --- |
-| **Microsoft** | [Security Research Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557042488?l=en_us&pg=1&pgSz=20&o=Recent) | Herzliya, Tel Aviv, Israel (Hybrid) |  | 13d |
 
 <!-- TABLE_END -->

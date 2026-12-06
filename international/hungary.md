@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-05**
+**8 currently open roles** · Updated **2026-12-06**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,9 +15,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Formlabs** | [Software Engineer Intern (Full stack)](https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639) | Budapest, Hungary (Hybrid) |  | 10d |
-| **GEHC External Site** | [Advanced Visualization software engineering intern](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/HUN02-01-Budapest-Vaci-Greens-C/Advanced-Visualization-software-engineering-intern_R4050069-1) | HUN02-01-Budapest-Vaci Greens C (Hybrid) |  | 10d |
-| **Aumovio** | [Road Infrastructure Annotation Intern (3D) - Fixed-term until February …](https://jobs.smartrecruiters.com/Aumovio/744000163440095-road-infrastructure-annotation-intern-3d-fixed-term-until-february-2027?oga=true) | Budapest, , Hungary |  | 11d |
+| **Formlabs** | [Software Engineer Intern (Full stack)](https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639) | Budapest, Hungary (Hybrid) |  | 11d |
+| **GEHC External Site** | [Advanced Visualization software engineering intern](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/HUN02-01-Budapest-Vaci-Greens-C/Advanced-Visualization-software-engineering-intern_R4050069-1) | HUN02-01-Budapest-Vaci Greens C (Hybrid) |  | 11d |
+| **Aumovio** | [Road Infrastructure Annotation Intern (3D) - Fixed-term until February …](https://jobs.smartrecruiters.com/Aumovio/744000163440095-road-infrastructure-annotation-intern-3d-fixed-term-until-february-2027?oga=true) | Budapest, , Hungary |  | 12d |
 | **Cloudera** | [Software Engineering Intern – Cloud and Platform Systems (Hungary based…](https://cloudera.wd5.myworkdayjobs.com/External_Career/job/Hungary--Budapest/Software-Engineering-Intern_261521-2) | Hungary > Budapest (Hybrid) |  | 1mo |
 | **Silabs** | [Software Development in Test Intern](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Budapest/Software-Development-in-Test-Intern_21170-2) | Budapest |  | 1mo |
 | **PTC** | [Software Developer Intern](https://ptc.wd1.myworkdayjobs.com/PTC/job/Budapest-Hungary/Software-Developer---Intern_JR110893-1) | Budapest, Hungary |  | 2mo |
