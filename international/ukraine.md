@@ -2,24 +2,23 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**9 currently open roles** · Updated **2026-12-06**
+**8 currently open roles** · Updated **2026-12-08**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-8) · 8 roles
+- [Engineering](#engineering-7) · 7 roles
 - [Other](#other-1) · 1 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (8)
+### Engineering (7)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/860115-intern-qa-engineer-game/) | Remote (Ukraine) |  | 9d |
-| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/806392-intern-qa-engineer-game/) | Rivne, Khmelnytskyi, Ukraine (Hybrid) |  | 9d |
-| **Playtech** | [QA Engineer (Intern)](https://jobs.smartrecruiters.com/Playtech/744000163909889-qa-engineer-intern-?oga=true) | Kyiv, , Ukraine |  | 9d |
-| **TenThousand** | [Intern Fullstack developer](https://djinni.co/jobs/859103-intern-fullstack-developer/) | Kyiv, Ukraine |  | 16d |
-| **RenesasElectronics** | [Intern, Product Engineering](https://jobs.smartrecruiters.com/RenesasElectronics/744000155551520-intern-product-engineering?oga=true) | Lviv, , Ukraine |  | 1mo |
+| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/860115-intern-qa-engineer-game/) | Remote (Ukraine) |  | 10d |
+| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/806392-intern-qa-engineer-game/) | Rivne, Khmelnytskyi, Ukraine (Hybrid) |  | 10d |
+| **Playtech** | [QA Engineer (Intern)](https://jobs.smartrecruiters.com/Playtech/744000163909889-qa-engineer-intern-?oga=true) | Kyiv, , Ukraine |  | 10d |
+| **TenThousand** | [Intern Fullstack developer](https://djinni.co/jobs/859103-intern-fullstack-developer/) | Kyiv, Ukraine |  | 17d |
 | **SysGears** | [Intern Manual QA — індивідуальне стажування](https://djinni.co/jobs/840587-intern-manual-qa-individual-ne-stazhuvannia/) | Dnipro, Lviv, Ukraine |  | 4mo |
 | **JetArt Games** | [Intern QA Game Engineer](https://djinni.co/jobs/812748-intern-qa-game-engineer/) | Kyiv, Ukraine |  | 4mo |
 | **Ericsson** | [Network Design Optimization Internship](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=786450) | Kyiv region, Ukraine |  | 5mo |

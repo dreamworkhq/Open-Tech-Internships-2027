@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**3 currently open roles** · Updated **2026-12-06**
+**3 currently open roles** · Updated **2026-12-08**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Danaher** | [Intern PLC developer thesis worker](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Uppsala-Sweden/Intern-PLC-developer-thesis-worker_R1323534) | Uppsala, Sweden |  | 2d |
-| **SKF** | [UX Intern](https://career5.successfactors.eu/careers?company=SKF&career_ns=job_listing&career_job_req_id=25696) | Sweden (Hybrid) |  | 15d |
-| **Bosch** | [Internship in Software Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000162282030-internship-in-software-engineering?oga=true) | Tranås, Jönköpings län, Sweden |  | 18d |
+| **Danaher** | [Intern PLC developer thesis worker](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Uppsala-Sweden/Intern-PLC-developer-thesis-worker_R1323534) | Uppsala, Sweden |  | 3d |
+| **SKF** | [UX Intern](https://career5.successfactors.eu/careers?company=SKF&career_ns=job_listing&career_job_req_id=25696) | Sweden (Hybrid) |  | 16d |
+| **Bosch** | [Internship in Software Engineering](https://jobs.smartrecruiters.com/BoschGroup/744000162282030-internship-in-software-engineering?oga=true) | Tranås, Jönköpings län, Sweden |  | 19d |
 
 <!-- TABLE_END -->
