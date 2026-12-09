@@ -2,38 +2,40 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**58 currently open roles** · Updated **2026-12-08**
+**60 currently open roles** · Updated **2026-12-09**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-40) · 40 roles
+- [Engineering](#engineering-42) · 42 roles
 - [Data Science](#data-science-7) · 7 roles
 - [Product](#product-5) · 5 roles
 - [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (40)
+### Engineering (42)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Airbus** | [intern (d/f/m) AI-Driven Aerodynamic Simulations](https://ag.wd3.myworkdayjobs.com/Airbus/job/Manching/intern--d-f-m---AI-Driven-Aerodynamic-Simulations_JR10460263) | Manching |  | 0d |
-| **Deutsche Börse** | [Intern - Software Development & DevOps (f/m/d)](https://career5.successfactors.eu/careers?company=Dboerse&career_ns=job_listing&career_job_req_id=27822) | — |  | 2d |
-| **Emerson** | [Internship: AI-based Test & Measurement Workflows](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015036) | DRESDEN, SACHSEN, Germany |  | 3d |
-| **Huaweiresearchcentergermanyaust…** | [Internship in Operating Systems, Kernels and Systems Software](https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs/8812862-internship-in-operating-systems-kernels-and-systems-software) | Dresden, Germany |  | 6d |
+| **Doctolib** | [AI Engineer intern (x/f/m) - Berlin](https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2) | Berlin (Hybrid) |  | 0d |
+| **BMW AG** | [Intern AI-Based Context Engineering and Intelligent Mobility (f/m/x)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=202156) | — |  | 0d |
+| **Airbus** | [intern (d/f/m) AI-Driven Aerodynamic Simulations](https://ag.wd3.myworkdayjobs.com/Airbus/job/Manching/intern--d-f-m---AI-Driven-Aerodynamic-Simulations_JR10460263) | Manching |  | 1d |
+| **Deutsche Börse** | [Intern - Software Development & DevOps (f/m/d)](https://career5.successfactors.eu/careers?company=Dboerse&career_ns=job_listing&career_job_req_id=27822) | — |  | 3d |
+| **Emerson** | [Internship: AI-based Test & Measurement Workflows](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015036) | DRESDEN, SACHSEN, Germany |  | 4d |
+| **Huaweiresearchcentergermanyaust…** | [Internship in Operating Systems, Kernels and Systems Software](https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs/8812862-internship-in-operating-systems-kernels-and-systems-software) | Dresden, Germany |  | 7d |
 | **Nvidia** | [Software Engineer Intern - Test Infrastructure](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) | Germany, Wuerselen | $60K–$103K | 7d |
-| **Analog Devices** | [RF & Embedded Software Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086) | Germany, Munich, Otl-Aicher-Strasse |  | 7d |
-| **Amazon** | [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) | DE, BE, Berlin |  | 11d |
-| **External Career Page** | [Internship mobile robotics software development](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Gilching-Bavaria-Germany/Internship-mobile-robotics-software-development_JR00054304) | Gilching, Bavaria, Germany |  | 11d |
+| **Analog Devices** | [RF & Embedded Software Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086) | Germany, Munich, Otl-Aicher-Strasse |  | 8d |
+| **Amazon** | [2027 Software Dev Engineer Internship, AWS EC2](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) | DE, BE, Berlin |  | 12d |
+| **External Career Page** | [Internship mobile robotics software development](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Gilching-Bavaria-Germany/Internship-mobile-robotics-software-development_JR00054304) | Gilching, Bavaria, Germany |  | 12d |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Avionics EWIS Design](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4826204101) | Augsburg, Bavaria, Germany |  | 12d |
 | **Rocket Factory Augsburg** | [Intern (m/f/d) Redundant Flight Software Development](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4960401101) | Augsburg, Bavaria, Germany |  | 12d |
-| **Neura Robotics** | [Internship Robotics Training Engineering – Academy (human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/72e526b5-00be-43eb-a29a-ee156461e8fd) | Metzingen / Riederich |  | 12d |
-| **Hapag Lloyd** | [Intern (m/f/d) Network Controlling Data Engineer](https://fa-etuy-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5737) | Hamburg, Germany |  | 16d |
+| **Neura Robotics** | [Internship Robotics Training Engineering – Academy (human)](https://jobs.ashbyhq.com/neura-robotics-gmbh/72e526b5-00be-43eb-a29a-ee156461e8fd) | Metzingen / Riederich |  | 13d |
+| **Keysight** | [Software Engineering Intern - Veriloga Compiler with Full Coverage Test…](https://jobs.keysight.com/jobs/54577?lang=en-us) | Dresden, Sachsen, Germany |  | 17d |
+| **Hapag Lloyd** | [Intern (m/f/d) Network Controlling Data Engineer](https://fa-etuy-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5737) | Hamburg, Germany |  | 17d |
 | **Apple** | [Internship - Software Development Engineer](https://jobs.apple.com/en-us/details/200695453/internship-software-development-engineer?team=SFTWR) | Munich |  | 17d |
-| **Comstruct** | [Product Engineer Intern](https://jobs.ashbyhq.com/comstruct/ad2d0e76-e7cf-4464-acb1-2c5e4c250b5d) | Munich |  | 22d |
-| **Airbus** | [Internship (d/f/m) within the mission software department](https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/Internship--d-f-m--within-the-mission-software-department_JR10434978) | Donauwörth |  | 24d |
-| **Cadence Design Systems** | [Intern Agentic AI Workflow Development & Validation for Digital Design …](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Intern-Agentic-AI-Workflow-Development---Validation-for-Digital-Design--f-m-d-_R57159) | FELDKIRCHEN (Munich) (Hybrid) |  | 26d |
-| **Bosch** | [Mandatory Internship AI Agent for Automated Machine Diagnostics and Roo…](https://jobs.smartrecruiters.com/BoschGroup/744000161053719-mandatory-internship-ai-agent-for-automated-machine-diagnostics-and-root-cause-analysis?oga=true) | Elchingen, BY, Germany |  | 26d |
+| **Comstruct** | [Product Engineer Intern](https://jobs.ashbyhq.com/comstruct/ad2d0e76-e7cf-4464-acb1-2c5e4c250b5d) | Munich |  | 23d |
+| **Cadence Design Systems** | [Intern Agentic AI Workflow Development & Validation for Digital Design …](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/FELDKIRCHEN-Munich/Intern-Agentic-AI-Workflow-Development---Validation-for-Digital-Design--f-m-d-_R57159) | FELDKIRCHEN (Munich) (Hybrid) |  | 27d |
+| **Bosch** | [Mandatory Internship AI Agent for Automated Machine Diagnostics and Roo…](https://jobs.smartrecruiters.com/BoschGroup/744000161053719-mandatory-internship-ai-agent-for-automated-machine-diagnostics-and-root-cause-analysis?oga=true) | Elchingen, BY, Germany |  | 27d |
 | **Huaweiresearchcentergermanyaust…** | [Intern - Software Engineer, Spatial AI Agent Platform](https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs/8665769-intern-software-engineer-spatial-ai-agent-platform) | München, Germany |  | 1mo |
 | **OMMAX** | [Intern AI & Data Engineering (m/f/d)](https://ommax.jobs.personio.de/job/2800337) | München (Hybrid) |  | 1mo |
 | **BMW AG** | [Intern Integration of AI Agents in Vehicle Systems (f/m/x)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=180706) | — (Hybrid) |  | 1mo |
@@ -62,10 +64,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **SAS** | [CareerStart@SAS 2027 -AI and Analytics intern](https://globalcareers-sas.icims.com/jobs/43487/careerstart%40sas-2027--ai-and-analytics-intern/job) | Frankfurt, DE (Hybrid) |  | 5d |
-| **Thequalitygroupgmbh2** | [Intern - Business Insights & Analytics Consultant (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5055786101) | Hamburg (hybrid) (Hybrid) |  | 5d |
-| **BMW AG** | [Intern AI and Machine Learning at Rolls-Royce Motor Cars (f/m/x)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=201299) | — |  | 17d |
-| **Visa** | [Consulting & Analytics Summer Intern](https://visa.wd5.myworkdayjobs.com/Visa/job/DE---Frankfurt-Germany/Consulting---Analytics-Summer-Intern_REF089625W-2) | DE - Frankfurt, Germany (Hybrid) | $58K | 19d |
+| **SAS** | [CareerStart@SAS 2027 -AI and Analytics intern](https://globalcareers-sas.icims.com/jobs/43487/careerstart%40sas-2027--ai-and-analytics-intern/job) | Frankfurt, DE (Hybrid) |  | 6d |
+| **Thequalitygroupgmbh2** | [Intern - Business Insights & Analytics Consultant (gn)](https://job-boards.eu.greenhouse.io/thequalitygroupgmbh2/jobs/5055786101) | Hamburg (hybrid) (Hybrid) |  | 6d |
+| **BMW AG** | [Intern AI and Machine Learning at Rolls-Royce Motor Cars (f/m/x)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=201299) | — |  | 18d |
+| **Visa** | [Consulting & Analytics Summer Intern](https://visa.wd5.myworkdayjobs.com/Visa/job/DE---Frankfurt-Germany/Consulting---Analytics-Summer-Intern_REF089625W-2) | DE - Frankfurt, Germany (Hybrid) | $58K | 20d |
 | **OMMAX** | [Intern Data Governance, Strategy & Analytics (m/f/d)](https://ommax.jobs.personio.de/job/2800295) | München (Hybrid) |  | 1mo |
 | **1000** | [Analytics & Insights Internship (m/f/d)](https://pg.wd5.myworkdayjobs.com/1000/job/Schwalbach-Am-Taunus/Analytics---Insights-Internship--m-f-d-_R000150319) | Schwalbach Am Taunus | $34K | 5mo |
 | **Reonic** | [Go-to-Market AI & Data Intern (AI x Greentech) (m/f/d)](https://jobs.ashbyhq.com/reonic/79d56c30-6b6f-4f1d-9370-2873e2db8b9b) | Berlin |  | 6mo |
@@ -75,19 +77,19 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Scalable** | [Product Strategy Internship - CPO Office (m/f/x)](https://jobs.smartrecruiters.com/scalablegmbh/744000164251951) | Seitzstraße 8e, 80538 München-Altstadt-Lehe… |  | 6d |
-| **Scalable Capital** | [Product Strategy Internship - CPO Office (m/f/x)](https://jobs.smartrecruiters.com/ScalableGmbH/744000164251951-product-strategy-internship-cpo-office-m-f-x-?oga=true) | München, BY, Germany (Hybrid) |  | 6d |
-| **Neura Robotics** | [Project-/Product-Management Intern (Mensch)](https://jobs.ashbyhq.com/neura-robotics-gmbh/97a2722f-e7b1-463e-88dd-acd0b5674110) | Metzingen / Riederich |  | 12d |
-| **Lyceum** | [Technical Founders Associate (Intern)](https://jobs.ashbyhq.com/lyceum/9d72b32c-ff73-42c4-92e7-277da57ce101) | Berlin |  | 12d |
+| **Scalable Capital** | [Product Strategy Internship - CPO Office (m/f/x)](https://jobs.smartrecruiters.com/ScalableGmbH/744000164251951-product-strategy-internship-cpo-office-m-f-x-?oga=true) | München, BY, Germany (Hybrid) |  | 7d |
+| **Neura Robotics** | [Project-/Product-Management Intern (Mensch)](https://jobs.ashbyhq.com/neura-robotics-gmbh/97a2722f-e7b1-463e-88dd-acd0b5674110) | Metzingen / Riederich |  | 13d |
+| **Lyceum** | [Technical Founders Associate (Intern)](https://jobs.ashbyhq.com/lyceum/9d72b32c-ff73-42c4-92e7-277da57ce101) | Berlin |  | 13d |
 | **Sereact** | [Product Manager Intern (m/f/d)](https://jobs.ashbyhq.com/sereact/7549093b-0918-4136-ac47-81063ded166d) | Stuttgart Schockenriedstr. 17 (Hybrid) |  | 3mo |
 
 ### Other (6)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bosch** | [Mandatory Internship UX/UI Design and Prototyping for Connected Product…](https://jobs.smartrecruiters.com/BoschGroup/744000164562040-mandatory-internship-ux-ui-design-and-prototyping-for-connected-products-bosch-ebike-systems?oga=true) | Reutlingen, BW, Germany |  | 6d |
-| **BMW AG** | [Intern UI/UX Design and App Development in Open Innovation (f/m/x)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=201015) | — |  | 10d |
+| **Bosch** | [Mandatory Internship UX/UI Design and Prototyping for Connected Product…](https://jobs.smartrecruiters.com/BoschGroup/744000164562040-mandatory-internship-ux-ui-design-and-prototyping-for-connected-products-bosch-ebike-systems?oga=true) | Reutlingen, BW, Germany |  | 7d |
+| **BMW AG** | [Intern UI/UX Design and App Development in Open Innovation (f/m/x)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=201015) | — |  | 11d |
 | **Interbrand** | [Praktikum Brand Design // Intern Brand Design (m/f/d)](https://job-boards.greenhouse.io/interbrand/jobs/8233326) | Cologne |  | 12d |
-| **Deutsche Börse** | [Intern - Project Coordinator Security IT](https://career5.successfactors.eu/careers?company=Dboerse&career_ns=job_listing&career_job_req_id=25801) | — |  | 19d |
+| **Deutsche Börse** | [Intern - Project Coordinator Security IT](https://career5.successfactors.eu/careers?company=Dboerse&career_ns=job_listing&career_job_req_id=25801) | — |  | 20d |
 | **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship) | DE, HE, Frankfurt |  | 1mo |
 | **BMW AG** | [Working Student or Internship Automotive Cyber Security (f/m/x)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=194246) | — (Hybrid) |  | 3mo |
 

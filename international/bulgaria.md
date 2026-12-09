@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-12-08**
+**2 currently open roles** · Updated **2026-12-09**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,6 +15,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Bosch** | [AI & Cloud Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159889329-ai-cloud-engineering-intern?oga=true) | Sofia, Bosch Digital, Sofia City Province, … (Hybrid) |  | 1mo |
-| **SAP** | [SAP iXP Intern Developer in Cloud Lifecycle Engeneering](https://career5.successfactors.eu/careers?company=SAP&career_ns=job_listing&career_job_req_id=459756) | Sofia, Bulgaria (Hybrid) |  | 2mo |
+| **SAP** | [SAP iXP Intern Developer in Cloud Lifecycle Engeneering](https://career5.successfactors.eu/careers?company=SAP&career_ns=job_listing&career_job_req_id=459756) | Sofia, Bulgaria (Hybrid) |  | 3mo |
 
 <!-- TABLE_END -->

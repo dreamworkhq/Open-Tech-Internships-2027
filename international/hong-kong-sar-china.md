@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**22 currently open roles** · Updated **2026-12-08**
+**22 currently open roles** · Updated **2026-12-09**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,9 +15,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bybit** | [Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) | Hong Kong SAR |  | 0d |
-| **QIMA** | [AI Engineer - Internship (F/M)](https://jobs.smartrecruiters.com/QIMA/744000164004725-ai-engineer-internship-f-m-?oga=true) | Hong Kong, , Hong Kong |  | 10d |
-| **Schonfeld** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) | Hong Kong, Hong Kong |  | 22d |
+| **Bybit** | [Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) | Hong Kong SAR |  | 1d |
+| **QIMA** | [AI Engineer - Internship (F/M)](https://jobs.smartrecruiters.com/QIMA/744000164004725-ai-engineer-internship-f-m-?oga=true) | Hong Kong, , Hong Kong |  | 11d |
+| **Schonfeld** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) | Hong Kong, Hong Kong |  | 23d |
 | **Foresea Technologies** | [Internship - AI Ops Builder & Automation](https://jobs.lever.co/foresea-technologies/d5224393-8814-4a1a-9f88-238698df83d9) | Hong Kong SAR |  | 1mo |
 | **Schonfeld** | [2027 Quantitative C++ Developer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) | Hong Kong, Hong Kong |  | 2mo |
 | **Dvtrading** | [2027 Software Developer Intern (DV QES)](https://job-boards.greenhouse.io/dvtrading/jobs/4733880005) | Hong Kong |  | 2mo |
@@ -35,11 +35,11 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Intactfc** | [AI Developer - Internship/Co-op (Winter)](https://intactfc.wd3.myworkdayjobs.com/intactfc/job/Hong-Kong-Science-Park-HK/AI-Developer---Internship-Co-op--Winter-_R155388) | Hong Kong Science Park, HK (Hybrid) |  | 5d |
-| **Intactfc** | [Data Scientist - Internship/Co-op (Winter)](https://intactfc.wd3.myworkdayjobs.com/intactfc/job/Hong-Kong-Science-Park-HK/Data-Scientist---Internship-Co-op--Winter-_R155393) | Hong Kong Science Park, HK (Hybrid) |  | 5d |
-| **AIA** | [Digital Platform, Intern](https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Digital-Platform--Intern_JR-72159) | Hong Kong, HK-AIA Hong Kong & Macau |  | 6d |
+| **Intactfc** | [AI Developer - Internship/Co-op (Winter)](https://intactfc.wd3.myworkdayjobs.com/intactfc/job/Hong-Kong-Science-Park-HK/AI-Developer---Internship-Co-op--Winter-_R155388) | Hong Kong Science Park, HK (Hybrid) |  | 6d |
+| **Intactfc** | [Data Scientist - Internship/Co-op (Winter)](https://intactfc.wd3.myworkdayjobs.com/intactfc/job/Hong-Kong-Science-Park-HK/Data-Scientist---Internship-Co-op--Winter-_R155393) | Hong Kong Science Park, HK (Hybrid) |  | 6d |
+| **AIA** | [Digital Platform, Intern](https://aia.wd3.myworkdayjobs.com/External/job/Hong-Kong-HK-AIA-Hong-Kong--Macau/Digital-Platform--Intern_JR-72159) | Hong Kong, HK-AIA Hong Kong & Macau |  | 7d |
 | **BASF** | [Intern, Data Analytics, Dispersions & Resins](https://career5.successfactors.eu/careers?company=C0000159936P&career_ns=job_listing&career_job_req_id=145432) | Hong Kong |  | 1mo |
-| **Bybit** | [Big Data Development Engineer Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/4971692101) | Hong Kong SAR |  | 2mo |
+| **Bybit** | [Big Data Development Engineer Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/4971692101) | Hong Kong SAR |  | 3mo |
 | **Quberesearchandtechnologies** | [2027 - Internship, Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002) | Hong Kong |  | 3mo |
 | **Lalamove** | [Information Security Specialist (Part time Internship)](https://jobs.lever.co/lalamove/de55266a-b824-46bf-ba5a-35f22f783a3d) | Hong Kong SAR |  | 4mo |
 

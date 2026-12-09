@@ -2,29 +2,28 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**29 currently open roles** · Updated **2026-12-08**
+**28 currently open roles** · Updated **2026-12-09**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-19) · 19 roles
+- [Engineering](#engineering-18) · 18 roles
 - [Product](#product-5) · 5 roles
 - [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (19)
+### Engineering (18)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Motorola Solutions** | [Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brazil-Remote-Work/Software-Engineer-Intern_R68483) | Remote (Brazil Remote Work) |  | 3d |
-| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia - MSO |  | 6d |
-| **Cssmerge** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/cssmerge/jobs/8952896002) | Nova Lima, BRA |  | 16d |
-| **Cssmerge** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/cssmerge/jobs/8952983002) | Nova Lima, Brazil |  | 16d |
-| **Pronto** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/pronto/jobs/8952981002) | Nova Lima, Brazil |  | 17d |
-| **Pronto** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/pronto/jobs/8952276002) | Nova Lima, Brazil |  | 17d |
-| **Accenture** | [Software Engineer Intern](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Belen/Software-Engineer-Intern_R00367112) | Belen (Hybrid) |  | 19d |
-| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Sao-Paulo/Cloud-Services-Intern_R-059109) | Sao Paulo |  | 21d |
-| **Brex** | [Software Engineer, Internship - 2027](https://www.brex.com/careers/8935242002?gh_jid=8935242002) | São Paulo, São Paulo, Brazil (Hybrid) |  | 22d |
+| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia - MSO |  | 7d |
+| **Cssmerge** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/cssmerge/jobs/8952896002) | Nova Lima, BRA |  | 17d |
+| **Cssmerge** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/cssmerge/jobs/8952983002) | Nova Lima, Brazil |  | 17d |
+| **Pronto** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/pronto/jobs/8952981002) | Nova Lima, Brazil |  | 18d |
+| **Pronto** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/pronto/jobs/8952276002) | Nova Lima, Brazil |  | 18d |
+| **Accenture** | [Software Engineer Intern](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Belen/Software-Engineer-Intern_R00367112) | Belen (Hybrid) |  | 20d |
+| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Sao-Paulo/Cloud-Services-Intern_R-059109) | Sao Paulo |  | 22d |
+| **Brex** | [Software Engineer, Internship - 2027](https://www.brex.com/careers/8935242002?gh_jid=8935242002) | São Paulo, São Paulo, Brazil (Hybrid) |  | 23d |
 | **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisit…](https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition) | BR, SP, Sao Paulo |  | 1mo |
 | **Deutsche Bank** | [Intern - IT System Development](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Sao-Paulo-Edificio-Pedro-Mariz/Intern---IT-System-Development_R0455958) | Sao Paulo Edificio Pedro Mariz (Hybrid) |  | 1mo |
 | **HP Inc.** | [Machine Learning Development Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Porto-Alegre-Rio-Grande-do-Sul-Brazil/Machine-Learning-Development-Intern_UNI5016) | Porto Alegre, Rio Grande do Sul, Brazil |  | 1mo |
@@ -41,7 +40,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Sezzle** | [Product Management Intern](https://weworkremotely.com/remote-jobs/sezzle-product-management-intern?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | Remote |  | 6d |
-| **Enter** | [Product Intern](https://jobs.ashbyhq.com/enter-ai/4d5b7f7e-5c19-469f-a259-ec95cd72f756) | São Paulo |  | 12d |
+| **Enter** | [Product Intern](https://jobs.ashbyhq.com/enter-ai/4d5b7f7e-5c19-469f-a259-ec95cd72f756) | São Paulo |  | 13d |
 | **Amazon** | [Amazon Intern Program 2027 \| Business & Product Management](https://www.amazon.jobs/en/jobs/10592138/amazon-intern-program-2027-business-product-management) | BR, SP, Sao Paulo |  | 1mo |
 | **Sezzle** | [Product Manager Intern, ShopX(Rewards)](https://job-boards.greenhouse.io/sezzle/jobs/8044474003) | Remote (Brazil, Remote) |  | 1mo |
 | **Sezzle** | [Product Management Intern](https://job-boards.greenhouse.io/sezzle/jobs/8003948003) | Remote (Brazil, Remote) |  | 2mo |
@@ -50,7 +49,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Vtex** | [Data Intern](https://job-boards.greenhouse.io/vtex/jobs/6279873004) | São Paulo, Sao Paulo, Brazil |  | 2d |
+| **Vtex** | [Data Intern](https://job-boards.greenhouse.io/vtex/jobs/6279873004) | São Paulo, Sao Paulo, Brazil |  | 3d |
 | **Shifttechnology** | [Data Science internship (english speaker)](https://job-boards.greenhouse.io/shifttechnology/jobs/7984415003) | Brazil - Sao Paulo (Hybrid) |  | 18d |
 | **Sezzle** | [Graphic Design Intern](https://job-boards.greenhouse.io/sezzle/jobs/8195951003) | Remote (Brazil) |  | 1mo |
 | **Amazon** | [Amazon Intern Program 2027 \| Data & Analytics](https://www.amazon.jobs/en/jobs/10592140/amazon-intern-program-2027-data-analytics) | BR, SP, Sao Paulo |  | 1mo |
