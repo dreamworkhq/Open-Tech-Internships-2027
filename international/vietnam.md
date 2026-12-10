@@ -2,49 +2,47 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**56 currently open roles** · Updated **2026-12-09**
+**54 currently open roles** · Updated **2026-12-10**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-45) · 45 roles
+- [Engineering](#engineering-43) · 43 roles
 - [Data Science](#data-science-5) · 5 roles
 - [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (45)
+### Engineering (43)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bosch** | [AI Engineer Intern (6-month fulltime Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000165920789-ai-engineer-intern-6-month-fulltime-internship-?oga=true) | Ho Chi Minh, , Vietnam |  | 0d |
-| **Bosch** | [Hardware Internship for High Perform Computing Platform (6-month Intern…](https://jobs.smartrecruiters.com/BoschGroup/744000165912679-hardware-internship-for-high-perform-computing-platform-6-month-internship-?oga=true) | Ho Chi Minh, , Vietnam |  | 0d |
-| **Bosch** | [\[Internship\] AI & Automation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900459--internship-ai-automation-intern?oga=true) | Thu Duc City, , Vietnam |  | 0d |
-| **Bosch** | [\[ETA\] Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165695734--eta-embedded-software-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 1d |
-| **Bosch** | [\[EPC2\] Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165697419--epc2-embedded-software-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 1d |
-| **Bosch** | [\[EPC1\] Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165694465--epc1-embedded-software-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 1d |
-| **Bosch** | [\[Internship Program Q1 2027\] Embedded Software Engineer Intern (C/C++…](https://jobs.smartrecruiters.com/BoschGroup/744000165640849--internship-program-q1-2027-embedded-software-engineer-intern-c-c-linux-?oga=true) | Ho Chi Minh, , Vietnam |  | 1d |
-| **Bosch** | [Data Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018059-data-engineer-intern?oga=true) | Hanoi, , Vietnam |  | 5d |
-| **Bosch** | [\[BST\] Embedded Software Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018169--bst-embedded-software-intern?oga=true) | Hanoi, , Vietnam |  | 5d |
-| **Bosch** | [AI Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164986785-ai-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 5d |
-| **Bosch** | [Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164987199-embedded-software-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 5d |
-| **Bosch** | [DevOps Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164987409-devops-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 5d |
-| **Bosch** | [\[BSV\] Embedded Test Engineer Intern (Matlab/Simulink)](https://jobs.smartrecruiters.com/BoschGroup/744000164983569--bsv-embedded-test-engineer-intern-matlab-simulink-?oga=true) | Ho Chi Minh, , Vietnam |  | 5d |
-| **Bosch** | [\[EBS\] Embedded Engineer Intern (Matlab/Simulink)](https://jobs.smartrecruiters.com/BoschGroup/744000164942159--ebs-embedded-engineer-intern-matlab-simulink-?oga=true) | Ho Chi Minh, , Vietnam |  | 5d |
-| **Endava** | [Software Developer Intern (C++)](https://jobs.smartrecruiters.com/Endava/744000164255094-software-developer-intern-c-?oga=true) | Ho Chi Minh City, , Vietnam |  | 7d |
-| **Bosch** | [\[SX/BSV-VN\] Embedded Android Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164466959--sx-bsv-vn-embedded-android-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 7d |
-| **Hitachi** | [(C#/.NET) AI-Driven Full Stack Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148653) | (DEAI DS) VN Ho Chi Minh City - Helios Buil… (Hybrid) |  | 12d |
-| **Socotec** | [Data Entry Intern (French Speaking)](https://jobs.smartrecruiters.com/Socotec/744000163606309-data-entry-intern-french-speaking-?oga=true) | Cầu Giấy, Hà Nội, Vietnam |  | 12d |
-| **Bosch** | [\[BD\] JavaScript Developer Intern (6-month fulltime internship)](https://jobs.smartrecruiters.com/BoschGroup/744000163835629--bd-javascript-developer-intern-6-month-fulltime-internship-?oga=true) | Ho Chi Minh, , Vietnam |  | 12d |
-| **Bosch** | [\[BSV\] Embedded Software Intern (C/C++, Modeling Language)](https://jobs.smartrecruiters.com/BoschGroup/744000163812900--bsv-embedded-software-intern-c-c-modeling-language-?oga=true) | Hanoi, , Vietnam |  | 12d |
-| **Carousell Group** | [Fullstack Engineer Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000160442269-fullstack-engineer-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 12d |
-| **Geocomply 2** | [Machine Learning Engineer Intern](https://jobs.lever.co/geocomply-2/18d27a96-37c0-4905-b84a-72c24aa48458) | Ho Chi Minh, Vietnam (Hybrid) |  | 14d |
-| **Motorola Solutions** | [Firmware Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ho-Chi-Minh-Vietnam/Firmware-Engineer-Intern_R71016) | Ho Chi Minh, Vietnam |  | 16d |
-| **Bosch** | [\[Internship Program Q1 2027\] Embedded Software Intern (C/C++)](https://jobs.smartrecruiters.com/BoschGroup/744000162666349--internship-program-q1-2027-embedded-software-intern-c-c-?oga=true) | Hanoi, , Vietnam |  | 18d |
-| **Geocomply 2** | [iOS Engineer Intern](https://jobs.lever.co/geocomply-2/1b81c7c7-6cb1-458c-8f58-06b5f3cc7f46) | Ho Chi Minh, Vietnam (Hybrid) |  | 18d |
-| **Geocomply 2** | [Software Engineer Intern (Infrastructure & Platform)](https://jobs.lever.co/geocomply-2/4e25633d-46b5-4d0b-982a-49d75de27e3d) | Ho Chi Minh, Vietnam (Hybrid) |  | 18d |
-| **Socotec** | [Data Entry Intern](https://jobs.smartrecruiters.com/Socotec/744000162460956-data-entry-intern?oga=true) | Cầu Giấy, Hà Nội, Vietnam (Hybrid) |  | 19d |
-| **External Career Page** | [Technical Intern (Robotics Workshop Yen Phong Bac Ninh)](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Bac-Ninh-Bac-Ninh-Vietnam/Technical-Intern-2_JR00051975) | Bac Ninh, Bac Ninh, Vietnam |  | 22d |
-| **Hitachi** | [(C#/.NET) Full-Stack Developer Internship](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Da-Nang--Nng-Vietnam/XMLNAME--C--NET--Full-Stack-Developer-Internship_R0148630) | Da Nang, Đà Nẵng, Vietnam |  | 27d |
+| **Bosch** | [AI Engineer Intern (6-month fulltime Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000165920789-ai-engineer-intern-6-month-fulltime-internship-?oga=true) | Ho Chi Minh, , Vietnam |  | 1d |
+| **Bosch** | [Hardware Internship for High Perform Computing Platform (6-month Intern…](https://jobs.smartrecruiters.com/BoschGroup/744000165912679-hardware-internship-for-high-perform-computing-platform-6-month-internship-?oga=true) | Ho Chi Minh, , Vietnam |  | 1d |
+| **Bosch** | [\[Internship\] AI & Automation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900459--internship-ai-automation-intern?oga=true) | Thu Duc City, , Vietnam |  | 1d |
+| **Bosch** | [\[ETA\] Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165695734--eta-embedded-software-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 2d |
+| **Bosch** | [\[EPC2\] Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165697419--epc2-embedded-software-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 2d |
+| **Bosch** | [\[EPC1\] Embedded Software Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165694465--epc1-embedded-software-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 2d |
+| **Bosch** | [\[Internship Program Q1 2027\] Embedded Software Engineer Intern (C/C++…](https://jobs.smartrecruiters.com/BoschGroup/744000165640849--internship-program-q1-2027-embedded-software-engineer-intern-c-c-linux-?oga=true) | Ho Chi Minh, , Vietnam |  | 2d |
+| **Bosch** | [Data Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018059-data-engineer-intern?oga=true) | Hanoi, , Vietnam |  | 6d |
+| **Bosch** | [\[BST\] Embedded Software Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165018169--bst-embedded-software-intern?oga=true) | Hanoi, , Vietnam |  | 6d |
+| **Bosch** | [AI Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164986785-ai-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 6d |
+| **Bosch** | [DevOps Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164987409-devops-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 6d |
+| **Bosch** | [\[BSV\] Embedded Test Engineer Intern (Matlab/Simulink)](https://jobs.smartrecruiters.com/BoschGroup/744000164983569--bsv-embedded-test-engineer-intern-matlab-simulink-?oga=true) | Ho Chi Minh, , Vietnam |  | 6d |
+| **Bosch** | [\[EBS\] Embedded Engineer Intern (Matlab/Simulink)](https://jobs.smartrecruiters.com/BoschGroup/744000164942159--ebs-embedded-engineer-intern-matlab-simulink-?oga=true) | Ho Chi Minh, , Vietnam |  | 7d |
+| **Endava** | [Software Developer Intern (C++)](https://jobs.smartrecruiters.com/Endava/744000164255094-software-developer-intern-c-?oga=true) | Ho Chi Minh City, , Vietnam |  | 8d |
+| **Bosch** | [\[SX/BSV-VN\] Embedded Android Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164466959--sx-bsv-vn-embedded-android-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 8d |
+| **Hitachi** | [(C#/.NET) AI-Driven Full Stack Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148653) | (DEAI DS) VN Ho Chi Minh City - Helios Buil… (Hybrid) |  | 13d |
+| **Socotec** | [Data Entry Intern (French Speaking)](https://jobs.smartrecruiters.com/Socotec/744000163606309-data-entry-intern-french-speaking-?oga=true) | Cầu Giấy, Hà Nội, Vietnam |  | 13d |
+| **Bosch** | [\[BSV\] Embedded Software Intern (C/C++, Modeling Language)](https://jobs.smartrecruiters.com/BoschGroup/744000163812900--bsv-embedded-software-intern-c-c-modeling-language-?oga=true) | Hanoi, , Vietnam |  | 13d |
+| **Carousell Group** | [Fullstack Engineer Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000160442269-fullstack-engineer-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 13d |
+| **Geocomply 2** | [Machine Learning Engineer Intern](https://jobs.lever.co/geocomply-2/18d27a96-37c0-4905-b84a-72c24aa48458) | Ho Chi Minh, Vietnam (Hybrid) |  | 15d |
+| **Motorola Solutions** | [Firmware Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ho-Chi-Minh-Vietnam/Firmware-Engineer-Intern_R71016) | Ho Chi Minh, Vietnam |  | 17d |
+| **Bosch** | [\[Internship Program Q1 2027\] Embedded Software Intern (C/C++)](https://jobs.smartrecruiters.com/BoschGroup/744000162666349--internship-program-q1-2027-embedded-software-intern-c-c-?oga=true) | Hanoi, , Vietnam |  | 19d |
+| **Geocomply 2** | [iOS Engineer Intern](https://jobs.lever.co/geocomply-2/1b81c7c7-6cb1-458c-8f58-06b5f3cc7f46) | Ho Chi Minh, Vietnam (Hybrid) |  | 19d |
+| **Geocomply 2** | [Software Engineer Intern (Infrastructure & Platform)](https://jobs.lever.co/geocomply-2/4e25633d-46b5-4d0b-982a-49d75de27e3d) | Ho Chi Minh, Vietnam (Hybrid) |  | 19d |
+| **Socotec** | [Data Entry Intern](https://jobs.smartrecruiters.com/Socotec/744000162460956-data-entry-intern?oga=true) | Cầu Giấy, Hà Nội, Vietnam (Hybrid) |  | 20d |
+| **External Career Page** | [Robotics Technical Intern](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ho-Chi-Minh-City-Viet-Nam/Technical-Intern-2_JR00051975) | Ho Chi Minh City, Viet Nam |  | 23d |
+| **Hitachi** | [(C#/.NET) Full-Stack Developer Internship](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Da-Nang--Nng-Vietnam/XMLNAME--C--NET--Full-Stack-Developer-Internship_R0148630) | Da Nang, Đà Nẵng, Vietnam |  | 29d |
 | **Bosch** | [\[Internship Program Q1 2027\] AI Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000159329040--internship-program-q1-2027-ai-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 1mo |
 | **Bosch** | [\[Internship Program Q1 2027\] Fullstack Engineer Intern (Java/NodeJS/P…](https://jobs.smartrecruiters.com/BoschGroup/744000159328650--internship-program-q1-2027-fullstack-engineer-intern-java-nodejs-python-django-react-net-?oga=true) | Ho Chi Minh, , Vietnam |  | 1mo |
 | **Bosch** | [\[Internship Program Q1 2027\] Automation Test Engineer Intern (Seleniu…](https://jobs.smartrecruiters.com/BoschGroup/744000159329649--internship-program-q1-2027-automation-test-engineer-intern-selenium-?oga=true) | Ho Chi Minh, , Vietnam |  | 1mo |
@@ -66,9 +64,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Carousell Group** | [Business Analyst Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000162008169-business-analyst-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 12d |
-| **Geocomply 2** | [Data Analyst Intern](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) | Ho Chi Minh, Vietnam (Hybrid) |  | 13d |
-| **Bosch** | [\[Internship\] AI & Automatization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000162263579--internship-ai-automatization-intern?oga=true) | Thu Duc City, , Vietnam |  | 20d |
+| **Carousell Group** | [Business Analyst Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000162008169-business-analyst-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 13d |
+| **Geocomply 2** | [Data Analyst Intern](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) | Ho Chi Minh, Vietnam (Hybrid) |  | 14d |
+| **Bosch** | [\[Internship\] AI & Automatization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000162263579--internship-ai-automatization-intern?oga=true) | Thu Duc City, , Vietnam |  | 21d |
 | **Corsair** | [Data Analyst Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8978) | Viet Nam |  | 1mo |
 | **1000** | [P&G LEAD GEN - Data & Automation Intern](https://pg.wd5.myworkdayjobs.com/1000/job/HO-CHI-MINH-CITY-OFFICE/P-G-LEAD-GEN---Data---Automation-Intern_R000160369) | HO CHI MINH CITY OFFICE |  | 2mo |
 
@@ -76,10 +74,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bosch** | [\[SO\] IT Security Governance Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164965819--so-it-security-governance-intern?oga=true) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |  | 5d |
-| **Djeholdings** | [Graphic Design Intern](https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Ho-Chi-Minh-City-Vietnam/Graphic-Design-Intern_JR103976-1) | Ho Chi Minh City, Vietnam (Hybrid) |  | 6d |
-| **Geocomply 2** | [Android Security Engineer Intern](https://jobs.lever.co/geocomply-2/247051e6-340d-475e-bf45-a710f339dcf4) | Ho Chi Minh, Vietnam (Hybrid) |  | 14d |
-| **Global Campus** | [Intern, Cybersecurity & Privacy Services (Data privacy focus)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Hanoi/Intern--Cybersecurity---Privacy-Services--Data-privacy-focus-_769911WD) | 2 Locations |  | 1mo |
+| **Bosch** | [\[SO\] IT Security Governance Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164965819--so-it-security-governance-intern?oga=true) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |  | 6d |
+| **Djeholdings** | [Graphic Design Intern](https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Ho-Chi-Minh-City-Vietnam/Graphic-Design-Intern_JR103976-1) | Ho Chi Minh City, Vietnam (Hybrid) |  | 7d |
+| **Geocomply 2** | [Android Security Engineer Intern](https://jobs.lever.co/geocomply-2/247051e6-340d-475e-bf45-a710f339dcf4) | Ho Chi Minh, Vietnam (Hybrid) |  | 15d |
+| **Global Campus** | [Intern, Cybersecurity & Privacy Services (Data privacy focus)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Hanoi/Intern--Cybersecurity---Privacy-Services--Data-privacy-focus-_769911WD) | Hanoi |  | 1mo |
 | **Ubisoft** | [VFX Artist Intern](https://jobs.smartrecruiters.com/Ubisoft2/744000154392949-vfx-artist-intern?oga=true) | Da Nang, , Vietnam |  | 2mo |
 | **Bosch** | [\[EMN\] Internship – Automotive Hardware Penetration Testing](https://jobs.smartrecruiters.com/BoschGroup/744000144233170--emn-internship-automotive-hardware-penetration-testing?oga=true) | Ho Chi Minh, , Vietnam |  | 3mo |
 

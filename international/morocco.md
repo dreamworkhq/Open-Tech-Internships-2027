@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**4 currently open roles** · Updated **2026-12-09**
+**4 currently open roles** · Updated **2026-12-10**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,9 +14,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Scalian** | [PFE Internship – AI-Powered Quality & Compliance Automation Platform](https://jobs.smartrecruiters.com/Scalian/744000165961229-pfe-internship-ai-powered-quality-compliance-automation-platform?oga=true) | Casablanca, , Morocco |  | 0d |
-| **Scalian** | [PFE Intern \| Embedded Software Engineer](https://jobs.smartrecruiters.com/Scalian/744000165959126-pfe-intern-embedded-software-engineer?oga=true) | Casablanca, , Morocco |  | 0d |
-| **Cadence Design Systems** | [Embedded Systems Verification Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/OUJDA-01/Embedded-Systems-Verification-Engineer-Intern_R57191) | OUJDA 01 |  | 14d |
+| **Scalian** | [PFE Internship – AI-Powered Quality & Compliance Automation Platform](https://jobs.smartrecruiters.com/Scalian/744000165961229-pfe-internship-ai-powered-quality-compliance-automation-platform?oga=true) | Casablanca, , Morocco |  | 1d |
+| **Scalian** | [PFE Intern \| Embedded Software Engineer](https://jobs.smartrecruiters.com/Scalian/744000165959126-pfe-intern-embedded-software-engineer?oga=true) | Casablanca, , Morocco |  | 1d |
+| **Cadence Design Systems** | [Embedded Systems Verification Engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/OUJDA-01/Embedded-Systems-Verification-Engineer-Intern_R57191) | OUJDA 01 |  | 15d |
 | **Capgemini** | [Software Developer Intern](https://career5.successfactors.eu/careers?company=capgemitecP3&career_ns=job_listing&career_job_req_id=515711) | — |  | 5mo |
 
 <!-- TABLE_END -->

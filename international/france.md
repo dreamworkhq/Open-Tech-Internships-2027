@@ -2,12 +2,12 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**59 currently open roles** · Updated **2026-12-09**
+**57 currently open roles** · Updated **2026-12-10**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-32) · 32 roles
-- [Data Science](#data-science-18) · 18 roles
+- [Data Science](#data-science-16) · 16 roles
 - [Other](#other-9) · 9 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
@@ -16,23 +16,24 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Akur8** | [AI Engineer Internship](https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba) | Paris |  | 0d |
-| **Sia** | [Final year internship - DevOps / Platform Engineer](https://jobs.smartrecruiters.com/Sia/744000165200856-final-year-internship-devops-platform-engineer?oga=true) | Paris, IDF, France |  | 3d |
-| **Harmattan Ai** | [Machine Learning Engineer Intern - Radar Processing](https://jobs.ashbyhq.com/harmattan-ai/4846ac49-5be0-4765-a1ff-7c55ed148dd9) | Paris |  | 4d |
-| **Pennylane** | [Software Engineering Internship (CI, AI Security & Engineering Factory)](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) | Paris offices (Hybrid) |  | 5d |
-| **Bitstack** | [Founder's Associate (Engineering, Product & Operations) - Internship](https://jobs.ashbyhq.com/bitstack/232b0ef4-83b7-44ca-80d8-09eef2a9ff0c) | Paris (Hybrid) |  | 9d |
-| **Doctolib** | [AI Engineer Intern (x/f/m) - Paris](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) | Paris (Hybrid) |  | 10d |
-| **Voodoo** | [Game Developer - Midcore Games - Internship](https://jobs.ashbyhq.com/voodoo/637d0e52-5ee7-49ec-90e4-9675a1ab6dce) | Paris |  | 11d |
-| **Doctolib** | [Software Engineering intern - Fullstack (x/f/m) - Nantes](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f) | Nantes (Hybrid) | $20K | 13d |
-| **Doctolib** | [Software Engineering Intern - Fullstack (x/f/m) - Paris](https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a) | Paris (Hybrid) | $20K | 13d |
-| **Doctolib** | [Software Engineering Intern - Fullstack (x/f/m) - Niort](https://jobs.ashbyhq.com/doctolib/0ec84e52-5047-440c-9a67-e0d0898c9783) | Niort (Hybrid) |  | 13d |
-| **Cadence Design Systems** | [Internship – Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PARIS-FRANCE/Internship---Design-Engineer_R57218) | PARIS, FRANCE |  | 14d |
-| **1000** | [Data Automation Specialist Intern](https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/Data-Automation-Specialist-Intern_R000163443) | PARIS GO-ASNIERES-SUR-SEINE (Hybrid) | $22K | 14d |
-| **Silabs** | [Software Engineering Internship, Stage Ingénieur](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Rennes/Software-Engineering-Internship--Stage-Ingnieur_21187-1) | Rennes | $24K | 15d |
-| **Arago** | [Software Engineer Intern](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2) | Paris Office |  | 17d |
-| **Loft Orbital** | [Image Processing Intern: AI-Assisted Tools for CalVal](https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2) | Toulouse, Occitanie |  | 24d |
-| **Loft Orbital** | [Antenna Design Intern: X-band Antenna Array Design for DOA applications](https://jobs.lever.co/loftorbital/1c4e1078-48ef-4942-a9c6-acf242fed4cb) | Toulouse, Occitanie |  | 24d |
-| **The Exploration Company** | [Software Intern- Mission Control Center](https://jobs.ashbyhq.com/the-exploration-company/bdb17a37-2330-4893-87ba-9ca342bb0748) | Bordeaux, France |  | 28d |
+| **Kandou AI** | [Advanced R&D - Internship - Digital Design](https://jobs.ashbyhq.com/kandou-ai/bf59e82a-9c64-4e6b-aab9-d3ed6b0e904c) | Saint-Sulpice (Hybrid) |  | 0d |
+| **Kandou AI** | [Internship - AI Engineer](https://jobs.ashbyhq.com/kandou-ai/19c7570c-8941-4777-9e61-dbacd81b94e8) | Saint-Sulpice |  | 0d |
+| **Murex** | [INTERNSHIP 2027 - Software Engineer Java](https://murex.wd3.myworkdayjobs.com/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478) | Paris |  | 0d |
+| **Akur8** | [AI Engineer Internship](https://jobs.ashbyhq.com/akur8/ce70226d-7e64-4f9b-bda6-509f5db7b7ba) | Paris |  | 1d |
+| **Sia** | [Final year internship - DevOps / Platform Engineer](https://jobs.smartrecruiters.com/Sia/744000165200856-final-year-internship-devops-platform-engineer?oga=true) | Paris, IDF, France |  | 4d |
+| **Harmattan Ai** | [Machine Learning Engineer Intern - Radar Processing](https://jobs.ashbyhq.com/harmattan-ai/4846ac49-5be0-4765-a1ff-7c55ed148dd9) | Paris |  | 5d |
+| **Pennylane** | [Software Engineering Internship (CI, AI Security & Engineering Factory)](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) | Paris offices (Hybrid) |  | 7d |
+| **Bitstack** | [Founder's Associate (Engineering, Product & Operations) - Internship](https://jobs.ashbyhq.com/bitstack/232b0ef4-83b7-44ca-80d8-09eef2a9ff0c) | Paris (Hybrid) |  | 10d |
+| **Doctolib** | [AI Engineer Intern (x/f/m) - Paris](https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb) | Paris (Hybrid) |  | 11d |
+| **Voodoo** | [Game Developer - Midcore Games - Internship](https://jobs.ashbyhq.com/voodoo/637d0e52-5ee7-49ec-90e4-9675a1ab6dce) | Paris |  | 13d |
+| **Doctolib** | [Software Engineering intern - Fullstack (x/f/m) - Nantes](https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f) | Nantes (Hybrid) | $20K | 14d |
+| **Doctolib** | [Software Engineering Intern - Fullstack (x/f/m) - Paris](https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a) | Paris (Hybrid) | $20K | 14d |
+| **Cadence Design Systems** | [Internship – Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PARIS-FRANCE/Internship---Design-Engineer_R57218) | PARIS, FRANCE |  | 15d |
+| **1000** | [Data Automation Specialist Intern](https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/Data-Automation-Specialist-Intern_R000163443) | PARIS GO-ASNIERES-SUR-SEINE (Hybrid) | $22K | 15d |
+| **Arago** | [Software Engineer Intern](https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2) | Paris Office |  | 18d |
+| **Loft Orbital** | [Image Processing Intern: AI-Assisted Tools for CalVal](https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2) | Toulouse, Occitanie |  | 25d |
+| **Loft Orbital** | [Antenna Design Intern: X-band Antenna Array Design for DOA applications](https://jobs.lever.co/loftorbital/1c4e1078-48ef-4942-a9c6-acf242fed4cb) | Toulouse, Occitanie |  | 25d |
+| **The Exploration Company** | [Software Intern- Mission Control Center](https://jobs.ashbyhq.com/the-exploration-company/bdb17a37-2330-4893-87ba-9ca342bb0748) | Bordeaux, France |  | 1mo |
 | **Backmarket** | [Software Engineer Intern](https://jobs.ashbyhq.com/backmarket/154e6aa0-dbeb-4521-8135-3304118c822b) | Paris |  | 1mo |
 | **Pigment** | [Internship - Software Engineer (Back, Fullstack)](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a) | Paris (Hybrid) | $27K | 1mo |
 | **CMA CGM Group** | [Internship - Developer Intern - AI-Augmented Applications (M/F)](https://career2.successfactors.eu/careers?company=C0002716868P&career_ns=job_listing&career_job_req_id=588751) | — |  | 1mo |
@@ -41,32 +42,29 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Alice Bob** | [Nanofabrication AOI software Intern M/F](https://jobs.lever.co/alice-bob/e291b0c7-adb2-4ac7-8f51-59d650be431c) | Aubervilliers |  | 1mo |
 | **Cadence Design Systems** | [Intern: AI for Smarter ATE Test Development & Debug](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/VALBONNE-Sophia/Intern--AI-for-Smarter-ATE-Test-Development---Debug_R56811) | VALBONNE (Sophia) |  | 1mo |
 | **Pernodricard** | [Data Platform Intern - Paris - March 2027](https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Data-Platform-Intern---Paris---March-2027_JR-055327-1) | Paris |  | 1mo |
-| **Murex** | [INTERNSHIP 2027 - Software Engineer Java](https://murex.wd3.myworkdayjobs.com/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103162-2) | Paris |  | 2mo |
 | **Amadeus** | [Internship - DevOps Engineer](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---DevOps-Engineer_R37332) | Nice |  | 2mo |
 | **Amadeus** | [Internship - Software Engineer](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---Software-Engineer_R37331) | Nice |  | 2mo |
-| **Quberesearchandtechnologies** | [2027 - Internship, Data Engineering](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002) | Paris, London |  | 2mo |
+| **Quberesearchandtechnologies** | [2027 - Internship, Data Engineering](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002) | Paris, London |  | 3mo |
 | **Mistral AI** | [Applied AI, Forward Deployed Machine Learning Engineer - (Internship)](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) | Paris |  | 4mo |
 | **Teads** | [Software Engineer Assistant - Internship](https://job-boards.eu.greenhouse.io/teads1/jobs/4846998101) | Montpellier (Hybrid) |  | 6mo |
 | **Palantir** | [Forward Deployed Software Engineer, Internship](https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a) | Paris, France (Hybrid) |  | 6mo |
 
-### Data Science (18)
+### Data Science (16)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Sia** | [Final Year Internship Consultant - Risk & Sustainability](https://jobs.smartrecruiters.com/Sia/744000164841159-final-year-internship-consultant-risk-sustainability?oga=true) | Paris, IDF, France |  | 5d |
-| **Sia** | [Final year internship - Operations Research Consultant](https://jobs.smartrecruiters.com/Sia/744000164360039-final-year-internship-operations-research-consultant-?oga=true) | Paris, IDF, France (Hybrid) |  | 8d |
-| **Sia** | [Final year internship - Data Scientist & AI Consultant](https://jobs.smartrecruiters.com/Sia/744000164359760-final-year-internship-data-scientist-ai-consultant?oga=true) | Paris, IDF, France |  | 8d |
-| **Voodoo** | [Product Data Analyst - Midcore & Puzzle Games - Internship](https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157) | Paris |  | 11d |
-| **AccorCorpo** | [Business Performance & Data Analytics Intern (F/M/X)](https://jobs.smartrecruiters.com/AccorCorpo/744000162474322-business-performance-data-analytics-intern-f-m-x-?oga=true) | Issy-les-Moulineaux, IDF, France (Hybrid) |  | 12d |
-| **Sonio** | [Data Science Internship](https://jobs.ashbyhq.com/Sonio/94fca962-f9d3-4200-96eb-69c991801267) | Paris office (Hybrid) |  | 23d |
+| **Sanofi** | [internship 6 months data science and AI content](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600) | Lyon |  | 0d |
+| **Sia** | [Final Year Internship Consultant - Risk & Sustainability](https://jobs.smartrecruiters.com/Sia/744000164841159-final-year-internship-consultant-risk-sustainability?oga=true) | Paris, IDF, France |  | 7d |
+| **Sia** | [Final year internship - Operations Research Consultant](https://jobs.smartrecruiters.com/Sia/744000164360039-final-year-internship-operations-research-consultant-?oga=true) | Paris, IDF, France (Hybrid) |  | 9d |
+| **Sia** | [Final year internship - Data Scientist & AI Consultant](https://jobs.smartrecruiters.com/Sia/744000164359760-final-year-internship-data-scientist-ai-consultant?oga=true) | Paris, IDF, France |  | 9d |
+| **Voodoo** | [Product Data Analyst - Midcore & Puzzle Games - Internship](https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157) | Paris |  | 12d |
+| **Sonio** | [Data Science Internship](https://jobs.ashbyhq.com/Sonio/94fca962-f9d3-4200-96eb-69c991801267) | Paris office (Hybrid) |  | 24d |
 | **Air Liquide** | [Data Analyst & Quality - Internship (H/F)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Data-Analyst---Quality---Internship--H-F-_R10104522) | France, Bagneux |  | 1mo |
 | **Ledger** | [Products Analytics Engineer - Internship](https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2) | Paris, France (Hybrid) |  | 1mo |
 | **Shifttechnology** | [Data Scientist Internship (6 months)](https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003) | France - Paris (Hybrid) |  | 1mo |
 | **Pernodricard** | [Internship Data Sciences Intern - Paris - March 2027](https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Internship-Data-Sciences-Intern---Paris---March-2027_JR-055342) | Paris |  | 1mo |
 | **Airbus** | [ATR - Internship - Flight Data Analysis and IA](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship---Flight-Data-Analysis-and-IA_JR10450784) | Toulouse Area |  | 1mo |
 | **Airbus** | [ATR - Internship- Geospatial Data Science (F/M)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship--Geospatial-Data-Science--F-M-_JR10448360) | Toulouse Area |  | 1mo |
-| **Air Liquide** | [INTERNSHIP - HEAD OFFICE - DATA & AI SPECIALIST IN PROCUREMENT M/F](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/INTERNSHIP---HEAD-OFFICE---DATA---AI-SPECIALIST-IN-PROCUREMENT-M-F_R10102436) | France, Paris |  | 1mo |
-| **CMA CGM Group** | [Internship - AI & HSE Performance Analyst](https://career2.successfactors.eu/careers?company=C0002716868P&career_ns=job_listing&career_job_req_id=589256) | — |  | 2mo |
 | **CMA CGM Group** | [Internship data quality & control - ports & terminals procurement](https://career2.successfactors.eu/careers?company=C0002716868P&career_ns=job_listing&career_job_req_id=589138) | — |  | 3mo |
 | **Teampicnic** | [Commercial Data Analytics Intern (H/F)](https://jobs.picnic.app/nl/vacancies?gh_jid=7110715) | Paris, Paris, France |  | 4mo |
 | **Fifty Five** | [Digital Analytics Consultant Intern - Paris (H/F)](https://apply.workable.com/fifty-five/j/5E038F85EA/) | Paris, Île-de-France, France (Hybrid) |  | 5mo |
@@ -76,7 +74,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Salomon** | [INTERNSHIP -Category Merchandising Assistant Sportstyle Footwear M/F/X](https://jobs.smartrecruiters.com/salomon/744000165693299) | Annecy, France |  | 0d |
+| **Salomon** | [INTERNSHIP -Category Merchandising Assistant Sportstyle Footwear M/F/X](https://jobs.smartrecruiters.com/salomon/744000165693299) | Annecy, France |  | 2d |
 | **Amadeus** | [Internship - UI/UX Developer](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---UI-UX-Developer_R38696) | Nice |  | 1mo |
 | **Apple** | [Cellular Baseband Security Research Intern](https://jobs.apple.com/en-us/details/200693660/cellular-baseband-security-research-intern?team=SFTWR) | Paris |  | 1mo |
 | **Amadeus** | [Internship - Product Definition Analyst](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---Product-Definition-Analyst_R38603) | Nice |  | 1mo |
