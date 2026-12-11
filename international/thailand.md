@@ -2,20 +2,21 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-10**
+**22 currently open roles** · Updated **2026-12-11**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-15) · 15 roles
+- [Engineering](#engineering-16) · 16 roles
 - [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (15)
+### Engineering (16)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Sertis** | [Software Engineer Intern](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | Bangkok, Bangkok Metropolis, Thailand |  | 4d |
+| **Bosch** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://jobs.smartrecruiters.com/BoschGroup/744000166377818--internship-2027-ps-gh-eng5-th-test-software-engineer-r-d-engineering-laboratory-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 0d |
+| **Sertis** | [Software Engineer Intern](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | Bangkok, Bangkok Metropolis, Thailand |  | 6d |
 | **Agoda** | [\[Summer Internship 2027\] Full-stack Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335922) | Bangkok based |  | 1mo |
 | **Agoda** | [\[Summer Internship 2027\] Data Platform Intern, Devops](https://job-boards.greenhouse.io/agoda/jobs/8335927) | Bangkok based |  | 1mo |
 | **Agoda** | [\[Summer Internship 2027\] Supply Full-stack Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335924) | Bangkok based |  | 1mo |
@@ -35,7 +36,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **AnyMind Group** | [\[INTERNSHIP\] Graphic Designer](https://anymindgroup.com/career/job/8436711?gh_jid=8436711) | Bangkok |  | 7d |
+| **AnyMind Group** | [\[INTERNSHIP\] Graphic Designer](https://anymindgroup.com/career/job/8436711?gh_jid=8436711) | Bangkok |  | 8d |
 | **Agoda** | [\[Summer Internship 2027\] CEG Data Analytics Intern (Bangkok Based)](https://job-boards.greenhouse.io/agoda/jobs/8335899) | Bangkok |  | 1mo |
 | **Agoda** | [\[Cooperative Internship 2027\] Security Analyst Intern, Security team](https://job-boards.greenhouse.io/agoda/jobs/8305482) | Bangkok |  | 1mo |
 | **Pwc** | [Data Analytics Intern](https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Bangkok/Data-Analytics-Intern_772781WD) | Bangkok |  | 1mo |

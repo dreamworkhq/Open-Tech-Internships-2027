@@ -2,23 +2,22 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-10**
+**7 currently open roles** · Updated **2026-12-11**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-6) · 6 roles
+- [Engineering](#engineering-5) · 5 roles
 - [Other](#other-2) · 2 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (6)
+### Engineering (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Continental Group Sector ContiT…** | [Internship - Engineering Applications IT Consultant - CTBC](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000166143177-internship-engineering-applications-it-consultant-ctbc?oga=true) | Timișoara, Timiș, Romania (Hybrid) |  | 0d |
-| **Continental Group Sector ContiT…** | [Internship - Engineering Applications IT Consultant](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000161228681-internship-engineering-applications-it-consultant?oga=true) | Timișoara, Timiș, Romania (Hybrid) |  | 13d |
+| **Continental Group Sector ContiT…** | [Internship - Engineering Applications IT Consultant - CTBC](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000166143177-internship-engineering-applications-it-consultant-ctbc?oga=true) | Timișoara, Timiș, Romania (Hybrid) |  | 1d |
+| **Continental Group Sector ContiT…** | [Internship - Engineering Applications IT Consultant](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000161228681-internship-engineering-applications-it-consultant?oga=true) | Timișoara, Timiș, Romania (Hybrid) |  | 15d |
 | **Thales** | [Thales Technology Internship: Software Development, Testing & IT Operat…](https://thales.wd3.myworkdayjobs.com/Careers/job/Bucharest/Thales-Technology-Internship--Software-Development--Testing---IT-Operations_R0346859) | Bucharest |  | 1mo |
-| **Amazon** | [2027 Software Dev Engineer Intern - Iași, Romania](https://www.amazon.jobs/en/jobs/10554652/2027-software-dev-engineer-intern-ia-i-romania) | RO, Iasi |  | 2mo |
 | **Stripe** | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) | Bucharest | $31K | 3mo |
 | **Taktile** | [Software Engineer Intern](https://jobs.ashbyhq.com/taktile/bce11078-1da2-4826-a70e-7eccfd702dd1) | Iasi Office (Hybrid) |  | 6mo |
 

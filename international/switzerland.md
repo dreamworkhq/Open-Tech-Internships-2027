@@ -2,12 +2,12 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**35 currently open roles** · Updated **2026-12-10**
+**34 currently open roles** · Updated **2026-12-11**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-29) · 29 roles
-- [Other](#other-6) · 6 roles
+- [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -15,15 +15,15 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Apple** | [Machine Learning Engineer Intern (Search) MLPT](https://jobs.apple.com/en-us/details/200698460/machine-learning-engineer-intern-search-mlpt?team=MLAI) | Zurich |  | 0d |
-| **ELCA** | [Internship ; Urban Data Platform](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2926) | Pully, Switzerland |  | 0d |
-| **Amazon** | [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr) | CH, Zurich |  | 1d |
-| **Biotechne** | [Software Engineering Intern](https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294) | Tolochenaz, Switzerland (Hybrid) | $29K | 6d |
-| **ELCA** | [AI Engineering Internship: LLM-Powered Document Migration](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/2995) | Zurich, Switzerland |  | 13d |
-| **Sika Australia** | [Software Engineering Intern](https://jobs.smartrecruiters.com/SikaAG/744000135191514-software-engineering-intern?oga=true) | Zürich, ZH, Switzerland |  | 13d |
-| **Marvell Technology** | [Silicon Photonics Test & Characterisation Intern](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240) | CH - Adliswil |  | 25d |
-| **Marvell Technology** | [Silicon Photonic Design Intern](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294) | CH - Adliswil |  | 25d |
-| **Nvidia** | [AI Compiler Intern, CUDA Tile IR - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069) | Switzerland, Zurich |  | 1mo |
+| **Amazon** | [Hardware Development Intern, RIVR](https://www.amazon.jobs/en/jobs/10623064/hardware-development-intern-rivr) | CH, Zurich |  | 0d |
+| **Apple** | [Machine Learning Engineer Intern (Search) MLPT](https://jobs.apple.com/en-us/details/200698460/machine-learning-engineer-intern-search-mlpt?team=MLAI) | Zurich |  | 1d |
+| **ELCA** | [Internship ; Urban Data Platform](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2926) | Pully, Switzerland |  | 1d |
+| **Biotechne** | [Software Engineering Intern](https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294) | Tolochenaz, Switzerland (Hybrid) | $29K | 7d |
+| **ELCA** | [AI Engineering Internship: LLM-Powered Document Migration](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/2995) | Zurich, Switzerland |  | 14d |
+| **Sika Australia** | [Software Engineering Intern](https://jobs.smartrecruiters.com/SikaAG/744000135191514-software-engineering-intern?oga=true) | Zürich, ZH, Switzerland |  | 14d |
+| **Marvell Technology** | [Silicon Photonics Test & Characterisation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240) | CH - Adliswil |  | 26d |
+| **Marvell Technology** | [Silicon Photonic Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294) | CH - Adliswil |  | 26d |
+| **Nvidia** | [AI Compiler Intern, CUDA Tile IR - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069) | Switzerland, Zurich |  | 1mo |
 | **Skydio** | [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a) | Zurich, Switzerland | $98K | 1mo |
 | **ELCA** | [Internship: AI-assisted diagnostic and solution recommendation engine](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2915) | Pully, Switzerland |  | 2mo |
 | **ELCA** | [Internship: AI-Powered Technology Radar](https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2911) | Zurich, Switzerland |  | 2mo |
@@ -45,14 +45,13 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Dialecticch** | [Blockchain Developer Intern](https://job-boards.eu.greenhouse.io/dialecticch/jobs/4851646101) | Zug, Switzerland |  | 6mo |
 | **Snowflake** | [Software Engineer Intern - Zurich (2027)](https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b) | CH-Zurich-Observe |  | 6mo |
 
-### Other (6)
+### Other (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Roche** | [Internship: International Product Manager Intern in Neurology (12 month…](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294) | Rotkreuz |  | 2d |
-| **Nestlé** | [Global Brand Identity & Artistic Direction Intern](https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=428339) | Switzerland (Hybrid) |  | 8d |
-| **Swissquote** | [Digital Designer Intern](https://jobs.smartrecruiters.com/Swissquote/744000161750331-digital-designer-intern?oga=true) | Gland, VD, Switzerland |  | 23d |
-| **Bosch** | [Internship - Global Product Management REF297536H](https://jobs.smartrecruiters.com/BoschGroup/744000152931867-internship-global-product-management-ref297536h?oga=true) | Solothurn/Zuchwil, , Switzerland |  | 2mo |
+| **Roche** | [Internship: International Product Manager Intern in Neurology (12 month…](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship--International-Product-Manager-Intern-in-Neurology--12-months-in-Rotkreuz-_202611-130294) | Rotkreuz |  | 3d |
+| **Nestlé** | [Global Brand Identity & Artistic Direction Intern](https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=428339) | Switzerland (Hybrid) |  | 9d |
+| **Swissquote** | [Digital Designer Intern](https://jobs.smartrecruiters.com/Swissquote/744000161750331-digital-designer-intern?oga=true) | Gland, VD, Switzerland |  | 24d |
 | **Lombardodier** | [Internship – Data Engineer - Accelerating Adoption of Microsoft Fabric](https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Data-Engineer---Accelerating-Adoption-of-Microsoft-Fabric_R0007638) | Geneva |  | 2mo |
 | **Google** | [Data Science PhD Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/77684590197514950) | Zürich, Switzerland |  | 3mo |
 
