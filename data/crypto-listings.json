@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T09:50:13.953Z",
+  "generatedAt": "2026-12-12T10:13:47.979Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "crypto",
-  "count": 60,
+  "count": 61,
   "listings": [
     {
       "id": "85835ade-99ca-40ba-a3d9-7d2c54bab56d",
@@ -55,7 +55,7 @@
     },
     {
       "id": "4ee4d4cc-33fd-473f-81d7-6467a09b2c5b",
-      "title": "Test Development Engineer Intern / 测试实习生",
+      "title": "Test Development Engineer Intern / 测试实习生 - Fiat",
       "company": "Bybit",
       "companyDomain": "bybit.com",
       "location": "Hong Kong SAR",
@@ -724,6 +724,22 @@
       "postedAt": "2026-09-28T18:34:13.631Z",
       "firstIndexedAt": "2026-09-29T17:31:18.767Z",
       "url": "https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2"
+    },
+    {
+      "id": "ff69b4f8-747f-40bc-a219-22db71a69a8d",
+      "title": "Crypto Partnership Intern (Summer 2027)",
+      "company": "Robinhood",
+      "companyDomain": "robinhood.com",
+      "location": "New York, NY",
+      "locationCountryCode": "US",
+      "functionPrimary": "Sales",
+      "remoteType": "hybrid",
+      "salaryMin": 68640,
+      "salaryMax": 68640,
+      "salaryPeriod": "annual",
+      "postedAt": "2026-09-14T12:00:09.000Z",
+      "firstIndexedAt": "2026-09-15T10:45:16.780Z",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710"
     },
     {
       "id": "edeeee59-ade0-46e2-8911-5c7ea7360bfd",
