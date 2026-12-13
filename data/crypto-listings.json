@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T10:13:47.979Z",
+  "generatedAt": "2026-12-13T08:09:45.316Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "crypto",
-  "count": 61,
+  "count": 60,
   "listings": [
     {
       "id": "85835ade-99ca-40ba-a3d9-7d2c54bab56d",
@@ -740,22 +740,6 @@
       "postedAt": "2026-09-14T12:00:09.000Z",
       "firstIndexedAt": "2026-09-15T10:45:16.780Z",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710"
-    },
-    {
-      "id": "edeeee59-ade0-46e2-8911-5c7ea7360bfd",
-      "title": "Big Data Development Engineer Intern",
-      "company": "Bybit",
-      "companyDomain": "bybit.com",
-      "location": "Hong Kong SAR",
-      "locationCountryCode": "HK",
-      "functionPrimary": "Data Science",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-09-09T09:57:37.000Z",
-      "firstIndexedAt": "2026-09-09T15:30:43.343Z",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/4971692101"
     },
     {
       "id": "55340783-b58b-401e-93d7-fcf4d31b5436",
