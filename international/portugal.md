@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**16 currently open roles** · Updated **2026-12-13**
+**16 currently open roles** · Updated **2026-12-14**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,13 +15,13 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bosch** | [Extracurricular Internship: Embedded Data Engineer Intern – AI & Comput…](https://jobs.smartrecruiters.com/BoschGroup/744000164291879-extracurricular-internship-embedded-data-engineer-intern-ai-computer-vision-f-m-div-?oga=true) | Ovar, , Portugal (Hybrid) |  | 12d |
-| **Bosch** | [Extracurricular Internship: Embedded Firmware Support & GUI Developer (…](https://jobs.smartrecruiters.com/BoschGroup/744000164239489-extracurricular-internship-embedded-firmware-support-gui-developer-f-m-div-?oga=true) | Ovar, , Portugal (Hybrid) |  | 12d |
-| **Bosch** | [Academic Internship in Computer Science (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163410519-academic-internship-in-computer-science-f-m-div-?oga=true) | Braga, Braga, Portugal |  | 18d |
-| **Bosch** | [Academic Internship – Digitalization & Automation in Internal Controls …](https://jobs.smartrecruiters.com/BoschGroup/744000163273589-academic-internship-digitalization-automation-in-internal-controls-f-m-div-?oga=true) | Braga, Braga, Portugal |  | 19d |
-| **Bosch** | [Extracurricular Internship: Lab Engineer within Heat Pump Development -…](https://jobs.smartrecruiters.com/BoschGroup/744000162572110-extracurricular-internship-lab-engineer-within-heat-pump-development-automation-f-m-div-?oga=true) | Aveiro, , Portugal (Hybrid) |  | 23d |
-| **Bosch** | [Extracurricular Internship: iOS Developer (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162492837-extracurricular-internship-ios-developer-f-m-div-?oga=true) | Aveiro, , Portugal (Hybrid) |  | 23d |
-| **Bosch** | [Extracurricular Internship: Android Developer (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162493309-extracurricular-internship-android-developer-f-m-div-?oga=true) | Aveiro, , Portugal (Hybrid) |  | 23d |
+| **Bosch** | [Extracurricular Internship: Embedded Data Engineer Intern – AI & Comput…](https://jobs.smartrecruiters.com/BoschGroup/744000164291879-extracurricular-internship-embedded-data-engineer-intern-ai-computer-vision-f-m-div-?oga=true) | Ovar, , Portugal (Hybrid) |  | 13d |
+| **Bosch** | [Extracurricular Internship: Embedded Firmware Support & GUI Developer (…](https://jobs.smartrecruiters.com/BoschGroup/744000164239489-extracurricular-internship-embedded-firmware-support-gui-developer-f-m-div-?oga=true) | Ovar, , Portugal (Hybrid) |  | 13d |
+| **Bosch** | [Academic Internship in Computer Science (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000163410519-academic-internship-in-computer-science-f-m-div-?oga=true) | Braga, Braga, Portugal |  | 19d |
+| **Bosch** | [Academic Internship – Digitalization & Automation in Internal Controls …](https://jobs.smartrecruiters.com/BoschGroup/744000163273589-academic-internship-digitalization-automation-in-internal-controls-f-m-div-?oga=true) | Braga, Braga, Portugal |  | 20d |
+| **Bosch** | [Extracurricular Internship: Lab Engineer within Heat Pump Development -…](https://jobs.smartrecruiters.com/BoschGroup/744000162572110-extracurricular-internship-lab-engineer-within-heat-pump-development-automation-f-m-div-?oga=true) | Aveiro, , Portugal (Hybrid) |  | 24d |
+| **Bosch** | [Extracurricular Internship: iOS Developer (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162492837-extracurricular-internship-ios-developer-f-m-div-?oga=true) | Aveiro, , Portugal (Hybrid) |  | 24d |
+| **Bosch** | [Extracurricular Internship: Android Developer (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000162493309-extracurricular-internship-android-developer-f-m-div-?oga=true) | Aveiro, , Portugal (Hybrid) |  | 24d |
 | **Bosch** | [Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.)](https://jobs.smartrecruiters.com/BoschGroup/744000160598089-extracurricular-internship-data-engineering-cloud-platform-f-m-div-?oga=true) | Aveiro, , Portugal (Hybrid) |  | 1mo |
 | **Bosch** | [Extracurricular Internship – DevOps & GenAI Engineer for Quality (f/m/d…](https://jobs.smartrecruiters.com/BoschGroup/744000158794999-extracurricular-internship-devops-genai-engineer-for-quality-f-m-div-?oga=true) | Braga, Braga, Portugal (Hybrid) |  | 1mo |
 | **Cloudflare** | [Software Engineer Intern (2027)](https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197) | In-Office | $33K | 2mo |

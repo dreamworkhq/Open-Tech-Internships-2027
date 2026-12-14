@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**36 currently open roles** · Updated **2026-12-13**
+**36 currently open roles** · Updated **2026-12-14**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,18 +16,18 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Asana** | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) | Warsaw (Hybrid) | $59K | 2d |
-| **Nvidia** | [Deep Learning Algorithm Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1) | Poland, Warsaw; Poland, Remote | $34K–$59K | 2d |
-| **Aptiv** | [Engineering Intern - Product Engineering](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Krakow-Poland/Engineering-Intern---Product-Engineering_J000706451) | Krakow, Poland |  | 5d |
-| **Accenture** | [KMP Developer Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714) | Warsaw (Hybrid) |  | 9d |
-| **Graphcore** | [Cloud Software Engineering Intern](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) | Gdańsk, Pomeranian Voivodeship, Poland | $29K | 10d |
-| **Accenture** | [Software Engineer (C++) Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1) | Warsaw (Hybrid) |  | 12d |
-| **Intel** | [System Software Engineering Intern](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0289489) | Poland, Gdansk (Hybrid) |  | 17d |
-| **Accenture** | [Software Testing Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931) | Lodz (Hybrid) |  | 22d |
-| **Intel** | [AI Software Development Intern](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/AI-Software-Development-Intern_JR0288895) | Poland, Gdansk (Hybrid) |  | 24d |
-| **Visa** | [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2) | PL - Warsaw, Poland (Hybrid) | $31K | 24d |
-| **Snowflake** | [Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)](https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c) | PL-Warsaw-Lixa C |  | 29d |
-| **Snowflake** | [Software Engineering Intern – Data Ingestion & Platform Infrastructure …](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) | PL-Warsaw-Lixa C |  | 29d |
+| **Asana** | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) | Warsaw (Hybrid) | $59K | 3d |
+| **Nvidia** | [Deep Learning Algorithm Engineering Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1) | Poland, Warsaw; Poland, Remote | $34K–$59K | 3d |
+| **Aptiv** | [Engineering Intern - Product Engineering](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Krakow-Poland/Engineering-Intern---Product-Engineering_J000706451) | Krakow, Poland |  | 6d |
+| **Accenture** | [KMP Developer Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714) | Warsaw (Hybrid) |  | 10d |
+| **Graphcore** | [Cloud Software Engineering Intern](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) | Gdańsk, Pomeranian Voivodeship, Poland | $29K | 11d |
+| **Accenture** | [Software Engineer (C++) Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1) | Warsaw (Hybrid) |  | 13d |
+| **Intel** | [System Software Engineering Intern](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0289489) | Poland, Gdansk (Hybrid) |  | 18d |
+| **Accenture** | [Software Testing Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931) | Lodz (Hybrid) |  | 23d |
+| **Intel** | [AI Software Development Intern](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/AI-Software-Development-Intern_JR0288895) | Poland, Gdansk (Hybrid) |  | 25d |
+| **Visa** | [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2) | PL - Warsaw, Poland (Hybrid) | $31K | 25d |
+| **Snowflake** | [Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)](https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c) | PL-Warsaw-Lixa C |  | 1mo |
+| **Snowflake** | [Software Engineering Intern – Data Ingestion & Platform Infrastructure …](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) | PL-Warsaw-Lixa C |  | 1mo |
 | **Airbus** | [Site Reliability Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Gdansk/Site-Reliability-Intern_JR10456730) | Gdansk |  | 1mo |
 | **Motorola Solutions** | [Intern Software Developer (JavaScript & React)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--JavaScript---React-_R70490) | Krakow, Poland (Hybrid) |  | 1mo |
 | **Motorola Solutions** | [Intern Software Developer (Salesforce)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887) | Krakow, Poland (Hybrid) |  | 1mo |
@@ -49,17 +49,17 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Euroclear** | [Internship - AI and Automation in Internal Audit](https://don.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/10660) | Poland (Hybrid) |  | 4d |
-| **Accenture** | [Data & AI Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data---AI-Internship-Program--She-He-They-_R00377934) | Warsaw |  | 9d |
-| **Accenture** | [BI Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/BI-Internship-Program--She-He-They-_R00376342) | Warsaw (Hybrid) |  | 11d |
-| **Beiersdorf** | [Intern - Analytics Department](https://career5.successfactors.eu/careers?company=beiersdorfP&career_ns=job_listing&career_job_req_id=22469) | Poznan, Poland |  | 16d |
+| **Euroclear** | [Internship - AI and Automation in Internal Audit](https://don.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/10660) | Poland (Hybrid) |  | 5d |
+| **Accenture** | [Data & AI Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data---AI-Internship-Program--She-He-They-_R00377934) | Warsaw |  | 10d |
+| **Accenture** | [BI Internship Program (She/He/They)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/BI-Internship-Program--She-He-They-_R00376342) | Warsaw (Hybrid) |  | 12d |
+| **Beiersdorf** | [Intern - Analytics Department](https://career5.successfactors.eu/careers?company=beiersdorfP&career_ns=job_listing&career_job_req_id=22469) | Poznan, Poland |  | 17d |
 | **Google** | [Data Science PhD Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/74389446190867142) | Warsaw, Poland | $48K | 3mo |
 
 ### Other (3)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Aerospace** | [Masters Intern - Product Security Assurance Tester m/f/d](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/129316) | Krakow, Malopolskie, Poland (Hybrid) |  | 23d |
+| **Aerospace** | [Masters Intern - Product Security Assurance Tester m/f/d](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/129316) | Krakow, Malopolskie, Poland (Hybrid) |  | 24d |
 | **Amazon** | [Product Manager Intern - Poland](https://www.amazon.jobs/en/jobs/10586354/product-manager-intern-poland) | PL, Warsaw |  | 1mo |
 | **Masterborn 2** | [Intern Product Owner - Join our Product Squad!](https://jobs.lever.co/masterborn-2/7ed42d18-dc36-410b-911f-b175a6f88fb9) | Remote |  | 3mo |
 
