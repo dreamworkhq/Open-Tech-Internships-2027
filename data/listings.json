@@ -1,10 +1,235 @@
 {
-  "generatedAt": "2026-12-14T02:36:07.692Z",
+  "generatedAt": "2026-12-15T08:21:30.577Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
-  "count": 1889,
+  "count": 1831,
   "partial": true,
   "listings": [
+    {
+      "id": "2fdff5ea-c24a-4606-9d6b-763dee8fdaa1",
+      "title": "Hardware/Software Test Engineer Intern",
+      "company": "Trimble",
+      "companyDomain": "trimble.com",
+      "location": "US - OH, Dayton",
+      "remoteType": "onsite",
+      "salaryMin": 44491,
+      "salaryMax": 55598,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-15T06:22:37.504Z",
+      "firstIndexedAt": "2026-12-15T04:12:11.367Z",
+      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763"
+    },
+    {
+      "id": "3aab2699-2a7b-435e-b754-869618fe57b3",
+      "title": "Intern, Data Engineering (Operations Engineering)",
+      "company": "Invenergyllc",
+      "companyDomain": "invenergy.com",
+      "location": "Chicago - OSW",
+      "remoteType": "onsite",
+      "salaryMin": 45760,
+      "salaryMax": 56160,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-14T18:33:46.000Z",
+      "firstIndexedAt": "2026-12-15T02:34:33.496Z",
+      "url": "https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/chicago-il/intern--data-engineering--operations-engineering-_r11546"
+    },
+    {
+      "id": "6c58836d-fbc8-4268-bdaf-d684fbc31882",
+      "title": "R- 2026111440 2027 Full-Stack Software Engineer Internship",
+      "company": "Rodriguez Services",
+      "companyDomain": null,
+      "location": "Remote",
+      "remoteType": "remote",
+      "salaryMin": 114400,
+      "salaryMax": 124800,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-14T16:29:12.000Z",
+      "firstIndexedAt": "2026-12-15T02:32:08.099Z",
+      "url": "https://rodriguezservicesllc.applytojob.com/apply/dHvXnc3QbA/R-2026111440-2027-FullStack-Software-Engineer-Internship"
+    },
+    {
+      "id": "2d9b174c-6b3f-485e-8e37-856e950053e4",
+      "title": "Long-term Internship - Engineering Applications Developer",
+      "company": "Airbus",
+      "companyDomain": "airbus.com",
+      "location": "Wichita, KS",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-15T04:09:01.149Z",
+      "firstIndexedAt": "2026-12-15T02:02:38.844Z",
+      "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337"
+    },
+    {
+      "id": "44e73c94-d7b9-482c-9fc0-16e783d079f3",
+      "title": "Security Internships",
+      "company": "Sixflags",
+      "companyDomain": "sixflags.com",
+      "location": "Sandusky, OH, US",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-14T05:00:00.000Z",
+      "firstIndexedAt": "2026-12-14T22:30:32.145Z",
+      "url": "https://careers-sixflags.icims.com/jobs/40551/security-internships/job"
+    },
+    {
+      "id": "791e88be-7eb2-4a41-ba70-8058b8dd9c2b",
+      "title": "Intern - Commercial Analytics",
+      "company": "Baxter",
+      "companyDomain": "baxter.com",
+      "location": "Deerfield, Illinois",
+      "remoteType": "onsite",
+      "salaryMin": 54080,
+      "salaryMax": 54080,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-15T00:01:01.212Z",
+      "firstIndexedAt": "2026-12-14T21:13:51.007Z",
+      "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1"
+    },
+    {
+      "id": "fb97b561-8a21-4e01-9985-13f4f0c47be1",
+      "title": "UI/UX Industrial Design Co-op",
+      "company": "Baxter",
+      "companyDomain": "baxter.com",
+      "location": "Batesville, Indiana",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-15T00:01:01.400Z",
+      "firstIndexedAt": "2026-12-14T21:13:51.007Z",
+      "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2"
+    },
+    {
+      "id": "bb11f4b0-eeac-4475-95b9-63b2443d6f34",
+      "title": "Data Analytics Intern - Rock Hill, SC",
+      "company": "Atlas Copco",
+      "companyDomain": "atlascopco.com",
+      "location": "United States",
+      "remoteType": "hybrid",
+      "salaryMin": 41600,
+      "salaryMax": 45760,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-14T16:46:18.403Z",
+      "url": "https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=176232"
+    },
+    {
+      "id": "03383f8b-4f96-4c6e-ba54-a8fdc8126efd",
+      "title": "Business Systems AI Intern",
+      "company": "Leidos",
+      "companyDomain": "leidos.com",
+      "location": "6314 Remote/Teleworker US",
+      "remoteType": "remote",
+      "salaryMin": 49550,
+      "salaryMax": 89300,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-15T01:15:39.475Z",
+      "firstIndexedAt": "2026-12-14T09:43:28.011Z",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000"
+    },
+    {
+      "id": "d4c47e0c-4e7b-4ec2-a8cf-c5bf4aa19191",
+      "title": "Student Hourly-Digital and Photography Graduate Intern",
+      "company": "University of Kansas",
+      "companyDomain": "ku.edu",
+      "location": "Lawrence, Kansas, United States",
+      "remoteType": "remote",
+      "salaryMin": 42640,
+      "salaryMax": 42640,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-13T12:10:40.000Z",
+      "firstIndexedAt": "2026-12-14T02:33:54.177Z",
+      "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25752&siteid=5542&pagetype=jobdetails&jobid=5240752"
+    },
+    {
+      "id": "bc913d05-1820-44de-80bd-68097ef8ca58",
+      "title": "Landscape Architecture Intern",
+      "company": "Kimley-Horn",
+      "companyDomain": "kimley-horn.com",
+      "location": "Frisco, Texas, United States",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-13T16:05:22.000Z",
+      "firstIndexedAt": "2026-12-14T02:33:33.992Z",
+      "url": "https://jobs-kimley-horn.icims.com/jobs/32648/job?in_iframe=1"
+    },
+    {
+      "id": "d90d68c9-f099-4ff7-bf31-f1d91c9952f4",
+      "title": "IT Intern",
+      "company": "Kendra Scott",
+      "companyDomain": "kendrascott.com",
+      "location": "Corporate Office Employees",
+      "remoteType": "hybrid",
+      "salaryMin": 35360,
+      "salaryMax": 35360,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-13T03:45:56.000Z",
+      "firstIndexedAt": "2026-12-14T02:32:59.272Z",
+      "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445797"
+    },
+    {
+      "id": "485406d6-1047-4818-aadb-6cf46e785123",
+      "title": "Visual Merchandising Intern",
+      "company": "Kendra Scott",
+      "companyDomain": "kendrascott.com",
+      "location": "Corporate Office Employees",
+      "remoteType": "hybrid",
+      "salaryMin": 35360,
+      "salaryMax": 35360,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-13T09:49:29.000Z",
+      "firstIndexedAt": "2026-12-14T02:32:59.272Z",
+      "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445779"
+    },
+    {
+      "id": "dd5d523a-c731-4e5a-b870-aa88ee95e27e",
+      "title": "Design Intern",
+      "company": "Kendra Scott",
+      "companyDomain": "kendrascott.com",
+      "location": "Corporate Office Employees",
+      "remoteType": "hybrid",
+      "salaryMin": 35360,
+      "salaryMax": 35360,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-13T04:12:33.000Z",
+      "firstIndexedAt": "2026-12-14T02:32:59.272Z",
+      "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445782"
+    },
+    {
+      "id": "071ca39b-0727-4b8f-9a54-7073f55456fb",
+      "title": "Product Development Intern",
+      "company": "Kendra Scott",
+      "companyDomain": "kendrascott.com",
+      "location": "Corporate Office Employees",
+      "remoteType": "hybrid",
+      "salaryMin": 35360,
+      "salaryMax": 35360,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-13T12:32:03.000Z",
+      "firstIndexedAt": "2026-12-14T02:32:21.261Z",
+      "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445794"
+    },
     {
       "id": "183e2ef6-7759-4d09-ba3b-0000a6dee1bc",
       "title": "Controls/Robotics Intern – Summer 2027",
@@ -31,7 +256,7 @@
       "salaryMax": 66560,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T01:04:37.937Z",
+      "postedAt": "2026-12-11T19:42:00.541Z",
       "firstIndexedAt": "2026-12-13T23:54:41.017Z",
       "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770"
     },
@@ -61,7 +286,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T18:08:27.161Z",
+      "postedAt": "2026-12-12T06:16:15.456Z",
       "firstIndexedAt": "2026-12-13T08:12:41.844Z",
       "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267"
     },
@@ -76,7 +301,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-10T22:46:03.915Z",
+      "postedAt": "2026-12-10T11:08:27.495Z",
       "firstIndexedAt": "2026-12-13T05:16:26.419Z",
       "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722"
     },
@@ -154,6 +379,21 @@
       "postedAt": "2026-12-12T09:46:34.000Z",
       "firstIndexedAt": "2026-12-13T02:51:40.390Z",
       "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh"
+    },
+    {
+      "id": "3f0e20c5-19b5-499b-80b8-23305d5b3d87",
+      "title": "2027 Internship - Software Development - Multi-Mission Planning Development",
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "companyDomain": "jhuapl.edu",
+      "location": "JHU/APL Main Facility",
+      "remoteType": "onsite",
+      "salaryMin": 47008,
+      "salaryMax": 47008,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-12T09:31:41.000Z",
+      "firstIndexedAt": "2026-12-13T02:50:39.863Z",
+      "url": "https://studentcareers-jhuapl.icims.com/jobs/59843/job?in_iframe=1"
     },
     {
       "id": "bcf0d9d6-0699-4f82-82eb-e158ba8799c9",
@@ -856,7 +1096,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T00:17:14.206Z",
+      "postedAt": "2026-12-12T01:53:43.194Z",
       "firstIndexedAt": "2026-12-13T02:18:27.192Z",
       "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072"
     },
@@ -871,7 +1111,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T21:46:52.759Z",
+      "postedAt": "2026-12-12T04:33:43.311Z",
       "firstIndexedAt": "2026-12-13T00:55:47.467Z",
       "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522"
     },
@@ -961,7 +1201,7 @@
       "salaryMax": 84240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T06:40:03.994Z",
+      "postedAt": "2026-12-12T03:09:35.976Z",
       "firstIndexedAt": "2026-12-12T07:13:27.919Z",
       "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651"
     },
@@ -991,7 +1231,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T10:18:38.219Z",
+      "postedAt": "2026-12-11T10:41:46.563Z",
       "firstIndexedAt": "2026-12-12T05:07:34.417Z",
       "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1"
     },
@@ -1006,7 +1246,7 @@
       "salaryMax": 71760,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-11T23:04:16.882Z",
+      "postedAt": "2026-12-12T06:34:09.758Z",
       "firstIndexedAt": "2026-12-12T04:52:45.948Z",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2"
     },
@@ -1045,13 +1285,13 @@
       "title": "Software Engineer Cybersecurity Services - 2027 Summer Internship",
       "company": "Motorola Solutions",
       "companyDomain": "motorolasolutions.com",
-      "location": "Missouri, US Offsite, More...",
+      "location": "Missouri, US Offsite; Minnesota Remote Work; Mississippi Remote Work; New Hampshire Remote Work; New Jersey Remote Work (+34 more)",
       "remoteType": "remote",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T19:22:02.804Z",
+      "postedAt": "2026-12-11T21:45:13.639Z",
       "firstIndexedAt": "2026-12-12T03:33:40.908Z",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1"
     },
@@ -1711,7 +1951,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T18:55:08.014Z",
+      "postedAt": "2026-12-12T03:33:06.885Z",
       "firstIndexedAt": "2026-12-12T01:58:56.057Z",
       "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447"
     },
@@ -1741,24 +1981,9 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T01:50:28.151Z",
+      "postedAt": "2026-12-10T02:00:34.099Z",
       "firstIndexedAt": "2026-12-12T01:27:25.283Z",
       "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751"
-    },
-    {
-      "id": "10cffba1-dd8c-43d8-84a7-82b41e2961ed",
-      "title": "Impact Data Analytics Intern",
-      "company": "Worldvision",
-      "companyDomain": "worldvision.org",
-      "location": "Home Working, United States",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T00:10:54.418Z",
-      "firstIndexedAt": "2026-12-12T01:10:37.702Z",
-      "url": "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Home-Working-United-States/Impact-Data-Analytics-Intern_JR54540"
     },
     {
       "id": "ae44cc42-63a4-4dcb-a631-5b4e76011bba",
@@ -1801,7 +2026,7 @@
       "salaryMax": 91499,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T17:32:56.776Z",
+      "postedAt": "2026-12-11T17:50:30.812Z",
       "firstIndexedAt": "2026-12-11T23:37:49.068Z",
       "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378"
     },
@@ -1816,7 +2041,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T05:57:37.934Z",
+      "postedAt": "2026-12-12T06:26:03.370Z",
       "firstIndexedAt": "2026-12-11T20:26:11.374Z",
       "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437"
     },
@@ -1831,7 +2056,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-12T05:57:37.934Z",
+      "postedAt": "2026-12-12T06:26:03.370Z",
       "firstIndexedAt": "2026-12-11T20:26:11.374Z",
       "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594"
     },
@@ -1861,7 +2086,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T23:42:41.536Z",
+      "postedAt": "2026-12-12T04:28:31.300Z",
       "firstIndexedAt": "2026-12-11T19:22:30.096Z",
       "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Montgomery-County-PA/Cybersecurity-Intern_REQ-0041970-1"
     },
@@ -1876,7 +2101,7 @@
       "salaryMax": 48880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T19:53:01.799Z",
+      "postedAt": "2026-12-10T20:54:55.481Z",
       "firstIndexedAt": "2026-12-11T19:16:04.427Z",
       "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196"
     },
@@ -1891,7 +2116,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-11T04:44:37.689Z",
+      "postedAt": "2026-12-11T04:54:30.087Z",
       "firstIndexedAt": "2026-12-11T19:05:15.995Z",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609310"
     },
@@ -1906,7 +2131,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T04:44:37.714Z",
+      "postedAt": "2026-12-11T04:54:30.167Z",
       "firstIndexedAt": "2026-12-11T19:05:15.995Z",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing/Summer-Intern---Scientific-Data-Platforms--Oncology-Omics-_R1609477"
     },
@@ -2026,7 +2251,7 @@
       "salaryMax": 58906,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-11T00:50:14.985Z",
+      "postedAt": "2026-12-11T06:22:37.504Z",
       "firstIndexedAt": "2026-12-11T03:16:01.908Z",
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077"
     },
@@ -2931,6 +3156,21 @@
       "url": "https://recruiting2.ultipro.com/oai1000oand/jobboard/d6079860-21a1-4f94-97c6-f6905dec5056/opportunitydetail?opportunityid=2512c085-50ae-4ee6-a49a-0c292f22bded"
     },
     {
+      "id": "5081e4bc-d728-44be-b0bd-b57a9efcea90",
+      "title": "IT Launch Intern (Summer 2027)",
+      "company": "CrowdStrike",
+      "companyDomain": "crowdstrike.com",
+      "location": "USA - Sunnyvale, CA; USA - Austin, TX; USA - Redmond, WA",
+      "remoteType": "hybrid",
+      "salaryMin": 45760,
+      "salaryMax": 62400,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-11T02:32:57.362Z",
+      "firstIndexedAt": "2026-12-11T02:31:53.321Z",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046"
+    },
+    {
       "id": "7507de6d-9417-4490-b218-5c4a69661c0d",
       "title": "Cloud Developer Intern",
       "company": "HPE",
@@ -2941,7 +3181,7 @@
       "salaryMax": 95680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T22:25:46.378Z",
+      "postedAt": "2026-12-11T05:43:55.712Z",
       "firstIndexedAt": "2026-12-11T02:25:50.926Z",
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074"
     },
@@ -2971,7 +3211,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T23:05:18.169Z",
+      "postedAt": "2026-12-10T08:23:59.581Z",
       "firstIndexedAt": "2026-12-10T23:56:24.013Z",
       "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Visa-Consulting---Analytics--Customer-Experience-Practice---MBA-Intern---Summer-2027_REF091625W-1"
     },
@@ -3091,7 +3331,7 @@
       "salaryMax": 60320,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-11T01:24:19.542Z",
+      "postedAt": "2026-12-10T18:39:27.147Z",
       "firstIndexedAt": "2026-12-10T20:46:43.687Z",
       "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1"
     },
@@ -3121,7 +3361,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T09:20:03.889Z",
+      "postedAt": "2026-12-11T06:25:52.877Z",
       "firstIndexedAt": "2026-12-10T19:51:09.392Z",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
     },
@@ -3151,7 +3391,7 @@
       "salaryMax": 60320,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T06:40:04.350Z",
+      "postedAt": "2026-12-11T03:09:36.304Z",
       "firstIndexedAt": "2026-12-10T19:17:51.591Z",
       "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648"
     },
@@ -3181,7 +3421,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T19:26:11.751Z",
+      "postedAt": "2026-12-10T00:18:50.939Z",
       "firstIndexedAt": "2026-12-10T15:14:11.633Z",
       "url": "https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995"
     },
@@ -3256,7 +3496,7 @@
       "salaryMax": 108160,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T21:46:53.450Z",
+      "postedAt": "2026-12-10T04:33:43.896Z",
       "firstIndexedAt": "2026-12-10T05:35:34.063Z",
       "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225"
     },
@@ -3319,21 +3559,6 @@
       "postedAt": "2026-12-09T03:36:31.000Z",
       "firstIndexedAt": "2026-12-10T02:56:58.105Z",
       "url": "https://xboxgaming.wd1.myworkdayjobs.com/external/job/irvine---blizzard---blizzard-way/activision-2027-summer-internships---physical-health---safety-data-analytics_r028468"
-    },
-    {
-      "id": "16635b9f-2f1b-4077-ab40-2179e873f18d",
-      "title": "Spring 2027 Architectural Design Intern",
-      "company": "SSOE",
-      "companyDomain": "ssoegroup.com",
-      "location": "Atlanta, GA - SSOE",
-      "remoteType": "hybrid",
-      "salaryMin": 41600,
-      "salaryMax": 47840,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T00:58:00.000Z",
-      "firstIndexedAt": "2026-12-10T02:56:46.102Z",
-      "url": "https://careers-ssoe.icims.com/jobs/4497/job?in_iframe=1"
     },
     {
       "id": "24df11d1-14e2-4519-9b06-72e06620733f",
@@ -4261,7 +4486,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T17:43:24.617Z",
+      "postedAt": "2026-12-10T01:37:17.207Z",
       "firstIndexedAt": "2026-12-10T01:51:43.738Z",
       "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Fulton-Maryland-US/Software-Engineer-Full-Stack-Backend-I--Intern----United-States_2033710"
     },
@@ -4276,7 +4501,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-09T17:43:24.617Z",
+      "postedAt": "2026-12-10T01:37:17.207Z",
       "firstIndexedAt": "2026-12-10T01:51:43.738Z",
       "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704"
     },
@@ -4291,7 +4516,7 @@
       "salaryMax": 108000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:07:32.322Z",
+      "postedAt": "2026-12-09T14:17:39.753Z",
       "firstIndexedAt": "2026-12-10T01:00:39.895Z",
       "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033"
     },
@@ -4381,7 +4606,7 @@
       "salaryMax": 71323,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T21:05:31.022Z",
+      "postedAt": "2026-12-10T01:10:18.128Z",
       "firstIndexedAt": "2026-12-09T22:42:13.737Z",
       "url": "https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Torrance-CA/Intern--Product-Engineering_R-26-21684-1"
     },
@@ -4486,7 +4711,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-13T02:45:33.593Z",
+      "postedAt": "2024-12-15T03:00:34.755Z",
       "firstIndexedAt": "2026-12-09T17:32:41.328Z",
       "url": "https://careers-iridium.icims.com/jobs/5353/data-engineering-internship-%e2%80%93-summer-2027/job"
     },
@@ -4501,7 +4726,7 @@
       "salaryMax": 35360,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T19:34:25.169Z",
+      "postedAt": "2026-12-08T11:38:01.647Z",
       "firstIndexedAt": "2026-12-09T14:49:34.477Z",
       "url": "https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023"
     },
@@ -4531,7 +4756,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T23:12:12.449Z",
+      "postedAt": "2026-12-07T11:35:52.800Z",
       "firstIndexedAt": "2026-12-09T13:59:55.192Z",
       "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515"
     },
@@ -4546,7 +4771,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T23:12:12.449Z",
+      "postedAt": "2026-12-07T11:35:52.804Z",
       "firstIndexedAt": "2026-12-09T13:59:55.192Z",
       "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513"
     },
@@ -4681,7 +4906,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T00:17:14.293Z",
+      "postedAt": "2026-12-09T01:53:43.212Z",
       "firstIndexedAt": "2026-12-09T07:15:32.383Z",
       "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Irvine---Blizzard---Blizzard-Way/Activision-2027-Summer-Internships---Physical-Health---Safety-Data-Analytics_R028468"
     },
@@ -4786,7 +5011,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T19:38:35.400Z",
+      "postedAt": "2026-12-07T20:05:38.549Z",
       "firstIndexedAt": "2026-12-09T03:44:02.385Z",
       "url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Student-Intern--Graphic-Design_R09114"
     },
@@ -4836,21 +5061,6 @@
       "url": "https://careers-viasat.icims.com/jobs/11402/job?in_iframe=1"
     },
     {
-      "id": "08a9f14e-bb63-49cd-bb37-34126e1c96c2",
-      "title": "2027 Summer Internship - Graphic Design",
-      "company": "Modular Power Solutions",
-      "companyDomain": "modularpowersolutions.com",
-      "location": "MPS TX McKinney",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T06:10:38.000Z",
-      "firstIndexedAt": "2026-12-09T03:13:00.904Z",
-      "url": "https://rosendin.wd1.myworkdayjobs.com/mps/job/office-mps-tx-mckinney/xmlname-2027-summer-internship---graphic-design_jr107489-1"
-    },
-    {
       "id": "6c9213a3-935b-477b-b1ea-a6737ce769af",
       "title": "Summer Intern, Graphic Design",
       "company": "Port Authority of NY & NJ",
@@ -4866,21 +5076,6 @@
       "url": "https://jobs.jobvite.com/panynj/job/o7pbBfw2"
     },
     {
-      "id": "7caaa1f5-4361-45cb-878a-718718ab1fd2",
-      "title": "Graphic Design Intern, Chartwells Higher Ed / University of North Carolina - Charlotte",
-      "company": "Compass Group",
-      "companyDomain": "compassgroup.com",
-      "location": "University City, Missouri, United States",
-      "remoteType": "onsite",
-      "salaryMin": 24960,
-      "salaryMax": 24960,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T07:08:39.000Z",
-      "firstIndexedAt": "2026-12-09T03:12:30.096Z",
-      "url": "https://career8.successfactors.com/career?career_ns=job_listing&company=CGNA&career_job_req_id=1595467"
-    },
-    {
       "id": "28602490-53ba-4cbb-8cca-fde205669b9f",
       "title": "Graphic Design Intern",
       "company": "Kentucky Farm Bureau Mutual Ins Co",
@@ -4894,21 +5089,6 @@
       "postedAt": "2026-12-08T19:35:47.000Z",
       "firstIndexedAt": "2026-12-09T03:12:10.523Z",
       "url": "https://careers-kyfb.icims.com/jobs/2478/job?in_iframe=1"
-    },
-    {
-      "id": "58337ba4-54ca-486f-aa79-7b6b45cec06f",
-      "title": "Product Design INTERN",
-      "company": "Microsoft",
-      "companyDomain": "microsoft.com",
-      "location": "Redmond, Washington, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T07:03:28.000Z",
-      "firstIndexedAt": "2026-12-09T03:12:10.523Z",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114189"
     },
     {
       "id": "9b062863-b5ad-499b-ab9b-0775f2125e53",
@@ -4941,36 +5121,6 @@
       "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506"
     },
     {
-      "id": "6f8d28dd-2c4b-490c-841e-6fde01faa323",
-      "title": "Intern, Insights & Analytics",
-      "company": "Maersk",
-      "companyDomain": "stillstrom.com",
-      "location": "USSAF04 - Santa Fe Springs - 10375 Slusher Drive",
-      "remoteType": null,
-      "salaryMin": 52000,
-      "salaryMax": 56160,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T07:55:14.000Z",
-      "firstIndexedAt": "2026-12-09T03:11:03.059Z",
-      "url": "https://maersk.wd3.myworkdayjobs.com/maersk_manual/job/usa-california-santa-fe-springs-90670/intern--insights---analytics_r203969-2"
-    },
-    {
-      "id": "fbd7609b-633e-409b-ab89-e4921bda3a5f",
-      "title": "Analog Design Intern",
-      "company": "RenesasElectronics",
-      "companyDomain": "renesas.com",
-      "location": "Duluth, GEORGIA",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T10:49:09.000Z",
-      "firstIndexedAt": "2026-12-09T03:10:57.601Z",
-      "url": "https://jobs.smartrecruiters.com/renesaselectronics/744000165841319"
-    },
-    {
       "id": "ddf3b243-6c3e-459b-90f2-048df29192bc",
       "title": "Information Security Student Intern",
       "company": "Johnson County Community College",
@@ -4984,21 +5134,6 @@
       "postedAt": "2026-12-08T14:38:20.000Z",
       "firstIndexedAt": "2026-12-09T03:10:50.235Z",
       "url": "https://careers.pageuppeople.com/1003/ci/en-us/job/499397/information-security-student-intern"
-    },
-    {
-      "id": "3e29152b-5bfd-4e4e-9120-70e3cd862cee",
-      "title": "Design Engineering Intern",
-      "company": "Proterra",
-      "companyDomain": "proterra.com",
-      "location": "Greer, South Carolina, 29651, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:55:30.000Z",
-      "firstIndexedAt": "2026-12-09T03:09:51.353Z",
-      "url": "https://recruiting2.ultipro.com/pro1047proti/jobboard/e33a1c2e-8d7a-4008-851e-f7bd1d7bf788/opportunitydetail?opportunityid=c2aa47c2-929b-4851-9b8c-b03698470aad"
     },
     {
       "id": "6283dc00-0ffb-4ff7-9e1a-fba53e582f8e",
@@ -5016,21 +5151,6 @@
       "url": "https://flowserve.wd1.myworkdayjobs.com/applied/job/kalamazoo-michigan-us/product-development-engineering-intern_r-22041"
     },
     {
-      "id": "5a7589df-5798-4c53-a656-b1820589acdc",
-      "title": "Security Engineer Intern",
-      "company": "OCLC Careers",
-      "companyDomain": "oclc.org",
-      "location": "Corporate Office - Dublin",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:56:58.000Z",
-      "firstIndexedAt": "2026-12-09T03:09:51.353Z",
-      "url": "https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/dublin-oh--hybrid/security-engineer-intern_r0003992"
-    },
-    {
       "id": "daab1812-0b30-40bb-9480-f6844b4704ad",
       "title": "AI Product Manager Internship",
       "company": "FieldPulse",
@@ -5044,21 +5164,6 @@
       "postedAt": "2026-12-08T19:48:57.000Z",
       "firstIndexedAt": "2026-12-09T03:09:51.353Z",
       "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3"
-    },
-    {
-      "id": "54989f5b-78f2-45c7-997b-b33568258f34",
-      "title": "Production Systems Designer Intern",
-      "company": "External Dennis Group Jobs",
-      "companyDomain": "dennisgroup.com",
-      "location": "Salt Lake City, Utah, 84101, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:40:48.000Z",
-      "firstIndexedAt": "2026-12-09T03:08:48.526Z",
-      "url": "https://dennisgroup.rec.pro.ukg.net/den1505tdnng/jobboard/ef5e95c8-7a6d-4793-be73-214e3aed46ef/opportunitydetail?opportunityid=5497cc33-5304-4c2e-bea5-3b51e9bd3368"
     },
     {
       "id": "2a532666-f941-48c7-9806-4f29183d77ef",
@@ -5121,21 +5226,6 @@
       "url": "https://careershub-medpace.icims.com/jobs/14082/job?in_iframe=1"
     },
     {
-      "id": "47adec7e-046a-41ac-83ec-fea45a4061b5",
-      "title": "Design Intern",
-      "company": "Bright Horizons Children's Centers",
-      "companyDomain": "brighthorizons.com",
-      "location": "Newton Home Office - NEWTON",
-      "remoteType": "hybrid",
-      "salaryMin": 31200,
-      "salaryMax": 62400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:21:50.000Z",
-      "firstIndexedAt": "2026-12-09T03:08:16.808Z",
-      "url": "https://brighthorizons.wd5.myworkdayjobs.com/external-northamerica/job/newton-massachusetts-02459/design-intern_jr-148161"
-    },
-    {
       "id": "297cc8af-8fe8-4dc7-aee4-9778e38031b9",
       "title": "Electrical Design Engineering Intern",
       "company": "Humanscale Corporation",
@@ -5176,24 +5266,9 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T20:22:52.777Z",
+      "postedAt": "2026-12-10T00:01:01.790Z",
       "firstIndexedAt": "2026-12-09T02:55:10.707Z",
       "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
-    },
-    {
-      "id": "d4c11c45-fceb-41f5-84d2-ab6686f360a2",
-      "title": "Product Management Intern",
-      "company": "The Church of Jesus Christ of Latter-day Saints",
-      "companyDomain": "lds.org",
-      "location": "Salt Lake City, UT, United States",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:56:38.000Z",
-      "firstIndexedAt": "2026-12-09T02:51:42.202Z",
-      "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/379550"
     },
     {
       "id": "7d11dbbc-923a-479a-8650-d0d841d3f5e3",
@@ -5211,21 +5286,6 @@
       "url": "https://career8.successfactors.com/career?career_ns=job_listing&company=freemanP1&career_job_req_id=94653"
     },
     {
-      "id": "91a6fad7-2975-4cc1-ac76-a91e7d18613c",
-      "title": "Architecture Summer 2027 Internship - Houston",
-      "company": "BSA Lifestructures",
-      "companyDomain": "bsalifestructures.com",
-      "location": "Houston, TX, US",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:08:04.000Z",
-      "firstIndexedAt": "2026-12-09T02:51:29.395Z",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc8699db-f692-4786-937c-7b5938d995ec&jobId=1013092"
-    },
-    {
       "id": "0e3ae257-d34a-429f-a34d-045011bb0531",
       "title": "Software Developer Co-op/Intern",
       "company": "LCS",
@@ -5239,21 +5299,6 @@
       "postedAt": "2026-12-08T13:35:51.000Z",
       "firstIndexedAt": "2026-12-09T02:51:18.289Z",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=673465"
-    },
-    {
-      "id": "ad3e7e54-5e1e-4052-8e43-889a38032f15",
-      "title": "Cybersecurity Intern",
-      "company": "Proterra",
-      "companyDomain": "proterra.com",
-      "location": "Greer, South Carolina, 29651, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T04:59:23.000Z",
-      "firstIndexedAt": "2026-12-09T02:51:18.289Z",
-      "url": "https://recruiting2.ultipro.com/pro1047proti/jobboard/e33a1c2e-8d7a-4008-851e-f7bd1d7bf788/opportunitydetail?opportunityid=87d8c5ab-6d20-4d6f-aa3e-2954302a68ba"
     },
     {
       "id": "26c61485-a510-481d-b918-eb17846540f3",
@@ -5376,21 +5421,6 @@
       "url": "https://ats.rippling.com/toho-international-inc/jobs/f612e056-f716-487e-b518-e4a60fe65176"
     },
     {
-      "id": "659ad9d7-4959-4e9b-bbc6-3413ec9d8185",
-      "title": "Interior Design Student Intern",
-      "company": "BWBR ARCHITECTS",
-      "companyDomain": "bwbr.com",
-      "location": "St. Paul, MN, US",
-      "remoteType": "onsite",
-      "salaryMin": 45760,
-      "salaryMax": 47840,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T05:07:34.000Z",
-      "firstIndexedAt": "2026-12-09T02:47:21.027Z",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5959456-a6e3-4b66-a1f8-20e6ac0a45d5&jobId=609793"
-    },
-    {
       "id": "b14907a8-3e87-4438-b66d-b42abd397021",
       "title": "Character Animator - 2027 Summer Internship",
       "company": "Obsidian Entertainment",
@@ -5404,21 +5434,6 @@
       "postedAt": "2026-12-08T03:10:39.000Z",
       "firstIndexedAt": "2026-12-09T02:47:21.027Z",
       "url": "https://obsidian.applytojob.com/apply/ORpi233XSd/Character-Animator-2027-Summer-Internship"
-    },
-    {
-      "id": "1a975225-7e81-4879-861c-17bf07797c06",
-      "title": "Intern - Software Engineering",
-      "company": "RAVE Aerospace",
-      "companyDomain": "raveaerospace.com",
-      "location": "Brea, California, United States",
-      "remoteType": "onsite",
-      "salaryMin": 62400,
-      "salaryMax": 64480,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T06:02:21.000Z",
-      "firstIndexedAt": "2026-12-09T02:47:13.578Z",
-      "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6"
     },
     {
       "id": "ce0492d8-9236-498e-94d3-45e034061628",
@@ -5526,21 +5541,6 @@
       "url": "https://apply.workable.com/raveaerospace/j/CB75F1E391"
     },
     {
-      "id": "7ac1ee54-5692-42bb-8c41-48dcc0184692",
-      "title": "Horticulture Design and Education Intern",
-      "company": "State of North Carolina",
-      "companyDomain": "labor.nc.gov",
-      "location": "Johnston Co. Hdqs Johnston",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:08:29.000Z",
-      "firstIndexedAt": "2026-12-09T02:44:12.982Z",
-      "url": "https://nc.wd108.myworkdayjobs.com/nc_careers/job/johnston-county-nc/horticulture-design-and-education-intern_jr-129867"
-    },
-    {
       "id": "65cad988-9052-4bcf-82dc-77b8ed63a765",
       "title": "Summer 2027 Architecture Intern",
       "company": "The Haskell Company",
@@ -5586,21 +5586,6 @@
       "url": "https://recruiting2.ultipro.com/mil1017/jobboard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/opportunitydetail?opportunityid=dc55a112-5c5a-45ca-aad6-945833ab4143"
     },
     {
-      "id": "9544bf28-4301-4255-bae4-47b405133c4a",
-      "title": "Architecture Summer 2027 Internship - Austin",
-      "company": "BSA Lifestructures",
-      "companyDomain": "bsalifestructures.com",
-      "location": "Texas, Austin, TX, US",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:39:09.000Z",
-      "firstIndexedAt": "2026-12-09T02:43:13.917Z",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc8699db-f692-4786-937c-7b5938d995ec&jobId=1013091"
-    },
-    {
       "id": "cb25f796-92b9-4981-97ed-4c72d90b217a",
       "title": "Design Intern – Hiring Event with AECOM – Coral Gables, FL",
       "company": "AECOM",
@@ -5631,51 +5616,6 @@
       "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/us-minnesota-eagan/data-science-intern--solventum---summer-2027-_r01135929"
     },
     {
-      "id": "424a2a52-8696-42d4-ae95-741451eaa2e8",
-      "title": "Technology Product Analyst Intern",
-      "company": "Copart",
-      "companyDomain": "copart.com",
-      "location": "Dallas, TX - Headquarters",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T04:46:25.000Z",
-      "firstIndexedAt": "2026-12-09T02:42:33.735Z",
-      "url": "https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/technology-product-analyst-intern_jr113116"
-    },
-    {
-      "id": "d3bd0345-f514-4005-85fe-2f5f58fdb2d2",
-      "title": "2027 AI and Data Analyst Intern - Falls Church VA",
-      "company": "Northrop Grumman",
-      "companyDomain": "northropgrumman.com",
-      "location": "United States-Virginia-Falls Church",
-      "remoteType": "onsite",
-      "salaryMin": 55640,
-      "salaryMax": 67600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-08T04:15:50.000Z",
-      "firstIndexedAt": "2026-12-09T02:42:27.463Z",
-      "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/united-states-virginia-falls-church/xmlname-2027-ai-and-data-analyst-intern---falls-church-va_r10263262"
-    },
-    {
-      "id": "fbb7b1a5-103d-4f3a-9962-fbac8ceafa84",
-      "title": "Data, Modeling, and Analytics Undergraduate Intern",
-      "company": "PNC Bank",
-      "companyDomain": null,
-      "location": "Two Tower Center (NJ260)",
-      "remoteType": "onsite",
-      "salaryMin": 37440,
-      "salaryMax": 72800,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:56:50.000Z",
-      "firstIndexedAt": "2026-12-09T02:42:27.463Z",
-      "url": "https://pnc.wd5.myworkdayjobs.com/external/job/nj---east-brunswick/data--modeling--and-analytics-undergraduate-intern_r243877-1"
-    },
-    {
       "id": "4476a0a0-738e-4bf2-aaf5-23ea22a5572b",
       "title": "2027 Summer Internship Program: Process Data Engineer Intern",
       "company": "Takeda",
@@ -5689,36 +5629,6 @@
       "postedAt": "2026-12-08T19:03:57.000Z",
       "firstIndexedAt": "2026-12-09T02:42:04.525Z",
       "url": "https://takeda.wd502.myworkdayjobs.com/external/job/lexington-ma/xmlname-2027-summer-internship-program--process-data-engineer-intern_r0193752"
-    },
-    {
-      "id": "39a6268b-2938-46fc-b1d5-de2ce98f2ee6",
-      "title": "Talent Acquisition System Analytics Intern",
-      "company": "ATSG",
-      "companyDomain": "atsg.aero",
-      "location": "Wilmington, Ohio, 45177, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T08:08:15.000Z",
-      "firstIndexedAt": "2026-12-09T02:41:35.178Z",
-      "url": "https://recruiting.ultipro.com/air1013atsg/jobboard/19b24670-858f-4e9c-83fe-19af689cc30f/opportunitydetail?opportunityid=b99ddd28-1eab-48f2-9ed9-bda8f85613f4"
-    },
-    {
-      "id": "99fc9833-26cc-41f9-b360-52869f7adfb1",
-      "title": "Architecture Summer 2027 Internship - Denver",
-      "company": "BSA Lifestructures",
-      "companyDomain": "bsalifestructures.com",
-      "location": "Denver, CO, US",
-      "remoteType": "onsite",
-      "salaryMin": 49920,
-      "salaryMax": 54080,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T05:40:19.000Z",
-      "firstIndexedAt": "2026-12-09T02:41:10.165Z",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc8699db-f692-4786-937c-7b5938d995ec&jobId=1013093"
     },
     {
       "id": "94bd715a-0f24-4bc8-91dd-7c22663c492a",
@@ -5781,21 +5691,6 @@
       "url": "https://sourcebooks.applytojob.com/apply/K5mQaOmaOg/Summer-Intern-IT-Support-Naperville-IL"
     },
     {
-      "id": "baccb8e1-ef93-42c5-a80b-c3eebd2b2301",
-      "title": "PCB Design Co-Op (Jan-June)",
-      "company": "Analog Devices",
-      "companyDomain": "analog.com",
-      "location": "US, MA, Chelmsford, Elizabeth",
-      "remoteType": "onsite",
-      "salaryMin": 45760,
-      "salaryMax": 85280,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:50:53.000Z",
-      "firstIndexedAt": "2026-12-09T02:40:24.399Z",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/external/job/us-ma-chelmsford-elizabeth/pcb-design-co-op--jan-june-_r269870"
-    },
-    {
       "id": "0ea995e0-f5ca-471b-966b-48b1458b5ddf",
       "title": "Summer 2027 Architecture Intern",
       "company": "The Haskell Company",
@@ -5841,51 +5736,6 @@
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717521"
     },
     {
-      "id": "3c12f25d-a159-46f7-993a-18c686aae546",
-      "title": "Agentic AI & Enterprise Workflow Automation Intern",
-      "company": "Bristolmyerssquibb",
-      "companyDomain": "bms.com",
-      "location": "Remote - United States - US",
-      "remoteType": "remote",
-      "salaryMin": 43680,
-      "salaryMax": 93600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-08T07:54:26.000Z",
-      "firstIndexedAt": "2026-12-09T02:38:38.831Z",
-      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/princeton---nj---us/agentic-ai---enterprise-workflow-automation-intern_r1609336"
-    },
-    {
-      "id": "d4cf579e-68b5-4495-ad3b-a729138cb69e",
-      "title": "Summer Internship Program - Digital Product Management and Analytics Intern",
-      "company": "Midwest Bank Centre",
-      "companyDomain": "midwestbankcentre.com",
-      "location": "2191 Lemay Ferry Rd, St. Louis, MO 63125, USA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:26:38.000Z",
-      "firstIndexedAt": "2026-12-09T02:38:38.831Z",
-      "url": "https://jobs.dayforcehcm.com/midwestbankcentre/candidateportal/jobs/2465"
-    },
-    {
-      "id": "ab90a561-d704-4448-84ea-17a09adafcd2",
-      "title": "Translational Biomarker Informatics Intern (Neuroscience)",
-      "company": "Bristolmyerssquibb",
-      "companyDomain": "bms.com",
-      "location": "Cambridge Crossing - MA - US",
-      "remoteType": null,
-      "salaryMin": 66560,
-      "salaryMax": 93600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:34:42.000Z",
-      "firstIndexedAt": "2026-12-09T02:38:12.085Z",
-      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/princeton---nj---us/translational-biomarker-informatics-intern--neuroscience-_r1609330"
-    },
-    {
       "id": "4f1d293f-c75c-444f-82e5-870ccd692a4b",
       "title": "2027 Internship – Autonomous Systems Design Engineer: Controls, Navigation, Sensors, and Simulation",
       "company": "Johns Hopkins Applied Physics Laboratory",
@@ -5899,21 +5749,6 @@
       "postedAt": "2026-12-08T11:19:58.000Z",
       "firstIndexedAt": "2026-12-09T02:37:57.310Z",
       "url": "https://studentcareers-jhuapl.icims.com/jobs/60308/job?in_iframe=1"
-    },
-    {
-      "id": "1b0a92f6-048e-4812-b81d-13ef9c7cb514",
-      "title": "Security Intern",
-      "company": "Morgan Street",
-      "companyDomain": "tmsw.com",
-      "location": "Chicago - 345 North Morgan",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T05:38:18.000Z",
-      "firstIndexedAt": "2026-12-09T02:37:51.545Z",
-      "url": "https://career55.sapsf.eu/career?career_ns=job_listing&company=havilogistP2&career_job_req_id=1832"
     },
     {
       "id": "6638f801-7f83-43b9-a1a7-07afe1ab9c80",
@@ -6036,21 +5871,6 @@
       "url": "https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1002030"
     },
     {
-      "id": "4902c884-9401-49e7-8a7b-a99508a89b28",
-      "title": "Architecture Summer 2027 Internship - St. Louis",
-      "company": "BSA Lifestructures",
-      "companyDomain": "bsalifestructures.com",
-      "location": "Missouri, Creve Coeur, MO, US",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:21:51.000Z",
-      "firstIndexedAt": "2026-12-09T02:36:15.588Z",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc8699db-f692-4786-937c-7b5938d995ec&jobId=1013099"
-    },
-    {
       "id": "d9467a06-cc58-4eea-b9bf-0ef14c732224",
       "title": "2027 Summer Internship (US) - Firmware / Software Engineer",
       "company": "Zebra",
@@ -6081,21 +5901,6 @@
       "url": "https://recruiting.ultipro.com/cra1005ccmh/jobboard/2288cfd6-b30d-ce0b-abed-b3c9da0c8f6c/opportunitydetail?opportunityid=e458da92-2cea-4db6-8c89-017be6be582f"
     },
     {
-      "id": "32835c5d-c5ec-41bb-99e2-35c0b99c6e63",
-      "title": "Cyber Security Intern (Sealaska) - Summer 2027",
-      "company": "Sea Alaska",
-      "companyDomain": "sealaska.com",
-      "location": "Sealaska Corporation, One Sealaska Plaza, Juneau, Alaska, United States of America",
-      "remoteType": "remote",
-      "salaryMin": 49920,
-      "salaryMax": 49920,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:23:37.000Z",
-      "firstIndexedAt": "2026-12-09T02:34:56.780Z",
-      "url": "https://jobs.dayforcehcm.com/sealaska/candidateportal/jobs/8547"
-    },
-    {
       "id": "834b9563-0486-481a-a847-3f07c81f0505",
       "title": "Summer Intern – Stonefruit/Kwame Alexander Editorial",
       "company": "Sourcebooks",
@@ -6109,36 +5914,6 @@
       "postedAt": "2026-12-08T17:44:32.000Z",
       "firstIndexedAt": "2026-12-09T02:34:56.780Z",
       "url": "https://sourcebooks.applytojob.com/apply/4wgm93JAy7/Summer-Intern-StonefruitKwame-Alexander-Editorial"
-    },
-    {
-      "id": "31764518-6150-421e-96d7-f8e769e1da81",
-      "title": "Cyber Security Intern (Sealaska) - Summer 2027",
-      "company": "Woocheen",
-      "companyDomain": "sealaska.org",
-      "location": "Sealaska Corporation, One Sealaska Plaza, Juneau, Alaska, United States of America",
-      "remoteType": "remote",
-      "salaryMin": 49920,
-      "salaryMax": 49920,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T02:30:18.000Z",
-      "firstIndexedAt": "2026-12-09T02:34:33.120Z",
-      "url": "https://jobs.dayforcehcm.com/sealaska/woocheen/jobs/8548"
-    },
-    {
-      "id": "2bbbc0dd-2dc8-445d-a544-121e4d7fd3d0",
-      "title": "RTL Design Intern, BS - Summer 2027",
-      "company": "Marvell Technology",
-      "companyDomain": "marvell.com",
-      "location": "US-CA - Santa Clara",
-      "remoteType": "onsite",
-      "salaryMin": 62400,
-      "salaryMax": 122720,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T04:57:07.000Z",
-      "firstIndexedAt": "2026-12-09T02:34:18.540Z",
-      "url": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/santa-clara-ca/rtl-design-intern--bs---summer-2027_2604006-1"
     },
     {
       "id": "bd5db704-6413-4ac1-b940-8696cc89fca2",
@@ -6171,21 +5946,6 @@
       "url": "https://career4.successfactors.com/career?career_ns=job_listing&company=nexteer&career_job_req_id=55933"
     },
     {
-      "id": "29abd56b-c91f-4716-88a9-a9e1d4dafa58",
-      "title": "Product Management MBA Intern, Nemotron - Summer 2027",
-      "company": "Nvidia",
-      "companyDomain": "nvidia.com",
-      "location": "US, CA, Santa Clara",
-      "remoteType": "onsite",
-      "salaryMin": 79040,
-      "salaryMax": 195520,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-08T06:31:01.000Z",
-      "firstIndexedAt": "2026-12-09T02:33:36.081Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/product-management-mba-intern--nemotron---summer-2027_jr2030440"
-    },
-    {
       "id": "f3850779-c185-4c2d-893e-7aabbf5e8689",
       "title": "Summer 2027 Data Science Intern - Fire Safety Research Institute",
       "company": "UL Research Institutes",
@@ -6199,21 +5959,6 @@
       "postedAt": "2026-12-08T11:20:50.000Z",
       "firstIndexedAt": "2026-12-09T02:33:29.011Z",
       "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/remote/summer-2027-data-science-intern---fire-safety-research-institute_jr1642-1"
-    },
-    {
-      "id": "23a4c1fc-bf5a-4607-a96a-06f5ee0cb438",
-      "title": "Commercial Fisheries Characterization Analyst Intern",
-      "company": "State of North Carolina",
-      "companyDomain": "labor.nc.gov",
-      "location": "Morehead City Carteret",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T07:00:06.000Z",
-      "firstIndexedAt": "2026-12-09T02:33:14.091Z",
-      "url": "https://nc.wd108.myworkdayjobs.com/nc_careers/job/carteret-county-nc/commercial-fisheries-characterization-analyst-intern_jr-129742"
     },
     {
       "id": "5877eaa1-f90f-4f18-937d-c5ff3b7ed361",
@@ -6231,21 +5976,6 @@
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716188"
     },
     {
-      "id": "4d0d6756-e856-4819-852e-d45376fbcfa2",
-      "title": "2027 Summer Internship Program: R&D Quality Data Science Intern",
-      "company": "Takeda",
-      "companyDomain": "biolifeplasma.com",
-      "location": "USA - MA - Lexington",
-      "remoteType": "hybrid",
-      "salaryMin": 95680,
-      "salaryMax": 95680,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-08T06:32:09.000Z",
-      "firstIndexedAt": "2026-12-09T02:32:39.228Z",
-      "url": "https://takeda.wd502.myworkdayjobs.com/external/job/lexington-ma/xmlname-2027-summer-internship-program--r-d-quality-data-science-intern_r0193408"
-    },
-    {
       "id": "99d247eb-bb3e-484b-9ec5-6840bb19cb90",
       "title": "Summer 2027 Landscape Architecture Intern",
       "company": "The Haskell Company",
@@ -6259,36 +5989,6 @@
       "postedAt": "2026-12-08T04:42:40.000Z",
       "firstIndexedAt": "2026-12-09T02:32:32.580Z",
       "url": "https://careers-haskell.icims.com/jobs/8206/job?in_iframe=1"
-    },
-    {
-      "id": "74911cf6-5cf0-47a2-9f7f-9873fed89ef7",
-      "title": "Architecture Summer 2027 Internship - Charlotte",
-      "company": "BSA Lifestructures",
-      "companyDomain": "bsalifestructures.com",
-      "location": "Raleigh, NC, US",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T03:12:10.000Z",
-      "firstIndexedAt": "2026-12-09T02:32:10.093Z",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc8699db-f692-4786-937c-7b5938d995ec&jobId=1013096"
-    },
-    {
-      "id": "13c7ad4a-73c7-41af-ad89-822d2dd99827",
-      "title": "Intern, Medical Economics",
-      "company": "ArchWell Health",
-      "companyDomain": "archwell.health",
-      "location": "Nashville, TN, USA",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:04:02.000Z",
-      "firstIndexedAt": "2026-12-09T02:31:49.868Z",
-      "url": "https://jobs.dayforcehcm.com/archwellhealth/candidateportal/jobs/30583"
     },
     {
       "id": "1c66c986-75c0-4435-8bdb-2f62915d6aa2",
@@ -6376,7 +6076,7 @@
       "salaryMax": 77550,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T05:57:01.391Z",
+      "postedAt": "2026-12-08T09:43:21.073Z",
       "firstIndexedAt": "2026-12-08T21:41:36.492Z",
       "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704"
     },
@@ -6391,24 +6091,9 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T19:52:55.854Z",
+      "postedAt": "2026-12-07T20:18:37.806Z",
       "firstIndexedAt": "2026-12-08T20:49:43.324Z",
       "url": "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Software-Engineer-Intern_R15093"
-    },
-    {
-      "id": "73f76087-c2d8-4468-ac4c-925f0b6b301c",
-      "title": "Data Analyst Intern - Spring 2027",
-      "company": "Stvinc",
-      "companyDomain": "stvinc.com",
-      "location": "Montgomery Street, San Francisco, California",
-      "remoteType": "onsite",
-      "salaryMin": 57094,
-      "salaryMax": 64879,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T16:31:55.817Z",
-      "firstIndexedAt": "2026-12-08T20:26:30.041Z",
-      "url": "https://stvinc.wd5.myworkdayjobs.com/stv/job/Montgomery-Street-San-Francisco-California/Data-Analyst-Intern---Spring-2027_JR6607-1"
     },
     {
       "id": "7004b7b8-258f-4ff6-bbf9-dec2b5598aef",
@@ -6421,7 +6106,7 @@
       "salaryMax": 76960,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T22:55:08.764Z",
+      "postedAt": "2026-12-07T17:18:07.415Z",
       "firstIndexedAt": "2026-12-08T19:52:23.918Z",
       "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465"
     },
@@ -6436,24 +6121,9 @@
       "salaryMax": 76960,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T22:55:08.732Z",
+      "postedAt": "2026-12-08T17:18:07.424Z",
       "firstIndexedAt": "2026-12-08T19:52:23.918Z",
       "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489"
-    },
-    {
-      "id": "e974a200-c02f-4009-b242-c860db64e769",
-      "title": "2027 Summer Internship (US) - Firmware / Software Engineer",
-      "company": "Zebra",
-      "companyDomain": "zebra.com",
-      "location": "Lincolnshire, Illinois",
-      "remoteType": "hybrid",
-      "salaryMin": 60320,
-      "salaryMax": 62400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T01:50:28.844Z",
-      "firstIndexedAt": "2026-12-08T19:33:26.963Z",
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265"
     },
     {
       "id": "3c27d307-47b0-46fd-b3e5-b0110eb18ac6",
@@ -6466,7 +6136,7 @@
       "salaryMax": 98000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-09T02:07:32.323Z",
+      "postedAt": "2026-12-08T14:17:39.753Z",
       "firstIndexedAt": "2026-12-08T19:08:39.378Z",
       "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911"
     },
@@ -6481,7 +6151,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T05:57:37.934Z",
+      "postedAt": "2026-12-09T06:26:03.371Z",
       "firstIndexedAt": "2026-12-08T18:47:59.024Z",
       "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602"
     },
@@ -6496,7 +6166,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T05:57:37.934Z",
+      "postedAt": "2026-12-09T06:26:03.371Z",
       "firstIndexedAt": "2026-12-08T18:47:59.024Z",
       "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319"
     },
@@ -6511,9 +6181,24 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T19:26:11.764Z",
+      "postedAt": "2026-12-10T00:18:51.024Z",
       "firstIndexedAt": "2026-12-08T18:04:17.485Z",
       "url": "https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992"
+    },
+    {
+      "id": "84f4c55c-bc89-42b0-a0a0-a4aae2a7c798",
+      "title": "PCB Design Co-Op (Jan-June)",
+      "company": "Analog Devices",
+      "companyDomain": "analog.com",
+      "location": "US, MA, Chelmsford, Elizabeth",
+      "remoteType": "onsite",
+      "salaryMin": 45760,
+      "salaryMax": 85280,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-08T00:56:07.122Z",
+      "firstIndexedAt": "2026-12-08T18:01:42.774Z",
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870"
     },
     {
       "id": "02bc5ce7-7a66-4632-a692-9230bb01799b",
@@ -6526,7 +6211,7 @@
       "salaryMax": 55598,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T00:50:14.985Z",
+      "postedAt": "2026-12-09T04:12:06.297Z",
       "firstIndexedAt": "2026-12-08T17:52:21.620Z",
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745"
     },
@@ -6556,7 +6241,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T19:31:52.105Z",
+      "postedAt": "2026-12-08T05:45:46.841Z",
       "firstIndexedAt": "2026-12-08T14:29:01.803Z",
       "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1"
     },
@@ -6601,7 +6286,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-08T04:44:38.395Z",
+      "postedAt": "2026-12-08T04:54:30.808Z",
       "firstIndexedAt": "2026-12-08T12:51:32.748Z",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335"
     },
@@ -6616,7 +6301,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-08T04:44:38.395Z",
+      "postedAt": "2026-12-08T04:54:30.810Z",
       "firstIndexedAt": "2026-12-08T12:51:32.748Z",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336"
     },
@@ -6631,69 +6316,39 @@
       "salaryMax": 76960,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-11T04:44:37.707Z",
+      "postedAt": "2026-12-11T04:54:30.116Z",
       "firstIndexedAt": "2026-12-08T12:51:32.748Z",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303"
     },
     {
-      "id": "1ac93dbe-2562-4b24-a900-d2c73e625c51",
-      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-      "company": "Microsoft",
-      "companyDomain": "microsoft.com",
-      "location": "Redmond, Washington, United States",
+      "id": "74028a9c-fb40-4090-aae2-55074a089988",
+      "title": "Product Management MBA Intern, Nemotron - Summer 2027",
+      "company": "Nvidia",
+      "companyDomain": "nvidia.com",
+      "location": "US, CA, Santa Clara",
       "remoteType": "onsite",
-      "salaryMin": 68280,
-      "salaryMax": 134520,
+      "salaryMin": 79040,
+      "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T21:03:21.000Z",
-      "firstIndexedAt": "2026-12-08T02:35:51.701Z",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913"
+      "postedAt": "2026-12-08T01:48:23.269Z",
+      "firstIndexedAt": "2026-12-08T12:20:19.287Z",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440"
     },
     {
-      "id": "508bd47f-4da8-4cd1-9c29-02a8f1e30934",
-      "title": "For-Credit Product Management & Merchandising Intern (Spring 2027)",
-      "company": "Genesis Hospitality",
-      "companyDomain": "genesis-hospitality.com",
-      "location": "Princeton, NJ, USA",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T13:59:55.000Z",
-      "firstIndexedAt": "2026-12-08T02:35:46.790Z",
-      "url": "https://jobs.dayforcehcm.com/ggg/genesishospitalitycareersite/jobs/16035"
-    },
-    {
-      "id": "3549f611-8eb4-4a4f-a7f4-87cd98a8d832",
-      "title": "Statistics & Data Analytics Intern - Summer 2027",
-      "company": "RTX",
-      "companyDomain": "pratt-whitney.com",
-      "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-      "remoteType": "hybrid",
-      "salaryMin": 37000,
-      "salaryMax": 82000,
+      "id": "650e2fc5-825b-4496-8f60-7cc7e3aeb09f",
+      "title": "2027 AI and Data Analyst Intern - Falls Church VA",
+      "company": "Northrop Grumman",
+      "companyDomain": "northropgrumman.com",
+      "location": "United States-Virginia-Falls Church",
+      "remoteType": "onsite",
+      "salaryMin": 55640,
+      "salaryMax": 67600,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T16:46:55.000Z",
-      "firstIndexedAt": "2026-12-08T02:34:15.267Z",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ct-east-hartford-etc--400-main-st--bldg-etc/statistics---data-analytics-intern---summer-2027_01891089"
-    },
-    {
-      "id": "b261c12c-7b09-4644-a010-87c8a04177fa",
-      "title": "Intern, Analytics",
-      "company": "Zeno Group",
-      "companyDomain": "zenogroup.com",
-      "location": "Chicago, Illinois, USA",
-      "remoteType": "hybrid",
-      "salaryMin": 37440,
-      "salaryMax": 37440,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T16:33:20.000Z",
-      "firstIndexedAt": "2026-12-08T02:33:48.583Z",
-      "url": "https://djeholdings.wd5.myworkdayjobs.com/zenocareers/job/chicago-illinois-usa/intern--analytics_jr103843"
+      "postedAt": "2026-12-07T19:05:13.228Z",
+      "firstIndexedAt": "2026-12-08T03:50:58.393Z",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
     },
     {
       "id": "13e43942-b7e1-43a6-ae11-4bf82a037b04",
@@ -6709,51 +6364,6 @@
       "postedAt": "2026-12-07T03:21:12.000Z",
       "firstIndexedAt": "2026-12-08T02:33:22.556Z",
       "url": "https://boards.greenhouse.io/eginterns/jobs/8770427002"
-    },
-    {
-      "id": "f8629720-7a32-4fe3-b71f-50da783d7638",
-      "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
-      "company": "Apple",
-      "companyDomain": "apple.com",
-      "location": "London, England, E20 1EQ, United States",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-07T19:43:27.000Z",
-      "firstIndexedAt": "2026-12-08T02:33:22.556Z",
-      "url": "https://jobs.apple.com/en-us/details/200698078"
-    },
-    {
-      "id": "3c1343a9-5684-4495-a0b8-d88bdbb6245f",
-      "title": "Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote",
-      "company": "RTX",
-      "companyDomain": "pratt-whitney.com",
-      "location": "US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLDG ETC",
-      "remoteType": "remote",
-      "salaryMin": 37000,
-      "salaryMax": 82000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T09:47:29.000Z",
-      "firstIndexedAt": "2026-12-08T02:33:16.637Z",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ct-east-hartford-etc--400-main-st--bldg-etc/engine-diagnostics-analytics-and-data-engineer---intern-summer-2027---onsite-remote_01888654"
-    },
-    {
-      "id": "a6e0ec41-d240-4b52-bb14-262a5d1e76e6",
-      "title": "Graphic Design Intern",
-      "company": "Leapfrog",
-      "companyDomain": "leapfrog.com",
-      "location": "Chicago, IL",
-      "remoteType": "hybrid",
-      "salaryMin": 41600,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T19:49:24.000Z",
-      "firstIndexedAt": "2026-12-08T02:32:22.116Z",
-      "url": "https://ats.rippling.com/leapfrog-careers/jobs/a1bc7df2-3c6f-4581-9e42-ce0133f0439e"
     },
     {
       "id": "df73c447-0874-4ab6-8591-61513f9a837e",
@@ -6796,7 +6406,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T04:43:20.791Z",
+      "postedAt": "2026-12-07T04:47:26.680Z",
       "firstIndexedAt": "2026-12-07T20:35:05.043Z",
       "url": "https://healthcare.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929"
     },
@@ -6811,7 +6421,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T14:47:57.056Z",
+      "postedAt": "2026-12-07T15:09:37.331Z",
       "firstIndexedAt": "2026-12-07T19:01:02.042Z",
       "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359"
     },
@@ -6826,7 +6436,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:01:26.949Z",
+      "postedAt": "2026-12-10T01:09:33.130Z",
       "firstIndexedAt": "2026-12-07T17:32:00.423Z",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742"
     },
@@ -6841,7 +6451,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:01:23.943Z",
+      "postedAt": "2026-12-10T01:09:30.101Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687"
     },
@@ -6856,7 +6466,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:01:23.719Z",
+      "postedAt": "2026-12-10T01:09:29.868Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/WNC-Recovery-Grants-Program-Data-Analysis---Program-Evaluation-Intern_JR-129872"
     },
@@ -6871,7 +6481,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:01:23.794Z",
+      "postedAt": "2026-12-10T01:09:30.008Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/River-Basin-Plan-StoryMaps--ESRI-AGOL-_JR-129781"
     },
@@ -6886,7 +6496,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:01:27.131Z",
+      "postedAt": "2026-12-10T01:09:33.407Z",
       "firstIndexedAt": "2026-12-07T16:17:09.299Z",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719"
     },
@@ -6901,7 +6511,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:01:25.746Z",
+      "postedAt": "2026-12-10T01:09:32.132Z",
       "firstIndexedAt": "2026-12-07T16:17:06.991Z",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Horticulture-Design-and-Education-Intern_JR-129867"
     },
@@ -6916,9 +6526,24 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T02:01:26.131Z",
+      "postedAt": "2026-12-10T01:09:32.608Z",
       "firstIndexedAt": "2026-12-07T16:17:06.991Z",
       "url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/McDowell-County-NC/A-V-Production-Technology-Intern_JR-129840"
+    },
+    {
+      "id": "69f84345-efa6-4f0d-a78a-0201066706b1",
+      "title": "Technology Product Analyst Intern",
+      "company": "Copart",
+      "companyDomain": "copart.com",
+      "location": "Dallas, TX - Headquarters",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-07T23:53:01.028Z",
+      "firstIndexedAt": "2026-12-07T14:37:34.280Z",
+      "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116"
     },
     {
       "id": "ffe2a07f-ba17-4871-956c-eff239ba079d",
@@ -6931,7 +6556,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-07T01:50:28.151Z",
+      "postedAt": "2026-12-07T02:00:34.100Z",
       "firstIndexedAt": "2026-12-07T14:10:23.866Z",
       "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089"
     },
@@ -7069,6 +6694,21 @@
       "postedAt": null,
       "firstIndexedAt": "2026-12-07T09:45:48.297Z",
       "url": "https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200430"
+    },
+    {
+      "id": "a42ed037-4f84-4ffd-a112-43f687466152",
+      "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+      "company": "Microsoft",
+      "companyDomain": "microsoft.com",
+      "location": "Redmond, Washington, United States",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-07T09:15:48.316Z",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913?l=en_us&pg=1&pgSz=20&o=Recent"
     },
     {
       "id": "bba2965a-36f5-4a49-9978-186143809987",
@@ -7306,7 +6946,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T19:09:06.403Z",
+      "postedAt": "2026-12-05T00:06:23.817Z",
       "firstIndexedAt": "2026-12-05T21:07:37.184Z",
       "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809"
     },
@@ -7321,7 +6961,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T00:03:50.456Z",
+      "postedAt": "2026-12-05T01:26:56.835Z",
       "firstIndexedAt": "2026-12-05T20:03:32.032Z",
       "url": "https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
     },
@@ -7411,7 +7051,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T19:38:35.439Z",
+      "postedAt": "2026-12-03T20:05:38.678Z",
       "firstIndexedAt": "2026-12-05T11:18:28.912Z",
       "url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112"
     },
@@ -7486,7 +7126,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T23:12:08.314Z",
+      "postedAt": "2026-12-04T11:35:04.843Z",
       "firstIndexedAt": "2026-12-05T05:25:41.331Z",
       "url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064"
     },
@@ -7579,21 +7219,6 @@
       "postedAt": "2026-12-04T14:13:14.000Z",
       "firstIndexedAt": "2026-12-05T03:06:22.912Z",
       "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3"
-    },
-    {
-      "id": "7bfcecac-2a25-4c73-8901-2b61df19f36f",
-      "title": "Data Science Internship",
-      "company": "Reyes Coca-Cola Bottling",
-      "companyDomain": "reyescocacola.com",
-      "location": "RCCB Corp Niles",
-      "remoteType": "onsite",
-      "salaryMin": 56160,
-      "salaryMax": 56160,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-04T12:40:56.000Z",
-      "firstIndexedAt": "2026-12-05T03:05:47.411Z",
-      "url": "https://careers-reyescocacola.icims.com/jobs/42962/job?in_iframe=1"
     },
     {
       "id": "c0f2f027-22ef-41c1-acd0-0b2847fbff94",
@@ -7741,7 +7366,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-04T15:40:11.974Z",
+      "postedAt": "2026-12-05T05:58:30.998Z",
       "firstIndexedAt": "2026-12-05T02:06:05.772Z",
       "url": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872"
     },
@@ -7756,7 +7381,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-04T20:09:14.120Z",
+      "postedAt": "2026-12-05T02:55:19.071Z",
       "firstIndexedAt": "2026-12-05T00:49:48.554Z",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048"
     },
@@ -7821,21 +7446,6 @@
       "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303"
     },
     {
-      "id": "8746299c-d9f1-4ce6-b386-0222ae68155b",
-      "title": "Data Science Intern (Summer 2027)",
-      "company": "Parsons Corporation",
-      "companyDomain": "parsons.com",
-      "location": "US - AL, Huntsville",
-      "remoteType": "onsite",
-      "salaryMin": 47694,
-      "salaryMax": 83491,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-05T03:16:32.596Z",
-      "firstIndexedAt": "2026-12-04T23:15:25.930Z",
-      "url": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304"
-    },
-    {
       "id": "8860bf2d-0f2d-4b94-9947-5282da0f0b97",
       "title": "UX Research Intern",
       "company": "Sagesure",
@@ -7876,7 +7486,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T19:26:12.929Z",
+      "postedAt": "2026-12-05T00:18:52.413Z",
       "firstIndexedAt": "2026-12-04T22:51:08.485Z",
       "url": "https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/UX-Accessibility-Intern_R0003981"
     },
@@ -7981,24 +7591,9 @@
       "salaryMax": 126880,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-04T23:46:41.663Z",
+      "postedAt": "2026-12-04T12:37:42.588Z",
       "firstIndexedAt": "2026-12-04T21:52:01.213Z",
       "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614"
-    },
-    {
-      "id": "80f5a241-0c17-4f23-9555-f07ac9a593d0",
-      "title": "2027 Nespresso Ecommerce Internship",
-      "company": "Nestlé",
-      "companyDomain": "nestlehealthscience.com",
-      "location": "United States",
-      "remoteType": "remote",
-      "salaryMin": 52000,
-      "salaryMax": 62400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": null,
-      "firstIndexedAt": "2026-12-04T21:16:42.379Z",
-      "url": "https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=428486"
     },
     {
       "id": "23762df3-8d4d-467e-b652-6e639e1e41ee",
@@ -8041,9 +7636,9 @@
       "salaryMax": 39595,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T01:45:48.277Z",
+      "postedAt": "2026-12-05T03:04:15.153Z",
       "firstIndexedAt": "2026-12-04T17:12:11.716Z",
-      "url": "https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931"
+      "url": "https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931"
     },
     {
       "id": "8d64978b-2664-4988-8c8d-4b46ac4c963b",
@@ -8056,7 +7651,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-05T01:42:14.250Z",
+      "postedAt": "2026-12-05T05:31:37.618Z",
       "firstIndexedAt": "2026-12-04T16:13:07.728Z",
       "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413"
     },
@@ -8116,7 +7711,7 @@
       "salaryMax": 50128,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T19:22:02.805Z",
+      "postedAt": "2026-12-03T23:52:26.731Z",
       "firstIndexedAt": "2026-12-04T03:18:56.077Z",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"
     },
@@ -8251,7 +7846,7 @@
       "salaryMax": 41600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T04:14:11.918Z",
+      "postedAt": "2026-12-03T05:01:16.469Z",
       "firstIndexedAt": "2026-12-04T00:51:23.714Z",
       "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950"
     },
@@ -8269,6 +7864,21 @@
       "postedAt": "2026-12-02T15:12:42.000Z",
       "firstIndexedAt": "2026-12-04T00:45:56.431Z",
       "url": "https://job-boards.greenhouse.io/minitab/jobs/8222281003"
+    },
+    {
+      "id": "421399ec-c7da-4dc8-91fe-a928a8493d0a",
+      "title": "Product Management Intern",
+      "company": "United Educators",
+      "companyDomain": "ue.org",
+      "location": "Bethesda, Maryland",
+      "remoteType": "hybrid",
+      "salaryMin": 49920,
+      "salaryMax": 49920,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-01T21:17:43.000Z",
+      "firstIndexedAt": "2026-12-04T00:45:11.987Z",
+      "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007"
     },
     {
       "id": "9c7c5ef0-c19f-4c4a-93da-ea30083412e5",
@@ -8326,7 +7936,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T01:50:28.151Z",
+      "postedAt": "2026-12-11T02:00:34.099Z",
       "firstIndexedAt": "2026-12-03T20:55:45.064Z",
       "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003"
     },
@@ -8346,36 +7956,6 @@
       "url": "https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job"
     },
     {
-      "id": "eaa760f0-8cd9-4f90-9851-a93e90fb212e",
-      "title": "Summer 2027 Data Science Internship",
-      "company": "T-Mobile",
-      "companyDomain": "t-mobile.com",
-      "location": "Frisco, Texas; Overland Park, Kansas",
-      "remoteType": "onsite",
-      "salaryMin": 56160,
-      "salaryMax": 104000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T02:15:54.501Z",
-      "firstIndexedAt": "2026-12-03T20:24:22.247Z",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028"
-    },
-    {
-      "id": "134c7e42-a067-4b9a-862a-0b14a8709262",
-      "title": "Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA",
-      "company": "Visa",
-      "companyDomain": "visa.com",
-      "location": "US - Ashburn, VA",
-      "remoteType": "onsite",
-      "salaryMin": 85280,
-      "salaryMax": 99840,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T03:15:42.391Z",
-      "firstIndexedAt": "2026-12-03T20:10:33.306Z",
-      "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1"
-    },
-    {
       "id": "f54cb606-36ce-4cef-8670-fbe3604becbc",
       "title": "Supply Chain Data Analytics Intern (Year Round)",
       "company": "Oshkosh Corporation",
@@ -8386,7 +7966,7 @@
       "salaryMax": 76960,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T19:09:28.547Z",
+      "postedAt": "2026-12-04T06:02:35.508Z",
       "firstIndexedAt": "2026-12-03T19:05:41.201Z",
       "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907"
     },
@@ -8401,7 +7981,7 @@
       "salaryMax": 52624,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T23:04:16.883Z",
+      "postedAt": "2026-12-04T06:34:09.758Z",
       "firstIndexedAt": "2026-12-03T18:43:13.263Z",
       "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1"
     },
@@ -8536,7 +8116,7 @@
       "salaryMax": 45760,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T15:54:15.676Z",
+      "postedAt": "2026-12-03T00:17:18.363Z",
       "firstIndexedAt": "2026-12-03T11:30:28.043Z",
       "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/Security-Vulnerability-Intern_R0039811"
     },
@@ -8596,7 +8176,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-03T01:24:19.542Z",
+      "postedAt": "2026-12-02T18:39:27.147Z",
       "firstIndexedAt": "2026-12-03T06:21:08.762Z",
       "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019"
     },
@@ -8736,21 +8316,6 @@
       "url": "https://ardmoreroderick.applytojob.com/apply/UCLcH7OU2d/MEP-Design-Intern2612220JCI02"
     },
     {
-      "id": "d9a79d7c-2b7d-4939-8be9-b9c4ea2fb9b1",
-      "title": "Intern, IT Computer Science - Data Analytics",
-      "company": "Moog",
-      "companyDomain": "moog.com",
-      "location": "Buffalo, NY",
-      "remoteType": "hybrid",
-      "salaryMin": 48880,
-      "salaryMax": 64480,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T13:31:48.885Z",
-      "firstIndexedAt": "2026-12-03T03:00:13.371Z",
-      "url": "https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766"
-    },
-    {
       "id": "370caebe-32f3-466f-ac1b-0427953c33fa",
       "title": "Summer 2027 Intern - IT Software Engineer",
       "company": "West Bend Insurance Company",
@@ -8881,7 +8446,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T00:23:42.278Z",
+      "postedAt": "2026-12-04T06:31:17.985Z",
       "firstIndexedAt": "2026-12-03T00:55:38.551Z",
       "url": "https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---IT--Infrastructure--Analytics--AI-_R26622-1"
     },
@@ -8896,7 +8461,7 @@
       "salaryMax": 64480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T00:23:42.359Z",
+      "postedAt": "2026-12-04T06:31:17.985Z",
       "firstIndexedAt": "2026-12-03T00:55:38.551Z",
       "url": "https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Cybersecurity_R26617-1"
     },
@@ -8911,7 +8476,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T18:08:27.561Z",
+      "postedAt": "2026-12-05T06:16:15.855Z",
       "firstIndexedAt": "2026-12-03T00:47:53.579Z",
       "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224"
     },
@@ -8950,13 +8515,13 @@
       "title": "Cyber Security - 2027 Summer Internship (Chicago Hybrid)",
       "company": "Motorola Solutions",
       "companyDomain": "motorolasolutions.com",
-      "location": "Chicago, IL, More...",
+      "location": "Chicago, IL; Schaumburg, IL",
       "remoteType": "hybrid",
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T19:22:02.805Z",
+      "postedAt": "2026-12-02T23:52:27.978Z",
       "firstIndexedAt": "2026-12-02T22:05:51.479Z",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344"
     },
@@ -9136,7 +8701,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T03:37:49.155Z",
+      "postedAt": "2026-12-09T04:24:28.249Z",
       "firstIndexedAt": "2026-12-02T06:15:08.355Z",
       "url": "https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040"
     },
@@ -9151,7 +8716,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-02T03:37:49.197Z",
+      "postedAt": "2026-12-02T04:24:28.088Z",
       "firstIndexedAt": "2026-12-02T06:15:08.355Z",
       "url": "https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038"
     },
@@ -9166,7 +8731,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-09T03:37:48.947Z",
+      "postedAt": "2026-12-09T04:24:28.065Z",
       "firstIndexedAt": "2026-12-02T06:15:08.355Z",
       "url": "https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1"
     },
@@ -9246,36 +8811,6 @@
       "url": "https://boards.greenhouse.io/minitab/jobs/8200393003"
     },
     {
-      "id": "d83e8610-9ec9-4944-8299-ed4aa62ed28b",
-      "title": "Robotics Intern, Mobile Manipulation",
-      "company": "Toyota Research Institute",
-      "companyDomain": "tri.global",
-      "location": "Los Altos, CA",
-      "remoteType": "hybrid",
-      "salaryMin": 93600,
-      "salaryMax": 135200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T16:52:45.000Z",
-      "firstIndexedAt": "2026-12-02T03:07:51.035Z",
-      "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72"
-    },
-    {
-      "id": "facdf907-6479-4b7a-8e60-b2e2076cfcbd",
-      "title": "Interior Design Intern",
-      "company": "AECOM",
-      "companyDomain": "aecom.com",
-      "location": "Chicago, IL",
-      "remoteType": "onsite",
-      "salaryMin": 43680,
-      "salaryMax": 45760,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T11:01:00.000Z",
-      "firstIndexedAt": "2026-12-02T03:07:51.035Z",
-      "url": "https://jobs.smartrecruiters.com/aecom2/744000164341558"
-    },
-    {
       "id": "6ec269fa-54f3-4a7a-b0e3-4d7a0fd6d248",
       "title": "Content Production Intern Spring 2027",
       "company": "J/PR",
@@ -9304,21 +8839,6 @@
       "postedAt": "2026-12-01T12:03:46.000Z",
       "firstIndexedAt": "2026-12-02T02:41:44.875Z",
       "url": "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/wyoming-michigan/na-category-insights-analyst-intern_r-57366-2"
-    },
-    {
-      "id": "bb894278-cc4c-4943-b745-b71b48ff42a4",
-      "title": "Creative Intern - AI + Automation - Summer 2027 - Diablo Tools",
-      "company": "Diablo Tools",
-      "companyDomain": "diablotools.com",
-      "location": "251 Armour Dr NE, Atlanta, GA 30324, USA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-01T13:23:36.000Z",
-      "firstIndexedAt": "2026-12-02T02:35:20.082Z",
-      "url": "https://jobs.smartrecruiters.com/boschgroup/744000164346496"
     },
     {
       "id": "0895f814-5608-4bbf-a128-ae8808daf0ab",
@@ -9436,7 +8956,7 @@
       "salaryMax": 65000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T22:09:02.740Z",
+      "postedAt": "2026-12-02T03:46:57.760Z",
       "firstIndexedAt": "2026-12-01T20:17:23.834Z",
       "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735"
     },
@@ -9451,7 +8971,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-02T00:03:51.318Z",
+      "postedAt": "2026-12-02T01:26:57.667Z",
       "firstIndexedAt": "2026-12-01T20:02:37.210Z",
       "url": "https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977"
     },
@@ -9486,21 +9006,6 @@
       "url": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Mechanical-Design-Engineer-Intern_R-101374"
     },
     {
-      "id": "7b981290-a7aa-444d-877d-42ad88a6df03",
-      "title": "Data Internship (Spring 2027)",
-      "company": "Nebraskastatecareers",
-      "companyDomain": "nebraskastatecareers.com",
-      "location": "Lincoln, NE",
-      "remoteType": "onsite",
-      "salaryMin": 31200,
-      "salaryMax": 31200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T23:48:50.920Z",
-      "firstIndexedAt": "2026-12-01T18:22:38.671Z",
-      "url": "https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1"
-    },
-    {
       "id": "1d0c18c4-df5e-4cf5-b804-74a6323b76a4",
       "title": "DOD SkillBridge Intern - Software Engineering",
       "company": "Amentum",
@@ -9511,7 +9016,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T16:23:36.882Z",
+      "postedAt": "2026-12-02T06:54:41.385Z",
       "firstIndexedAt": "2026-12-01T17:41:53.232Z",
       "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161"
     },
@@ -9556,7 +9061,7 @@
       "salaryMax": 55120,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T15:45:13.069Z",
+      "postedAt": "2026-12-01T18:48:37.723Z",
       "firstIndexedAt": "2026-12-01T16:59:59.224Z",
       "url": "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Warminster-PA/HSS-Automation-Engineer-Intern_JR0049960"
     },
@@ -9571,7 +9076,7 @@
       "salaryMax": 74880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T20:03:35.713Z",
+      "postedAt": "2026-12-10T04:30:53.141Z",
       "firstIndexedAt": "2026-12-01T16:58:58.613Z",
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804"
     },
@@ -9586,7 +9091,7 @@
       "salaryMax": 70803,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T00:50:14.985Z",
+      "postedAt": "2026-12-02T06:22:37.504Z",
       "firstIndexedAt": "2026-12-01T16:55:24.548Z",
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295"
     },
@@ -9616,7 +9121,7 @@
       "salaryMax": 35360,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T20:24:23.167Z",
+      "postedAt": "2026-12-01T21:18:41.747Z",
       "firstIndexedAt": "2026-12-01T14:08:15.554Z",
       "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2"
     },
@@ -9631,7 +9136,7 @@
       "salaryMax": 35360,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T20:24:23.167Z",
+      "postedAt": "2026-12-01T21:18:41.489Z",
       "firstIndexedAt": "2026-12-01T14:08:15.554Z",
       "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3"
     },
@@ -9706,9 +9211,9 @@
       "salaryMax": 178880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T22:46:13.112Z",
+      "postedAt": "2026-12-01T01:48:23.344Z",
       "firstIndexedAt": "2026-12-01T01:22:51.339Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120"
     },
     {
       "id": "2423cb98-334b-468e-9017-ada6d2cf4324",
@@ -9721,7 +9226,7 @@
       "salaryMax": 101920,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-01T01:24:19.542Z",
+      "postedAt": "2026-11-30T18:39:27.147Z",
       "firstIndexedAt": "2026-12-01T00:42:43.155Z",
       "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2"
     },
@@ -9766,7 +9271,7 @@
       "salaryMax": 41600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T04:20:57.523Z",
+      "postedAt": "2026-12-01T05:12:24.095Z",
       "firstIndexedAt": "2026-11-30T11:01:26.656Z",
       "url": "https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525"
     },
@@ -9781,7 +9286,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T17:59:27.359Z",
+      "postedAt": "2026-11-30T08:08:08.493Z",
       "firstIndexedAt": "2026-11-30T09:16:34.077Z",
       "url": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---IT-Technician_JR136863"
     },
@@ -9856,9 +9361,24 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-08T18:15:36.342Z",
+      "postedAt": "2026-12-08T18:32:49.523Z",
       "firstIndexedAt": "2026-11-27T03:34:11.596Z",
       "url": "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511"
+    },
+    {
+      "id": "35c66997-d43c-4779-a878-07906f186e36",
+      "title": "SkillBridge: Product Development Intern – CyOps Platform",
+      "company": "Military Spouse Corporate Career Network",
+      "companyDomain": "reyesholdings.com",
+      "location": "Columbia, Maryland, United States",
+      "remoteType": "hybrid",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-26T05:12:54.000Z",
+      "firstIndexedAt": "2026-11-27T02:36:57.208Z",
+      "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=16030&siteid=6098&pagetype=jobdetails&jobid=3400676"
     },
     {
       "id": "1bbbc509-cf1e-4d2a-a030-9b13672d62cc",
@@ -10206,21 +9726,6 @@
       "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008"
     },
     {
-      "id": "346c3016-0c83-47b7-9974-0871e9dc929d",
-      "title": "IT Security Intern",
-      "company": "NHA",
-      "companyDomain": "nhaschoolsitesprod.blob.core.windows.net",
-      "location": "Grand Rapids, MI, United States",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T18:29:14.000Z",
-      "firstIndexedAt": "2026-11-26T08:28:24.381Z",
-      "url": "https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/66346"
-    },
-    {
       "id": "88bf71e8-74ff-4bda-9b68-f59403c0cae7",
       "title": "Product Manager Intern - Innovation",
       "company": "DocuSign",
@@ -10416,21 +9921,6 @@
       "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8107647003"
     },
     {
-      "id": "f7a61851-47cf-4856-9c9d-e62c9271996f",
-      "title": "Data Analyst Intern- Soccer Analytics",
-      "company": "FC Cincinnati",
-      "companyDomain": "fccincinnati.com",
-      "location": "Cincinnati, OH",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-30T14:26:32.000Z",
-      "firstIndexedAt": "2026-11-26T00:31:41.077Z",
-      "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8105405003"
-    },
-    {
       "id": "467bed13-0898-4dcd-881e-7fc35825b66c",
       "title": "Co-Op Opportunity - Automation Engineering",
       "company": "R.E. Mason",
@@ -10504,21 +9994,6 @@
       "postedAt": "2026-10-27T14:17:45.083Z",
       "firstIndexedAt": "2026-11-26T00:16:25.270Z",
       "url": "https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b"
-    },
-    {
-      "id": "e23013f4-31aa-488b-bb75-a6acd941bc43",
-      "title": "Technical Design, Product Development, RTW Internship, Spring 2027",
-      "company": "Khaite",
-      "companyDomain": "khaite.com",
-      "location": "New York, NY",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-19T21:24:14.000Z",
-      "firstIndexedAt": "2026-11-26T00:16:17.012Z",
-      "url": "https://job-boards.greenhouse.io/khaite/jobs/5457636008"
     },
     {
       "id": "ef8a1a2b-4139-49ab-bd73-543a15e08689",
@@ -10866,21 +10341,6 @@
       "url": "https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009"
     },
     {
-      "id": "e15c93c3-bda8-490f-967b-9c803704579a",
-      "title": "Data Scientist Intern",
-      "company": "Jabil Circuit",
-      "companyDomain": "jabil.com",
-      "location": "St. Petersburg/Tampa, FL",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-25T12:44:01.813Z",
-      "firstIndexedAt": "2026-11-25T22:15:17.424Z",
-      "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Data-Scientist-Intern_J2468236"
-    },
-    {
       "id": "21cca95f-66a3-43fc-baa4-418155d11672",
       "title": "Intern, Product Development",
       "company": "Hourglass Cosmetics",
@@ -10966,7 +10426,7 @@
       "salaryMax": 65000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:09:02.740Z",
+      "postedAt": "2026-11-26T03:46:58.738Z",
       "firstIndexedAt": "2026-11-25T20:18:38.076Z",
       "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504"
     },
@@ -11041,7 +10501,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-22T22:26:03.416Z",
+      "postedAt": "2026-11-23T05:43:55.713Z",
       "firstIndexedAt": "2026-11-25T06:49:53.483Z",
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/Networking---Cybersecurity-Intern_1214058"
     },
@@ -11131,7 +10591,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T20:29:17.768Z",
+      "postedAt": "2026-11-25T01:21:07.415Z",
       "firstIndexedAt": "2026-11-24T22:35:38.240Z",
       "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Security-Services-Intern_REQ_0000084602-1"
     },
@@ -11476,7 +10936,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T02:02:29.727Z",
+      "postedAt": "2026-11-23T14:25:20.339Z",
       "firstIndexedAt": "2026-11-24T04:03:15.057Z",
       "url": "https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251"
     },
@@ -11491,7 +10951,7 @@
       "salaryMax": 66560,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T04:28:17.955Z",
+      "postedAt": "2026-11-23T19:36:17.560Z",
       "firstIndexedAt": "2026-11-23T18:01:51.975Z",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2"
     },
@@ -11506,7 +10966,7 @@
       "salaryMax": 86950,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T05:57:01.393Z",
+      "postedAt": "2026-12-08T05:10:13.162Z",
       "firstIndexedAt": "2026-11-23T16:35:30.386Z",
       "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Clarksburg-WV/System-Administration-Cybersecurity-Intern_R-00197267"
     },
@@ -11536,7 +10996,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-19T21:38:11.032Z",
+      "postedAt": "2026-11-19T22:51:32.090Z",
       "firstIndexedAt": "2026-11-22T23:57:08.025Z",
       "url": "https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971"
     },
@@ -11551,7 +11011,7 @@
       "salaryMax": 104400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T20:09:14.120Z",
+      "postedAt": "2026-11-21T02:55:20.019Z",
       "firstIndexedAt": "2026-11-22T06:27:53.967Z",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606"
     },
@@ -11581,7 +11041,7 @@
       "salaryMax": 56160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T20:39:52.249Z",
+      "postedAt": "2026-11-21T06:47:44.324Z",
       "firstIndexedAt": "2026-11-22T00:06:12.025Z",
       "url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Automation-Intern_R20929"
     },
@@ -11596,7 +11056,7 @@
       "salaryMax": 122200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T01:52:07.163Z",
+      "postedAt": "2026-11-19T20:12:22.886Z",
       "firstIndexedAt": "2026-11-21T16:41:11.205Z",
       "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1"
     },
@@ -11611,7 +11071,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T14:42:14.985Z",
+      "postedAt": "2026-11-19T14:53:15.338Z",
       "firstIndexedAt": "2026-11-21T16:25:56.532Z",
       "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Game-Design--Systems-Design-_R028377"
     },
@@ -11671,7 +11131,7 @@
       "salaryMax": 106080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T12:03:15.991Z",
+      "postedAt": "2026-11-20T22:12:50.857Z",
       "firstIndexedAt": "2026-11-21T03:30:09.626Z",
       "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166"
     },
@@ -11716,7 +11176,7 @@
       "salaryMax": 79040,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T19:44:50.158Z",
+      "postedAt": "2026-11-20T09:11:45.619Z",
       "firstIndexedAt": "2026-11-20T23:08:41.754Z",
       "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175"
     },
@@ -11806,7 +11266,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-19T22:26:03.416Z",
+      "postedAt": "2026-11-19T12:20:33.926Z",
       "firstIndexedAt": "2026-11-20T10:31:49.399Z",
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California/AI-Engineering-Technical-Intern_1218702"
     },
@@ -11821,7 +11281,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T22:26:03.416Z",
+      "postedAt": "2026-11-20T05:43:55.713Z",
       "firstIndexedAt": "2026-11-20T10:31:49.399Z",
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207"
     },
@@ -11866,7 +11326,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T20:03:38.607Z",
+      "postedAt": "2026-11-20T04:30:59.531Z",
       "firstIndexedAt": "2026-11-20T09:32:29.999Z",
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409"
     },
@@ -11901,21 +11361,6 @@
       "url": "https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007"
     },
     {
-      "id": "8d869b13-521f-45a9-bdcc-2aacdccfae27",
-      "title": "Summer 2027 Network Cybersecurity Engineer Undergraduate Intern",
-      "company": "Highmark Health",
-      "companyDomain": "highmark.com",
-      "location": "PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington; NC, Working at Home - N Carolina; LA, Working at Home - Louisiana (+46 more)",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T02:57:59.628Z",
-      "firstIndexedAt": "2026-11-20T06:12:51.822Z",
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/Highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Network-Cybersecurity-Engineer-Undergraduate-Intern_J287453"
-    },
-    {
       "id": "12c70582-3ad8-423c-b47b-d845ac6c0822",
       "title": "Finance AI Engineering Intern - Summer 2027",
       "company": "Nvidia",
@@ -11926,9 +11371,9 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.346Z",
       "firstIndexedAt": "2026-11-20T05:50:24.149Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131"
     },
     {
       "id": "cc7e4600-2dea-4ffd-9263-dcc76fb91b77",
@@ -11941,9 +11386,9 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.346Z",
       "firstIndexedAt": "2026-11-20T05:50:24.149Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639"
     },
     {
       "id": "11922bc2-8417-4fb6-a36c-9a0f9647f75e",
@@ -12076,7 +11521,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T15:32:55.558Z",
+      "postedAt": "2026-11-20T04:34:34.264Z",
       "firstIndexedAt": "2026-11-19T19:41:04.000Z",
       "url": "https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450"
     },
@@ -12106,7 +11551,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T21:15:02.794Z",
+      "postedAt": "2026-11-18T01:12:57.489Z",
       "firstIndexedAt": "2026-11-19T14:40:41.286Z",
       "url": "https://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795"
     },
@@ -12121,7 +11566,7 @@
       "salaryMax": 74880,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T23:36:49.322Z",
+      "postedAt": "2026-11-20T05:27:35.743Z",
       "firstIndexedAt": "2026-11-19T10:56:01.764Z",
       "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015"
     },
@@ -12211,7 +11656,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T22:42:59.737Z",
+      "postedAt": "2026-11-18T23:53:04.476Z",
       "firstIndexedAt": "2026-11-19T01:57:13.647Z",
       "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1"
     },
@@ -12226,7 +11671,7 @@
       "salaryMax": 77480,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T07:19:37.520Z",
+      "postedAt": "2026-11-19T07:31:08.477Z",
       "firstIndexedAt": "2026-11-18T22:27:09.171Z",
       "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387"
     },
@@ -12241,7 +11686,7 @@
       "salaryMax": 93600,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-12T04:44:37.325Z",
+      "postedAt": "2026-12-12T04:54:29.689Z",
       "firstIndexedAt": "2026-11-18T22:11:29.304Z",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664"
     },
@@ -12256,7 +11701,7 @@
       "salaryMax": 45760,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-11-18T15:54:15.785Z",
+      "postedAt": "2026-11-19T00:17:18.363Z",
       "firstIndexedAt": "2026-11-18T21:36:02.269Z",
       "url": "https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542"
     },
@@ -12271,7 +11716,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T01:44:28.018Z",
+      "postedAt": "2026-11-18T15:41:46.542Z",
       "firstIndexedAt": "2026-11-18T21:33:42.743Z",
       "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617"
     },
@@ -12286,7 +11731,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T18:36:38.310Z",
+      "postedAt": "2026-11-19T00:56:10.205Z",
       "firstIndexedAt": "2026-11-18T20:57:31.873Z",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications-Intern_R269555"
     },
@@ -12316,7 +11761,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-11-18T17:33:26.814Z",
+      "postedAt": "2026-11-19T07:49:33.629Z",
       "firstIndexedAt": "2026-11-18T20:04:49.547Z",
       "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666"
     },
@@ -12346,24 +11791,9 @@
       "salaryMax": 75088,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T22:42:30.839Z",
+      "postedAt": "2026-11-19T04:23:44.846Z",
       "firstIndexedAt": "2026-11-18T19:45:26.745Z",
       "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Response-Intern---Summer-2026_35062-1"
-    },
-    {
-      "id": "0180d095-2cfd-4d5a-8660-4b11f734c9ef",
-      "title": "AI Engineering Intern - Full-time Internship (Jan - June 2027)",
-      "company": "State Street",
-      "companyDomain": "statestreet.com",
-      "location": "Cambridge, Massachusetts",
-      "remoteType": null,
-      "salaryMin": 41600,
-      "salaryMax": 65000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-10T03:47:08.699Z",
-      "firstIndexedAt": "2026-11-18T19:31:30.224Z",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273"
     },
     {
       "id": "5d6d4d6a-415c-4a2d-843c-9417ce75ef10",
@@ -12376,7 +11806,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-18T15:40:11.976Z",
+      "postedAt": "2026-11-18T16:56:47.664Z",
       "firstIndexedAt": "2026-11-18T19:30:57.640Z",
       "url": "https://amat.wd1.myworkdayjobs.com/external/job/GloucesterMA/XMLNAME-2027-Spring-System-Data-Scientist--Analyst-Co-op--MS-or-Phd---Gloucester--MA_R2632175"
     },
@@ -12391,7 +11821,7 @@
       "salaryMax": 53040,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T19:53:04.443Z",
+      "postedAt": "2026-11-18T20:55:12.791Z",
       "firstIndexedAt": "2026-11-18T18:52:30.846Z",
       "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/York-Pennsylvania-United-States-of-America/Air-Handling-Application---Project-Engineering-Intern_WD30285140"
     },
@@ -12421,7 +11851,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T18:36:38.310Z",
+      "postedAt": "2026-11-19T00:56:10.205Z",
       "firstIndexedAt": "2026-11-18T17:56:39.666Z",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552"
     },
@@ -12436,7 +11866,7 @@
       "salaryMax": 85280,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T18:36:38.310Z",
+      "postedAt": "2026-11-19T00:56:10.205Z",
       "firstIndexedAt": "2026-11-18T17:56:39.666Z",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R269550-1"
     },
@@ -12496,7 +11926,7 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T21:51:03.702Z",
+      "postedAt": "2026-11-17T23:08:20.079Z",
       "firstIndexedAt": "2026-11-18T13:02:33.694Z",
       "url": "https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Information-Technology---Quality-Engineering-Intern--Hybrid-_R-012330"
     },
@@ -12511,7 +11941,7 @@
       "salaryMax": 112944,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T18:46:10.294Z",
+      "postedAt": "2026-11-16T23:27:06.265Z",
       "firstIndexedAt": "2026-11-18T12:27:46.239Z",
       "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771"
     },
@@ -12526,7 +11956,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T16:23:36.882Z",
+      "postedAt": "2026-11-18T06:54:41.386Z",
       "firstIndexedAt": "2026-11-18T10:06:37.091Z",
       "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/DoD-SkillBridge-Internship---Cybersecurity-Software-and-Systems-Engineer_R0175558-1"
     },
@@ -12601,7 +12031,7 @@
       "salaryMax": 65000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T22:09:02.740Z",
+      "postedAt": "2026-12-08T03:46:56.368Z",
       "firstIndexedAt": "2026-11-17T20:25:32.090Z",
       "url": "https://statestreet.wd1.myworkdayjobs.com/global/job/Princeton-New-Jersey/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235"
     },
@@ -12610,13 +12040,13 @@
       "title": "Intern, Hardware Engineering (Power Motion)",
       "company": "Rockwell Automation",
       "companyDomain": "rockwellautomation.com",
-      "location": "Mequon, Wisconsin, United States",
+      "location": "Mequon, Wisconsin, United States; Eden Prairie, Minnesota, United States",
       "remoteType": "hybrid",
       "salaryMin": 45760,
       "salaryMax": 83200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T04:28:17.955Z",
+      "postedAt": "2026-11-30T19:36:17.559Z",
       "firstIndexedAt": "2026-11-17T19:53:45.897Z",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-2"
     },
@@ -12631,7 +12061,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T17:07:19.864Z",
+      "postedAt": "2026-11-17T18:49:13.953Z",
       "firstIndexedAt": "2026-11-17T19:00:19.924Z",
       "url": "https://iff.wd5.myworkdayjobs.com/IFF_Careers/job/South-Brunswick-NJ-USA/Intern_R23225"
     },
@@ -12661,7 +12091,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T23:26:48.049Z",
+      "postedAt": "2026-11-17T01:11:51.216Z",
       "firstIndexedAt": "2026-11-17T16:12:19.394Z",
       "url": "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020"
     },
@@ -12856,7 +12286,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T14:42:14.917Z",
+      "postedAt": "2026-11-16T14:53:15.306Z",
       "firstIndexedAt": "2026-11-17T02:54:21.744Z",
       "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358"
     },
@@ -12871,7 +12301,7 @@
       "salaryMax": 83824,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T04:38:20.358Z",
+      "postedAt": "2026-11-17T04:46:10.680Z",
       "firstIndexedAt": "2026-11-16T22:30:40.367Z",
       "url": "https://zoetis.wd5.myworkdayjobs.com/broadbean_external/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980"
     },
@@ -12901,7 +12331,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T15:32:55.558Z",
+      "postedAt": "2026-11-17T04:34:34.656Z",
       "firstIndexedAt": "2026-11-16T19:58:56.110Z",
       "url": "https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654"
     },
@@ -12916,7 +12346,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-10T23:50:01.583Z",
+      "postedAt": "2026-12-10T13:03:01.158Z",
       "firstIndexedAt": "2026-11-16T18:22:49.152Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Data-Science--SMAI_JR117444"
     },
@@ -12946,7 +12376,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T04:53:09.397Z",
+      "postedAt": "2026-11-16T06:12:15.464Z",
       "firstIndexedAt": "2026-11-16T04:34:38.975Z",
       "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1"
     },
@@ -13546,24 +12976,9 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T15:26:22.499Z",
+      "postedAt": "2026-11-17T03:14:16.387Z",
       "firstIndexedAt": "2026-11-13T07:47:16.146Z",
       "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875"
-    },
-    {
-      "id": "6a826dab-151a-4e9a-b0c7-d844effc6157",
-      "title": "Power Platform / Copilot Studio Intern – AI - Summer Intern",
-      "company": "Entegris",
-      "companyDomain": "entegris.com",
-      "location": "Aurora, IL",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 62400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-12T17:09:06.752Z",
-      "firstIndexedAt": "2026-11-13T07:47:16.146Z",
-      "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Power-Platform---Copilot-Studio-Intern---AI---Summer-Intern_REQ-15841"
     },
     {
       "id": "323c49b6-404f-4d64-97ea-9702774f449b",
@@ -13786,7 +13201,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T01:50:28.151Z",
+      "postedAt": "2026-12-09T02:00:34.100Z",
       "firstIndexedAt": "2026-11-12T02:35:34.758Z",
       "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055"
     },
@@ -13981,7 +13396,7 @@
       "salaryMax": 83200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T21:44:50.873Z",
+      "postedAt": "2026-12-04T02:38:26.649Z",
       "firstIndexedAt": "2026-11-11T01:49:16.149Z",
       "url": "https://gf.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Process-Integration-Engineering-Intern--Summer-2027-_JR-2605135"
     },
@@ -14056,7 +13471,7 @@
       "salaryMax": 83824,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-03T00:31:08.632Z",
+      "postedAt": "2026-12-02T12:57:16.038Z",
       "firstIndexedAt": "2026-11-10T19:33:28.224Z",
       "url": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1"
     },
@@ -14071,7 +13486,7 @@
       "salaryMax": 83824,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T00:31:08.890Z",
+      "postedAt": "2026-12-02T12:57:16.038Z",
       "firstIndexedAt": "2026-11-10T19:33:28.224Z",
       "url": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/Information-Security-Intern_JR00021994-1"
     },
@@ -14086,7 +13501,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-17T19:44:50.158Z",
+      "postedAt": "2026-11-17T09:11:45.619Z",
       "firstIndexedAt": "2026-11-10T18:51:45.515Z",
       "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106"
     },
@@ -14281,9 +13696,9 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.346Z",
       "firstIndexedAt": "2026-11-09T16:48:48.856Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628"
     },
     {
       "id": "96f95722-e1ad-41f7-8076-34bb40eec11e",
@@ -14386,7 +13801,7 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-08T19:53:58.773Z",
+      "postedAt": "2026-12-08T20:19:48.557Z",
       "firstIndexedAt": "2026-11-07T02:08:29.191Z",
       "url": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--TX--Irving---5601-Executive-Drive/Mechanical-Engineering-Intern--Baggage-Handling-Systems_6692"
     },
@@ -14853,7 +14268,7 @@
       "aiRoleKind": "ai_first",
       "postedAt": "2026-11-05T17:16:58.083Z",
       "firstIndexedAt": "2026-11-05T17:01:04.305Z",
-      "url": "https://paypal.wd1.myworkdayjobs.com/Jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579"
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579"
     },
     {
       "id": "37011855-f370-4a92-962b-a961ee6d2520",
@@ -14971,7 +14386,7 @@
       "salaryMax": 114400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T21:35:51.281Z",
+      "postedAt": "2026-12-11T23:16:59.440Z",
       "firstIndexedAt": "2026-11-04T16:42:33.796Z",
       "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Pharmacy-Growth-and-Innovation-Corporate-Internship---Summer-2027--Graduate-_R1058711-1"
     },
@@ -15196,7 +14611,7 @@
       "salaryMax": 66810,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-09T00:50:14.985Z",
+      "postedAt": "2026-12-09T06:22:37.504Z",
       "firstIndexedAt": "2026-11-03T20:42:00.553Z",
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195"
     },
@@ -15261,6 +14676,21 @@
       "url": "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Santa-Clara-CA/Hardware-Signal-Integrity-Intern--MS---Summer-2027_2603877-1"
     },
     {
+      "id": "39dbe21a-370e-4223-984e-9a8e67686305",
+      "title": "Global Education Intern (Summer 2027 Internship)",
+      "company": "Motorola Solutions",
+      "companyDomain": "motorolasolutions.com",
+      "location": "Chicago, IL; Indiana Remote Work; Schaumburg, IL",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-11-25T23:52:31.202Z",
+      "firstIndexedAt": "2026-11-03T18:19:27.963Z",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Global-Education-Intern--Summer-2027-Internship-_R70403"
+    },
+    {
       "id": "f029e3cb-d324-407a-917c-5cfa87c4b8fc",
       "title": "Security Operations Intern",
       "company": "Two Six Technologies",
@@ -15289,21 +14719,6 @@
       "postedAt": "2026-11-02T20:54:23.000Z",
       "firstIndexedAt": "2026-11-03T16:45:28.524Z",
       "url": "https://job-boards.greenhouse.io/divergent/jobs/5393537008"
-    },
-    {
-      "id": "77e7e080-7d59-4496-b19e-7476f07ba85d",
-      "title": "2027 Summer Internship (US) - Software Engineer",
-      "company": "Zebra",
-      "companyDomain": "zebra.com",
-      "location": "Holtsville, New York",
-      "remoteType": "hybrid",
-      "salaryMin": 62400,
-      "salaryMax": 84240,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-10T01:50:28.460Z",
-      "firstIndexedAt": "2026-11-03T12:09:05.922Z",
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626"
     },
     {
       "id": "4c884568-4be3-4558-baec-97081b14cbef",
@@ -15349,21 +14764,6 @@
       "postedAt": "2026-10-31T02:22:15.907Z",
       "firstIndexedAt": "2026-11-01T21:15:32.065Z",
       "url": "https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c"
-    },
-    {
-      "id": "bf234ad9-2703-4998-ac85-8505e72acb29",
-      "title": "Healthcare Analytics Internship (Wisconsin Health Plan)-Freshman Or Sophomore",
-      "company": "Molina",
-      "companyDomain": "careers.molinahealthcare.com",
-      "location": "WI, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T19:56:07.000Z",
-      "firstIndexedAt": "2026-11-01T13:30:45.064Z",
-      "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040143"
     },
     {
       "id": "63990f29-27a2-4e9c-a8e7-3782b87b93ca",
@@ -15721,9 +15121,9 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.345Z",
       "firstIndexedAt": "2026-10-29T22:45:54.911Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799"
     },
     {
       "id": "f71e14ec-fcaa-4ce5-91a8-d3e3dc60fa2e",
@@ -15961,24 +15361,9 @@
       "salaryMax": 57803,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T00:50:14.985Z",
+      "postedAt": "2026-12-03T06:22:37.504Z",
       "firstIndexedAt": "2026-10-29T02:50:14.966Z",
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Video-Production-Intern_R58174"
-    },
-    {
-      "id": "4824ed2b-50b1-41ab-862d-8e93253aac8f",
-      "title": "Summer 2027 Business Intelligence Analyst Intern- Master's (Santa Clara, CA)",
-      "company": "Applied Materials",
-      "companyDomain": "appliedmaterials.com",
-      "location": "Santa Clara,CA",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-28T22:12:15.373Z",
-      "firstIndexedAt": "2026-10-29T01:23:45.982Z",
-      "url": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Business-Intelligence-Analyst-Intern--Master-s--Santa-Clara--CA-_R2627411"
     },
     {
       "id": "51b81c5c-22b0-4472-9159-9960d3a305fe",
@@ -15991,7 +15376,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T15:40:11.976Z",
+      "postedAt": "2026-11-19T16:56:47.664Z",
       "firstIndexedAt": "2026-10-29T01:23:45.982Z",
       "url": "https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652"
     },
@@ -16231,7 +15616,7 @@
       "salaryMax": 116106,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T23:50:01.584Z",
+      "postedAt": "2026-12-07T13:03:01.159Z",
       "firstIndexedAt": "2026-10-28T04:17:38.777Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941"
     },
@@ -16249,21 +15634,6 @@
       "postedAt": "2026-10-27T20:10:40.788Z",
       "firstIndexedAt": "2026-10-28T04:17:38.777Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---NAND-Storage-Strategic-Roadmap-Planning_JR115838"
-    },
-    {
-      "id": "0fba23a8-1aed-4160-a504-8b04c0799159",
-      "title": "Building Automation Field Engineer Intern - Summer",
-      "company": "Carrier",
-      "companyDomain": "corporate.carrier.com",
-      "location": "CAG16: AL Georgia (ATL), 1975 Vaughn Road, Kennesaw, GA, 30144 USA",
-      "remoteType": "onsite",
-      "salaryMin": 43500,
-      "salaryMax": 87500,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-21T02:32:57.428Z",
-      "firstIndexedAt": "2026-10-28T02:33:02.013Z",
-      "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAG16-AL-Georgia-ATL-1975-Vaughn-Road-Kennesaw-GA-30144-USA/Building-Automation-Field-Engineer-Intern---Summer_30220863"
     },
     {
       "id": "2325ba4d-aecc-4966-ba14-c5fd36617a1c",
@@ -16546,7 +15916,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T19:44:50.157Z",
+      "postedAt": "2026-12-02T09:11:45.619Z",
       "firstIndexedAt": "2026-10-24T01:05:32.299Z",
       "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Undergrad-Intern_R017011"
     },
@@ -16639,6 +16009,21 @@
       "postedAt": "2026-10-22T19:17:18.000Z",
       "firstIndexedAt": "2026-10-23T18:00:35.369Z",
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002"
+    },
+    {
+      "id": "3e9c5aaa-e873-49f3-b01c-90b434a35a5a",
+      "title": "Product Engineering Intern - Summer 2027",
+      "company": "Advanced Quality ...",
+      "companyDomain": "yanfeng.com",
+      "location": "Novi, MI, United States",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-10-23T15:08:51.000Z",
+      "firstIndexedAt": "2026-10-23T16:47:08.142Z",
+      "url": "https://fa-epuh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20263653"
     },
     {
       "id": "1866b5ba-faee-49cd-9eea-12359c60a131",
@@ -16956,6 +16341,21 @@
       "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/XMLNAME--Year-Round--Graduate-Intern---Marine-Hydrokinetic-Data-Curation_R14565"
     },
     {
+      "id": "2c772352-417a-4b11-bc6e-21168314cade",
+      "title": "Intern Software Engineering",
+      "company": "Light & Wonder",
+      "companyDomain": "lightandwonder.com",
+      "location": "Las Vegas, NV",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-15T04:58:19.583Z",
+      "firstIndexedAt": "2026-10-22T02:37:33.744Z",
+      "url": "https://lnw.wd5.myworkdayjobs.com/LightWonderExternalCareers/job/Las-Vegas-NV/Intern-Software-Engineering_R322982"
+    },
+    {
       "id": "898fe2ab-b3d0-4f43-a53c-2cea5282de45",
       "title": "Security Engineer Posture Management, Intern (Summer 2027)",
       "company": "Meta",
@@ -16999,21 +16399,6 @@
       "postedAt": null,
       "firstIndexedAt": "2026-10-22T00:42:50.281Z",
       "url": "https://www.metacareers.com/profile/job_details/1677981003713152"
-    },
-    {
-      "id": "f3ceea9a-bfe1-46da-ae27-688fd144a542",
-      "title": "Product Security Engineer, Intern (Summer 2027)",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Menlo Park, CA",
-      "remoteType": "onsite",
-      "salaryMin": 87756,
-      "salaryMax": 135516,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": null,
-      "firstIndexedAt": "2026-10-22T00:42:50.281Z",
-      "url": "https://www.metacareers.com/profile/job_details/2535222523640873"
     },
     {
       "id": "a91e4822-f8ad-4a19-a3c5-0d3c66abf678",
@@ -17101,7 +16486,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-16T19:44:50.158Z",
+      "postedAt": "2026-11-16T09:11:45.619Z",
       "firstIndexedAt": "2026-10-21T21:35:03.819Z",
       "url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Hardware-Security-Engineering-Grad-Intern_R016953"
     },
@@ -17361,21 +16746,6 @@
       "url": "https://jobs.keysight.com/jobs/54887?lang=en-us"
     },
     {
-      "id": "1227172d-44e6-4c39-861a-b0f2e97210fd",
-      "title": "Software Engineer (Security) - Intern (Winter 2027)",
-      "company": "Ciena",
-      "companyDomain": "ciena.com",
-      "location": "Atlanta",
-      "remoteType": null,
-      "salaryMin": 56160,
-      "salaryMax": 78000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-20T16:51:27.513Z",
-      "firstIndexedAt": "2026-10-20T21:17:23.950Z",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Software-Engineer--Security----Intern--Winter-2027-_R031926"
-    },
-    {
       "id": "32e42a76-877a-4f4c-ae22-c44e12ef7c24",
       "title": "Software Tools Engineering Intern",
       "company": "Analog Devices",
@@ -17436,19 +16806,19 @@
       "url": "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3371"
     },
     {
-      "id": "a66a7a43-c610-4708-9a93-f98f2779a91f",
-      "title": "Summer 2027 Intern - Technical Content Creation",
-      "company": "Manitowoc",
-      "companyDomain": "manitowoc.com",
-      "location": "Shady Grove, PA, United States",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
+      "id": "15a9f6e0-850d-4fa8-b543-ba5e0b27198f",
+      "title": "Part time Software Engineer Co-op (Remote)",
+      "company": "RTX (Raytheon)",
+      "companyDomain": "rtx.com",
+      "location": "US-CO-AURORA-S75 ~ 16800 E Centretech Pkwy ~ BLDG S75",
+      "remoteType": "remote",
+      "salaryMin": 37000,
+      "salaryMax": 82000,
+      "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-20T12:28:52.000Z",
-      "firstIndexedAt": "2026-10-20T19:15:29.912Z",
-      "url": "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3327"
+      "postedAt": "2026-12-15T02:00:34.098Z",
+      "firstIndexedAt": "2026-10-20T19:05:46.225Z",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-time-Software-Engineer-Co-op--Remote-_01883452"
     },
     {
       "id": "cf1f767c-6e62-43ab-b460-8e467dc32bcd",
@@ -17631,36 +17001,6 @@
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997"
     },
     {
-      "id": "8111e96d-84b2-4508-b7b3-7eaabbe0fb19",
-      "title": "Softgoods Product Design Engineering Intern",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Sunnyvale, CAFacebook Reality LabsInternship - Engineering, Tech & DesignHardwareEngineering",
-      "remoteType": null,
-      "salaryMin": 80256,
-      "salaryMax": 142560,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": null,
-      "firstIndexedAt": "2026-10-20T00:11:25.241Z",
-      "url": "https://www.metacareers.com/profile/job_details/1111723361506997"
-    },
-    {
-      "id": "d2525d33-15e1-40a4-9189-a5c5bbd88eb1",
-      "title": "Optical Engineering AI and Data Analytics Intern",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Sunnyvale, CAFacebook Reality LabsInternship - Engineering, Tech & DesignHardwareEngineering",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_explicit",
-      "postedAt": null,
-      "firstIndexedAt": "2026-10-20T00:11:25.241Z",
-      "url": "https://www.metacareers.com/profile/job_details/1851348099357899"
-    },
-    {
       "id": "039d5123-4071-449d-addc-deb0e60ad9b3",
       "title": "Product Manager MBA Intern, Enterprise AI - Summer 2027",
       "company": "Nvidia",
@@ -17671,9 +17011,9 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.345Z",
       "firstIndexedAt": "2026-10-19T22:21:47.786Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707"
     },
     {
       "id": "776f7889-dd10-4aaf-be0b-074ff9cdc100",
@@ -17886,36 +17226,6 @@
       "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4744391005"
     },
     {
-      "id": "8e336c80-02d3-48a0-b370-6ff96fb63d08",
-      "title": "Hardware Engineer Intern, Camera & Sensing Architecture",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Sunnyvale, CA",
-      "remoteType": null,
-      "salaryMin": 80256,
-      "salaryMax": 142560,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": null,
-      "firstIndexedAt": "2026-10-16T08:54:43.706Z",
-      "url": "https://www.metacareers.com/profile/job_details/29216393121298039"
-    },
-    {
-      "id": "a1d8860b-def3-4aaf-9766-6485b633f15d",
-      "title": "Structural Design Engineer - FEA (Intern)",
-      "company": "Meta",
-      "companyDomain": "meta.com",
-      "location": "Sunnyvale, CA",
-      "remoteType": null,
-      "salaryMin": 87756,
-      "salaryMax": 152004,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": null,
-      "firstIndexedAt": "2026-10-16T08:54:43.706Z",
-      "url": "https://www.metacareers.com/profile/job_details/1763344164969127"
-    },
-    {
       "id": "1f83e2c3-9e4b-411f-be6f-c658045d25a8",
       "title": "2027 Summer Intern, AI/ML Engineer, Mapping (Masters)",
       "company": "General Motors",
@@ -17986,7 +17296,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-02T01:48:47.130Z",
+      "postedAt": "2026-12-02T06:37:03.381Z",
       "firstIndexedAt": "2026-10-16T02:23:00.404Z",
       "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200"
     },
@@ -18106,9 +17416,9 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.346Z",
       "firstIndexedAt": "2026-10-15T16:09:00.338Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905"
     },
     {
       "id": "bf335414-a528-442f-b887-03135932d3cb",
@@ -18229,21 +17539,6 @@
       "postedAt": "2026-10-14T04:00:00.000Z",
       "firstIndexedAt": "2026-10-14T21:01:06.032Z",
       "url": "https://careers-peraton.icims.com/jobs/172378/mission-systems-software-%26-edge-computing-intern---norman%2c-ok/job"
-    },
-    {
-      "id": "7d7408d4-3a36-4211-abd3-b8cb2b2bfbed",
-      "title": "Machine Learning Engineering Intern, Summer 2027",
-      "company": "Wing",
-      "companyDomain": "wing.com",
-      "location": "Palo Alto, California",
-      "remoteType": "hybrid",
-      "salaryMin": 128000,
-      "salaryMax": 135000,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-10-13T22:00:01.000Z",
-      "firstIndexedAt": "2026-10-14T20:45:10.501Z",
-      "url": "https://wing.com/careers/8872479002?gh_jid=8872479002"
     },
     {
       "id": "09ebd74e-304d-4b5e-ab79-251c4bda290c",
@@ -18526,7 +17821,7 @@
       "salaryMax": 126880,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-25T00:11:37.654Z",
+      "postedAt": "2026-11-25T03:37:59.648Z",
       "firstIndexedAt": "2026-10-13T19:21:49.197Z",
       "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Applied-Science-Intern---PhD---2027---Austin--San-Jose--Seattle_R-110382-1"
     },
@@ -18571,7 +17866,7 @@
       "salaryMax": 95680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T22:26:03.416Z",
+      "postedAt": "2026-11-25T05:43:55.713Z",
       "firstIndexedAt": "2026-10-13T16:26:00.917Z",
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Firmware-Engineering-Intern_1214254"
     },
@@ -18756,21 +18051,6 @@
       "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719517006"
     },
     {
-      "id": "0ff7d1ec-3239-40d8-948c-7d1c006f38fa",
-      "title": "Data Science Intern",
-      "company": "Sagesure",
-      "companyDomain": "sagesure.com",
-      "location": "Jersey City, New Jersey, United States",
-      "remoteType": null,
-      "salaryMin": 62400,
-      "salaryMax": 62400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-09T20:51:40.000Z",
-      "firstIndexedAt": "2026-10-11T04:30:29.654Z",
-      "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719539006"
-    },
-    {
       "id": "5c9e66e9-a130-496d-ab9b-dc4c23dfa173",
       "title": "Data Scientist Intern",
       "company": "Sagesure",
@@ -18826,7 +18106,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T23:50:01.584Z",
+      "postedAt": "2026-12-03T13:03:01.160Z",
       "firstIndexedAt": "2026-10-10T20:18:50.324Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941"
     },
@@ -19201,7 +18481,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-18T19:53:04.443Z",
+      "postedAt": "2026-11-18T20:55:12.239Z",
       "firstIndexedAt": "2026-10-09T15:57:45.345Z",
       "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Software-Engineering-Co-Op_EB00075408"
     },
@@ -19246,7 +18526,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T14:47:57.238Z",
+      "postedAt": "2026-11-30T15:09:37.446Z",
       "firstIndexedAt": "2026-10-09T10:52:17.075Z",
       "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148"
     },
@@ -19291,7 +18571,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T21:35:51.280Z",
+      "postedAt": "2026-12-11T23:16:59.439Z",
       "firstIndexedAt": "2026-10-09T07:22:24.951Z",
       "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Medicare-Business-Analytics-Corporate-Internship---Summer-2027--Undergraduate-_R1052378"
     },
@@ -19506,21 +18786,6 @@
       "url": "https://ats.rippling.com/rippling/jobs/f255bf03-9173-4c0a-8a18-7cc43c27ded8"
     },
     {
-      "id": "459e65ee-8dde-4221-a2b2-7885a54e09bb",
-      "title": "Software Product Management Intern",
-      "company": "HP Inc.",
-      "companyDomain": "hpwolf.com",
-      "location": "Austin, Texas, United States of America; Fort Collins, Colorado, United States of America",
-      "remoteType": "hybrid",
-      "salaryMin": 47840,
-      "salaryMax": 72800,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-08T00:07:37.201Z",
-      "firstIndexedAt": "2026-10-08T02:40:51.103Z",
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Austin-Texas-United-States-of-America/Software-Product-Management-Intern_UNI4516-1"
-    },
-    {
       "id": "8584a1c7-f407-4e26-a036-2ac340dd1797",
       "title": "Product Engineer Intern",
       "company": "Happyrobot.Ai",
@@ -19579,6 +18844,21 @@
       "postedAt": "2026-10-16T13:45:48.309Z",
       "firstIndexedAt": "2026-10-07T21:43:49.626Z",
       "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Product-Planning---Summer-2027---Franklin--TN_R00214298"
+    },
+    {
+      "id": "7e098c08-7559-4075-b13a-b762f0810548",
+      "title": "Software Product Management Intern",
+      "company": "HP Inc.",
+      "companyDomain": "hpwolf.com",
+      "location": "Austin, Texas, United States of America; Fort Collins, Colorado, United States of America",
+      "remoteType": "hybrid",
+      "salaryMin": 47840,
+      "salaryMax": 72800,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-10-07T21:26:22.176Z",
+      "firstIndexedAt": "2026-10-07T20:46:53.037Z",
+      "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Austin-Texas-United-States-of-America/Software-Product-Management-Intern_UNI4516"
     },
     {
       "id": "52ec9954-56ae-4b08-b143-ef87ae032ba8",
@@ -19651,7 +18931,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-01T17:39:15.222Z",
+      "postedAt": "2026-12-02T07:31:51.423Z",
       "firstIndexedAt": "2026-10-07T06:47:31.473Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711"
     },
@@ -19666,7 +18946,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-12-01T17:39:15.222Z",
+      "postedAt": "2026-12-02T07:31:51.423Z",
       "firstIndexedAt": "2026-10-07T06:47:31.473Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714"
     },
@@ -19741,9 +19021,9 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.345Z",
       "firstIndexedAt": "2026-10-07T02:18:21.995Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708"
     },
     {
       "id": "19c20383-5c3b-47e4-8e07-8f3db85eacb0",
@@ -19851,21 +19131,6 @@
       "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/UX-Design-Intern_JR5667"
     },
     {
-      "id": "620ae882-91a7-46bb-bc43-43aeb719d13b",
-      "title": "Business Systems AI Intern",
-      "company": "Leidos",
-      "companyDomain": "leidos.com",
-      "location": "6314 Remote/Teleworker US",
-      "remoteType": "remote",
-      "salaryMin": 48100,
-      "salaryMax": 86950,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-09T20:31:28.434Z",
-      "firstIndexedAt": "2026-10-06T19:18:14.859Z",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193327"
-    },
-    {
       "id": "3b7bb396-ff8a-43c3-9b2e-d7b746818b7f",
       "title": "Summer Intern - User Experience (UX)",
       "company": "Allegion",
@@ -19879,21 +19144,6 @@
       "postedAt": "2026-10-06T20:44:50.571Z",
       "firstIndexedAt": "2026-10-06T17:41:49.852Z",
       "url": "https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---User-Experience--UX-_JR37673-1"
-    },
-    {
-      "id": "34fac92e-f7cf-40e0-bfda-37ddde0d8aa3",
-      "title": "Software Engineering Intern - Embedded Software (Spring 2027 Co-op)",
-      "company": "Rivian",
-      "companyDomain": "rivian.com",
-      "location": "Palo Alto, California, United States",
-      "remoteType": "onsite",
-      "salaryMin": 93600,
-      "salaryMax": 106080,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-05T21:18:00.000Z",
-      "firstIndexedAt": "2026-10-06T16:46:19.615Z",
-      "url": "https://careers.rivian.com/jobs/33832?lang=en-us"
     },
     {
       "id": "ab84f91e-9804-4711-ba82-db9ea9fc947f",
@@ -20206,7 +19456,7 @@
       "salaryMax": 66040,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-18T07:19:37.706Z",
+      "postedAt": "2026-11-18T07:31:08.548Z",
       "firstIndexedAt": "2026-10-03T01:03:20.284Z",
       "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251"
     },
@@ -20281,7 +19531,7 @@
       "salaryMax": 123600,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-13T20:09:04.679Z",
+      "postedAt": "2026-12-14T02:55:09.462Z",
       "firstIndexedAt": "2026-10-02T22:19:46.618Z",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696"
     },
@@ -20374,21 +19624,6 @@
       "postedAt": "2026-10-02T00:00:00.000Z",
       "firstIndexedAt": "2026-10-02T16:33:54.204Z",
       "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa"
-    },
-    {
-      "id": "f844812b-4405-4d70-a2c2-57bb0b7ce123",
-      "title": "KIP Spring 2027 - Analytics Intern - Illinois Policy Institute",
-      "company": "Standtogether",
-      "companyDomain": "standtogether.org",
-      "location": "Chicago, Illinois",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-10-01T20:34:14.751Z",
-      "firstIndexedAt": "2026-10-02T14:31:41.525Z",
-      "url": "https://jobs.lever.co/standtogether/2d8f9d0f-9218-4936-8f39-dfb729db830b"
     },
     {
       "id": "da9fa233-de5f-4db7-b2d5-d36db3defb8b",
@@ -20586,19 +19821,19 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097"
     },
     {
-      "id": "6afaa40b-2a0e-4aa6-8d79-56f2ca3a56cc",
-      "title": "Software Engineering Intern - Applied AI (Spring 2027 Co-Op)",
-      "company": "Rivian",
-      "companyDomain": "rivian.com",
-      "location": "Palo Alto, California, United States",
+      "id": "06abe8f6-f59f-4f72-9030-3689f6ce4404",
+      "title": "Solutions Engineer Intern, US",
+      "company": "Partly.Com",
+      "companyDomain": "partly.com",
+      "location": "Austin, Texas",
       "remoteType": "onsite",
-      "salaryMin": 68640,
-      "salaryMax": 106080,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "ai_first",
-      "postedAt": "2026-09-30T21:37:00.000Z",
-      "firstIndexedAt": "2026-10-01T18:16:53.865Z",
-      "url": "https://careers.rivian.com/jobs/33984?lang=en-us"
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-10-01T02:43:37.714Z",
+      "firstIndexedAt": "2026-10-01T18:50:23.906Z",
+      "url": "https://jobs.ashbyhq.com/partly.com/842283ee-99bd-4dc0-bc9e-9a9567487217"
     },
     {
       "id": "d8df90ba-2144-4fdf-ab15-6050052b2ec9",
@@ -20701,7 +19936,7 @@
       "salaryMax": 185000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T17:43:24.618Z",
+      "postedAt": "2026-12-05T01:37:17.208Z",
       "firstIndexedAt": "2026-10-01T15:56:58.799Z",
       "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Hardware-Engineer-II--Co-op----United-States_2025375"
     },
@@ -20781,21 +20016,6 @@
       "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2"
     },
     {
-      "id": "29f37985-eb11-4e09-8b69-7194f3e4d0c6",
-      "title": "Summer 2027 Internship - Software Engineering Intern",
-      "company": "Dandy",
-      "companyDomain": "dandy.com",
-      "location": "USA - New York NY",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T18:15:03.331Z",
-      "firstIndexedAt": "2026-10-01T05:15:52.691Z",
-      "url": "https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099"
-    },
-    {
       "id": "dbb635f6-eeed-4dae-a555-14130feae31a",
       "title": "IT Security Architecture Intern",
       "company": "Oceaneering",
@@ -20851,7 +20071,7 @@
       "salaryMax": 101920,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T01:24:19.542Z",
+      "postedAt": "2026-11-18T18:39:27.147Z",
       "firstIndexedAt": "2026-09-30T23:06:15.896Z",
       "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1"
     },
@@ -21061,9 +20281,9 @@
       "salaryMax": 77869,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2026-11-18T18:46:08.009Z",
+      "postedAt": "2026-11-19T03:46:36.248Z",
       "firstIndexedAt": "2026-09-29T22:12:22.640Z",
-      "url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1"
+      "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1"
     },
     {
       "id": "0c4967d0-1949-47d2-a23a-97dba5dc1044",
@@ -21586,7 +20806,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-12T05:31:31.244Z",
+      "postedAt": "2024-12-14T05:46:28.181Z",
       "firstIndexedAt": "2026-09-25T07:00:54.937Z",
       "url": "https://careers-gd-ots.icims.com/jobs/37220/intern%2c-technical-support-%28qa-engineer%29/job"
     },
@@ -21711,21 +20931,6 @@
       "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11514"
     },
     {
-      "id": "8df9273c-703e-457e-8a4a-fd66ab7ee070",
-      "title": "Software Engineer - Internship",
-      "company": "Seatgeek",
-      "companyDomain": "seatgeek.com",
-      "location": "New York, New York",
-      "remoteType": "hybrid",
-      "salaryMin": 114400,
-      "salaryMax": 114400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-23T20:44:26.000Z",
-      "firstIndexedAt": "2026-09-24T10:45:06.470Z",
-      "url": "https://seatgeek.com/jobs/8227553?gh_jid=8227553"
-    },
-    {
       "id": "2e8796fb-2444-4fcd-ba8c-04add8dabb62",
       "title": "Hardware Engineer II Intern - United States",
       "company": "Cisco",
@@ -21841,7 +21046,7 @@
       "salaryMax": 62400,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-24T20:32:51.163Z",
+      "postedAt": "2026-11-25T04:22:46.408Z",
       "firstIndexedAt": "2026-09-23T09:27:02.640Z",
       "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675"
     },
@@ -21966,51 +21171,6 @@
       "url": "https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=196486"
     },
     {
-      "id": "2b0846c4-0b50-41ba-b3e9-2da3c17fd716",
-      "title": "Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op",
-      "company": "Rivian",
-      "companyDomain": "rivian.com",
-      "location": "Normal, Illinois, United States",
-      "remoteType": "onsite",
-      "salaryMin": 52000,
-      "salaryMax": 83200,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-21T22:34:00.000Z",
-      "firstIndexedAt": "2026-09-23T03:16:27.576Z",
-      "url": "https://careers.rivian.com/jobs/33803?lang=en-us"
-    },
-    {
-      "id": "2d6bb751-6da3-4340-b3ae-b25f7b9458f6",
-      "title": "Software Engineering Intern - Product Development Portal (Spring Co-Op)",
-      "company": "Rivian",
-      "companyDomain": "rivian.com",
-      "location": "Palo Alto, California, United States",
-      "remoteType": "onsite",
-      "salaryMin": 68640,
-      "salaryMax": 106080,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-21T22:52:00.000Z",
-      "firstIndexedAt": "2026-09-23T03:16:27.576Z",
-      "url": "https://careers.rivian.com/jobs/33745?lang=en-us"
-    },
-    {
-      "id": "5af35bba-8411-40d3-a2da-55d5aa02cd4b",
-      "title": "Engineering Intern - Product Development Systems (Spring 2027 Co-Op)",
-      "company": "Rivian",
-      "companyDomain": "rivian.com",
-      "location": "Torrance, California, United States",
-      "remoteType": "onsite",
-      "salaryMin": 79040,
-      "salaryMax": 93600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-21T22:35:00.000Z",
-      "firstIndexedAt": "2026-09-23T03:16:27.576Z",
-      "url": "https://careers.rivian.com/jobs/33798?lang=en-us"
-    },
-    {
       "id": "caa27b76-afd3-4df7-a806-e1648ea6c611",
       "title": "Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op)",
       "company": "Rivian",
@@ -22111,7 +21271,7 @@
       "salaryMax": 86320,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T23:40:30.106Z",
+      "postedAt": "2026-12-10T12:14:44.622Z",
       "firstIndexedAt": "2026-09-22T20:09:11.427Z",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Tampa/XMLNAME-2027-Cyber-Systems-Engineer-Intern-Tampa-FL_R10249196"
     },
@@ -22231,7 +21391,7 @@
       "salaryMax": 82000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-24T01:50:28.153Z",
+      "postedAt": "2026-11-24T02:00:34.102Z",
       "firstIndexedAt": "2026-09-21T21:27:15.611Z",
       "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-ANDOVER-AR2--362-Lowell-St--AR2-PLYMOUTH-BLDG/Semiconductor-Foundry-Intern--Summer-2027-_01875840"
     },
@@ -22291,7 +21451,7 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T17:29:06.649Z",
+      "postedAt": "2026-12-01T07:30:52.482Z",
       "firstIndexedAt": "2026-09-19T11:08:12.035Z",
       "url": "https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334"
     },
@@ -22366,7 +21526,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T18:50:33.407Z",
+      "postedAt": "2026-11-30T19:12:21.200Z",
       "firstIndexedAt": "2026-09-18T23:05:44.575Z",
       "url": "https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-IL-Libertyville/Manufacturing-Data---Analytics-Co-Op---Spring-2027_WD229700"
     },
@@ -22489,21 +21649,6 @@
       "postedAt": "2026-09-16T19:24:42.000Z",
       "firstIndexedAt": "2026-09-18T09:45:44.603Z",
       "url": "https://www.benesch.com/job-openings/5240157007?gh_jid=5240157007"
-    },
-    {
-      "id": "889e283d-dde2-4204-90ba-8dd66f177570",
-      "title": "Engineering Intern - Design for Reliability (Spring 2027 Co-Op)",
-      "company": "Rivian",
-      "companyDomain": "rivian.com",
-      "location": "Irvine, California, United States",
-      "remoteType": "onsite",
-      "salaryMin": 54080,
-      "salaryMax": 93600,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T23:53:00.000Z",
-      "firstIndexedAt": "2026-09-18T09:01:00.230Z",
-      "url": "https://careers.rivian.com/jobs/33705?lang=en-us"
     },
     {
       "id": "2a80101b-5fe7-4f6b-aa6e-f20b7e608060",
@@ -22746,21 +21891,6 @@
       "url": "https://aspentech.wd5.myworkdayjobs.com/AspenTech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471"
     },
     {
-      "id": "e25378f9-8885-4a5b-a059-aa80992ac969",
-      "title": "Systems Engineering Co-Op (Software)",
-      "company": "Valeo",
-      "companyDomain": "valeo.com",
-      "location": "Troy, MI",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-21T04:10:25.875Z",
-      "firstIndexedAt": "2026-09-17T07:49:03.871Z",
-      "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/Systems-Engineering-Co-Op--Software-_REQ2026071241"
-    },
-    {
       "id": "d09dd960-7101-4a22-afbc-1cb2820791f5",
       "title": "Software Engineering Intern - ADG System R&D",
       "company": "Emerson",
@@ -22896,21 +22026,6 @@
       "url": "https://homeoffice-na-urbn.icims.com/jobs/30732/terrain-design-services-intern---delaware-valley-university/job"
     },
     {
-      "id": "a80e1bae-9000-4b6d-b5e7-3747ff9b0180",
-      "title": "Security Internships",
-      "company": "Sixflags",
-      "companyDomain": "sixflags.com",
-      "location": "Sandusky, OH, US",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-15T04:00:00.000Z",
-      "firstIndexedAt": "2026-09-16T10:00:24.397Z",
-      "url": "https://careers-sixflags.icims.com/jobs/34145/security-internships/job"
-    },
-    {
       "id": "556114ba-19e2-4655-b1a1-5d4c1e8f246a",
       "title": "Data, Analytics & AI Internships, Summer 2027",
       "company": "Inmar",
@@ -23011,9 +22126,9 @@
       "salaryMax": 195520,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:46:13.114Z",
+      "postedAt": "2026-11-26T01:48:23.346Z",
       "firstIndexedAt": "2026-09-16T02:57:15.995Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1"
     },
     {
       "id": "21ef8f04-f47b-4619-882a-9f2f26be5919",
@@ -23071,7 +22186,7 @@
       "salaryMax": 79900,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-30T19:45:37.790Z",
+      "postedAt": "2026-11-30T20:16:16.113Z",
       "firstIndexedAt": "2026-09-15T22:16:37.176Z",
       "url": "https://caci.wd1.myworkdayjobs.com/External/job/Denver-CO-US/Cleared-Software-Engineer-Intern---Summer-2027_331999"
     },
@@ -23131,7 +22246,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-09T20:14:49.295Z",
+      "postedAt": "2026-12-10T02:23:13.759Z",
       "firstIndexedAt": "2026-09-15T18:51:12.336Z",
       "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/QTS/job/Overland-Park-KS/Summer-2027-Internship--Tableau-Analytics-and-Business-Intelligence_R2026-2090"
     },
@@ -23206,7 +22321,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T04:54:38.022Z",
+      "postedAt": "2026-12-10T05:03:16.260Z",
       "firstIndexedAt": "2026-09-15T12:49:12.290Z",
       "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---Remote/Data-Visualization-Analyst-Spring-Intern_JR15000"
     },
@@ -23506,7 +22621,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T14:33:52.952Z",
+      "postedAt": "2026-12-07T18:23:57.141Z",
       "firstIndexedAt": "2026-09-12T00:53:12.051Z",
       "url": "https://magna.wd3.myworkdayjobs.com/Magna/job/Southfield-Michigan-US/Intern---Engineering-Software_R00260232"
     },
@@ -23581,7 +22696,7 @@
       "salaryMax": 54080,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-20T12:26:38.428Z",
+      "postedAt": "2026-11-20T12:53:54.928Z",
       "firstIndexedAt": "2026-09-11T18:52:17.291Z",
       "url": "https://gnw.wd1.myworkdayjobs.com/GNW/job/Richmond-Virginia/Data-Analytics-Intern---Summer-2027_REQ-260288-1"
     },
@@ -23596,7 +22711,7 @@
       "salaryMax": 70720,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-01T05:44:20.649Z",
+      "postedAt": "2026-12-01T05:50:10.590Z",
       "firstIndexedAt": "2026-09-11T18:10:26.840Z",
       "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Embedded-Software-Engineering--January-June-2027--Onsite-_REQ-2026-17966"
     },
@@ -23746,7 +22861,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T01:19:18.393Z",
+      "postedAt": "2026-11-25T02:09:33.554Z",
       "firstIndexedAt": "2026-09-10T23:16:26.557Z",
       "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Instructional-Design-Intern---Spring-Summer-2027_R251139-1"
     },
@@ -23841,6 +22956,21 @@
       "url": "https://career5.successfactors.eu/careers?company=SAP&career_ns=job_listing&career_job_req_id=456831"
     },
     {
+      "id": "e0e7d141-5ff5-49ce-b484-b307217336c3",
+      "title": "AI Continuous Improvement Co-Op",
+      "company": "Entegris",
+      "companyDomain": "entegris.com",
+      "location": "Decatur, TX",
+      "remoteType": "onsite",
+      "salaryMin": 41600,
+      "salaryMax": 62400,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "ai_explicit",
+      "postedAt": "2026-12-14T08:22:51.759Z",
+      "firstIndexedAt": "2026-09-10T15:26:36.060Z",
+      "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Decatur-TX/AI-Continuous-Improvement-Co-Op_REQ-14509"
+    },
+    {
       "id": "de5d5c5c-2704-466c-a414-81831c9cccd4",
       "title": "2027 BT RISE Internship - Information Technology Data Intern",
       "company": "Barnes",
@@ -23896,7 +23026,7 @@
       "salaryMax": 108000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T02:07:32.323Z",
+      "postedAt": "2026-12-02T14:17:39.753Z",
       "firstIndexedAt": "2026-09-10T00:29:43.195Z",
       "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071"
     },
@@ -24201,6 +23331,21 @@
       "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347"
     },
     {
+      "id": "aba99b54-63a8-4f03-ab90-9ac62fd8ac94",
+      "title": "Software Engineering Co-op (Fall/Spring 2027)",
+      "company": "RTX (Raytheon)",
+      "companyDomain": "rtx.com",
+      "location": "US-IA-CEDAR RAPIDS-107 ~ 400 Collins Rd NE ~ BLDG 107",
+      "remoteType": "hybrid",
+      "salaryMin": 37000,
+      "salaryMax": 82000,
+      "salaryPeriod": "annual",
+      "aiRoleKind": "non_ai",
+      "postedAt": "2026-12-15T02:00:34.098Z",
+      "firstIndexedAt": "2026-09-09T09:13:51.947Z",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-107--400-Collins-Rd-NE--BLDG-107/Software-Engineering-Co-op--Fall-Spring-2027-_01872683"
+    },
+    {
       "id": "0bd2c0fe-f8ca-4d52-9405-7d5a5716b3a2",
       "title": "Software Engineering Internship 2027",
       "company": "C.H. Robinson",
@@ -24481,7 +23626,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-11T23:50:01.583Z",
+      "postedAt": "2026-12-11T13:03:01.158Z",
       "firstIndexedAt": "2026-09-07T10:34:42.067Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341"
     },
@@ -24646,7 +23791,7 @@
       "salaryMax": 83200,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-03T14:41:14.226Z",
+      "postedAt": "2026-12-03T14:52:38.684Z",
       "firstIndexedAt": "2026-09-04T18:31:12.974Z",
       "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1"
     },
@@ -24706,7 +23851,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_first",
-      "postedAt": "2024-12-13T06:16:23.733Z",
+      "postedAt": "2024-12-14T06:30:46.918Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://careersus-shure.icims.com/jobs/4966/artificial-intelligence-%28ai%29-engineering-intern/job"
     },
@@ -24721,7 +23866,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-13T06:16:23.874Z",
+      "postedAt": "2024-12-14T06:30:47.094Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://careersus-shure.icims.com/jobs/4965/cloud-applications-development-intern/job"
     },
@@ -24736,7 +23881,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-13T06:16:23.915Z",
+      "postedAt": "2024-12-14T06:30:47.114Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://careersus-shure.icims.com/jobs/4976/cloud-software-engineering-intern/job"
     },
@@ -24751,7 +23896,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-13T06:16:23.187Z",
+      "postedAt": "2024-12-14T06:30:46.422Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://careersus-shure.icims.com/jobs/5018/embedded-software-intern/job"
     },
@@ -24781,7 +23926,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-13T06:16:23.635Z",
+      "postedAt": "2024-12-14T06:30:46.840Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://careersus-shure.icims.com/jobs/4960/automated-test-hardware-engineering-intern/job"
     },
@@ -24796,7 +23941,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-13T06:16:23.874Z",
+      "postedAt": "2024-12-14T06:30:47.058Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://careersus-shure.icims.com/jobs/5027/web-analytics-intern/job"
     },
@@ -24826,7 +23971,7 @@
       "salaryMax": 89440,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2024-12-13T06:16:23.680Z",
+      "postedAt": "2024-12-14T06:30:46.944Z",
       "firstIndexedAt": "2026-09-04T03:30:31.558Z",
       "url": "https://careersus-shure.icims.com/jobs/5024/global-product-management-data-intern/job"
     },
@@ -25036,7 +24181,7 @@
       "salaryMax": 93600,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-12-03T22:42:06.454Z",
+      "postedAt": "2026-12-03T11:03:08.731Z",
       "firstIndexedAt": "2026-09-03T10:25:45.525Z",
       "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1"
     },
@@ -25096,7 +24241,7 @@
       "salaryMax": 60070,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T18:40:52.225Z",
+      "postedAt": "2026-12-11T01:15:42.009Z",
       "firstIndexedAt": "2026-09-03T01:51:14.682Z",
       "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-TX-Remote/System-Design---QA-Intern---Summer-2027_JR0152746"
     },
@@ -25216,7 +24361,7 @@
       "salaryMax": 58240,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_enabled",
-      "postedAt": "2026-12-04T02:52:12.011Z",
+      "postedAt": "2026-12-04T03:03:01.045Z",
       "firstIndexedAt": "2026-09-02T12:28:04.209Z",
       "url": "https://archgroup.wd1.myworkdayjobs.com/Careers/job/Farmington-CT-United-States-of-America/Data-and-Analytics-Intern_R26_845"
     },
@@ -25356,21 +24501,6 @@
       "url": "https://draftkings.wd1.myworkdayjobs.com/employee_referral_portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960"
     },
     {
-      "id": "279b8a6f-a8e3-444f-93ec-0c3740dd46da",
-      "title": "Hardware Systems Integration Intern (Winter/Spring 2027)",
-      "company": "Formlabs",
-      "companyDomain": "formlabs.com",
-      "location": "Somerville, MA",
-      "remoteType": "onsite",
-      "salaryMin": 81900,
-      "salaryMax": 101400,
-      "salaryPeriod": "annual",
-      "aiRoleKind": "non_ai",
-      "postedAt": "2026-09-01T23:58:42.000Z",
-      "firstIndexedAt": "2026-09-02T01:46:10.131Z",
-      "url": "https://careers.formlabs.com/job/8172004/apply/?gh_jid=8172004"
-    },
-    {
       "id": "0a97235e-8a8f-4fd5-85c9-1c3859e45f4b",
       "title": "Junior IT Engineer – Information Technology Intern (Summer 2027)",
       "company": "Elanco",
@@ -25441,7 +24571,7 @@
       "salaryMax": 56160,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T11:56:49.657Z",
+      "postedAt": "2026-12-11T02:14:32.289Z",
       "firstIndexedAt": "2026-09-01T20:48:20.090Z",
       "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Software-Engineering_Req191937"
     },
@@ -25546,7 +24676,7 @@
       "salaryMax": 91900,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T19:45:34.487Z",
+      "postedAt": "2026-12-07T20:16:16.112Z",
       "firstIndexedAt": "2026-09-01T17:39:13.647Z",
       "url": "https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368"
     },
@@ -25801,7 +24931,7 @@
       "salaryMax": 72800,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-04T01:04:46.000Z",
+      "postedAt": "2026-12-03T19:42:09.914Z",
       "firstIndexedAt": "2026-08-28T20:40:14.082Z",
       "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142"
     },
@@ -26146,7 +25276,7 @@
       "salaryMax": 104000,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-10T23:46:30.925Z",
+      "postedAt": "2026-12-11T06:55:01.113Z",
       "firstIndexedAt": "2026-08-25T19:31:23.994Z",
       "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-1"
     },
@@ -26431,9 +25561,9 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.345Z",
       "firstIndexedAt": "2026-08-19T09:01:41.892Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489"
     },
     {
       "id": "0beb8285-495a-4ce3-b0db-6de40973fafd",
@@ -26446,9 +25576,9 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.345Z",
       "firstIndexedAt": "2026-08-19T09:01:41.892Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Digital-Circuit-Design_JR2023504"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Digital-Circuit-Design_JR2023504"
     },
     {
       "id": "391c7f37-5250-4c32-baea-7e99f4dc4834",
@@ -26461,9 +25591,9 @@
       "salaryMax": 147680,
       "salaryPeriod": "annual",
       "aiRoleKind": "ai_explicit",
-      "postedAt": "2026-11-25T22:46:13.113Z",
+      "postedAt": "2026-11-26T01:48:23.345Z",
       "firstIndexedAt": "2026-08-19T09:01:41.892Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496"
     },
     {
       "id": "00e044d2-0a09-4095-88e3-d397743344a0",
@@ -26761,7 +25891,7 @@
       "salaryMax": 66560,
       "salaryPeriod": "annual",
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-12-07T04:28:17.955Z",
+      "postedAt": "2026-12-06T19:36:17.559Z",
       "firstIndexedAt": "2026-08-11T00:30:48.679Z",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1"
     },
@@ -26866,7 +25996,7 @@
       "salaryMax": null,
       "salaryPeriod": null,
       "aiRoleKind": "non_ai",
-      "postedAt": "2026-11-19T22:42:59.472Z",
+      "postedAt": "2026-11-19T23:53:04.210Z",
       "firstIndexedAt": "2026-08-09T10:30:19.034Z",
       "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Vulnerability-Management-Engineering-Intern-_JR109639"
     },
