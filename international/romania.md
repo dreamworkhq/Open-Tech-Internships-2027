@@ -2,20 +2,19 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**6 currently open roles** · Updated **2026-12-14**
+**5 currently open roles** · Updated **2026-12-15**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Other](#other-6) · 6 roles
+- [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Other (6)
+### Other (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Continental Group Sector ContiT…** | [Internship - Engineering Applications IT Consultant - CTBC](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000166143177-internship-engineering-applications-it-consultant-ctbc?oga=true) | Timișoara, Timiș, Romania (Hybrid) |  | 4d |
-| **Thales** | [Thales Technology Internship: Software Development, Testing & IT Operat…](https://thales.wd3.myworkdayjobs.com/Careers/job/Bucharest/Thales-Technology-Internship--Software-Development--Testing---IT-Operations_R0346859) | Bucharest |  | 1mo |
+| **Continental Group Sector ContiT…** | [Internship - Engineering Applications IT Consultant - CTBC](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000166143177-internship-engineering-applications-it-consultant-ctbc?oga=true) | Timișoara, Timiș, Romania (Hybrid) |  | 6d |
 | **Garrett Advancing Motion** | [Product Management & Data Analysis Intern](https://ehth.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/15236) | BUCUREŞTI, BUCUREŞTI, Romania (Hybrid) |  | 1mo |
 | **Nvent** | [Business Intelligence & Data Analytics Intern- 1 year](https://nvent.wd5.myworkdayjobs.com/nVent/job/Prejmer-RO/Business-Intelligence---Data-Analytics-Intern--1-year_R23586) | Prejmer, RO |  | 1mo |
 | **Stripe** | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) | Bucharest | $31K | 3mo |

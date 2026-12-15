@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**12 currently open roles** · Updated **2026-12-14**
+**12 currently open roles** · Updated **2026-12-15**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -31,6 +31,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Infobip** | [Data Science Intern](https://infobip.wd3.myworkdayjobs.com/InfobipCareers/job/Zagreb-Croatia/Data-Science-Intern_JR105173) | Zagreb (Croatia) |  | 1mo |
-| **Infobip** | [Business Analytics Intern](https://infobip.wd3.myworkdayjobs.com/InfobipCareers/job/Zagreb-Croatia/Business-Analytics-Intern_JR105171) | Zagreb (Croatia) |  | 1mo |
+| **Infobip** | [Business Analytics Intern](https://infobip.wd3.myworkdayjobs.com/InfobipCareers/job/Zagreb-Croatia/Business-Analytics-Intern_JR105171) | Zagreb (Croatia); Vodnjan (Croatia) |  | 1mo |
 
 <!-- TABLE_END -->

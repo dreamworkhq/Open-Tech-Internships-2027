@@ -2,22 +2,23 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**18 currently open roles** · Updated **2026-12-14**
+**19 currently open roles** · Updated **2026-12-15**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-13) · 13 roles
+- [Engineering](#engineering-14) · 14 roles
 - [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (13)
+### Engineering (14)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Intel** | [Software Solutions Eng Intern](https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | Ireland, Leixlip | $40K | 10d |
-| **Globalizationpartners** | [Software Engineering Intern (6-Month Placement: January – June 2027)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) | Remote (Ireland (Remote-First)) |  | 18d |
-| **F5** | [Software Development Internship](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Dublin/Software-Development-Internship_RP1039539) | Dublin (Hybrid) |  | 23d |
+| **Intel** | [Software Solutions Eng Intern](https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | Ireland, Leixlip | $40K | 11d |
+| **Globalizationpartners** | [Software Engineering Intern (6-Month Placement: January – June 2027)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) | Remote (Ireland (Remote-First)) |  | 19d |
+| **F5** | [Software Development Internship](https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Dublin/Software-Development-Internship_RP1039539) | Dublin (Hybrid) |  | 25d |
+| **Apple** | [QA Automation Test Engineering Intern - Dublin, Ireland](https://jobs.apple.com/en-us/details/200695155/qa-automation-test-engineering-intern-dublin-ireland?team=SFTWR) | Dublin (Hybrid) |  | 27d |
 | **MongoDB** | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin (Hybrid) |  | 1mo |
 | **Amazon** | [Data Center Infra Engineer - 2027 Internship, Logistics Team](https://www.amazon.jobs/en/jobs/10576883/data-center-infra-engineer-2027-internship-logistics-team) | IE, D, Dublin |  | 2mo |
 | **MongoDB** | [2027 - Software Engineer Intern, Dublin - 6 Month Internship](https://www.mongodb.com/careers/job/?gh_jid=8258279) | Dublin (Hybrid) |  | 2mo |
@@ -33,9 +34,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Global Campus** | [2027 Cyber (Tech Consulting) Summer Internship- Cork](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) | Cork |  | 12d |
-| **Amazon** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.amazon.jobs/en/jobs/10607897/sr-product-mgr-tech-intern-dublin) | IE, D, Dublin |  | 25d |
-| **Logitech** | [Data Science Intern (12-months contract)](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Data-Science-Intern_148685) | Cork, Ireland (Hybrid) |  | 27d |
+| **Global Campus** | [2027 Cyber (Tech Consulting) Summer Internship- Cork](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) | Cork |  | 13d |
+| **Amazon** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.amazon.jobs/en/jobs/10607897/sr-product-mgr-tech-intern-dublin) | IE, D, Dublin |  | 27d |
+| **Logitech** | [Data Science Intern (12-months contract)](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Data-Science-Intern_148685) | Cork, Ireland (Hybrid) |  | 28d |
 | **Honeywell** | [Intern Masters AI (m/f/d)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161883) | Dublin, Co. Dublin, Ireland |  | 1mo |
 | **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship, DUB West](https://www.amazon.jobs/en/jobs/10576777/physical-security-specialist-intern-2027-internship-dub-west) | IE, Dublin |  | 2mo |
 
