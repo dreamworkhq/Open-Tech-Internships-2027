@@ -4,16 +4,16 @@ Verified-open crypto, blockchain, and web3 internships worldwide, updated daily.
 
 [← US tech internships](README.md) · [International internships](INTERNATIONAL.md) · [Business internships](BUSINESS.md)
 
-**61 open internships** · **20 companies** · **1 added in the last 24 hours** · Updated **2026-12-15**
+**62 open internships** · **21 companies** · **3 added in the last 24 hours** · Updated **2026-12-16**
 
 Every role links directly to the company's career page. Indexed from company career pages and maintained by [Dreamwork](https://github.com/dreamworkhq), which crawls 3.7M+ live jobs.
 
 - [Engineering](#engineering-21) · 21 roles
-- [Marketing](#marketing-10) · 10 roles
-- [Research](#research-7) · 7 roles
+- [Marketing](#marketing-11) · 11 roles
+- [Research](#research-8) · 8 roles
 - [Operations](#operations-6) · 6 roles
 - [Sales](#sales-5) · 5 roles
-- [Other](#other-12) · 12 roles
+- [Other](#other-11) · 11 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -21,15 +21,15 @@ Every role links directly to the company's career page. Indexed from company car
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bybit** | [Test Development Engineer Intern - Trading Engine](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) | Hong Kong SAR |  | 0d |
-| **General Dynamics Mission Systems** | [Software Intern Engineer for Crypto and Cross Domain Solutions](https://careers-gdms.icims.com/jobs/88302/job?in_iframe=1) | Scottsdale, Arizona, United States |  | 5d |
-| **Bybit** | [Test Development Engineer Intern / 测试实习生 - Fiat](https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101) | Hong Kong SAR |  | 6d |
+| **Bybit** | [Test Development Engineer Intern - Trading Engine](https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101) | Hong Kong SAR |  | 1d |
+| **General Dynamics Mission Systems** | [Software Intern Engineer for Crypto and Cross Domain Solutions](https://careers-gdms.icims.com/jobs/88302/job?in_iframe=1) | Scottsdale, Arizona, United States |  | 6d |
+| **Bybit** | [Test Development Engineer Intern / 测试实习生 - Fiat](https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101) | Hong Kong SAR |  | 7d |
 | **Bybit** | [Backend and AI Agent Development Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101) | Hong Kong SAR |  | 8d |
-| **AIFT** | [Web3 Internship- Software Engineering Intern, OneSavieLab](https://job-boards.greenhouse.io/aift/jobs/5034882004) | Taipei, Taiwan |  | 12d |
+| **AIFT** | [Web3 Internship- Software Engineering Intern, OneSavieLab](https://job-boards.greenhouse.io/aift/jobs/5034882004) | Taipei, Taiwan |  | 13d |
 | **ALTEN** | [Stage Innovation : Ingénieur Génie logiciel Frontend / Blockchain](https://jobs.smartrecruiters.com/ALTEN/744000164245268-stage-innovation-ingenieur-genie-logiciel-frontend-blockchain?oga=true) | Rennes, Brittany, France |  | 14d |
-| **Brave** | [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Remote (Canada) | $51K | 20d |
-| **General Dynamics Mission Systems** | [Software Test Engineering Intern - Space and Embedded Crypto](https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job) | Scottsdale, AZ, US (Hybrid) |  | 25d |
-| **Keyrock** | [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) | London |  | 28d |
+| **Brave** | [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Remote (Canada) | $51K | 21d |
+| **General Dynamics Mission Systems** | [Software Test Engineering Intern - Space and Embedded Crypto](https://careers-gdms.icims.com/jobs/75633/software-test-engineering-intern---space-and-embedded-crypto/job) | Scottsdale, AZ, US (Hybrid) |  | 26d |
+| **Keyrock** | [Innovation Quant Developer Intern (DeFi/Corporate Development) - London](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) | London |  | 29d |
 | **Thales** | [STAGE - Mise en oeuvre de la crypto PQC pour le Data Centric Security (…](https://thales.wd3.myworkdayjobs.com/Careers/job/Palaiseau/STAGE---Mise-en-oeuvre-de-la-crypto-PQC-pour-le-Data-Centric-Security--F-H-_R0344674) | Palaiseau (Hybrid) |  | 1mo |
 | **Keyrock** | [Innovation Quant Developer Intern (DeFi/Corporate Development) - Brusse…](https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7) | Brussels |  | 1mo |
 | **General Dynamics Mission Systems** | [Software Engineer Intern for Crypto & Cross Domain Solutions](https://careers-gdms.icims.com/jobs/75477/software-engineer-intern-for-crypto-%26-cross-domain-solutions/job) | Scottsdale, AZ, US (Hybrid) |  | 2mo |
@@ -43,28 +43,30 @@ Every role links directly to the company's career page. Indexed from company car
 | **Ellipsislabs** | [Software Engineer - 2027 Interns](https://jobs.ashbyhq.com/ellipsislabs/02136b22-35b1-4b3d-8bef-567c3380a849) | New York, New York (Hybrid) | $120K | 6mo |
 | **Asula** | [Software Engineer: Intern/New Grad](https://jobs.ashbyhq.com/asula/ef6a983e-6c8c-4344-a4b4-7b05874128ee) | Dubai |  | 6mo |
 
-### Marketing (10)
+### Marketing (11)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Binance** | [Binance Accelerator Program - Brand Partnerships](https://job-boards.eu.greenhouse.io/binance/jobs/5002491101) | Remote (Hong Kong; Taiwan) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Affiliate BD](https://job-boards.eu.greenhouse.io/binance/jobs/5002599101) | Remote (Hong Kong; Kazakhstan; Singapore; Unite…) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Marketing (South East Asia)](https://job-boards.eu.greenhouse.io/binance/jobs/5015084101) | Remote (Philippines) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Events](https://job-boards.eu.greenhouse.io/binance/jobs/5002319101) | Hong Kong; Malaysia; Singapore; United Arab… |  | 19d |
-| **Binance** | [Binance Accelerator Program - CIS Growth Marketing](https://job-boards.eu.greenhouse.io/binance/jobs/5036865101) | Remote (Kazakhstan) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Paid Ads (Greater China)](https://job-boards.eu.greenhouse.io/binance/jobs/5002621101) | Remote (Hong Kong; Taiwan) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Ads Implementation](https://job-boards.eu.greenhouse.io/binance/jobs/5002743101) | Remote (Hong Kong; India; Malaysia; Taiwan; Uni…) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Social & Content](https://job-boards.eu.greenhouse.io/binance/jobs/5026804101) | Remote (Philippines) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Growth Marketing (Vietnam)](https://job-boards.eu.greenhouse.io/binance/jobs/5020869101) | Remote (Vietnam) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Community & Events (Africa)](https://job-boards.eu.greenhouse.io/binance/jobs/5002317101) | Remote (South Africa) |  | 19d |
+| **Binance** | [Binance Accelerator Program - Creator Partnership](https://job-boards.eu.greenhouse.io/binance/jobs/5073956101) | Remote (Kazakhstan; Kyrgyzstan) |  | 0d |
+| **Binance** | [Binance Accelerator Program - Brand Partnerships](https://job-boards.eu.greenhouse.io/binance/jobs/5002491101) | Remote (Hong Kong; Taiwan) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Affiliate BD](https://job-boards.eu.greenhouse.io/binance/jobs/5002599101) | Remote (Hong Kong; Kazakhstan; Singapore; Unite…) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Marketing (South East Asia)](https://job-boards.eu.greenhouse.io/binance/jobs/5015084101) | Remote (Philippines) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Events](https://job-boards.eu.greenhouse.io/binance/jobs/5002319101) | Hong Kong; Malaysia; Singapore; United Arab… |  | 20d |
+| **Binance** | [Binance Accelerator Program - CIS Growth Marketing](https://job-boards.eu.greenhouse.io/binance/jobs/5036865101) | Remote (Kazakhstan) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Paid Ads (Greater China)](https://job-boards.eu.greenhouse.io/binance/jobs/5002621101) | Remote (Hong Kong; Taiwan) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Paid Ads](https://job-boards.eu.greenhouse.io/binance/jobs/5002743101) | Remote (Hong Kong; India; Malaysia; Taiwan; Uni…) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Social & Content](https://job-boards.eu.greenhouse.io/binance/jobs/5026804101) | Remote (Philippines) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Growth Marketing (Vietnam)](https://job-boards.eu.greenhouse.io/binance/jobs/5020869101) | Remote (Vietnam) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Community & Events (Africa)](https://job-boards.eu.greenhouse.io/binance/jobs/5002317101) | Remote (South Africa) |  | 20d |
 
-### Research (7)
+### Research (8)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Keyrock** | [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | London |  | 6d |
-| **Keyrock** | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) | London |  | 8d |
-| **Binance** | [Binance Accelerator Program - Research Data Analyst](https://job-boards.eu.greenhouse.io/binance/jobs/5002563101) | Remote (Hong Kong; Malaysia; Singapore) |  | 19d |
+| **Microsoft** | [Research Intern - Crypto Agility for Hardware Root of Trust](https://apply.careers.microsoft.com/careers/job/1970393557113294?l=en_us) | Redmond, Washington, United States |  | 0d |
+| **Keyrock** | [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d) | London |  | 7d |
+| **Keyrock** | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1) | London |  | 9d |
+| **Binance** | [Binance Accelerator Program - Research Data Analyst](https://job-boards.eu.greenhouse.io/binance/jobs/5002563101) | Remote (Hong Kong; Malaysia; Singapore) |  | 20d |
 | **Keyrock** | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313) | Brussels |  | 1mo |
 | **Tether** | [Research Engineer Intern (Multimodal LLM)](https://tether.recruitee.com/o/research-engineer-intern-videomultimodal-llm-remote) | Remote (Remote job) |  | 5mo |
 | **Jump Trading** | [Campus Crypto Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7362318) | London |  | 6mo |
@@ -74,34 +76,33 @@ Every role links directly to the company's career page. Indexed from company car
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Binance** | [Binance Accelerator Program - Growth Operations (BigPay)](https://job-boards.eu.greenhouse.io/binance/jobs/5073205101) | Remote (Hong Kong; Malaysia; Singapore; Taiwan) |  | 5d |
-| **Binance** | [Binance Accelerator Program- Monitorship](https://job-boards.eu.greenhouse.io/binance/jobs/5002421101) | Remote (Hong Kong; Mexico; Singapore) |  | 19d |
-| **Binance** | [Binance Accelerator Program -Earn Operations](https://job-boards.eu.greenhouse.io/binance/jobs/5007956101) | Remote (Hong Kong) |  | 19d |
-| **Binance** | [Binance Accelerator Programme - Campaigns Operations](https://job-boards.eu.greenhouse.io/binance/jobs/5002557101) | Hong Kong; Malaysia; Singapore; Taiwan |  | 19d |
-| **Binance** | [Binance Accelerator Program - Affiliate Operations](https://job-boards.eu.greenhouse.io/binance/jobs/5010675101) | Remote (Indonesia; Malaysia; Philippines; Singa…) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Global Swag](https://job-boards.eu.greenhouse.io/binance/jobs/5002445101) | Remote (Hong Kong) |  | 19d |
+| **Binance** | [Binance Accelerator Program - Business Operations (Binance Pay)](https://job-boards.eu.greenhouse.io/binance/jobs/5077767101) | Remote (Hong Kong; Malaysia; Singapore; Taiwan) |  | 0d |
+| **Binance** | [Binance Accelerator Program - Growth Operations (BigPay)](https://job-boards.eu.greenhouse.io/binance/jobs/5073205101) | Remote (Hong Kong; Malaysia; Singapore; Taiwan) |  | 6d |
+| **Binance** | [Binance Accelerator Program- Monitorship](https://job-boards.eu.greenhouse.io/binance/jobs/5002421101) | Remote (Hong Kong; Mexico; Singapore) |  | 20d |
+| **Binance** | [Binance Accelerator Program -Earn Operations](https://job-boards.eu.greenhouse.io/binance/jobs/5007956101) | Remote (Hong Kong) |  | 20d |
+| **Binance** | [Binance Accelerator Programme - Campaigns Operations](https://job-boards.eu.greenhouse.io/binance/jobs/5002557101) | Hong Kong; Malaysia; Singapore; Taiwan |  | 20d |
+| **Binance** | [Binance Accelerator Program - Affiliate Operations](https://job-boards.eu.greenhouse.io/binance/jobs/5010675101) | Remote (Indonesia; Malaysia; Philippines; Singa…) |  | 20d |
 
 ### Sales (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Binance** | [Binance Accelerator Program - VIP Sales operation](https://job-boards.eu.greenhouse.io/binance/jobs/5005247101) | Remote (Hong Kong) |  | 19d |
-| **Binance** | [Binance Accelerator Program- VIP & Institutional Sales](https://job-boards.eu.greenhouse.io/binance/jobs/5020282101) | Remote (United Arab Emirates) |  | 19d |
-| **Binance** | [Binance Accelerator Program - Affiliate BD (Greater China)](https://job-boards.eu.greenhouse.io/binance/jobs/5002633101) | Remote (Hong Kong; Taiwan) |  | 19d |
-| **Binance** | [Binance Accelerator Program - TradFI Business Development](https://job-boards.eu.greenhouse.io/binance/jobs/5002315101) | Remote (Hong Kong; Malaysia; United Arab Emirat…) |  | 19d |
+| **Binance** | [Binance Accelerator Program - VIP Sales operation](https://job-boards.eu.greenhouse.io/binance/jobs/5005247101) | Remote (Hong Kong) |  | 20d |
+| **Binance** | [Binance Accelerator Program- VIP & Institutional Sales](https://job-boards.eu.greenhouse.io/binance/jobs/5020282101) | Remote (United Arab Emirates) |  | 20d |
+| **Binance** | [Binance Accelerator Program - Affiliate BD (Greater China)](https://job-boards.eu.greenhouse.io/binance/jobs/5002633101) | Remote (Hong Kong; Taiwan) |  | 20d |
+| **Binance** | [Binance Accelerator Program - TradFI Business Development](https://job-boards.eu.greenhouse.io/binance/jobs/5002315101) | Remote (Hong Kong; Malaysia; United Arab Emirat…) |  | 20d |
 | **Robinhood** | [Crypto Partnership Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) | New York, NY (Hybrid) | $69K | 3mo |
 
-### Other (12)
+### Other (11)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **AIFT** | [Web3 Internship- Product Management Intern, OneSavie Lab](https://job-boards.greenhouse.io/aift/jobs/5034883004) | Taipei, Taiwan |  | 12d |
-| **Robinhood** | [Crypto Legal Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) | Washington, DC (Hybrid) | $60K | 13d |
-| **Robinhood** | [Crypto Compliance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) | New York, NY (Hybrid) | $60K | 13d |
-| **Binance** | [Binance Accelerator Program - Strategy Product Manager](https://job-boards.eu.greenhouse.io/binance/jobs/5040940101) | Remote (Singapore) |  | 18d |
-| **Binance** | [Binance Accelerator Program- Business Intelligence Analyst](https://job-boards.eu.greenhouse.io/binance/jobs/5015528101) | Remote (Hong Kong) |  | 19d |
-| **Binance** | [Binance Acceleration Program - Product Data Analyst](https://job-boards.eu.greenhouse.io/binance/jobs/5013528101) | Remote (Hong Kong; Singapore; Taiwan) |  | 19d |
-| **Keyrock** | [DeFi Quant Trader Intern (Credit) - London](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) | London (Hybrid) |  | 28d |
+| **AIFT** | [Web3 Internship- Product Management Intern, OneSavie Lab](https://job-boards.greenhouse.io/aift/jobs/5034883004) | Taipei, Taiwan |  | 13d |
+| **Robinhood** | [Crypto Legal Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) | Washington, DC (Hybrid) | $60K | 14d |
+| **Robinhood** | [Crypto Compliance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) | New York, NY (Hybrid) | $60K | 14d |
+| **Binance** | [Binance Accelerator Program - Strategy Product Manager](https://job-boards.eu.greenhouse.io/binance/jobs/5040940101) | Remote (Singapore) |  | 19d |
+| **Binance** | [Binance Accelerator Program- Business Intelligence Analyst](https://job-boards.eu.greenhouse.io/binance/jobs/5015528101) | Remote (Hong Kong) |  | 20d |
+| **Keyrock** | [DeFi Quant Trader Intern (Credit) - London](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) | London (Hybrid) |  | 29d |
 | **Keyrock** | [DeFi Quant Trader Intern (Credit) - Brussels](https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24) | Brussels |  | 1mo |
 | **Recrutement Banque De France** | [SG DEFI DEVELOPPEUR - ANALYSTE FINANCIER H/F](https://bdf.wd103.myworkdayjobs.com/recrutement-banque-de-france/job/PARIS/SG-DEFI-DEVELOPPEUR---ANALYSTE-FINANCIER-H-F_JR101484) | PARIS |  | 2mo |
 | **Pioneer Services** | [Developer Relations Intern](https://jobs.lever.co/pioneer-services/193f4aff-1b07-46cd-9c3c-abcb09354299) | Remote (North America) |  | 6mo |
