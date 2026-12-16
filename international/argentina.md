@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Assurant** | [Analytics Engineer Intern](https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Buenos-Aires-Butty/Analytics-Engineer-Intern_R-116364-1) | Buenos Aires (Butty) |  | 10d |
+| **Assurant** | [Analytics Engineer Intern](https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Buenos-Aires-Butty/Analytics-Engineer-Intern_R-116364-1) | Buenos Aires (Butty) |  | 11d |
 | **Red Hat** | [Business Analyst Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Buenos-Aires/Business-Analyst-Intern_R-059102) | Buenos Aires |  | 29d |
 | **Sezzle** | [Graphic Design Intern](https://job-boards.greenhouse.io/sezzle/jobs/8195954003) | Remote (Argentina) |  | 1mo |
 | **Sezzle** | [Product Manager Intern, ShopX(Rewards)](https://job-boards.greenhouse.io/sezzle/jobs/8044476003) | Remote (Argentina, Remote) |  | 1mo |

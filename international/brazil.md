@@ -2,16 +2,16 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**24 currently open roles** · Updated **2026-12-16**
+**23 currently open roles** · Updated **2026-12-16**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-17) · 17 roles
+- [Engineering](#engineering-16) · 16 roles
 - [Other](#other-7) · 7 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (17)
+### Engineering (16)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
@@ -19,8 +19,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Pronto** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/pronto/jobs/8982042002) | Nova Lima, Brazil |  | 4d |
 | **Cssmerge** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) | Nova Lima, BRA |  | 4d |
 | **Cssmerge** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/cssmerge/jobs/8982043002) | Nova Lima, Brazil |  | 4d |
-| **DocuSign** | [Intern - Cloud Platform Engineer](https://careers.docusign.com/jobs/33929?lang=en-us) | Sao Paulo, São Paulo, Brazil (Hybrid) |  | 4d |
-| **DocuSign** | [Intern - Cloud Platform Engineer](https://hubcareers-docusign.icims.com/jobs/33929/intern---cloud-platform-engineer/job) | Sao Paulo, SP, BR (Hybrid) |  | 5d |
+| **DocuSign** | [Intern - Cloud Platform Engineer](https://careers.docusign.com/jobs/33929?lang=en-us) | Sao Paulo, São Paulo, Brazil (Hybrid) |  | 5d |
+| **DocuSign** | [Intern - Cloud Platform Engineer](https://hubcareers-docusign.icims.com/jobs/33929/intern---cloud-platform-engineer/job) | Sao Paulo, SP, BR (Hybrid) |  | 6d |
 | **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia - MSO |  | 15d |
 | **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Sao-Paulo/Cloud-Services-Intern_R-059109) | Sao Paulo |  | 29d |
 | **Brex** | [Software Engineer, Internship - 2027](https://www.brex.com/careers/8935242002?gh_jid=8935242002) | São Paulo, São Paulo, Brazil (Hybrid) |  | 1mo |
@@ -30,7 +30,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Fa Evmr Saasfaprod1** | [Developer DevOps Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40736) | Brazil (Hybrid) |  | 2mo |
 | **Cadence Design Systems** | [Intern Product Validation Engineering: AI Quality Assurance (QA)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BELO-HORIZONTE/Intern-Product-Validation-Engineering--AI-Quality-Assurance--QA-_R56591) | BELO HORIZONTE |  | 2mo |
 | **Aveva** | [Software Developer Intern - Brazil](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Sao-Paulo-Brazil/Software-Developer-Intern---Brazil_R015054) | Sao Paulo, Brazil (Hybrid) |  | 2mo |
-| **Cadence Design Systems** | [Intern: Software Engineering: Hardware Verification R&D](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BELO-HORIZONTE/Intern--Software-Engineering--Hardware-Verification-R-D_R56477) | BELO HORIZONTE |  | 2mo |
 | **Legrand Group Opportunities Joi…** | [Intern Hardware Engineer](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/509) | Blumenau, SC, Brazil |  | 4mo |
 
 ### Other (7)

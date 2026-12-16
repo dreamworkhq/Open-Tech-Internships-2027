@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **ImagineArt** | [Product Intern](https://jobs.ashbyhq.com/imagineart/5f645e27-0aac-4d4d-b7ce-8676b4714cca) | Islamabad |  | 14d |
+| **ImagineArt** | [Product Intern](https://jobs.ashbyhq.com/imagineart/5f645e27-0aac-4d4d-b7ce-8676b4714cca) | Islamabad |  | 15d |
 
 <!-- TABLE_END -->

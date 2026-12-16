@@ -26,7 +26,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Zoyi** | [Security Engineer Intern](https://jobs.lever.co/zoyi/3d2ea22d-be02-4c26-a491-2d4c9db531d1) | Gangnam District, Seoul | $35K | 21d |
+| **Zoyi** | [Security Engineer Intern](https://jobs.lever.co/zoyi/3d2ea22d-be02-4c26-a491-2d4c9db531d1) | Gangnam District, Seoul | $35K | 22d |
 | **Sendbird** | [Forward Deployed Product Manager, Intern](https://sendbird.com/careers?gh_jid=8276047002) | Seoul, South Korea |  | 6mo |
 
 <!-- TABLE_END -->

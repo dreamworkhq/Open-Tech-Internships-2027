@@ -2,12 +2,12 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**34 currently open roles** · Updated **2026-12-16**
+**33 currently open roles** · Updated **2026-12-16**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-22) · 22 roles
-- [Data Science](#data-science-7) · 7 roles
+- [Data Science](#data-science-6) · 6 roles
 - [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
@@ -16,10 +16,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **General Motors** | [Intern de Desarrollo de Software y Soluciones Digitales](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Silao-Guanajuato-Mexico/Intern-de-Desarrollo-de-Software-y-Soluciones-Digitales_JR-202624964) | Silao, Guanajuato, Mexico |  | 3d |
+| **General Motors** | [Intern de Desarrollo de Software y Soluciones Digitales](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Silao-Guanajuato-Mexico/Intern-de-Desarrollo-de-Software-y-Soluciones-Digitales_JR-202624964) | Silao, Guanajuato, Mexico |  | 4d |
 | **Toshibaglobalcommercesolutions** | [DevOps Internship 2027](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5320384007) | Guadalajara Office |  | 7d |
-| **Oracle** | [Intern Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/352861) | ZAPOPAN, JALISCO, Mexico |  | 11d |
-| **Clarios** | [Intern - Engineering AI](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/Mexico-Nuevo-Len-San-Pedro-Garza-Garcia/Intern---Engineering-AI_WD51577) | Mexico, Nuevo León, San Pedro Garza Garcia (Hybrid) |  | 11d |
+| **Oracle** | [Intern Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/352861) | ZAPOPAN, JALISCO, Mexico |  | 12d |
+| **Clarios** | [Intern - Engineering AI](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/Mexico-Nuevo-Len-San-Pedro-Garza-Garcia/Intern---Engineering-AI_WD51577) | Mexico, Nuevo León, San Pedro Garza Garcia (Hybrid) |  | 12d |
 | **Micron** | [Design Engineer - HBM Layout INTERN](https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527) | Jalisco, Mexico |  | 15d |
 | **Honeywell** | [Intern (Bachelors) Automation Engineer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159964) | Juarez, CHH, Mexico (Hybrid) |  | 1mo |
 | **Honeywell** | [Automation Engineering Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159960) | Juarez, CHH, Mexico |  | 1mo |
@@ -39,13 +39,12 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Micron** | [Design Verification Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Verification-Engineer-Intern_JR107487) | Jalisco, Mexico |  | 3mo |
 | **1000** | [IT Data & Analytics Engineering Internship - Interlomas](https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/IT-Data---Analytics-Engineering-_R000156708) | MEXICO CITY GENERAL OFFICE |  | 4mo |
 
-### Data Science (7)
+### Data Science (6)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **GE Aerospace** | [R5041604 Data Science and AI Digital Technology Intern](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2) | Queretaro |  | 0d |
-| **Amazon** | [Business Intel Eng Intern](https://www.amazon.jobs/en/jobs/10621454/business-intel-eng-intern) | MX, NLE, Apodaca |  | 11d |
-| **NielsenIQ** | [Intern - Data Science](https://jobs.smartrecruiters.com/NielsenIQ/744000163715760-intern-data-science?oga=true) | Mexico City, CDMX, Mexico (Hybrid) |  | 20d |
+| **Amazon** | [Business Intel Eng Intern](https://www.amazon.jobs/en/jobs/10621454/business-intel-eng-intern) | MX, NLE, Apodaca |  | 12d |
 | **1000** | [Data Specialist Intern - Interlomas´ General Offices](https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Data-Specialist-Intern---Interlomas--General-Offices_R000162522) | MEXICO CITY GENERAL OFFICE |  | 22d |
 | **HP Inc.** | [Data Analysis and Systems Internship](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Data-Analysis-and-Systems-Internship_3169469-1) | Tlaquepaque, Jalisco, Mexico |  | 2mo |
 | **1000** | [Business Intelligence & Data Analysis Internship - Interlomas](https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Business-Intelligence---Data-Analysis-Internship---Interlomas_R000157317) | MEXICO CITY GENERAL OFFICE |  | 3mo |

@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Sysco** | [Intern - Software Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Software-Engineering_R270385) | Sysco LABS - Sri Lanka |  | 19d |
-| **MAS Holdings** | [Intern - Data Science & Analytics](https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22178) | Sri Lanka |  | 26d |
+| **Sysco** | [Intern - Software Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Software-Engineering_R270385) | Sysco LABS - Sri Lanka |  | 20d |
+| **MAS Holdings** | [Intern - Data Science & Analytics](https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22178) | Sri Lanka |  | 27d |
 | **Sysco** | [Intern - Site Reliability Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Site-Reliability-Engineering_R273165) | Sysco LABS - Sri Lanka |  | 1mo |
 | **Sysco** | [Intern - UX/UI Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---UX-UI-Engineering_R271758) | Sysco LABS - Sri Lanka |  | 1mo |
 
