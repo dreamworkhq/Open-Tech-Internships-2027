@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**11 currently open roles** · Updated **2026-12-15**
+**11 currently open roles** · Updated **2026-12-16**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,9 +16,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
 | **Arcelor Mittal Recommended** | [AI Engineering Intern – Generative AI & Agents (MSc, 6 months)](https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/44010) | Luxembourg |  | 3d |
-| **Arcelor Mittal** | [AI Engineering Intern – Generative AI & Agents (MSc, 6 months)](https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44010) | Luxembourg |  | 3d |
-| **Nttlimited** | [Cybersecurity GTM & AI Automation Intern](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/Capellen-Luxembourg/Cybersecurity-GTM---AI-Automation-Intern_R-153599) | Capellen, Luxembourg (Hybrid) |  | 6d |
-| **Nttlimited** | [AI Engineer - Internship](https://nttlimited.wd3.myworkdayjobs.com/Internal_employees_not_on_Workday/job/Capellen-Luxembourg/AI-Engineer---Internship_R-152544) | Capellen, Luxembourg |  | 21d |
+| **Arcelor Mittal** | [AI Engineering Intern – Generative AI & Agents (MSc, 6 months)](https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44010) | Luxembourg |  | 4d |
+| **Nttlimited** | [Cybersecurity GTM & AI Automation Intern](https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Capellen-Luxembourg/Cybersecurity-GTM---AI-Automation-Intern_R-153599) | Capellen, Luxembourg (Hybrid) |  | 7d |
+| **Nttlimited** | [AI Engineer - Internship](https://nttlimited.wd3.myworkdayjobs.com/Internal_employees_not_on_Workday/job/Capellen-Luxembourg/AI-Engineer---Internship_R-152544) | Capellen, Luxembourg |  | 22d |
 | **Amazon** | [Data Engineer Internship](https://www.amazon.jobs/en/jobs/10602204/data-engineer-internship) | LU, Luxembourg (Hybrid) |  | 1mo |
 | **BorgWarner** | [IT Intern](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Bascharage---Luxembourg/IT-Intern_R2026-4069) | Bascharage - Luxembourg |  | 1mo |
 | **Nttlimited** | [Next-Generation Access Control Platform with Cisco ISE Internship](https://nttlimited.wd3.myworkdayjobs.com/Internal_employees_not_on_Workday/job/Capellen-Luxembourg/Next-Generation-Access-Control-Platform-with-Cisco-ISE-Internship_R-151212) | Capellen, Luxembourg |  | 1mo |

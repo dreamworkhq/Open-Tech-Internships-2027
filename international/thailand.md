@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-15**
+**21 currently open roles** · Updated **2026-12-16**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,8 +15,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bosch** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://jobs.smartrecruiters.com/BoschGroup/744000166377818--internship-2027-ps-gh-eng5-th-test-software-engineer-r-d-engineering-laboratory-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 4d |
-| **Sertis** | [Software Engineer Intern](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | Bangkok, Bangkok Metropolis, Thailand |  | 10d |
+| **Bosch** | [Internship 2027, R&D Engineering Design, Power Solutions (PS-GH/ENG1-TH)](https://jobs.smartrecruiters.com/BoschGroup/744000167091830-internship-2027-r-d-engineering-design-power-solutions-ps-gh-eng1-th-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 0d |
+| **Bosch** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://jobs.smartrecruiters.com/BoschGroup/744000166377818--internship-2027-ps-gh-eng5-th-test-software-engineer-r-d-engineering-laboratory-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 5d |
+| **Sertis** | [Software Engineer Intern](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | Bangkok, Bangkok Metropolis, Thailand |  | 11d |
 | **Agoda** | [\[Summer Internship 2027\] Full-stack Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335922) | Bangkok based |  | 1mo |
 | **Agoda** | [\[Summer Internship 2027\] Data Platform Intern, Devops](https://job-boards.greenhouse.io/agoda/jobs/8335927) | Bangkok based |  | 1mo |
 | **Agoda** | [\[Summer Internship 2027\] Supply Full-stack Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335924) | Bangkok based |  | 1mo |
@@ -27,7 +28,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Agoda** | [\[Cooperative Internship 2027\] Data Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335925) | Bangkok based |  | 1mo |
 | **Agoda** | [\[Cooperative Internship 2027\] Data Platform Intern, Devops](https://job-boards.greenhouse.io/agoda/jobs/8358246) | Bangkok based |  | 1mo |
 | **Accenture** | [\[IT One\] SAP HR-Payroll (Internship)](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bangkok-Tipco-Tower/XMLNAME--IT-One--SAP-HR-Payroll--Internship-_14642567) | Bangkok, Tipco Tower |  | 1mo |
-| **Western Digital** | [Intern - Technologist, Hardware Development Engineering (Studying Ph.D …](https://jobs.smartrecruiters.com/WesternDigital/744000149229769-intern-technologist-hardware-development-engineering-studying-ph-d-degree-?oga=true) | BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thaila… |  | 3mo |
 | **Bosch** | [Internship 2026, Product Quality Management, Power Solutions (PS/QMM1.1…](https://jobs.smartrecruiters.com/BoschGroup/744000105052540-internship-2026-product-quality-management-power-solutions-ps-qmm1-1-hmjp-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |
 | **Bosch** | [Internship 2026, Product Quality Management, Power Solutions (PS/QMM1.2…](https://jobs.smartrecruiters.com/BoschGroup/744000105052049-internship-2026-product-quality-management-power-solutions-ps-qmm1-2-hmjp-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |
 | **Bosch** | [Internship 2026, Data Analyst Engineer, Power Solutions (HmjP/TEF4)](https://jobs.smartrecruiters.com/BoschGroup/744000119536647-internship-2026-data-analyst-engineer-power-solutions-hmjp-tef4-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 6mo |
