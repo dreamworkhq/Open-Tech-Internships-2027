@@ -4,19 +4,22 @@ Verified-open US finance, accounting, and business analytics internships, update
 
 [← US tech internships](README.md) · [International internships](INTERNATIONAL.md) · [Crypto internships](CRYPTO.md)
 
-**741 open internships** · **342 companies** · **49 added in the last 24 hours** · Updated **2026-12-16**
+**728 open internships** · **334 companies** · **49 added in the last 24 hours** · Updated **2026-12-16**
 
-Every role links directly to the company's career page. Indexed from company career pages and maintained by [Dreamwork](https://github.com/dreamworkhq), which crawls 3.7M+ live jobs.
+Every role links directly to the company's career page. Indexed from company career pages and maintained by [Dreamwork](https://github.com/dreamworkhq), which crawls 3.8M+ live jobs.
 
-- [Finance & Accounting](#finance-accounting-599) · 599 roles
-- [Data & Analytics](#data-analytics-142) · 142 roles
+- [Finance & Accounting](#finance-accounting-584) · 584 roles
+- [Data & Analytics](#data-analytics-144) · 144 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Finance & Accounting (599)
+### Finance & Accounting (584)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
+| **Seaworldentertainment** | [Finance Intern - Accounting](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Busch-Gardens-Tampa/Finance-Intern---Accounting_JR137498-1) | Busch Gardens Tampa |  | 0d |
+| **Star Mountain Capital** | [Intern, Portfolio Reporting](https://job-boards.greenhouse.io/starmountaincapital/jobs/4555469009) | Tampa, FL |  | 0d |
+| **Fnbcorp** | [Summer 2027 Treasury Intern](https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Treasury-Intern_2026-02928) | Pittsburgh, PA |  | 0d |
 | **Us Erac** | [Accounting Internship in Downtown Honolulu](https://us-erac.icims.com/jobs/655439/accounting-internship-in-downtown-honolulu/job) | Honolulu, HI, US | $42K | 0d |
 | **Pultegroup** | [Finance Intern Summer 2027- Southwest Florida](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Bonita-Springs-FL/Finance-Intern-Summer-2027--Southwest-Florida_JR9886) | Bonita Springs, FL | $44K–$56K | 0d |
 | **Pultegroup** | [Finance Intern Summer 2027 - Southeast Florida](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Bonita-Springs-FL/XMLNAME-2027-Finance-Intern---Southeast-Florida_JR9853) | Bonita Springs, FL | $44K–$56K | 0d |
@@ -29,7 +32,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Advantage Capital Student Page** | [Tax Credit Consulting Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731467) | Greenville, SC |  | 0d |
 | **Kag Services** | [Financial Planning & Analysis Intern](https://paycomonline.net/v4/ats/web.php/portal/afeb8bd5ef3f391301f2df3dbdf58cd0/jobs/648772) | 4366 Mt Pleasant St NW North Canton, Ohio, … |  | 0d |
 | **Oshkosh Corporation** | [Finance Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/oshkosh-wisconsin-united-states/finance-intern_r52699) | Oshkosh, Wisconsin, United States | $37K–$77K | 0d |
-| **Albers Aerospace** | [Summer 2027 Finance Internship Program](https://ats.rippling.com/albers-aersopace/jobs/005c8d41-35d3-4ea5-a7fd-2b805b9b68ed) | McKinney, TX |  | 0d |
+| **Albers Aerospace** | [Summer 2027 Finance Internship Program](https://ats.rippling.com/albers-aersopace/jobs/005c8d41-35d3-4ea5-a7fd-2b805b9b68ed) | McKinney, TX | $52K | 0d |
 | **Invenergyllc** | [Intern, Accounting](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/chicago-il/intern--accounting_r11826) | Chicago - OSW | $46K–$52K | 0d |
 | **PNC Bank** | [PNC Wealth Management Summer Internship](https://pnc.wd5.myworkdayjobs.com/external/job/pa---pittsburgh-15222/pnc-wealth-management-summer-internship_r244388-1) | PA - Pittsburgh (15222) |  | 0d |
 | **Baird** | [Internship – Private Wealth Management (Boulder, CO Summer 2027)](https://baird.wd1.myworkdayjobs.com/hidden/job/co-boulder/internship---private-wealth-management--boulder--co-summer-2027-_r20261409) | CO-Boulder | $42K | 0d |
@@ -54,11 +57,11 @@ Every role links directly to the company's career page. Indexed from company car
 | **Linde** | [Finance Internship](https://linde.csod.com/ux/ats/careersite/23/home/requisition/35318?c=linde) | IA0079-Ankeny IA |  | 0d |
 | **REV Entertainment** | [Intern, REV Accounting](https://rangersmlb.wd5.myworkdayjobs.com/reventertainmentcareers/job/arlington-tx/intern--rev-accounting_r2457) | Arlington (GLF) |  | 0d |
 | **UMB Bank** | [Wealth Management Intern](https://umb.wd1.myworkdayjobs.com/umbexternal/job/overland-park-ks/wealth-management-intern_r-9889) | KS - Overland Park - 11935 Riley St | $34K–$50K | 0d |
-| **Nvidia** | [Treasury Analyst MBA Intern – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Analyst-MBA-Intern---Summer-2027_JR2031490) | US, CA, Santa Clara | $79K–$196K | 0d |
+| **Nvidia** | [Treasury Analyst MBA Intern – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Analyst-MBA-Intern---Summer-2027_JR2031490) | US, CA, Santa Clara | $79K–$196K | 0d |
 | **Graybar** | [Summer 2027 Intern - Treasury](https://graybar.wd1.myworkdayjobs.com/Careers/job/Clayton-MO/Summer-2027-Intern---Treasury_R264887) | Clayton, MO | $42K | 0d |
 | **Nelnet** | [Accounting and Finance Intern](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Accounting-and-Finance-Intern_R23518) | Lincoln, NE |  | 0d |
-| **Imh** | [Actuarial Intern](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/SelectHealth---Murray/Actuarial-Intern_R190440) | Remote (SelectHealth - Murray) |  | 0d |
-| **AeroVironment** | [Finance Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Finance-Intern_9606) | Simi Valley, CA | $64K | 0d |
+| **Imh** | [Actuarial Intern](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/SelectHealth---Murray/Actuarial-Intern_R190440) | Remote (SelectHealth - Murray) |  | 1d |
+| **AeroVironment** | [Finance Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Finance-Intern_9606) | Simi Valley, CA | $64K | 1d |
 | **Invenergyllc** | [Intern, Corporate Accounting](https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/chicago-il/intern--corporate-accounting_r11891) | Chicago - OSW | $46K–$52K | 1d |
 | **Large Privately-owned Family Co…** | [Tax Accountant Intern](https://familycompany.applicantpro.com/jobs/4305417) | Flowood, MS, USA |  | 1d |
 | **Bedford County Public Schools** | [Finance Intern](https://schoolspring.com/jobdetail?jobId=6020503) | Bedford, Virginia | $37K | 1d |
@@ -68,7 +71,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Steele Solutions** | [Finance Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7682a5e2-666b-4f3e-bb96-41a6e6245e87&jobId=972381) | Tiffin, OH, US | $25K–$42K | 1d |
 | **Invenergyllc** | [Intern, Treasury](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Treasury_R11886-1) | Chicago, IL | $46K–$52K | 1d |
 | **Invenergyllc** | [Intern, Accounting](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Accounting_R11826) | Chicago, IL | $46K–$52K | 1d |
-| **Atlas Copco** | [Credit & Collections Intern - Rock Hill, SC](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=176389) | United States (Hybrid) | $42K–$46K | 1d |
+| **Atlas Copco** | [Credit & Collections Intern - Rock Hill, SC](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=176389) | United States (Hybrid) | $42K–$46K | 2d |
 | **Archer Daniels Midland** | [ADMIS Risk Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25416&siteid=5998&pagetype=jobdetails&jobid=3403230) | New York , New York, United States | $52K–$58K | 2d |
 | **KBRA** | [2027 Summer Intern - Financial Institutions (Maryland)](https://boards.greenhouse.io/krollbondratingagency/jobs/8949044002) | Frederick, Maryland, United States (Hybrid) | $48K | 3d |
 | **Spencer Savings Bank** | [Accounting Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ac78bf88-1b38-4dcf-8ff2-71c97527aba6&jobId=962640) | Elmwood Park, NJ, US | $38K | 3d |
@@ -104,7 +107,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Thrivent** | [Financial Services Field Internship Jensen Beach](https://thrivent.wd5.myworkdayjobs.com/external/job/fl---jensen-beach/financial-services-field-internship-jensen-beach_req-48486) | Southeast Advisor Group |  | 3d |
 | **Howmet Aerospace** | [2026 Winter Intern – Accounting](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/121076) | Dover, NJ, United States |  | 3d |
 | **Simmonsbank** | [Audit Intern](https://simmonsbank.wd5.myworkdayjobs.com/simmonscareers/job/little-rock-ar/audit-intern_r115906) | AR Little Rock 601 E 3rd St |  | 3d |
-| **Robinhood** | [Financial Reporting Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) | Menlo Park, CA (Hybrid) | $60K | 3d |
+| **Robinhood** | [Financial Reporting Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) | Menlo Park, CA (Hybrid) | $60K | 4d |
 | **Cavender Stores** | [Finance Intern (FP&A)](https://cavenders.rec.pro.ukg.net/cav1003caven/jobboard/07bde0c2-25f7-4ef9-88da-86dfca1a9995/opportunitydetail?opportunityid=90002b25-8a67-4f0b-b5c4-9e5c559dc852) | Dallas, Texas, 75254, United States (Hybrid) |  | 4d |
 | **Saint-Gobain** | [Manufacturing Finance Intern](https://emea9-foc.sabatalentlink.com/syndicated/lay/jsoutputinitrapido.cfm?component=lay9999_jdesc100a&ID=Q2FFK026203F3VBQBLO7V8M1O&nPostingTargetID=333716) | Rhode Island | $50K | 4d |
 | **Jones & Roth PC** | [Financial Accounting Services Intern](https://paycomonline.net/v4/ats/web.php/portal/9e928bcddb205f1708710753669e6dc4/jobs/753666) | 260 Country Club Road Suite 100 Eugene, Ore… | $52K–$54K | 4d |
@@ -132,9 +135,9 @@ Every role links directly to the company's career page. Indexed from company car
 | **Southern First Bank** | [Summer 2027 Intern - Finance & Accounting](https://recruiting.ultipro.com/sou1058sthfb/jobboard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/opportunitydetail?opportunityid=02423a34-b184-4b0b-838b-ba0e55721ec5) | Greenville, South Carolina, 29607, United S… |  | 4d |
 | **CrowdStrike** | [Finance Intern (Summer 2027)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/usa---sunnyvale-ca/finance-intern--summer-2027-_r31283) | USA - Sunnyvale, CA (Hybrid) | $46K–$62K | 4d |
 | **Emerson Collective** | [Summer Intern, Finance](https://jobs.lever.co/emersoncollective/36b6fde7-959c-42d4-8040-255923060a39) | San Francisco, CA | $52K | 4d |
-| **Planet Labs** | [Intern, Finance & Accounting](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) | San Francisco, CA (Hybrid) | $73K | 4d |
-| **Simmonsbank** | [Audit Intern](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Little-Rock-AR/Audit-Intern_R115906) | Little Rock, AR; Jackson, TN |  | 4d |
-| **Goosehead** | [Accounting Intern](https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Accounting-Intern_JR105051) | Westlake |  | 4d |
+| **Planet Labs** | [Intern, Finance & Accounting](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) | San Francisco, CA (Hybrid) | $73K | 5d |
+| **Simmonsbank** | [Audit Intern](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Little-Rock-AR/Audit-Intern_R115906) | Little Rock, AR; Jackson, TN |  | 5d |
+| **Goosehead** | [Accounting Intern](https://goosehead.wd503.myworkdayjobs.com/Careers/job/Westlake/Accounting-Intern_JR105051) | Westlake |  | 5d |
 | **Planet Labs** | [Intern, Financial Planning & Analysis](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) | San Francisco, CA (Hybrid) | $73K | 5d |
 | **1st Source** | [Intern, Loan Administration, South Bend, IN (Summer 2027)](https://recruiting.ultipro.com/sts1000sco/jobboard/bdcbc22d-c568-4b9f-bc84-421f9522fd47/opportunitydetail?opportunityid=61f42cc7-a181-4902-bd9f-271b141882cb) | South Bend, Indiana, 46601, United States |  | 5d |
 | **Baptist** | [Intern-Finance Flat](https://fa-ewpe-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/47648) | Huntingdon, TN, United States |  | 5d |
@@ -163,44 +166,27 @@ Every role links directly to the company's career page. Indexed from company car
 | **Office of Inspector General** | [Student Trainee (Performance Auditor) Pathways Intern](https://usajobs.gov/job/895370100) | Fort Worth, Texas | $55K | 5d |
 | **Turner Industries** | [Project Accounting - Intern (STUDENTS OR RECENT GRADUATES ONLY)](https://turnerindustries.applicantpro.com/jobs/4300794) | 8687 United Plaza Blvd, Baton Rouge, LA, Un… | $31K | 5d |
 | **KBRA** | [2027 Summer Intern - Financial Institutions (Chicago)](https://boards.greenhouse.io/krollbondratingagency/jobs/8971556002) | Chicago, Illinois (Hybrid) | $54K | 5d |
-| **Iridium** | [Accounting Internship – Summer 2027](https://careers-aireon.icims.com/jobs/5351/job?in_iframe=1) | Chandler, Arizona, United States |  | 5d |
 | **Brigham Young University–Hawaii** | [Food Services Data Base Accounting Intern](https://byuh.wd501.myworkdayjobs.com/byu_h/job/byuhawaii/food-services-data-base-accounting-intern_r0028775) | BYU–Hawaii | $38K | 5d |
 | **Alex Lee** | [Internship - Finance (Accounts Payable & Accounts Receivable)](https://careers-lowesfoods.icims.com/jobs/144320/job?in_iframe=1) | Winston Salem, North Carolina, United States |  | 5d |
 | **Vertiv** | [Global Financial Planning & Analysis Intern (Summer 2027)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290623) | Westerville, OH, United States |  | 5d |
 | **Landmark Credit Union** | [Intern, Internal Audit](https://jobs.dayforcehcm.com/landmarkcu/candidateportal/jobs/19392) | 555 S Executive Dr, Brookfield, WI 53005, U… |  | 5d |
 | **Waterton Search** | [Portfolio Accountant Intern](https://recruiting2.ultipro.com/wat1004wallc/jobboard/c2ab2071-d1bf-4d4d-82d2-fffd8240b6af/opportunitydetail?opportunityid=4f591b6b-e6fa-43e1-8466-207918284504) | Chicago, Illinois, 60606, United States | $35K–$42K | 5d |
 | **New York City Housing Developme…** | [Portfolio Analyst Intern](https://jobs.jobvite.com/nychdc/job/o6ocBfw1) | New York, New York | $37K | 5d |
+| **Iridium** | [Accounting Internship – Summer 2027](https://careers-iridium.icims.com/jobs/5351/job?in_iframe=1) | Chandler, Arizona, United States (Hybrid) | $54K | 5d |
 | **Nationwide Group** | [Summer 2027 E-Risk Cyber Underwriting Intern](https://nationwide.wd1.myworkdayjobs.com/nationwide_career/job/new-jersey---rockaway-100-enterprise-drive/summer-2027-e-risk-cyber-underwriting-intern_101777) | New Jersey - Rockaway, 100 Enterprise Drive (Hybrid) | $48K–$104K | 5d |
 | **Allworthfinancial** | [Tax Services Intern](https://boards.greenhouse.io/allworthfinancial/jobs/8979660002) | Folsom, California, United States |  | 5d |
 | **Cerity Partners** | [Wealth Management Internship](https://ceritypartners.wd12.myworkdayjobs.com/202506/job/greensboro-office/wealth-management-internship_r1082) | Greensboro |  | 5d |
 | **UFP Industries** | [Finance and Accounting Intern](https://ufpi.wd503.myworkdayjobs.com/ufpi/job/grand-rapids-mi/finance-and-accounting-intern_r23938) | Grand Rapids, MI |  | 5d |
 | **Schindler Elevator** | [Job Opportunities Finance Intern](https://career5.successfactors.eu/career?career_ns=job_listing&company=Schindler&career_job_req_id=92962) | United States | $44K–$52K | 5d |
-| **Myhrabc** | [Tax Analyst Co-Op](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Tax-Analyst--Co-Op_R2620870) | Remote (Remote, Pennsylvania; USA > TX > Remote) |  | 5d |
-| **Amtrustgroup** | [Risk Solutions FP&A Internship - Summer 2027](https://careers-amtrustgroup.icims.com/jobs/21015/seasonal-associate/job) | New York, NY, US |  | 5d |
-| **Federal Signal Openings** | [Accounting Intern](https://recruiting2.ultipro.com/fed1002fsc/jobboard/d5675b81-d6f5-4226-9f8c-be296cda2308/opportunitydetail?opportunityid=4043fa05-6e3f-4cb4-825b-0d54e7eb4755) | Fayette, Alabama, 35555, United States |  | 6d |
+| **Myhrabc** | [Tax Analyst Co-Op](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Tax-Analyst--Co-Op_R2620870) | Remote (Remote, Pennsylvania; USA > TX > Remote) |  | 6d |
+| **Amtrustgroup** | [Risk Solutions FP&A Internship - Summer 2027](https://careers-amtrustgroup.icims.com/jobs/21015/seasonal-associate/job) | New York, NY, US |  | 6d |
 | **Voya Financial** | [Treasury and Capital Management Intern](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/new-york-ny/treasury-and-capital-management-intern_jr0033513) | NY-New York, 200 Park Ave 15th Floor | $48K–$56K | 6d |
 | **IRC Industrial Roofing Company** | [Business Finance Intern](https://ircmaine.applytojob.com/apply/EozokNVvLh/Business-Finance-Intern) | Lewiston, ME |  | 6d |
-| **Hickory Mechanical** | [Accounting Support Associate (Intern)](https://hickorymechanicalinc.betterteam.com/accounting-support-associate-%28intern%29) | 509 11th Street Northwest Hickory North Car… | $31K–$46K | 6d |
-| **Woocheen** | [Accounting Intern (THTBC) - Summer 2027](https://jobs.dayforcehcm.com/sealaska/woocheen/jobs/8583) | Remote (Lynnwood, WA, USA) | $50K | 6d |
-| **Ardian** | [Corporate Finance Intern - January 2027 \| NYC](https://ardian.wd103.myworkdayjobs.com/ardiancareers/job/new-york/corporate-finance-intern_jr1002367) | USA - New York - 1370 Avenue of the America… |  | 6d |
-| **Southland Industries** | [Accounting Intern - Construction Finance](https://southland.silkroad.com/epostings/index.cfm?fuseaction=app.jobinfo&jobid=178569) | Dulles, Virginia, United States |  | 6d |
-| **Woocheen** | [Finance Intern (SEARHC) - Summer 2027](https://jobs.dayforcehcm.com/sealaska/woocheen/jobs/8599) | Juneau, AK, USA | $50K | 6d |
-| **Nationalindemnity** | [Underwriting Intern](https://nationalindemnity.wd5.myworkdayjobs.com/nico/job/omaha-ne/underwriting-intern_r15035-1) | OWH - 10th Floor |  | 6d |
-| **Royal Bank of Canada** | [PCG Finance Intern](https://rbc.wd3.myworkdayjobs.com/externalprivatepostingstudents/job/3825-edwards-roadcincinnati/pcg-finance-intern_r-0000194319) | 3825 EDWARDS ROAD:CINCINNATI | $42K | 6d |
-| **Genesee Regional Bank** | [Commercial Banking Intern (Summer 2027)](https://grbbank.rec.pro.ukg.net/gen1500gnrb/jobboard/1f082171-3b2f-4eb9-909d-14fc8bcb72b1/opportunitydetail?opportunityid=2ab92e8d-6905-48f2-9ab4-3e647458d456) | Rochester, New York, 14618, United States | $42K | 6d |
 | **KBRA** | [2027 Summer Intern - Corporate Credit Funds (Chicago)](https://boards.greenhouse.io/krollbondratingagency/jobs/8971580002) | Remote (Chicago, Illinois) | $54K | 6d |
-| **Cushman & Wakefield** | [EIC Intern, Client Accounting](https://cw.wd1.myworkdayjobs.com/external/job/saint-louis-missouri-usa/eic-intern--client-accounting_r346632) | Saint Louis, Missouri, USA | $37K–$44K | 6d |
 | **Myhrabc** | [Tax Analyst Co-Op](https://myhrabc.wd5.myworkdayjobs.com/global/job/remote-pennsylvania/tax-analyst--co-op_r2620870) | Remote (Remote, Pennsylvania) |  | 6d |
 | **Dvtrading** | [Accounting Intern - Summer 2027](https://boards.greenhouse.io/dvtrading/jobs/4761840005) | Chicago | $62K–$73K | 6d |
-| **Novacore Insurance Services** | [Underwriting Intern](https://nsminc.wd1.myworkdayjobs.com/novacore_careers/job/plano-tx/underwriting-intern_jr-000109) | Plano-TX (Hybrid) |  | 6d |
-| **Marsh McLennan** | [Pharmacy Financial Summer Intern - Chicago - College Program 2027](https://mmc.wd1.myworkdayjobs.com/mmc/job/chicago---155-wacker/pharmacy-financial-summer-intern---chicago---college-program-2027_r_375267) | Chicago - 155 Wacker (Hybrid) |  | 6d |
-| **Cerity Partners** | [Wealth Management Internship](https://ceritypartners.wd12.myworkdayjobs.com/202506/job/austin-tx/wealth-management-internship_r825) | Austin (Hybrid) |  | 6d |
-| **Southern First Bank** | [Summer 2027 Intern - Internal Audit - Charlotte OR Greenville](https://recruiting.ultipro.com/sou1058sthfb/jobboard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/opportunitydetail?opportunityid=6e01f434-6e28-4475-a992-fb19cda15352) | Charlotte, North Carolina, 28211, United St… |  | 6d |
-| **Towne Family of Companies** | [Summer Intern - Commercial Banking -Wilmington, NC](https://recruiting.ultipro.com/tow1004/jobboard/34f1c2d6-3076-1bf2-bd11-f311094865bd/opportunitydetail?opportunityid=e7700329-b920-4409-a3c5-f4b672a74c39) | Wilmington, North Carolina, 28405, United S… |  | 6d |
-| **MP Acquisition** | [Accounting Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1454f2ea-c7a4-4348-947a-4374883348fb&jobId=699658) | Madison Heights, MI, US | $42K | 6d |
 | **Fullerton Financial Planning** | [Fullerton Fellows Tax & Accounting Intern](https://fullertonfinancial.bamboohr.com/careers/29) | Peoria, Arizona, 85381, United States | $33K | 6d |
 | **Allstate** | [2027 Finance Internship](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/usa---il-remote/xmlname-2027-finance-internship_r36961) | Remote (USA - IL (Remote)) |  | 6d |
-| **PNC Bank** | [Corporate & Institutional Banking Undergraduate Intern – Commercial & C…](https://pnc.wd5.myworkdayjobs.com/external/job/il---chicago/corporate---institutional-banking-undergraduate-intern---commercial---corporate-banking---financials-and-diversified-track_r244130-1) | Franklin Building - Chicago (IL016) | $37K–$73K | 6d |
 | **Spruce Street Compliance** | [Winter 2026–2027 Campaign Finance and Operations Intern](https://jobs.lever.co/sprucestreetcomp/018f833b-9621-4fd3-a958-4f1e2fc91b5a) | Washington, DC | $42K | 6d |
 | **Spruce Street Compliance** | [Winter 2026–2027 Campaign Finance and Operations Intern](https://jobs.lever.co/sprucestreetcomp/1d79bcfe-7a85-45af-aaf2-26b70fd4ee45) | Philadelphia, PA | $42K | 6d |
 | **BioMed Realty** | [Internship - Construction Accounting, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734087006) | San Diego, CA | $44K–$52K | 6d |
@@ -212,22 +198,21 @@ Every role links directly to the company's career page. Indexed from company car
 | **BioMed Realty** | [Internship - Finance, Asset Planning & Analysis, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734146006) | San Diego, CA | $44K–$52K | 6d |
 | **Lowesfoods** | [Internship - Financial Reporting](https://careers-lowesfoods.icims.com/jobs/144321/internship---financial-reporting/job) | Winston Salem, NC, US |  | 6d |
 | **Lowesfoods** | [Internship - Finance (Accounts Payable & Accounts Receivable)](https://careers-lowesfoods.icims.com/jobs/144320/internship---finance-%28accounts-payable-%26-accounts-receivable%29/job) | Winston Salem, NC, US |  | 6d |
-| **Nationwide** | [Summer 2027 E-Risk Cyber Underwriting Intern](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777) | New Jersey - Rockaway, 100 Enterprise Drive (Hybrid) | $48K–$104K | 6d |
-| **Merqube** | [Financial Engineering Intern](https://job-boards.greenhouse.io/merqube/jobs/4734604006) | New York, NY | $52K–$62K | 6d |
+| **Nationwide** | [Summer 2027 E-Risk Cyber Underwriting Intern](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777) | New Jersey - Rockaway, 100 Enterprise Drive (Hybrid) | $48K–$104K | 7d |
+| **Merqube** | [Financial Engineering Intern](https://job-boards.greenhouse.io/merqube/jobs/4734604006) | New York, NY | $52K–$62K | 7d |
 | **Kentucky Farm Bureau Mutual Ins…** | [Investment Intern](https://careers-kyfb.icims.com/jobs/2480/job?in_iframe=1) | Louisville, Kentucky, United States | $37K | 7d |
 | **Oaktree** | [2027 Summer Internships: Investment](https://oaktree.wd1.myworkdayjobs.com/oaktree/job/xmlname-2027-summer-internships--investment_2026-599) | Los Angeles - 555 South Flower | $104K | 7d |
 | **Kentucky Farm Bureau Mutual Ins…** | [Internal Audit Intern](https://careers-kyfb.icims.com/jobs/2479/job?in_iframe=1) | Louisville, Kentucky, United States | $31K | 7d |
 | **SentinelOne** | [Financial Planning & Analysis Intern](https://www.sentinelone.com/jobs/?gh_jid=8211062003) | Remote (United States - Remote) | $67K–$69K | 7d |
-| **BMW AG** | [Accounting Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200307) | — |  | 7d |
-| **MongoDB** | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946) | San Francisco (Hybrid) | $57K–$82K | 7d |
-| **MongoDB** | [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8462947) | New York City (Hybrid) | $45K–$91K | 7d |
-| **Strongpoint Partners** | [Accounting Intern](https://job-boards.greenhouse.io/strongpointpartners/jobs/5503896008) | Chicago, IL (Hybrid) | $37K–$42K | 7d |
-| **Nestlé** | [2027 Nespresso Finance Controlling Internship](https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=428446) | Remote (United States) | $52K–$62K | 8d |
-| **External Career Page** | [Finance Systems Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Fort-Smith-Arkansas-United-States-of-America/Finance-Systems-Intern--Summer-2027_JR00054095) | Fort Smith, Arkansas, United States of Amer… (Hybrid) | $42K–$71K | 9d |
+| **BMW AG** | [Accounting Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200307) | — |  | 8d |
+| **MongoDB** | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946) | San Francisco (Hybrid) | $57K–$82K | 8d |
+| **MongoDB** | [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8462947) | New York City (Hybrid) | $45K–$91K | 8d |
+| **Strongpoint Partners** | [Accounting Intern](https://job-boards.greenhouse.io/strongpointpartners/jobs/5503896008) | Chicago, IL (Hybrid) | $37K–$42K | 8d |
+| **External Career Page** | [Finance Systems Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Fort-Smith-Arkansas-United-States-of-America/Finance-Systems-Intern--Summer-2027_JR00054095) | Fort Smith, Arkansas, United States of Amer… (Hybrid) | $42K–$71K | 10d |
 | **Waldron Private Wealth** | [Wealth Advisory Intern - Summer 2027 & Beyond](https://waldronprivatewealth.applytojob.com/apply/3dufEbZBwx/Wealth-Advisory-Intern-Summer-2027-Beyond) | Bridgeville, PA |  | 10d |
 | **Hamilton Company** | [Finance Intern](https://careers-hamiltoncompany.icims.com/jobs/4433/job?in_iframe=1) | Reno, Nevada, United States |  | 10d |
 | **Waldron Private Wealth** | [Wealth Advisory Intern - Summer 2027 & Beyond](https://waldronprivatewealth.applytojob.com/apply/LsVxevyqV5/Wealth-Advisory-Intern-Summer-2027-Beyond) | Plymouth, MI | $42K | 10d |
-| **Starfish Space** | [Finance Intern](https://jobs.ashbyhq.com/starfish-space-inc/d717d2d4-a0a4-4e11-922d-e81bfe7eaf19) | Tukwila, Washington (Hybrid) | $62K–$73K | 10d |
+| **Starfish Space** | [Finance Intern](https://jobs.ashbyhq.com/starfish-space-inc/d717d2d4-a0a4-4e11-922d-e81bfe7eaf19) | Tukwila, Washington (Hybrid) | $62K–$73K | 11d |
 | **Xometry** | [SEC Reporting & Technical Accounting Intern](https://job-boards.greenhouse.io/xometry/jobs/5317427007) | North Bethesda, MD (Hybrid) | $42K | 11d |
 | **Simmonsbank** | [Year-Round Investment Services Intern](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Jonesboro-AR/Year-Round-Investment-Services-Intern_R115875) | Jonesboro, AR |  | 11d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30133/job?in_iframe=1) | 1818 Market St Ste 3400 Philadelphia, Penns… |  | 11d |
@@ -414,7 +399,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30143/job?in_iframe=1) | 111 E Broadway Ste 1400 Salt Lake Cty, Utah… |  | 11d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30474/job?in_iframe=1) | 11270 W Park Pl Ste 100 Milwaukee, Wisconsi… |  | 11d |
 | **Lucid Motors** | [Accounting Intern](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007) | Amsterdam, NH |  | 11d |
-| **Ardentmills** | [2027 Risk Intern](https://ardentmills.wd5.myworkdayjobs.com/Ardent_Mills_LLC/job/Plymouth-Office-MN/XMLNAME-2027-Risk-Intern_R10409-1) | Plymouth Office MN |  | 11d |
+| **Ardentmills** | [2027 Risk Intern](https://ardentmills.wd5.myworkdayjobs.com/Ardent_Mills_LLC/job/Plymouth-Office-MN/XMLNAME-2027-Risk-Intern_R10409-1) | Plymouth Office MN |  | 12d |
 | **Minitab** | [Accounting (Accounts Receivables) Intern](https://boards.greenhouse.io/minitab/jobs/8200386003) | State College, Pennsylvania, United States (Hybrid) |  | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30683/job?in_iframe=1) | 110 Triplett Ln Knoxville, Tennessee, 37922… |  | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30759/job?in_iframe=1) | 1300 Summit Ave Ste 800 Fort Worth, Texas, … |  | 12d |
@@ -441,34 +426,33 @@ Every role links directly to the company's career page. Indexed from company car
 | **Technology Service Corporation** | [Finance/Project Controls Intern](https://tsc.wd12.myworkdayjobs.com/tsc-careers-ic/job/tx-remote/finance-project-controls-intern_jr2987) | Remote (TX Remote) |  | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30763/job?in_iframe=1) | 5488 Sheridan Dr Ste 100 Williamsville, New… |  | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30242/job?in_iframe=1) | 4323 Ontario Dr Bettendorf, Iowa, 52722 Uni… |  | 12d |
-| **Southland Holdings** | [Corporate Finance Intern](https://southlandholdings.applytojob.com/apply/jb59xIpWz6/Corporate-Finance-Intern) | Grapevine, TX | $42K–$50K | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30737/job?in_iframe=1) | 200 N High St Ste 300 West Chester, Pennsyl… |  | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30707/job?in_iframe=1) | 2512 W Navigator Dr Meridian, Idaho, 83642 … |  | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30719/job?in_iframe=1) | 1111 W Jefferson St Boise, Idaho, 83702 Uni… |  | 12d |
 | **Northwestern Mutual** | [College Financial Representative, Internship Program](https://interns-northwesternmutual.icims.com/jobs/30745/job?in_iframe=1) | 1 Northwestern Blvd Albany, New York, 12211… |  | 12d |
-| **T-Mobile** | [Summer 2027 Finance Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Finance-Internship_REQ385055) | Bellevue, Washington; Overland Park, Kansas… | $56K–$104K | 12d |
+| **T-Mobile** | [Summer 2027 Finance Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Finance-Internship_REQ385055) | Bellevue, Washington; Overland Park, Kansas… | $56K–$104K | 13d |
 | **Stifel** | [1919 Internship – Investment Team](https://careers-stifel.icims.com/jobs/12170/job?in_iframe=1) | Remote (850-NY, NY 787 7th Ave) | $52K | 13d |
-| **Atlassian** | [Financial Data Analyst Intern, 2027 Summer U.S.](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) | San Francisco, CA, US | $92K–$123K | 13d |
-| **Us Erac** | [Spring 2027 Accounting Intern \| Elmont, NY](https://us-erac.icims.com/jobs/629996/spring-2027-accounting-intern-%7c-elmont%2c-ny/job) | Jamaica, NY, US | $46K | 13d |
-| **UMBExternal** | [Risk Reporting and Analytics Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Risk-Reporting-and-Analytics-Intern_R-9856) | Kansas City MO (Hybrid) | $34K–$50K | 13d |
-| **Msigna** | [Underwriting Intern - Cyber](https://msigna.wd5.myworkdayjobs.com/gbl/job/NY-NYC-Ave-of-Americas/Underwriting-Intern---Cyber_JR-001164) | NY-NYC (Ave of Americas) (Hybrid) | $52K | 13d |
+| **Atlassian** | [Financial Data Analyst Intern, 2027 Summer U.S.](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) | San Francisco, CA, US | $92K–$123K | 14d |
+| **Us Erac** | [Spring 2027 Accounting Intern \| Elmont, NY](https://us-erac.icims.com/jobs/629996/spring-2027-accounting-intern-%7c-elmont%2c-ny/job) | Jamaica, NY, US | $46K | 14d |
+| **UMBExternal** | [Risk Reporting and Analytics Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Risk-Reporting-and-Analytics-Intern_R-9856) | Kansas City MO (Hybrid) | $34K–$50K | 14d |
+| **Msigna** | [Underwriting Intern - Cyber](https://msigna.wd5.myworkdayjobs.com/gbl/job/NY-NYC-Ave-of-Americas/Underwriting-Intern---Cyber_JR-001164) | NY-NYC (Ave of Americas) (Hybrid) | $52K | 14d |
 | **Robinhood** | [Internal Audit Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) | Chicago, IL; Menlo Park, CA (Hybrid) | $69K | 14d |
 | **Robinhood** | [Capital Markets Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) | New York, NY (Hybrid) | $69K | 14d |
 | **Robinhood** | [Corporate Treasury Operations Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) | New York, NY; Washington, DC (Hybrid) | $77K | 14d |
 | **Robinhood** | [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) | Menlo Park, CA; New York, NY (Hybrid) | $79K | 14d |
 | **Robinhood** | [Financial Analyst Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) | New York, NY (Hybrid) | $60K | 14d |
 | **Cibc** | [2027 Summer Intern Private Wealth Management Multi-Manager Investment P…](https://cibc.wd3.myworkdayjobs.com/search/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143-1) | Boston, MA | $56K | 14d |
-| **Oreillyauto** | [Accounting Intern - Summer 2027](https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Headquarters/Accounting-Intern---Summer-2027_R213002) | Headquarters |  | 14d |
-| **Racetrac** | [Payment Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 14d |
+| **Oreillyauto** | [Accounting Intern - Summer 2027](https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Headquarters/Accounting-Intern---Summer-2027_R213002) | Headquarters |  | 15d |
+| **Racetrac** | [Payment Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 15d |
 | **Northwell** | [Investment Office Internship](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201089) | New Hyde Park, Nassau, United States (Hybrid) |  | 15d |
 | **Bank of Montreal** | [Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/privileged/job/new-york-ny-usa/risk-analyst--summer-2027--co-op-internship----10-weeks_r260032866) | New York, NY, USA | $55K–$110K | 15d |
 | **Advanceauto** | [Pro Finance Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Pro-Finance-Intern_R-0621121) | Raleigh, NC |  | 15d |
-| **Seaworldentertainment** | [Summer Internship - Finance](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---Finance_JR136860) | SeaWorld Orlando |  | 15d |
-| **Simmonsbank** | [Year-Round Private Wealth Portfolio Management Internship - Kansas City…](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Kansas-City-MO/Year-Round-Private-Wealth-Portfolio-Management-Internship---Kansas-City--MO_R115811) | Kansas City, MO |  | 15d |
+| **Seaworldentertainment** | [Summer Internship - Finance](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---Finance_JR136860) | SeaWorld Orlando |  | 16d |
+| **Simmonsbank** | [Year-Round Private Wealth Portfolio Management Internship - Kansas City…](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Kansas-City-MO/Year-Round-Private-Wealth-Portfolio-Management-Internship---Kansas-City--MO_R115811) | Kansas City, MO |  | 16d |
 | **Moneco Advisors** | [Wealth Management Internship](https://job-boards.greenhouse.io/monecoadvisors/jobs/4307976009) | Fairfield, CT |  | 18d |
 | **German American Bank** | [Wealth Advisory Intern](https://jobs.lever.co/germanamerican/7c193c3e-f12c-4fd0-8868-d0cc293c0079) | Evansville, IN |  | 19d |
 | **German American Bank** | [Accounting Intern](https://jobs.lever.co/germanamerican/41bb3315-b89c-45d9-8f8e-d8d74fa75114) | Jasper, IN |  | 19d |
-| **Lucid Motors** | [Financial Planning & Analysis Intern](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) | Amsterdam, NH |  | 19d |
+| **Lucid Motors** | [Financial Planning & Analysis Intern](https://lucidmotors.com/careers/search/5306601007?gh_jid=5306601007) | Amsterdam, NH |  | 20d |
 | **Winsupply of Austin** | [Accounting Intern](https://jobs.smartrecruiters.com/Winsupply1/3743990015014837-accounting-intern?oga=true) | Moraine, OH, United States |  | 20d |
 | **Pilot Company** | [Program Intern, Financial Systems](https://jobs.smartrecruiters.com/PilotCompany/744000147587219-program-intern-financial-systems?oga=true) | Knoxville, TN, United States |  | 20d |
 | **Avery Dennison** | [Accounting Co-op ( part time) - Spring 2027](https://jobs.smartrecruiters.com/AveryDennison/744000149452469-accounting-co-op-part-time-spring-2027?oga=true) | Mentor, OH, United States | $46K–$56K | 20d |
@@ -476,42 +460,42 @@ Every role links directly to the company's career page. Indexed from company car
 | **Charlesriverassociates** | [Accounting & Tax Co-Op (January - June 2027)](https://job-boards.greenhouse.io/mbarecruitingcra/jobs/8346549) | Boston, MA (Hybrid) | $42K–$52K | 20d |
 | **Service Wire** | [Cost Accounting Internship](https://jobs.lever.co/servicewire/25b69bbe-a1f3-477e-9c2c-151468de3b41) | Culloden, WV 25510 |  | 20d |
 | **Service Wire** | [Accounting Internship](https://jobs.lever.co/servicewire/9cca509d-afbc-4645-8448-d352999c1431) | Culloden, WV 25510 |  | 20d |
-| **Jackson Thornton** | [Spring 2027 Tax Internship](https://job-boards.greenhouse.io/jacksonthornton/jobs/5233759007) | Auburn, AL; Birmingham, AL; Dothan, AL; Mon… |  | 20d |
-| **Waverly Advisors** | [Tax Intern](https://job-boards.greenhouse.io/waverlyadvisorsllc/jobs/4437944009) | Dayton, OH or Cincinnati, OH |  | 20d |
-| **National Life Insurance** | [Actuarial Intern - Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4376293009) | Addison, TX; Montpelier, VT | $40K–$58K | 20d |
-| **National Life Insurance** | [Financial Reporting Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4405054009) | Addison, TX; Montpelier, VT | $40K–$58K | 20d |
-| **Burns Engineering** | [Accounting & Finance Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) | Philadelphia, PA |  | 20d |
-| **SingerLewak** | [Audit Intern - Japanese Bilingual](https://jobs.lever.co/singerlewak/1611fe51-8bd3-4ee3-8289-ee32d9ddce95) | Los Angeles, California | $54K–$62K | 20d |
-| **SingerLewak** | [Tax Intern](https://jobs.lever.co/singerlewak/b84e4b25-7f87-4d45-94af-6c972da362c3) | Oxnard, California | $54K–$62K | 20d |
-| **SingerLewak** | [Tax Intern](https://jobs.lever.co/singerlewak/13332472-7e6c-4351-934b-fefdecb7a62f) | Las Vegas, Nevada | $42K–$58K | 20d |
-| **SingerLewak** | [Tax Intern](https://jobs.lever.co/singerlewak/3d1a604d-4453-4ef7-aa85-2e65f3bb6be9) | Honolulu, Hawaii | $44K–$50K | 20d |
-| **GG Advisors** | [Tax Internship](https://job-boards.greenhouse.io/ggadvisorskc/jobs/5242378007) | Leawood, KS |  | 20d |
-| **GG Advisors** | [Client Accounting Services Internship](https://job-boards.greenhouse.io/ggadvisorskc/jobs/5242369007) | Leawood, KS |  | 20d |
-| **GoFundMe** | [Finance Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8379980) | San Francisco, CA (Hybrid) | $62K | 21d |
-| **Bbinsurance** | [Accounting Intern](https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/San-Diego-CA-USA/Accounting-Intern_R26_0000004150-1) | San Diego, CA, USA | $38K–$42K | 21d |
-| **Advanceauto** | [General Accounting Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/General-Accounting-Intern_R-0620215) | Raleigh, NC |  | 21d |
-| **Advanceauto** | [Treasury Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Treasury-Intern_R-0620232) | Raleigh, NC |  | 21d |
-| **Advanceauto** | [Inventory Finance Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Inventory-Finance-Intern_R-0620227) | Raleigh, NC |  | 21d |
-| **Advanceauto** | [Store Operations Finance Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Store-Operations-Finance-Intern_R-0620225) | Raleigh, NC |  | 21d |
-| **Zurich Insurance** | [Underwriting Internship - Los Angeles - Summer 2027](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=138146) | United States (Hybrid) | $48K | 21d |
-| **Fanatics Collectibles** | [Summer 2027 Intern - Accounting & Finance Automation Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009) | Los Angeles, CA, United States | $56K | 25d |
-| **Jabil Circuit** | [Technical Accounting Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Technical-Accounting-Intern-_J2470942) | St. Petersburg/Tampa, FL |  | 25d |
-| **Nvidia** | [Cost Accountant Intern, Global Operations and Manufacturing - Summer 20…](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1) | US, CA, Santa Clara | $42K–$148K | 26d |
+| **Jackson Thornton** | [Spring 2027 Tax Internship](https://job-boards.greenhouse.io/jacksonthornton/jobs/5233759007) | Auburn, AL; Birmingham, AL; Dothan, AL; Mon… |  | 21d |
+| **Waverly Advisors** | [Tax Intern](https://job-boards.greenhouse.io/waverlyadvisorsllc/jobs/4437944009) | Dayton, OH or Cincinnati, OH |  | 21d |
+| **National Life Insurance** | [Actuarial Intern - Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4376293009) | Addison, TX; Montpelier, VT | $40K–$58K | 21d |
+| **National Life Insurance** | [Financial Reporting Intern – Summer 2027](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4405054009) | Addison, TX; Montpelier, VT | $40K–$58K | 21d |
+| **Burns Engineering** | [Accounting & Finance Intern - Summer 2027](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) | Philadelphia, PA |  | 21d |
+| **SingerLewak** | [Audit Intern - Japanese Bilingual](https://jobs.lever.co/singerlewak/1611fe51-8bd3-4ee3-8289-ee32d9ddce95) | Los Angeles, California | $54K–$62K | 21d |
+| **SingerLewak** | [Tax Intern](https://jobs.lever.co/singerlewak/b84e4b25-7f87-4d45-94af-6c972da362c3) | Oxnard, California | $54K–$62K | 21d |
+| **SingerLewak** | [Tax Intern](https://jobs.lever.co/singerlewak/13332472-7e6c-4351-934b-fefdecb7a62f) | Las Vegas, Nevada | $42K–$58K | 21d |
+| **SingerLewak** | [Tax Intern](https://jobs.lever.co/singerlewak/3d1a604d-4453-4ef7-aa85-2e65f3bb6be9) | Honolulu, Hawaii | $44K–$50K | 21d |
+| **GG Advisors** | [Tax Internship](https://job-boards.greenhouse.io/ggadvisorskc/jobs/5242378007) | Leawood, KS |  | 21d |
+| **GG Advisors** | [Client Accounting Services Internship](https://job-boards.greenhouse.io/ggadvisorskc/jobs/5242369007) | Leawood, KS |  | 21d |
+| **GoFundMe** | [Finance Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8379980) | San Francisco, CA (Hybrid) | $62K | 22d |
+| **Bbinsurance** | [Accounting Intern](https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/San-Diego-CA-USA/Accounting-Intern_R26_0000004150-1) | San Diego, CA, USA | $38K–$42K | 22d |
+| **Advanceauto** | [General Accounting Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/General-Accounting-Intern_R-0620215) | Raleigh, NC |  | 22d |
+| **Advanceauto** | [Treasury Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Treasury-Intern_R-0620232) | Raleigh, NC |  | 22d |
+| **Advanceauto** | [Inventory Finance Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Inventory-Finance-Intern_R-0620227) | Raleigh, NC |  | 22d |
+| **Advanceauto** | [Store Operations Finance Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Store-Operations-Finance-Intern_R-0620225) | Raleigh, NC |  | 22d |
+| **Zurich Insurance** | [Underwriting Internship - Los Angeles - Summer 2027](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=138146) | United States (Hybrid) | $48K | 22d |
+| **Fanatics Collectibles** | [Summer 2027 Intern - Accounting & Finance Automation Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009) | Los Angeles, CA, United States | $56K | 26d |
+| **Jabil Circuit** | [Technical Accounting Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Technical-Accounting-Intern-_J2470942) | St. Petersburg/Tampa, FL |  | 26d |
+| **Nvidia** | [Cost Accountant Intern, Global Operations and Manufacturing - Summer 20…](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1) | US, CA, Santa Clara | $42K–$148K | 26d |
 | **Cummins** | [ECJV - Finance Internship](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2439865) | Galesburg, MI, United States |  | 27d |
-| **TransUnion** | [Accounting Internship - Summer 2027](https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Accounting-Internship---Summer-2027_19043080) | Chicago, Illinois (Hybrid) |  | 27d |
+| **TransUnion** | [Accounting Internship - Summer 2027](https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Accounting-Internship---Summer-2027_19043080) | Chicago, Illinois (Hybrid) |  | 28d |
 | **Dish Network** | [Finance & Accounting Intern](https://jobs.dish.com/jobs/112044?lang=en-us) | Englewood, Colorado, United States | $46K–$62K | 28d |
-| **BorgWarner** | [Accounting Intern (January 2027 Start Date)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Accounting-Intern--January-2027-Start-Date-_R2026-4552) | Auburn Hills - Michigan - USA |  | 28d |
-| **Aaalife** | [Internal Audit Internship](https://careers-aaalife.icims.com/jobs/2239/internal-audit-internship/job) | Livonia, MI, US |  | 28d |
-| **i3 Corps** | [Accounting Summer Internship](https://careers-i3-corps.icims.com/jobs/5590/accounting-summer-internship/job) | Huntsville, AL, US |  | 29d |
-| **i3 Corps** | [Program Finance Summer Internship](https://careers-i3-corps.icims.com/jobs/5589/program-finance-summer-internship/job) | Huntsville, AL, US |  | 29d |
-| **General Motors** | [2027 Summer Treasury and Corporate Development MBA Intern](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Detroit-Michigan-United-States-of-America/XMLNAME-2027-Summer-Finance-Treasury-MBA-Intern_JR-202621977) | Detroit, Michigan, United States of America (Hybrid) |  | 29d |
+| **BorgWarner** | [Accounting Intern (January 2027 Start Date)](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Accounting-Intern--January-2027-Start-Date-_R2026-4552) | Auburn Hills - Michigan - USA |  | 29d |
+| **Aaalife** | [Internal Audit Internship](https://careers-aaalife.icims.com/jobs/2239/internal-audit-internship/job) | Livonia, MI, US |  | 29d |
+| **i3 Corps** | [Accounting Summer Internship](https://careers-i3-corps.icims.com/jobs/5590/accounting-summer-internship/job) | Huntsville, AL, US |  | 1mo |
+| **i3 Corps** | [Program Finance Summer Internship](https://careers-i3-corps.icims.com/jobs/5589/program-finance-summer-internship/job) | Huntsville, AL, US |  | 1mo |
+| **General Motors** | [2027 Summer Treasury and Corporate Development MBA Intern](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Detroit-Michigan-United-States-of-America/XMLNAME-2027-Summer-Finance-Treasury-MBA-Intern_JR-202621977) | Detroit, Michigan, United States of America (Hybrid) |  | 1mo |
 | **Fanatics Collectibles** | [Summer 2027 Internship - Strategic Finance Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507802009) | Los Angeles, CA, United States | $56K | 1mo |
 | **Fanatics Collectibles** | [Summer 2027 Internship - Accounting & Controllership Intern](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009) | New York, NY, United States | $56K | 1mo |
 | **PTC** | [IT Internal Audit Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Internal-Audit-Intern--Summer-2027-_JR113082) | Boston, MA, USA | $52K–$56K | 1mo |
 | **Huron** | [Internal Audit and Risk Management - Data Analytics & AI (Summer 2027 I…](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Washington-DC---1800-M-Street-NW/Internal-Audit-and-Risk-Management---Data-Analytics---AI--Summer-2027-Internship-_JR-0017165) | Washington DC - 1800 M Street, NW (Hybrid) | $62K | 1mo |
 | **Robinhood** | [Corporate Finance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) | New York, NY (Hybrid) | $69K | 1mo |
 | **Vizient** | [2027 Summer Internship - Data & Digital Finance Business Partner](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Data---Digital-Finance-Business-Partner_36051R-1) | Chicago, IL 60607 | $52K | 1mo |
-| **Nvidia** | [Financial Analyst Intern, Hardware FP&A - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1) | US, CA, Santa Clara | $42K–$148K | 1mo |
+| **Nvidia** | [Financial Analyst Intern, Hardware FP&A - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1) | US, CA, Santa Clara | $42K–$148K | 1mo |
 | **Zoetis** | [ZTD Finance Business Partner Intern](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/ZTD-Finance-Business-Partner-Intern_JR00022034-2) | Parsippany | $33K–$84K | 1mo |
 | **uwyo.edu** | [Hourly Pooled - Financial Affairs Support Team Internship](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263055) | Laramie, WY, United States |  | 1mo |
 | **Adobe** | [2027 Intern - FP&A Finance & Reporting](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---FP-A-Finance---Reporting_R173005) | San Jose | $52K–$62K | 1mo |
@@ -568,9 +552,9 @@ Every role links directly to the company's career page. Indexed from company car
 | **Coinbase** | [Internal Audit Analytics Intern](https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238) | Hybrid - New York, NY (Hybrid) | $104K | 2mo |
 | **Brightspring** | [Finance Intern](https://careers-brightspring.icims.com/jobs/196467/finance-intern/job) | LOUISVILLE, KY, US |  | 2mo |
 | **Jbhunt** | [Finance Internship, Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/Careers/job/Lowell-AR---JB-Hunt-Corporate-A--Marketing/Finance-Internship--Summer-2027_00644160) | Lowell, AR - JB Hunt Corporate A & Marketing |  | 2mo |
-| **Corespecialtyinsurance** | [Investment Accounting Intern - Summer 2027](https://corespecialtyinsurance.wd1.myworkdayjobs.com/core_specialty/job/Cincinnati-OH/Investment-Accounting-Intern---Summer-2027_JR101546) | Cincinnati, OH |  | 2mo |
-| **Bbinsurance** | [Finance Intern](https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/Daytona-Beach-FL-USA/Finance-Intern_R26_0000003182) | Daytona Beach, FL, USA |  | 2mo |
-| **Corespecialtyinsurance** | [Actuarial Data Intern - Summer 2027](https://corespecialtyinsurance.wd1.myworkdayjobs.com/core_specialty/job/Chicago-IL/Actuarial-Data-Intern---Summer-2027_JR101539) | Chicago, IL |  | 2mo |
+| **Corespecialtyinsurance** | [Investment Accounting Intern - Summer 2027](https://corespecialtyinsurance.wd1.myworkdayjobs.com/core_specialty/job/Cincinnati-OH/Investment-Accounting-Intern---Summer-2027_JR101546) | Cincinnati, OH |  | 3mo |
+| **Bbinsurance** | [Finance Intern](https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/Daytona-Beach-FL-USA/Finance-Intern_R26_0000003182) | Daytona Beach, FL, USA |  | 3mo |
+| **Corespecialtyinsurance** | [Actuarial Data Intern - Summer 2027](https://corespecialtyinsurance.wd1.myworkdayjobs.com/core_specialty/job/Chicago-IL/Actuarial-Data-Intern---Summer-2027_JR101539) | Chicago, IL |  | 3mo |
 | **Inmar** | [Finance Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Finance-Internships--Summer-2027_JY2627634) | Headquarters, Winston Salem, NC |  | 3mo |
 | **Blue Origin** | [2026 Intern Conversion - Financial Analyst I](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Financial-Analyst-I_R72228) | Greater Seattle Area | $70K–$98K | 3mo |
 | **Zurich Insurance** | [Underwriting Internship - Summer 2027 - Denver](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=136301) | United States (Hybrid) | $44K–$48K | 3mo |
@@ -578,6 +562,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Robinhood** | [Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187) | Menlo Park, CA (Hybrid) | $79K | 3mo |
 | **Waymo** | [2027 Summer Intern, MBA, Strategic Finance](https://careers.withwaymo.com/jobs?gh_jid=8197014) | San Francisco, California, United States (Hybrid) | $104K | 3mo |
 | **SCOR** | [Strategy & Business Intelligence Intern](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5394) | Charlotte, North Carolina, United States (Hybrid) | $46K–$50K | 3mo |
+| **Salesforce** | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) | Indiana - Indianapolis; Georgia - Atlanta | $58K–$67K | 3mo |
 | **Western Digital** | [Summer 2027 Intern - Financial Analyst - Undergraduate & MBA](https://jobs.smartrecruiters.com/WesternDigital/744000148348049-summer-2027-intern-financial-analyst-undergraduate-mba?oga=true) | San Jose, CA, United States | $39K–$52K | 3mo |
 | **Coinbase** | [Tax Operations Intern](https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453) | Hybrid - New York, NY (Hybrid) | $83K | 3mo |
 | **Coinbase** | [Internal Audit Intern](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) | Hybrid - New York, NY (Hybrid) | $83K | 3mo |
@@ -617,18 +602,19 @@ Every role links directly to the company's career page. Indexed from company car
 | **Bocusa** | [TSD Supply Chain & Trade Finance Section Intern](https://careers-bocusa.icims.com/jobs/2432/tsd-supply-chain-%26-trade-finance-section-intern/job) | New York, NY, US | $40K | 5mo |
 | **Bocusa** | [Operational Risk Management Department Governance Intern](https://careers-bocusa.icims.com/jobs/3611/operational-risk-management-department-governance-intern/job) | New York, NY, US | $40K | 5mo |
 
-### Data & Analytics (142)
+### Data & Analytics (144)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
+| **Airbus** | [Short-term Internship - Support & Services Data Analyst](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) | Grand Prairie, TX |  | 0d |
+| **Smartsheet** | [Revenue Operations Analytics Internship](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8486422) | Bellevue, WA, USA | $62K | 0d |
 | **Northrop Grumman Federal Credi** | [Data Analyst Intern- On Site](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=579517) | CA-Gardena *0815, Gardena, CA, US | $56K–$67K | 0d |
-| **Smartsheet Job Ads** | [Revenue Operations Analytics Internship](https://boards.greenhouse.io/smartsheetjobads/jobs/8486422) | Remote (Bellevue, WA, USA) | $62K | 0d |
 | **Catholic Charities Of The Archd…** | [Fund Development \| Development Analytics Intern](https://paycomonline.net/v4/ats/web.php/portal/c184945087565ae7baa81d76126f1823/jobs/696734) | 2900 Louisiana St. Houston, Texas, 77006 Un… |  | 0d |
 | **Baxter** | [Intern - Commercial Analytics](https://baxter.wd1.myworkdayjobs.com/baxter/job/deerfield-illinois/intern---commercial-analytics_jr-214598-1) | Deerfield, Illinois | $54K | 0d |
 | **Bloomenergy** | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/san-jose-california/procurement-data-analyst-intern_jr-26063-1) | - 4353 North 1st Street | $75K–$81K | 0d |
-| **Intel** | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) | US, Oregon, Hillsboro (Hybrid) |  | 0d |
-| **Bloomenergy** | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | San Jose, California | $75K–$81K | 0d |
-| **Atlas Copco** | [Data Analytics Intern - Rock Hill, SC](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=176232) | United States (Hybrid) | $42K–$46K | 1d |
+| **Intel** | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) | US, Oregon, Hillsboro (Hybrid) |  | 1d |
+| **Bloomenergy** | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | San Jose, California | $75K–$81K | 1d |
+| **Atlas Copco** | [Data Analytics Intern - Rock Hill, SC](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=176232) | United States (Hybrid) | $42K–$46K | 2d |
 | **Labcorp** | [Intern – Tax, Treasury & Risk Management Data Science & Analytics](https://labcorp.wd1.myworkdayjobs.com/External/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) | Burlington NC (Hybrid) |  | 3d |
 | **WVI** | [Impact Data Analytics Intern](https://worldvision.wd1.myworkdayjobs.com/worldvisioninternational/job/home-working-united-states/impact-data-analytics-intern_jr54540) | Remote (Home Working, California, United States) |  | 3d |
 | **Tiffany & Co** | [Internship - Digital Product Analytics](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | New York, NY, United States | $52K | 3d |
@@ -642,7 +628,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **GD Information Technology** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate I…](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/usa-va-chantilly/gdit-summer-internship-program---summer-2027-data-analytics-associate-internship_rq233857) | USA VA Chantilly - 14700 Lee Rd (VAS100) | $48K–$65K | 4d |
 | **Rivian** | [UIUC Research Park Intern - Data Analytics Intern](https://us-careers-rivian.icims.com/jobs/41266/job?in_iframe=1) | 2100 S Oak Street (Champaign Illinois) | $52K–$83K | 4d |
 | **Barrywehmiller** | [Marketing Analytics Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |  | 4d |
-| **Rivian** | [UIUC Research Park Intern - Data Analytics Intern](https://careers.rivian.com/jobs/41266?lang=en-us) | Champaign, Illinois, United States | $52K–$83K | 4d |
+| **Rivian** | [UIUC Research Park Intern - Data Analytics Intern](https://careers.rivian.com/jobs/41266?lang=en-us) | Champaign, Illinois, United States | $52K–$83K | 5d |
 | **Lucid Motors** | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Newark, CA | $110K–$150K | 5d |
 | **Callaway Golf** | [Summer 2027 Internship – Business Data Reporting and Analytics](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/cgc---hq---carlsbad/summer-2027-internship---business-data-reporting-and-analytics_jr2023-16991) | CGC - HQ - Carlsbad | $48K–$52K | 5d |
 | **Alex Lee** | [Internship - Data Analytics & Analytics](https://careers-lowesfoods.icims.com/jobs/144326/job?in_iframe=1) | Winston Salem, North Carolina, United States |  | 5d |
@@ -651,51 +637,50 @@ Every role links directly to the company's career page. Indexed from company car
 | **Sanofi** | [2027 Summer Co-op Operational Excellence Digital Analytics, Framingham,…](https://sanofi.wd3.myworkdayjobs.com/sanoficareers/job/framingham-ma/xmlname-2027-summer-co-op-operational-excellence-digital-analytics--framingham--ma_r2851646-1) | Framingham, MA |  | 5d |
 | **Landmark Credit Union** | [Intern, Data Analytics](https://jobs.dayforcehcm.com/landmarkcu/candidateportal/jobs/19382) | 555 S Executive Dr, Brookfield, WI 53005, U… |  | 5d |
 | **Elevance Health** | [Graduate Clinical Analytics Intern- Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ant/job/va-richmond-2015-staples-mill-rd/graduate-clinical-analytics-intern--summer-2027_jr210775-2) | VA-RICHMOND, 2015 STAPLES MILL RD, (Hybrid) | $96K–$120K | 5d |
-| **Legendcareers** | [Process Data Analyst Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | Somerset, New Jersey, United States |  | 5d |
-| **Quinstreet** | [Performance Marketing & Analytics Internship Program (Undergraduate - S…](https://www.quinstreet.com/careers/?gh_jid=8471771) | Remote (United States) | $62K | 5d |
+| **Legendcareers** | [Process Data Analyst Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | Somerset, New Jersey, United States |  | 6d |
+| **Quinstreet** | [Performance Marketing & Analytics Internship Program (Undergraduate - S…](https://www.quinstreet.com/careers/?gh_jid=8471771) | Remote (United States) | $62K | 6d |
 | **Keysight** | [AI and Business Analytics Intern](https://careers-keysight.icims.com/jobs/58523/job?in_iframe=1) | US-CA-Santa Rosa-Bldg 4 | $72K | 6d |
-| **EPRI** | [Energy Supply Student Internship: Data Analytics and Data Science](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/charlotte-nc/energy-supply-student-internship--data-analytics-and-data-science--_req-4209) | EPRI Charlotte (Hybrid) | $33K–$60K | 6d |
-| **Shamrock Job Page** | [Summer 2027 - Business Analytics (Commercial Sales) Intern](https://recruiting2.ultipro.com/sha1012shro/jobboard/bd133796-9230-4370-9ed3-1ee1ae84a55f/opportunitydetail?opportunityid=0b98575b-143b-4a47-b337-ee3c7a330e07) | Phoenix, Arizona, 85016, United States |  | 6d |
 | **Viking Forest Products.** | [Business Analytics Intern](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Eden Prairie, MN |  | 6d |
 | **Stifel** | [Data Analyst Intern - Summer 2027](https://careers-stifel.icims.com/jobs/11510/data-analyst-intern---summer-2027/job) | Saint Louis, MO, US |  | 6d |
 | **Lowesfoods** | [Internship - Data Analytics & Analytics](https://careers-lowesfoods.icims.com/jobs/144326/internship---data-analytics-%26-analytics/job) | Winston Salem, NC, US |  | 6d |
 | **Lowesfoods** | [Internship - Merchandising (Data Analytics & Trend Development)](https://careers-lowesfoods.icims.com/jobs/144324/internship---merchandising-%28data-analytics-%26-trend-development%29/job) | Winston Salem, NC, US |  | 6d |
-| **Keysight** | [AI and Business Analytics Intern](https://jobs.keysight.com/jobs/58523?lang=en-us) | Santa Rosa, California, United States | $72K–$77K | 6d |
-| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) | Albuquerque, NM | $64K | 6d |
-| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) | Simi Valley, CA | $64K | 6d |
+| **Keysight** | [AI and Business Analytics Intern](https://jobs.keysight.com/jobs/58523?lang=en-us) | Santa Rosa, California, United States | $72K–$77K | 7d |
+| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) | Albuquerque, NM | $64K | 7d |
+| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) | Simi Valley, CA | $64K | 7d |
 | **Activision Blizzard** | [Activision 2027 Summer Internships - Physical Health & Safety Data Anal…](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Irvine---Blizzard---Blizzard-Way/Activision-2027-Summer-Internships---Physical-Health---Safety-Data-Analytics_R028468) | Irvine - Blizzard - Blizzard Way | $42K–$104K | 7d |
 | **iCapital** | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://boards.greenhouse.io/icapitalnetwork/jobs/8958773002) | New York, New York, United States | $114K | 7d |
-| **Pnc** | [Data, Modeling, and Analytics Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) | NJ - East Brunswick; VA - Vienna (22182); P… | $37K–$73K | 7d |
+| **Pnc** | [Data, Modeling, and Analytics Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) | NJ - East Brunswick; VA - Vienna (22182); P… | $37K–$73K | 8d |
 | **Northrop Grumman** | [2027 AI and Data Analyst Intern - Falls Church VA](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) | United States-Virginia-Falls Church | $56K–$68K | 8d |
-| **RTX (Raytheon)** | [Statistics & Data Analytics Intern - Summer 2027](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLD… (Hybrid) | $37K–$82K | 8d |
-| **BMW AG** | [Quality & Data Analytics Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=194972) | — |  | 8d |
-| **BMW AG** | [Data Analyst Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200430) | — |  | 8d |
+| **RTX (Raytheon)** | [Statistics & Data Analytics Intern - Summer 2027](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLD… (Hybrid) | $37K–$82K | 9d |
+| **BMW AG** | [Quality & Data Analytics Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=194972) | — |  | 9d |
+| **BMW AG** | [Data Analyst Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200430) | — |  | 9d |
 | **USAFacts** | [Graduate Research & Data Analyst Intern](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) | Bellevue, WA (Hybrid) | $69K | 9d |
-| **Blue Cross Blue Shield of Massa…** | [Student Intern- Healthcare Data Analytics & Cost Reporting](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) | Hingham (Hybrid) |  | 10d |
+| **Blue Cross Blue Shield of Massa…** | [Student Intern- Healthcare Data Analytics & Cost Reporting](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) | Hingham (Hybrid) |  | 11d |
 | **Tactile Medical** | [Data Analytics & Enablement Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) | Minneapolis, Minnesota (Hybrid) | $50K | 11d |
-| **Jll** | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) | Atlanta, GA |  | 11d |
+| **Jll** | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) | Atlanta, GA |  | 12d |
 | **Tapestry** | [Data Analyst Intern](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Jacksonville, Florida, USA (Jacksonville) | $42K | 12d |
-| **Oshkosh Corporation** | [Supply Chain Data Analytics Intern (Year Round)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907) | Greenville, Wisconsin, United States | $37K–$77K | 12d |
-| **General Dynamics Mission Systems** | [Data Engineering and Analytics Intern](https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job) | Scottsdale, AZ, US | $61K | 12d |
+| **Oshkosh Corporation** | [Supply Chain Data Analytics Intern (Year Round)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907) | Greenville, Wisconsin, United States | $37K–$77K | 13d |
+| **General Dynamics Mission Systems** | [Data Engineering and Analytics Intern](https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job) | Scottsdale, AZ, US | $61K | 13d |
+| **Moog** | [Intern, IT Computer Science - Data Analytics](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) | Buffalo, NY (Hybrid) | $49K–$64K | 13d |
 | **Veradigm** | [Client Success Analytics Intern](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Raleigh, NC (Hybrid) |  | 13d |
-| **RedBull** | [2027 Internship, Spring - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000164823832-2027-internship-spring-data-analytics-crm?oga=true) | Remote (Harrison, NJ, United States) |  | 13d |
-| **Sharkninjaoperatingllc** | [Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA, United States | $56K–$71K | 13d |
+| **RedBull** | [2027 Internship, Spring - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000164823832-2027-internship-spring-data-analytics-crm?oga=true) | Remote (Harrison, NJ, United States) |  | 14d |
+| **Sharkninjaoperatingllc** | [Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA, United States | $56K–$71K | 14d |
 | **Racetrac** | [Enterprise Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 14d |
-| **State Street** | [State Street Enterprise Risk Management - Centralized Modeling, Analyti…](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) | Boston, Massachusetts | $42K–$65K | 14d |
-| **Crane Company** | [Intern Data Analytics - IT programs](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) | Lynnwood, Washington | $52K–$62K | 14d |
-| **Cvshealth** | [Analytics Consulting Services Corporate Internship – Summer 2027 (Under…](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959) | IL - Northbrook (Hybrid) | $52K–$54K | 14d |
-| **Live Nation Entertainment** | [Strategy and Analytics Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) | Beverly Hills, CA, USA | $35K–$42K | 15d |
+| **State Street** | [State Street Enterprise Risk Management - Centralized Modeling, Analyti…](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) | Boston, Massachusetts | $42K–$65K | 15d |
+| **Crane Company** | [Intern Data Analytics - IT programs](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) | Lynnwood, Washington | $52K–$62K | 15d |
+| **Cvshealth** | [Analytics Consulting Services Corporate Internship – Summer 2027 (Under…](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959) | IL - Northbrook (Hybrid) | $52K–$54K | 15d |
+| **Live Nation Entertainment** | [Strategy and Analytics Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) | Beverly Hills, CA, USA | $35K–$42K | 16d |
 | **Resultant** | [Data & Analytics Consultant Intern - Summer 2027 (Hybrid in Indianapoli…](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-?oga=true) | Indianapolis, IN, United States (Hybrid) |  | 20d |
 | **Simbe Robotics** | [Data Analytics & Data Science Intern — Spring & Summer 2027](https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f) | San Francisco Bay Area | $73K–$83K | 20d |
-| **Hive Financial Systems** | [Analytics Internship 2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) | Atlanta, Georgia |  | 20d |
-| **TransUnion** | [Data Science & Analytics Internship - Summer 2027](https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) | Chicago, Illinois (Hybrid) |  | 26d |
+| **Hive Financial Systems** | [Analytics Internship 2027](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) | Atlanta, Georgia |  | 21d |
+| **TransUnion** | [Data Science & Analytics Internship - Summer 2027](https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) | Chicago, Illinois (Hybrid) |  | 27d |
 | **Attainpartners** | [Summer 2027 Data Analytics Intern](https://job-boards.greenhouse.io/attainpartners/jobs/5485427008) | McLean, VA | $35K | 27d |
-| **Revelyst** | [IT (Business Intelligence) AI Process Innovation Intern](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666) | Irvine, CA | $73K | 27d |
-| **CME Group** | [Quantitative Data & AI Analytics Intern - Year Round](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061) | New York - 300 Vesey Street | $50K–$83K | 27d |
-| **SAS** | [Summer 2027 – IoT Analytics Intern (Master's)](https://careers-sas.icims.com/jobs/42750/summer-2027-%e2%80%93--iot-analytics-intern-%28master%27s%29/job) | Cary HQ, NC, US (Hybrid) | $60K–$102K | 27d |
-| **Lumentum** | [Internship - Data Science & Analytics](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771) | USA - CA - San Jose (Ridder) | $58K–$113K | 27d |
-| **Nelnet** | [Intern - Data Analytics](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) | Lincoln, NE |  | 28d |
-| **Gaig** | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904) | Cincinnati, OH (USA) (Hybrid) |  | 28d |
+| **Revelyst** | [IT (Business Intelligence) AI Process Innovation Intern](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666) | Irvine, CA | $73K | 28d |
+| **CME Group** | [Quantitative Data & AI Analytics Intern - Year Round](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061) | New York - 300 Vesey Street | $50K–$83K | 28d |
+| **SAS** | [Summer 2027 – IoT Analytics Intern (Master's)](https://careers-sas.icims.com/jobs/42750/summer-2027-%e2%80%93--iot-analytics-intern-%28master%27s%29/job) | Cary HQ, NC, US (Hybrid) | $60K–$102K | 28d |
+| **Lumentum** | [Internship - Data Science & Analytics](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771) | USA - CA - San Jose (Ridder) | $58K–$113K | 28d |
+| **Nelnet** | [Intern - Data Analytics](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) | Lincoln, NE |  | 29d |
+| **Gaig** | [Predictive Analytics Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904) | Cincinnati, OH (USA) (Hybrid) |  | 29d |
 | **Enova** | [Analytics Internship Summer 2027 (Hybrid)](https://job-boards.greenhouse.io/enova/jobs/8366036) | Chicago, IL (Hybrid) | $69K–$73K | 1mo |
 | **Molina** | [Healthcare Quality Analytics Internship (Michigan Health Plan) – Summer…](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040141) | MI, United States | $29K–$38K | 1mo |
 | **Arista Networks** | [Data Analytics Intern](https://jobs.smartrecruiters.com/AristaNetworks/744000160961018-data-analytics-intern?oga=true) | Remote (Austin, TX, United States) |  | 1mo |
@@ -706,6 +691,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Gaig** | [Business Intelligence (Power BI) Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Business-Intelligence--Power-BI--Intern---Summer-2027_R9843) | Cincinnati, OH (USA) (Hybrid) |  | 1mo |
 | **Vizient** | [2027 Summer Internship - Strategy Analytics Project](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Strategy-Analytics-Project_36009R) | Chicago, IL 60607 (Hybrid) | $52K | 1mo |
 | **Divergent** | [Summer 2027 Data & Process Analytics Intern](https://job-boards.greenhouse.io/divergent/jobs/5393537008) | Torrance, California, United States | $81K–$94K | 1mo |
+| **Molina** | [Data Analytics Internship (Remote) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160) | Remote (United States) |  | 1mo |
 | **Divergent** | [Summer 2027 Business Intelligence Intern](https://job-boards.greenhouse.io/divergent/jobs/5393519008) | Torrance, California, United States | $81K–$94K | 1mo |
 | **Applied Materials** | [Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) | Santa Clara,CA |  | 1mo |
 | **WSP** | [Transportation Data Analyst Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/97952) | Seattle, WA, United States | $52K–$67K | 1mo |
@@ -731,7 +717,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Danaher** | [IT Data Analyst Intern](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675) | Brea, California, United States | $62K | 2mo |
 | **Rivian** | [Engineering Intern - Supply Chain Data, AI and Business Intelligence (S…](https://careers.rivian.com/jobs/33800?lang=en-us) | Normal, Illinois, United States | $52K–$106K | 2mo |
 | **Flex** | [Manufacturing Data & Analytics Co-Op - Spring 2027](https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-IL-Libertyville/Manufacturing-Data---Analytics-Co-Op---Spring-2027_WD229700) | USA, IL, Libertyville | $42K–$71K | 2mo |
-| **Sharkninjaoperatingllc** | [Applied AI, Analytics & Data Science Intern Summer Opportunities (May-A…](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) | Miami, Florida, United States; Needham, MA,… | $54K–$73K | 2mo |
+| **Sharkninjaoperatingllc** | [Applied AI, Analytics & Data Science Intern Summer Opportunities (May-A…](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) | Miami, Florida, United States; Needham, MA,… | $54K–$73K | 3mo |
 | **Oshkosh Corporation** | [Supply Chain Intern - Data Analytics & AI](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Hagerstown-Maryland-United-States/Supply-Chain-Intern---Data-Analytics---AI_R49953-1) | Hagerstown, Maryland, United States | $37K–$77K | 3mo |
 | **Inmar** | [Data, Analytics & AI Internships, Summer 2027](https://inmar.wd1.myworkdayjobs.com/inmarcareers/job/Headquarters-Winston-Salem-NC/Data--Analytics---AI-Internships--Summer-2027_JY2627632) | Headquarters, Winston Salem, NC |  | 3mo |
 | **3m** | [Internship - 2027 Undergraduate Business Analytics Intern – Consumer Bu…](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049) | US, Minnesota, Maplewood |  | 3mo |
@@ -755,6 +741,7 @@ Every role links directly to the company's career page. Indexed from company car
 | **Integrainterns** | [(SUMMER) Data Analyst Intern](https://job-boards.greenhouse.io/integrainterns/jobs/5406110008) | Austin, Texas |  | 3mo |
 | **Integrainterns** | [(SPRING) Data Analyst Intern](https://job-boards.greenhouse.io/integrainterns/jobs/5406101008) | Austin, Texas |  | 3mo |
 | **Archgroup** | [Data and Analytics Intern](https://archgroup.wd1.myworkdayjobs.com/Careers/job/Farmington-CT-United-States-of-America/Data-and-Analytics-Intern_R26_845) | Farmington, CT United States of America (Hybrid) | $54K–$58K | 3mo |
+| **The Home Depot** | [2027 Summer Internship - Data Science & Analytics](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968) | STORE SUPPORT CENTER, ATLANTA - 9090 |  | 3mo |
 | **1000** | [Analytics & Insights Internship](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship_R000157696) | CINCINNATI GENERAL OFFICES | $60K–$104K | 3mo |
 | **1000** | [Analytics & Insights Internship (Advanced Analytics)](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Analytics---Insights-Internship--Advanced-Analytics-_R000157697) | CINCINNATI GENERAL OFFICES | $60K–$104K | 3mo |
 | **Fanniemae** | [Campus – Data Science Intern (Analytics & Modeling Program)](https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815) | Washington, DC | $86K | 3mo |

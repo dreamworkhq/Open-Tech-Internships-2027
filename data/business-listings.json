@@ -1,10 +1,85 @@
 {
-  "generatedAt": "2026-12-16T07:56:56.120Z",
+  "generatedAt": "2026-12-16T23:12:17.953Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "business",
-  "count": 741,
+  "count": 728,
   "listings": [
+    {
+      "id": "ee98304c-62c3-44a7-9043-aedb6ed121d6",
+      "title": "Short-term Internship - Support & Services Data Analyst",
+      "company": "Airbus",
+      "companyDomain": "airbus.com",
+      "location": "Grand Prairie, TX",
+      "functionPrimary": "Data Science",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-16T22:27:16.673Z",
+      "firstIndexedAt": "2026-12-16T22:27:29.436Z",
+      "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376"
+    },
+    {
+      "id": "387892cf-309e-4973-ae2c-96d977d9bb51",
+      "title": "Finance Intern - Accounting",
+      "company": "Seaworldentertainment",
+      "companyDomain": "seaworld.com",
+      "location": "Busch Gardens Tampa",
+      "functionPrimary": "Finance",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-16T22:11:20.743Z",
+      "firstIndexedAt": "2026-12-16T17:38:35.771Z",
+      "url": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Busch-Gardens-Tampa/Finance-Intern---Accounting_JR137498-1"
+    },
+    {
+      "id": "2c83cdd1-843f-4e00-8daf-680836cba6b8",
+      "title": "Intern, Portfolio Reporting",
+      "company": "Star Mountain Capital",
+      "companyDomain": "starmountaincapital.com",
+      "location": "Tampa, FL",
+      "functionPrimary": "Finance",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-15T22:01:34.000Z",
+      "firstIndexedAt": "2026-12-16T15:16:41.580Z",
+      "url": "https://job-boards.greenhouse.io/starmountaincapital/jobs/4555469009"
+    },
+    {
+      "id": "fdf630d3-97c4-4d73-82e6-93962e15fb8a",
+      "title": "Revenue Operations Analytics Internship",
+      "company": "Smartsheet",
+      "companyDomain": "smartsheet.com",
+      "location": "Bellevue, WA, USA",
+      "functionPrimary": "Data Science",
+      "remoteType": "onsite",
+      "salaryMin": 62400,
+      "salaryMax": 62400,
+      "salaryPeriod": "annual",
+      "postedAt": "2026-12-14T22:12:03.000Z",
+      "firstIndexedAt": "2026-12-16T14:30:55.302Z",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8486422"
+    },
+    {
+      "id": "053c21c6-2524-4944-849f-dbc17ce70322",
+      "title": "Summer 2027 Treasury Intern",
+      "company": "Fnbcorp",
+      "companyDomain": "fnbcorp.com",
+      "location": "Pittsburgh, PA",
+      "functionPrimary": "Finance",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-14T14:45:44.842Z",
+      "firstIndexedAt": "2026-12-16T10:03:05.242Z",
+      "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Treasury-Intern_2026-02928"
+    },
     {
       "id": "3e4583a9-7c00-41b3-99e8-3d6891b82770",
       "title": "Accounting Internship in Downtown Honolulu",
@@ -31,7 +106,7 @@
       "salaryMin": 43680,
       "salaryMax": 56160,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T06:30:51.434Z",
+      "postedAt": "2026-12-15T12:13:16.758Z",
       "firstIndexedAt": "2026-12-16T06:21:51.578Z",
       "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Bonita-Springs-FL/Finance-Intern-Summer-2027--Southwest-Florida_JR9886"
     },
@@ -46,7 +121,7 @@
       "salaryMin": 43680,
       "salaryMax": 56160,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T06:30:53.424Z",
+      "postedAt": "2026-12-15T12:13:16.758Z",
       "firstIndexedAt": "2026-12-16T06:21:51.578Z",
       "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Bonita-Springs-FL/XMLNAME-2027-Finance-Intern---Southeast-Florida_JR9853"
     },
@@ -61,7 +136,7 @@
       "salaryMin": 43680,
       "salaryMax": 56160,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T06:30:53.709Z",
+      "postedAt": "2026-12-15T12:13:16.758Z",
       "firstIndexedAt": "2026-12-16T06:21:51.578Z",
       "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Orlando-FL/Finance-Intern-Summer-2027---Central-Florida_JR9895"
     },
@@ -76,7 +151,7 @@
       "salaryMin": 47840,
       "salaryMax": 47840,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T06:30:53.709Z",
+      "postedAt": "2026-12-15T12:13:16.758Z",
       "firstIndexedAt": "2026-12-16T06:21:51.578Z",
       "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Denver-CO/Finance-Intern-Summer-2027--Pulte-Mortgage-_JR9898"
     },
@@ -91,7 +166,7 @@
       "salaryMin": 43680,
       "salaryMax": 56160,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T06:30:53.709Z",
+      "postedAt": "2026-12-15T12:13:16.758Z",
       "firstIndexedAt": "2026-12-16T06:21:51.578Z",
       "url": "https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Las-Vegas-NV/Finance-Intern-Summer-2027---Las-Vegas_JR9887"
     },
@@ -114,7 +189,7 @@
       "id": "32964070-74c9-414f-9980-6c660153dd31",
       "title": "Intern, Accounting",
       "company": "Gray Construction",
-      "companyDomain": null,
+      "companyDomain": "grayconstruction.com",
       "location": "10 Quality Street Lexington, Kentucky, 40507 United States",
       "functionPrimary": "Finance",
       "remoteType": "onsite",
@@ -129,7 +204,7 @@
       "id": "5536e070-f356-4484-bc14-9595d8644759",
       "title": "BSC Intern - Financial Shared Services",
       "company": "Border States",
-      "companyDomain": null,
+      "companyDomain": "borderstates.com",
       "location": "Fargo",
       "functionPrimary": "Finance",
       "remoteType": "onsite",
@@ -144,7 +219,7 @@
       "id": "3233e74e-9805-4f2c-afc4-a215e9cf92d5",
       "title": "Tax Credit Consulting Intern",
       "company": "Advantage Capital Student Page",
-      "companyDomain": null,
+      "companyDomain": "advantagecapital.com",
       "location": "Greenville, SC",
       "functionPrimary": "Finance",
       "remoteType": null,
@@ -193,9 +268,9 @@
       "location": "McKinney, TX",
       "functionPrimary": "Finance",
       "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
+      "salaryMin": 52000,
+      "salaryMax": 52000,
+      "salaryPeriod": "annual",
       "postedAt": "2026-12-15T20:43:23.000Z",
       "firstIndexedAt": "2026-12-16T03:12:49.124Z",
       "url": "https://ats.rippling.com/albers-aersopace/jobs/005c8d41-35d3-4ea5-a7fd-2b805b9b68ed"
@@ -249,7 +324,7 @@
       "id": "90a78b11-4da0-4db3-b096-be812696ce03",
       "title": "Data Analyst Intern- On Site",
       "company": "Northrop Grumman Federal Credi",
-      "companyDomain": null,
+      "companyDomain": "ngfcu.org",
       "location": "CA-Gardena *0815, Gardena, CA, US",
       "functionPrimary": "Data Science",
       "remoteType": "onsite",
@@ -309,7 +384,7 @@
       "id": "b0188c2e-9f95-40c8-81d1-8ce1c9bd36de",
       "title": "Spring Tax Intern",
       "company": "PT&C Group",
-      "companyDomain": null,
+      "companyDomain": "platformaccountinggroup.com",
       "location": "Hagerstown, MD",
       "functionPrimary": "Finance",
       "remoteType": "hybrid",
@@ -319,21 +394,6 @@
       "postedAt": "2026-12-15T10:45:06.000Z",
       "firstIndexedAt": "2026-12-16T03:10:13.585Z",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733224"
-    },
-    {
-      "id": "50caf604-2bab-4373-9bf6-df31d0559d36",
-      "title": "Revenue Operations Analytics Internship",
-      "company": "Smartsheet Job Ads",
-      "companyDomain": null,
-      "location": "Bellevue, WA, USA",
-      "functionPrimary": "Data Science",
-      "remoteType": "remote",
-      "salaryMin": 62400,
-      "salaryMax": 62400,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-15T04:04:50.000Z",
-      "firstIndexedAt": "2026-12-16T03:08:59.192Z",
-      "url": "https://boards.greenhouse.io/smartsheetjobads/jobs/8486422"
     },
     {
       "id": "e863c650-e8c5-4885-b3b6-96833b072677",
@@ -646,9 +706,9 @@
       "salaryMin": 79040,
       "salaryMax": 195520,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T04:32:00.889Z",
+      "postedAt": "2026-12-15T21:37:40.312Z",
       "firstIndexedAt": "2026-12-16T02:09:55.880Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Analyst-MBA-Intern---Summer-2027_JR2031490"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Analyst-MBA-Intern---Summer-2027_JR2031490"
     },
     {
       "id": "3f244223-fdf0-4fa6-a8dc-0b2f6dcf4d2d",
@@ -661,7 +721,7 @@
       "salaryMin": 41600,
       "salaryMax": 41600,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T03:37:03.539Z",
+      "postedAt": "2026-12-15T22:42:01.243Z",
       "firstIndexedAt": "2026-12-16T00:39:41.670Z",
       "url": "https://graybar.wd1.myworkdayjobs.com/Careers/job/Clayton-MO/Summer-2027-Intern---Treasury_R264887"
     },
@@ -676,7 +736,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-16T03:15:49.764Z",
+      "postedAt": "2026-12-15T21:54:23.600Z",
       "firstIndexedAt": "2026-12-16T00:39:37.161Z",
       "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Accounting-and-Finance-Intern_R23518"
     },
@@ -691,7 +751,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-16T04:41:00.503Z",
+      "postedAt": "2026-12-15T08:30:55.453Z",
       "firstIndexedAt": "2026-12-15T21:54:55.872Z",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044"
     },
@@ -706,7 +766,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-16T05:11:10.690Z",
+      "postedAt": "2026-12-15T22:49:42.036Z",
       "firstIndexedAt": "2026-12-15T17:46:36.811Z",
       "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/SelectHealth---Murray/Actuarial-Intern_R190440"
     },
@@ -721,7 +781,7 @@
       "salaryMin": 74880,
       "salaryMax": 81120,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-14T19:02:26.299Z",
+      "postedAt": "2026-12-14T10:42:48.069Z",
       "firstIndexedAt": "2026-12-15T14:34:37.914Z",
       "url": "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1"
     },
@@ -736,7 +796,7 @@
       "salaryMin": 64480,
       "salaryMax": 64480,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-15T03:37:05.928Z",
+      "postedAt": "2026-12-14T22:58:58.296Z",
       "firstIndexedAt": "2026-12-15T13:48:14.044Z",
       "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Finance-Intern_9606"
     },
@@ -856,7 +916,7 @@
       "salaryMin": 45760,
       "salaryMax": 52000,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-15T01:38:51.856Z",
+      "postedAt": "2026-12-14T16:24:45.091Z",
       "firstIndexedAt": "2026-12-15T00:19:00.671Z",
       "url": "https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Treasury_R11886-1"
     },
@@ -871,7 +931,7 @@
       "salaryMin": 45760,
       "salaryMax": 52000,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-15T01:38:51.732Z",
+      "postedAt": "2026-12-14T16:24:45.039Z",
       "firstIndexedAt": "2026-12-15T00:19:00.671Z",
       "url": "https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Accounting_R11826"
     },
@@ -2026,7 +2086,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-11T16:55:44.516Z",
+      "postedAt": "2026-12-11T18:56:05.563Z",
       "firstIndexedAt": "2026-12-12T01:58:56.057Z",
       "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447"
     },
@@ -2071,7 +2131,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-11T08:42:39.060Z",
+      "postedAt": "2026-12-11T17:12:04.079Z",
       "firstIndexedAt": "2026-12-11T19:17:13.266Z",
       "url": "https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Little-Rock-AR/Audit-Intern_R115906"
     },
@@ -2586,21 +2646,6 @@
       "url": "https://boards.greenhouse.io/krollbondratingagency/jobs/8971556002"
     },
     {
-      "id": "e73a7834-2549-4ee7-b4d4-bcc9018d4837",
-      "title": "Accounting Internship – Summer 2027",
-      "company": "Iridium",
-      "companyDomain": "iridium.com",
-      "location": "Chandler, Arizona, United States",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-10T01:59:02.000Z",
-      "firstIndexedAt": "2026-12-11T02:43:52.794Z",
-      "url": "https://careers-aireon.icims.com/jobs/5351/job?in_iframe=1"
-    },
-    {
       "id": "1ca505f2-f412-4281-940b-5021dff190dc",
       "title": "Food Services Data Base Accounting Intern",
       "company": "Brigham Young University–Hawaii",
@@ -2704,6 +2749,21 @@
       "postedAt": "2026-12-10T04:25:57.000Z",
       "firstIndexedAt": "2026-12-11T02:35:46.152Z",
       "url": "https://jobs.jobvite.com/nychdc/job/o6ocBfw1"
+    },
+    {
+      "id": "067ede56-5318-4ce4-802f-08c765128c29",
+      "title": "Accounting Internship – Summer 2027",
+      "company": "Iridium",
+      "companyDomain": "iridium.com",
+      "location": "Chandler, Arizona, United States",
+      "functionPrimary": "Finance",
+      "remoteType": "hybrid",
+      "salaryMin": 54080,
+      "salaryMax": 54080,
+      "salaryPeriod": "annual",
+      "postedAt": "2026-12-10T07:01:52.000Z",
+      "firstIndexedAt": "2026-12-11T02:34:53.752Z",
+      "url": "https://careers-iridium.icims.com/jobs/5351/job?in_iframe=1"
     },
     {
       "id": "229bb262-ad2d-4742-8a9b-043dccfdcf6d",
@@ -2866,7 +2926,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-09T05:32:43.337Z",
+      "postedAt": "2026-12-08T19:56:46.069Z",
       "firstIndexedAt": "2026-12-10T16:55:55.404Z",
       "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Tax-Analyst--Co-Op_R2620870"
     },
@@ -2884,21 +2944,6 @@
       "postedAt": "2026-12-09T05:00:00.000Z",
       "firstIndexedAt": "2026-12-10T09:46:03.190Z",
       "url": "https://careers-amtrustgroup.icims.com/jobs/21015/seasonal-associate/job"
-    },
-    {
-      "id": "a9920694-c616-4fab-bbf5-c25e1ae1b511",
-      "title": "Accounting Intern",
-      "company": "Federal Signal Openings",
-      "companyDomain": "federalsignal.com",
-      "location": "Fayette, Alabama, 35555, United States",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T13:32:05.000Z",
-      "firstIndexedAt": "2026-12-10T02:57:09.391Z",
-      "url": "https://recruiting2.ultipro.com/fed1002fsc/jobboard/d5675b81-d6f5-4226-9f8c-be296cda2308/opportunitydetail?opportunityid=4043fa05-6e3f-4cb4-825b-0d54e7eb4755"
     },
     {
       "id": "24df11d1-14e2-4519-9b06-72e06620733f",
@@ -2946,141 +2991,6 @@
       "url": "https://ircmaine.applytojob.com/apply/EozokNVvLh/Business-Finance-Intern"
     },
     {
-      "id": "a549d0ab-0397-402e-8370-90716b6a5133",
-      "title": "Accounting Support Associate (Intern)",
-      "company": "Hickory Mechanical",
-      "companyDomain": "hickorymechanical.com",
-      "location": "509 11th Street Northwest Hickory North Carolina 28601 United States",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 31200,
-      "salaryMax": 45760,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T18:54:03.000Z",
-      "firstIndexedAt": "2026-12-10T02:51:40.719Z",
-      "url": "https://hickorymechanicalinc.betterteam.com/accounting-support-associate-%28intern%29"
-    },
-    {
-      "id": "9db60039-4c6c-47d6-95c1-7c374f4835c4",
-      "title": "Energy Supply Student Internship: Data Analytics and Data Science",
-      "company": "EPRI",
-      "companyDomain": "epri.com",
-      "location": "EPRI Charlotte",
-      "functionPrimary": "Data Science",
-      "remoteType": "hybrid",
-      "salaryMin": 33280,
-      "salaryMax": 60320,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T16:48:50.000Z",
-      "firstIndexedAt": "2026-12-10T02:50:52.745Z",
-      "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/charlotte-nc/energy-supply-student-internship--data-analytics-and-data-science--_req-4209"
-    },
-    {
-      "id": "67872d50-4cc1-43d6-9404-f8086b6ab6c4",
-      "title": "Accounting Intern (THTBC) - Summer 2027",
-      "company": "Woocheen",
-      "companyDomain": "sealaska.org",
-      "location": "Lynnwood, WA, USA",
-      "functionPrimary": "Finance",
-      "remoteType": "remote",
-      "salaryMin": 49920,
-      "salaryMax": 49920,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T08:38:15.000Z",
-      "firstIndexedAt": "2026-12-10T02:50:31.755Z",
-      "url": "https://jobs.dayforcehcm.com/sealaska/woocheen/jobs/8583"
-    },
-    {
-      "id": "8ab09505-64d4-49a7-86cf-1561a7adc4e5",
-      "title": "Corporate Finance Intern - January 2027 | NYC",
-      "company": "Ardian",
-      "companyDomain": "ardian.com",
-      "location": "USA - New York - 1370 Avenue of the Americas New York",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T19:58:46.000Z",
-      "firstIndexedAt": "2026-12-10T02:50:02.859Z",
-      "url": "https://ardian.wd103.myworkdayjobs.com/ardiancareers/job/new-york/corporate-finance-intern_jr1002367"
-    },
-    {
-      "id": "6a22dda0-bc12-4f0d-9aa1-325161de7ee6",
-      "title": "Accounting Intern - Construction Finance",
-      "company": "Southland Industries",
-      "companyDomain": "southlandindustries.com",
-      "location": "Dulles, Virginia, United States",
-      "functionPrimary": "Finance",
-      "remoteType": null,
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T18:45:39.000Z",
-      "firstIndexedAt": "2026-12-10T02:49:29.995Z",
-      "url": "https://southland.silkroad.com/epostings/index.cfm?fuseaction=app.jobinfo&jobid=178569"
-    },
-    {
-      "id": "601c3ac9-30b4-41b2-bfdd-c6832ec98ca0",
-      "title": "Finance Intern (SEARHC) - Summer 2027",
-      "company": "Woocheen",
-      "companyDomain": "sealaska.org",
-      "location": "Juneau, AK, USA",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 49920,
-      "salaryMax": 49920,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T08:38:15.000Z",
-      "firstIndexedAt": "2026-12-10T02:46:12.776Z",
-      "url": "https://jobs.dayforcehcm.com/sealaska/woocheen/jobs/8599"
-    },
-    {
-      "id": "3b133901-24a7-42b3-9fba-4a577587465e",
-      "title": "Underwriting Intern",
-      "company": "Nationalindemnity",
-      "companyDomain": "nationalindemnity.com",
-      "location": "OWH - 10th Floor",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T11:09:45.000Z",
-      "firstIndexedAt": "2026-12-10T02:45:01.768Z",
-      "url": "https://nationalindemnity.wd5.myworkdayjobs.com/nico/job/omaha-ne/underwriting-intern_r15035-1"
-    },
-    {
-      "id": "dc99cbdf-8dfc-447c-ae3a-817afb92ea74",
-      "title": "PCG Finance Intern",
-      "company": "Royal Bank of Canada",
-      "companyDomain": "rbc.com",
-      "location": "3825 EDWARDS ROAD:CINCINNATI",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T11:25:13.000Z",
-      "firstIndexedAt": "2026-12-10T02:43:34.848Z",
-      "url": "https://rbc.wd3.myworkdayjobs.com/externalprivatepostingstudents/job/3825-edwards-roadcincinnati/pcg-finance-intern_r-0000194319"
-    },
-    {
-      "id": "b8860ab0-4646-4e2f-a04a-348aece20446",
-      "title": "Commercial Banking Intern (Summer 2027)",
-      "company": "Genesee Regional Bank",
-      "companyDomain": "geneseebankfs.com",
-      "location": "Rochester, New York, 14618, United States",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T20:12:48.000Z",
-      "firstIndexedAt": "2026-12-10T02:43:29.228Z",
-      "url": "https://grbbank.rec.pro.ukg.net/gen1500gnrb/jobboard/1f082171-3b2f-4eb9-909d-14fc8bcb72b1/opportunitydetail?opportunityid=2ab92e8d-6905-48f2-9ab4-3e647458d456"
-    },
-    {
       "id": "7364727f-e312-457a-8358-969b26fa6469",
       "title": "2027 Summer Intern - Corporate Credit Funds (Chicago)",
       "company": "KBRA",
@@ -3094,21 +3004,6 @@
       "postedAt": "2026-12-09T07:40:11.000Z",
       "firstIndexedAt": "2026-12-10T02:42:46.549Z",
       "url": "https://boards.greenhouse.io/krollbondratingagency/jobs/8971580002"
-    },
-    {
-      "id": "eec5eca2-3c40-40eb-a0d1-67dd5c73638c",
-      "title": "EIC Intern, Client Accounting",
-      "company": "Cushman & Wakefield",
-      "companyDomain": "cushmanwakefield.com",
-      "location": "Saint Louis, Missouri, USA",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 37128,
-      "salaryMax": 43680,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T13:39:01.000Z",
-      "firstIndexedAt": "2026-12-10T02:42:46.549Z",
-      "url": "https://cw.wd1.myworkdayjobs.com/external/job/saint-louis-missouri-usa/eic-intern--client-accounting_r346632"
     },
     {
       "id": "e64ded7e-8622-41f6-965d-22ed51144f3e",
@@ -3141,96 +3036,6 @@
       "url": "https://boards.greenhouse.io/dvtrading/jobs/4761840005"
     },
     {
-      "id": "d34fc4b2-4232-4078-a906-ae4bdec7cdcc",
-      "title": "Underwriting Intern",
-      "company": "Novacore Insurance Services",
-      "companyDomain": "novacore.com",
-      "location": "Plano-TX",
-      "functionPrimary": "Finance",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T20:11:50.000Z",
-      "firstIndexedAt": "2026-12-10T02:38:27.858Z",
-      "url": "https://nsminc.wd1.myworkdayjobs.com/novacore_careers/job/plano-tx/underwriting-intern_jr-000109"
-    },
-    {
-      "id": "d3efd069-1a96-4f18-9ade-288b73fd6138",
-      "title": "Pharmacy Financial Summer Intern - Chicago - College Program 2027",
-      "company": "Marsh McLennan",
-      "companyDomain": "marshwire.com",
-      "location": "Chicago - 155 Wacker",
-      "functionPrimary": "Finance",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T15:59:10.000Z",
-      "firstIndexedAt": "2026-12-10T02:37:21.163Z",
-      "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/chicago---155-wacker/pharmacy-financial-summer-intern---chicago---college-program-2027_r_375267"
-    },
-    {
-      "id": "1321cbd6-0ac8-4447-8be0-8ede6fd09ffd",
-      "title": "Wealth Management Internship",
-      "company": "Cerity Partners",
-      "companyDomain": "ceritypartners.com",
-      "location": "Austin",
-      "functionPrimary": "Finance",
-      "remoteType": "hybrid",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T10:53:47.000Z",
-      "firstIndexedAt": "2026-12-10T02:37:08.063Z",
-      "url": "https://ceritypartners.wd12.myworkdayjobs.com/202506/job/austin-tx/wealth-management-internship_r825"
-    },
-    {
-      "id": "fc3d3c90-0f5c-4207-bf91-3f791878d720",
-      "title": "Summer 2027 Intern - Internal Audit - Charlotte OR Greenville",
-      "company": "Southern First Bank",
-      "companyDomain": "southernfirst.com",
-      "location": "Charlotte, North Carolina, 28211, United States",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T19:15:31.000Z",
-      "firstIndexedAt": "2026-12-10T02:36:13.363Z",
-      "url": "https://recruiting.ultipro.com/sou1058sthfb/jobboard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/opportunitydetail?opportunityid=6e01f434-6e28-4475-a992-fb19cda15352"
-    },
-    {
-      "id": "5e24c219-2816-471c-a2ca-92e8e8e3c7bd",
-      "title": "Summer Intern - Commercial Banking -Wilmington, NC",
-      "company": "Towne Family of Companies",
-      "companyDomain": "townebank.com",
-      "location": "Wilmington, North Carolina, 28405, United States",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T14:41:27.000Z",
-      "firstIndexedAt": "2026-12-10T02:35:17.292Z",
-      "url": "https://recruiting.ultipro.com/tow1004/jobboard/34f1c2d6-3076-1bf2-bd11-f311094865bd/opportunitydetail?opportunityid=e7700329-b920-4409-a3c5-f4b672a74c39"
-    },
-    {
-      "id": "42346f60-704f-485d-978d-705220e254af",
-      "title": "Accounting Intern",
-      "company": "MP Acquisition",
-      "companyDomain": "mopec.com",
-      "location": "Madison Heights, MI, US",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 41600,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T10:22:38.000Z",
-      "firstIndexedAt": "2026-12-10T02:34:37.771Z",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1454f2ea-c7a4-4348-947a-4374883348fb&jobId=699658"
-    },
-    {
       "id": "2f3ef0ae-d300-4968-9fe9-067dad0f87a0",
       "title": "Fullerton Fellows Tax & Accounting Intern",
       "company": "Fullerton Financial Planning",
@@ -3244,21 +3049,6 @@
       "postedAt": "2026-12-09T12:28:47.000Z",
       "firstIndexedAt": "2026-12-10T02:33:18.354Z",
       "url": "https://fullertonfinancial.bamboohr.com/careers/29"
-    },
-    {
-      "id": "8a147e0d-1cdd-496d-a9c5-e5063af4cc8e",
-      "title": "Summer 2027 - Business Analytics (Commercial Sales) Intern",
-      "company": "Shamrock Job Page",
-      "companyDomain": "shamrockfoods.com",
-      "location": "Phoenix, Arizona, 85016, United States",
-      "functionPrimary": "Data Science",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T15:57:34.000Z",
-      "firstIndexedAt": "2026-12-10T02:32:15.224Z",
-      "url": "https://recruiting2.ultipro.com/sha1012shro/jobboard/bd133796-9230-4370-9ed3-1ee1ae84a55f/opportunitydetail?opportunityid=0b98575b-143b-4a47-b337-ee3c7a330e07"
     },
     {
       "id": "c946bc06-546c-4fc6-a5db-4e344e1bb037",
@@ -3289,21 +3079,6 @@
       "postedAt": "2026-12-09T08:15:02.000Z",
       "firstIndexedAt": "2026-12-10T02:32:08.805Z",
       "url": "https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern"
-    },
-    {
-      "id": "9b3f5e74-2b43-4e71-8b97-5e5e05ef1cc8",
-      "title": "Corporate & Institutional Banking Undergraduate Intern – Commercial & Corporate Banking – Financials and Diversified Track",
-      "company": "PNC Bank",
-      "companyDomain": null,
-      "location": "Franklin Building - Chicago (IL016)",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 37440,
-      "salaryMax": 72800,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T18:38:46.000Z",
-      "firstIndexedAt": "2026-12-10T02:31:02.273Z",
-      "url": "https://pnc.wd5.myworkdayjobs.com/external/job/il---chicago/corporate---institutional-banking-undergraduate-intern---commercial---corporate-banking---financials-and-diversified-track_r244130-1"
     },
     {
       "id": "7b1b1d28-8f69-47de-a103-502e7e982efc",
@@ -3526,7 +3301,7 @@
       "salaryMin": 47840,
       "salaryMax": 104000,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-09T10:55:35.859Z",
+      "postedAt": "2026-12-09T14:40:06.317Z",
       "firstIndexedAt": "2026-12-09T22:45:14.527Z",
       "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777"
     },
@@ -3571,7 +3346,7 @@
       "salaryMin": 64480,
       "salaryMax": 64480,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-08T03:37:10.052Z",
+      "postedAt": "2026-12-07T22:59:00.123Z",
       "firstIndexedAt": "2026-12-09T13:59:55.192Z",
       "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515"
     },
@@ -3586,7 +3361,7 @@
       "salaryMin": 64480,
       "salaryMax": 64480,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-08T03:37:10.068Z",
+      "postedAt": "2026-12-07T22:59:00.123Z",
       "firstIndexedAt": "2026-12-09T13:59:55.192Z",
       "url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513"
     },
@@ -3736,7 +3511,7 @@
       "salaryMin": 37440,
       "salaryMax": 72800,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-08T01:21:44.713Z",
+      "postedAt": "2026-12-07T20:40:22.200Z",
       "firstIndexedAt": "2026-12-08T14:29:01.803Z",
       "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1"
     },
@@ -3769,21 +3544,6 @@
       "postedAt": "2026-12-07T19:05:13.228Z",
       "firstIndexedAt": "2026-12-08T03:50:58.393Z",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
-    },
-    {
-      "id": "19cb9d78-3f12-4668-96ce-3da248dfbe58",
-      "title": "2027 Nespresso Finance Controlling Internship",
-      "company": "Nestlé",
-      "companyDomain": "nestlehealthscience.com",
-      "location": "United States",
-      "functionPrimary": "Finance",
-      "remoteType": "remote",
-      "salaryMin": 52000,
-      "salaryMax": 62400,
-      "salaryPeriod": "annual",
-      "postedAt": null,
-      "firstIndexedAt": "2026-12-07T21:31:11.892Z",
-      "url": "https://career2.successfactors.eu/careers?company=nestleHRprdBX&career_ns=job_listing&career_job_req_id=428446"
     },
     {
       "id": "ffe2a07f-ba17-4871-956c-eff239ba079d",
@@ -3856,7 +3616,7 @@
       "salaryMin": 41600,
       "salaryMax": 70720,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-07T01:38:16.156Z",
+      "postedAt": "2026-12-06T19:27:33.571Z",
       "firstIndexedAt": "2026-12-06T20:07:17.270Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Fort-Smith-Arkansas-United-States-of-America/Finance-Systems-Intern--Summer-2027_JR00054095"
     },
@@ -3931,7 +3691,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-03T20:05:38.678Z",
+      "postedAt": "2026-12-03T23:05:19.736Z",
       "firstIndexedAt": "2026-12-05T11:18:28.912Z",
       "url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112"
     },
@@ -3976,7 +3736,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-04T08:42:39.274Z",
+      "postedAt": "2026-12-04T17:12:04.079Z",
       "firstIndexedAt": "2026-12-05T06:16:31.407Z",
       "url": "https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Jonesboro-AR/Year-Round-Investment-Services-Intern_R115875"
     },
@@ -6751,7 +6511,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-05T00:58:16.182Z",
+      "postedAt": "2026-12-04T19:14:33.558Z",
       "firstIndexedAt": "2026-12-04T16:13:07.728Z",
       "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413"
     },
@@ -6766,7 +6526,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-05T04:30:26.900Z",
+      "postedAt": "2026-12-04T18:28:43.066Z",
       "firstIndexedAt": "2026-12-04T12:57:57.328Z",
       "url": "https://ardentmills.wd5.myworkdayjobs.com/Ardent_Mills_LLC/job/Plymouth-Office-MN/XMLNAME-2027-Risk-Intern_R10409-1"
     },
@@ -7161,21 +6921,6 @@
       "url": "https://interns-northwesternmutual.icims.com/jobs/30242/job?in_iframe=1"
     },
     {
-      "id": "5994d6b5-58e6-4fce-b814-1b8eafb3c4d8",
-      "title": "Corporate Finance Intern",
-      "company": "Southland Holdings",
-      "companyDomain": "southland.com",
-      "location": "Grapevine, TX",
-      "functionPrimary": "Finance",
-      "remoteType": "onsite",
-      "salaryMin": 41600,
-      "salaryMax": 49920,
-      "salaryPeriod": "annual",
-      "postedAt": "2026-12-03T00:39:48.000Z",
-      "firstIndexedAt": "2026-12-04T02:33:45.949Z",
-      "url": "https://southlandholdings.applytojob.com/apply/jb59xIpWz6/Corporate-Finance-Intern"
-    },
-    {
       "id": "327f7bbc-21cd-488f-a6d8-7c167cc2644f",
       "title": "College Financial Representative, Internship Program",
       "company": "Northwestern Mutual",
@@ -7276,7 +7021,7 @@
       "salaryMin": 37440,
       "salaryMax": 76960,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-04T03:12:07.410Z",
+      "postedAt": "2026-12-03T17:33:52.738Z",
       "firstIndexedAt": "2026-12-03T19:05:41.201Z",
       "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907"
     },
@@ -7309,6 +7054,21 @@
       "postedAt": "2026-12-02T06:39:13.000Z",
       "firstIndexedAt": "2026-12-03T03:13:51.796Z",
       "url": "https://careers-stifel.icims.com/jobs/12170/job?in_iframe=1"
+    },
+    {
+      "id": "d9a79d7c-2b7d-4939-8be9-b9c4ea2fb9b1",
+      "title": "Intern, IT Computer Science - Data Analytics",
+      "company": "Moog",
+      "companyDomain": "moog.com",
+      "location": "Buffalo, NY",
+      "functionPrimary": "Data Science",
+      "remoteType": "hybrid",
+      "salaryMin": 48880,
+      "salaryMax": 64480,
+      "salaryPeriod": "annual",
+      "postedAt": "2026-12-15T17:29:40.777Z",
+      "firstIndexedAt": "2026-12-03T03:00:13.371Z",
+      "url": "https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766"
     },
     {
       "id": "ae9e1e1a-4e5c-476f-b648-bbb381bea628",
@@ -7411,7 +7171,7 @@
       "salaryMin": 52000,
       "salaryMax": 52000,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-01T19:30:04.147Z",
+      "postedAt": "2026-12-01T22:20:57.616Z",
       "firstIndexedAt": "2026-12-02T11:01:19.593Z",
       "url": "https://msigna.wd5.myworkdayjobs.com/gbl/job/NY-NYC-Ave-of-Americas/Underwriting-Intern---Cyber_JR-001164"
     },
@@ -7546,7 +7306,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-08T03:49:43.255Z",
+      "postedAt": "2026-12-07T18:09:10.914Z",
       "firstIndexedAt": "2026-12-01T20:09:36.584Z",
       "url": "https://oreillyauto.wd1.myworkdayjobs.com/oreilly/job/Headquarters/Accounting-Intern---Summer-2027_R213002"
     },
@@ -7576,7 +7336,7 @@
       "salaryMin": 52000,
       "salaryMax": 54080,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T03:13:52.190Z",
+      "postedAt": "2026-12-15T17:48:23.077Z",
       "firstIndexedAt": "2026-12-01T19:42:46.208Z",
       "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959"
     },
@@ -7651,7 +7411,7 @@
       "salaryMin": 35152,
       "salaryMax": 41600,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-01T04:32:40.874Z",
+      "postedAt": "2026-11-30T18:44:03.332Z",
       "firstIndexedAt": "2026-11-30T11:01:26.656Z",
       "url": "https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525"
     },
@@ -7666,7 +7426,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-01T03:21:42.129Z",
+      "postedAt": "2026-11-30T22:11:20.744Z",
       "firstIndexedAt": "2026-11-30T09:16:34.077Z",
       "url": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---Finance_JR136860"
     },
@@ -7681,7 +7441,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-18T08:42:39.274Z",
+      "postedAt": "2026-11-18T17:12:04.079Z",
       "firstIndexedAt": "2026-11-30T09:01:18.405Z",
       "url": "https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Kansas-City-MO/Year-Round-Private-Wealth-Portfolio-Management-Internship---Kansas-City--MO_R115811"
     },
@@ -8086,7 +7846,7 @@
       "salaryMin": 38168,
       "salaryMax": 41600,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-25T05:05:38.248Z",
+      "postedAt": "2026-12-16T19:22:05.395Z",
       "firstIndexedAt": "2026-11-24T16:50:45.203Z",
       "url": "https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/San-Diego-CA-USA/Accounting-Intern_R26_0000004150-1"
     },
@@ -8191,7 +7951,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-20T00:33:24.311Z",
+      "postedAt": "2026-11-19T19:19:19.013Z",
       "firstIndexedAt": "2026-11-20T17:40:21.440Z",
       "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Technical-Accounting-Intern-_J2470942"
     },
@@ -8206,9 +7966,9 @@
       "salaryMin": 41600,
       "salaryMax": 147680,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-26T04:32:00.893Z",
+      "postedAt": "2026-11-25T21:37:40.315Z",
       "firstIndexedAt": "2026-11-20T05:50:24.149Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1"
     },
     {
       "id": "8a7cfcd8-8a9a-4d23-9860-3a6a818415e5",
@@ -8221,7 +7981,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-20T03:37:39.429Z",
+      "postedAt": "2026-11-19T09:25:55.820Z",
       "firstIndexedAt": "2026-11-19T19:41:04.000Z",
       "url": "https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450"
     },
@@ -8311,7 +8071,7 @@
       "salaryMin": 57720,
       "salaryMax": 112944,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-16T13:42:06.001Z",
+      "postedAt": "2026-11-16T22:28:45.864Z",
       "firstIndexedAt": "2026-11-18T12:27:46.239Z",
       "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771"
     },
@@ -8326,7 +8086,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-17T03:37:39.429Z",
+      "postedAt": "2026-11-16T09:25:55.820Z",
       "firstIndexedAt": "2026-11-18T12:27:23.133Z",
       "url": "https://transunion.wd5.myworkdayjobs.com/transunion/job/Chicago-Illinois/Accounting-Internship---Summer-2027_19043080"
     },
@@ -8356,7 +8116,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-18T00:22:51.172Z",
+      "postedAt": "2026-11-17T19:35:28.224Z",
       "firstIndexedAt": "2026-11-17T21:30:49.725Z",
       "url": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Accounting-Intern--January-2027-Start-Date-_R2026-4552"
     },
@@ -8371,7 +8131,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-11-18T03:15:49.974Z",
+      "postedAt": "2026-11-17T21:54:23.600Z",
       "firstIndexedAt": "2026-11-17T18:17:10.028Z",
       "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367"
     },
@@ -8416,7 +8176,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2024-12-16T02:31:26.429Z",
+      "postedAt": "2024-12-16T16:30:57.149Z",
       "firstIndexedAt": "2026-11-16T22:00:41.753Z",
       "url": "https://careers-i3-corps.icims.com/jobs/5590/accounting-summer-internship/job"
     },
@@ -8431,7 +8191,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2024-12-16T02:31:26.482Z",
+      "postedAt": "2024-12-16T16:30:57.230Z",
       "firstIndexedAt": "2026-11-16T22:00:41.753Z",
       "url": "https://careers-i3-corps.icims.com/jobs/5589/program-finance-summer-internship/job"
     },
@@ -8446,7 +8206,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-04T03:44:16.426Z",
+      "postedAt": "2026-12-03T21:53:59.276Z",
       "firstIndexedAt": "2026-11-16T17:20:49.077Z",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Detroit-Michigan-United-States-of-America/XMLNAME-2027-Summer-Finance-Treasury-MBA-Intern_JR-202621977"
     },
@@ -8521,7 +8281,7 @@
       "salaryMin": 62400,
       "salaryMax": 62400,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-24T01:30:50.388Z",
+      "postedAt": "2026-11-23T16:23:53.655Z",
       "firstIndexedAt": "2026-11-15T06:19:31.302Z",
       "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Washington-DC---1800-M-Street-NW/Internal-Audit-and-Risk-Management---Data-Analytics---AI--Summer-2027-Internship-_JR-0017165"
     },
@@ -8581,9 +8341,9 @@
       "salaryMin": 41600,
       "salaryMax": 147680,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-26T04:32:00.893Z",
+      "postedAt": "2026-11-25T21:37:40.315Z",
       "firstIndexedAt": "2026-11-11T05:18:22.848Z",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1"
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1"
     },
     {
       "id": "0ea9e51d-f5af-4487-911e-b780aaec92be",
@@ -8611,7 +8371,7 @@
       "salaryMin": 33280,
       "salaryMax": 83824,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-17T05:55:14.813Z",
+      "postedAt": "2026-11-16T20:13:36.928Z",
       "firstIndexedAt": "2026-11-10T19:33:28.224Z",
       "url": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/ZTD-Finance-Business-Partner-Intern_JR00022034-2"
     },
@@ -8914,6 +8674,21 @@
       "postedAt": "2026-10-31T00:15:34.399Z",
       "firstIndexedAt": "2026-11-02T05:45:42.424Z",
       "url": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69"
+    },
+    {
+      "id": "13ff2e53-5f1d-48a0-9bfd-2b6cc06dd988",
+      "title": "Data Analytics Internship (Remote) – Summer 2027 (Undergraduate)",
+      "company": "Molina",
+      "companyDomain": "careers.molinahealthcare.com",
+      "location": "United States",
+      "functionPrimary": "Data Science",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-16T13:13:10.000Z",
+      "firstIndexedAt": "2026-11-01T13:30:45.064Z",
+      "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160"
     },
     {
       "id": "257278b6-d3b5-41b9-a800-37b25d60649c",
@@ -9331,7 +9106,7 @@
       "salaryMin": 54080,
       "salaryMax": 54080,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T03:13:52.190Z",
+      "postedAt": "2026-12-15T17:48:22.217Z",
       "firstIndexedAt": "2026-10-09T07:22:24.951Z",
       "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Medicare-Business-Analytics-Corporate-Internship---Summer-2027--Undergraduate-_R1052378"
     },
@@ -9721,7 +9496,7 @@
       "salaryMin": 43680,
       "salaryMax": 87360,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-18T02:22:27.679Z",
+      "postedAt": "2026-11-17T20:35:39.052Z",
       "firstIndexedAt": "2026-09-30T02:19:59.269Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1"
     },
@@ -9856,7 +9631,7 @@
       "salaryMin": 62400,
       "salaryMax": 62400,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-24T17:54:41.323Z",
+      "postedAt": "2026-11-24T20:20:54.322Z",
       "firstIndexedAt": "2026-09-23T09:27:02.640Z",
       "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675"
     },
@@ -10066,7 +9841,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-10T02:57:55.934Z",
+      "postedAt": "2026-12-09T21:35:50.770Z",
       "firstIndexedAt": "2026-09-15T18:51:12.336Z",
       "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/QTS/job/Overland-Park-KS/Summer-2027-Internship--Tableau-Analytics-and-Business-Intelligence_R2026-2090"
     },
@@ -10186,7 +9961,7 @@
       "salaryMin": 47840,
       "salaryMax": 54080,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-20T12:53:54.928Z",
+      "postedAt": "2026-11-20T22:29:35.997Z",
       "firstIndexedAt": "2026-09-11T18:52:17.291Z",
       "url": "https://gnw.wd1.myworkdayjobs.com/GNW/job/Richmond-Virginia/Data-Analytics-Intern---Summer-2027_REQ-260288-1"
     },
@@ -10204,6 +9979,21 @@
       "postedAt": "2026-09-10T11:34:37.270Z",
       "firstIndexedAt": "2026-09-10T21:17:41.177Z",
       "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Data-Analytics-Intern-Summer-2027_R1317525"
+    },
+    {
+      "id": "f4e95fd3-4ad7-4733-b19d-d5493e24ddc4",
+      "title": "Summer 2027 Intern - Finance Operations Associate",
+      "company": "Salesforce",
+      "companyDomain": "salesforce.com",
+      "location": "Indiana - Indianapolis; Georgia - Atlanta",
+      "functionPrimary": "Finance",
+      "remoteType": "onsite",
+      "salaryMin": 58240,
+      "salaryMax": 66560,
+      "salaryPeriod": "annual",
+      "postedAt": "2026-12-16T21:02:31.457Z",
+      "firstIndexedAt": "2026-09-10T20:53:16.695Z",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2"
     },
     {
       "id": "1af1177c-7c69-4445-8d42-5b6f7b8221da",
@@ -10531,7 +10321,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2024-12-16T07:32:03.991Z",
+      "postedAt": "2024-12-16T11:15:29.583Z",
       "firstIndexedAt": "2026-09-03T11:15:40.757Z",
       "url": "https://careers-westernsouthern.icims.com/jobs/25161/real-estate-investment-accounting-intern-%28eagle-realty%29-%28full-year-2027%29/job"
     },
@@ -10546,7 +10336,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2024-12-16T07:32:03.836Z",
+      "postedAt": "2024-12-16T11:15:29.429Z",
       "firstIndexedAt": "2026-09-03T11:15:40.757Z",
       "url": "https://careers-westernsouthern.icims.com/jobs/25206/investment-accounting-intern-%28full-year-2027%29/job"
     },
@@ -10561,7 +10351,7 @@
       "salaryMin": 54080,
       "salaryMax": 58240,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-04T04:19:30.671Z",
+      "postedAt": "2026-12-03T11:14:49.890Z",
       "firstIndexedAt": "2026-09-02T12:28:04.209Z",
       "url": "https://archgroup.wd1.myworkdayjobs.com/Careers/job/Farmington-CT-United-States-of-America/Data-and-Analytics-Intern_R26_845"
     },
@@ -10654,6 +10444,21 @@
       "postedAt": "2026-08-31T04:00:00.000Z",
       "firstIndexedAt": "2026-09-02T01:18:50.741Z",
       "url": "https://us-erac.icims.com/jobs/564809/summer-2027-accounting-internship---renton/job"
+    },
+    {
+      "id": "2d7ea953-6dff-4361-9a50-2c757b360f58",
+      "title": "2027 Summer Internship - Data Science & Analytics",
+      "company": "The Home Depot",
+      "companyDomain": "homedepot.com",
+      "location": "STORE SUPPORT CENTER, ATLANTA - 9090",
+      "functionPrimary": "Data Science",
+      "remoteType": "onsite",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-15T23:03:22.260Z",
+      "firstIndexedAt": "2026-09-01T20:48:20.090Z",
+      "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968"
     },
     {
       "id": "13183db7-d9c9-446f-b6b7-ad42fc692e92",
@@ -10771,7 +10576,7 @@
       "salaryMin": 86320,
       "salaryMax": 86320,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-16T00:56:59.511Z",
+      "postedAt": "2026-12-15T16:00:59.912Z",
       "firstIndexedAt": "2026-08-23T10:34:27.058Z",
       "url": "https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815"
     },
@@ -10786,7 +10591,7 @@
       "salaryMin": 58240,
       "salaryMax": 58240,
       "salaryPeriod": "annual",
-      "postedAt": "2026-11-23T17:23:20.791Z",
+      "postedAt": "2026-11-23T19:35:25.832Z",
       "firstIndexedAt": "2026-08-22T22:20:45.058Z",
       "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Financial-Analyst-Intern----Minneapolis--MN--Starting-Summer--2027-_R0000450574"
     },
@@ -10846,7 +10651,7 @@
       "salaryMin": 56160,
       "salaryMax": 87360,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-15T02:57:17.899Z",
+      "postedAt": "2026-12-14T23:00:41.274Z",
       "firstIndexedAt": "2026-08-14T19:15:23.887Z",
       "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Risk-Intern_R-71052"
     },
@@ -10861,7 +10666,7 @@
       "salaryMin": 56160,
       "salaryMax": 87360,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-15T02:57:16.266Z",
+      "postedAt": "2026-12-14T23:00:39.253Z",
       "firstIndexedAt": "2026-08-14T19:15:23.887Z",
       "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041"
     },
@@ -10876,7 +10681,7 @@
       "salaryMin": 56160,
       "salaryMax": 87360,
       "salaryPeriod": "annual",
-      "postedAt": "2026-12-15T02:57:16.041Z",
+      "postedAt": "2026-12-14T23:00:38.936Z",
       "firstIndexedAt": "2026-08-14T17:45:26.480Z",
       "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Accounting-Advisory-Intern_R-71000"
     },
@@ -11011,7 +10816,7 @@
       "salaryMin": null,
       "salaryMax": null,
       "salaryPeriod": null,
-      "postedAt": "2026-12-11T03:21:41.860Z",
+      "postedAt": "2026-12-10T22:11:20.743Z",
       "firstIndexedAt": "2026-08-04T00:00:47.403Z",
       "url": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/Busch-Gardens-Tampa/Finance-Intern---Analyst_JR134562"
     },
