@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-12-16T09:12:18.633Z",
+  "generatedAt": "2026-12-17T00:44:08.865Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "crypto",
   "count": 62,
   "listings": [
+    {
+      "id": "7cf47a05-9401-405f-bd8d-22340ce7c63b",
+      "title": "Events & Community Intern(Brazil)",
+      "company": "Binance",
+      "companyDomain": "binance.com",
+      "location": "Brazil",
+      "locationCountryCode": "BR",
+      "functionPrimary": "Marketing",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-16T09:16:14.000Z",
+      "firstIndexedAt": "2026-12-16T18:45:58.694Z",
+      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5054520101"
+    },
     {
       "id": "9f14c907-097c-4301-9859-6f93c89a0df6",
       "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
@@ -68,22 +84,6 @@
       "postedAt": "2026-12-15T06:44:06.000Z",
       "firstIndexedAt": "2026-12-15T08:16:19.930Z",
       "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101"
-    },
-    {
-      "id": "a3fc6d3d-8437-4133-a98a-3977110f78c8",
-      "title": "Software Intern Engineer for Crypto and Cross Domain Solutions",
-      "company": "General Dynamics Mission Systems",
-      "companyDomain": "gdmissionsystems.com",
-      "location": "Scottsdale, Arizona, United States",
-      "locationCountryCode": "US",
-      "functionPrimary": "Engineering",
-      "remoteType": "onsite",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-12-09T20:17:34.000Z",
-      "firstIndexedAt": "2026-12-10T02:56:52.702Z",
-      "url": "https://careers-gdms.icims.com/jobs/88302/job?in_iframe=1"
     },
     {
       "id": "85835ade-99ca-40ba-a3d9-7d2c54bab56d",
