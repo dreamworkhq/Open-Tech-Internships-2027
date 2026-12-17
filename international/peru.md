@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**6 currently open roles** · Updated **2026-12-16**
+**6 currently open roles** · Updated **2026-12-17**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -18,7 +18,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Sezzle** | [Product Manager Intern, ShopX(Rewards)](https://job-boards.greenhouse.io/sezzle/jobs/8044473003) | Remote (Peru) |  | 1mo |
 | **Sezzle** | [Graphic Design Intern](https://job-boards.greenhouse.io/sezzle/jobs/8040652003) | Remote (Peru) |  | 1mo |
 | **Sezzle** | [Product Data Intern](https://job-boards.greenhouse.io/sezzle/jobs/8000825003) | Remote (Peru) |  | 2mo |
-| **Sezzle** | [Product Management Intern](https://job-boards.greenhouse.io/sezzle/jobs/7998740003) | Remote (Peru) |  | 2mo |
+| **Sezzle** | [Product Management Intern](https://job-boards.greenhouse.io/sezzle/jobs/7998740003) | Remote (Peru) |  | 3mo |
 | **Sezzle** | [Software Engineer Intern](https://job-boards.greenhouse.io/sezzle/jobs/7906408003) | Remote (Peru) |  | 3mo |
 
 <!-- TABLE_END -->
