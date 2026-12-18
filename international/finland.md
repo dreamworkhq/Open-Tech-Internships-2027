@@ -2,20 +2,21 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**3 currently open roles** · Updated **2026-12-17**
+**4 currently open roles** · Updated **2026-12-18**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Other](#other-3) · 3 roles
+- [Other](#other-4) · 4 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Other (3)
+### Other (4)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Wolt** | [Software Engineering Summer Internship 2027 (Helsinki)](https://job-boards.greenhouse.io/wolt/jobs/8414461) | Helsinki, Finland |  | 1d |
-| **AMD** | [AI Engineer Intern (Life Sciences)](https://careers.amd.com/jobs/105267?lang=en-us) | Helsinki, Finland |  | 9d |
+| **Scandit** | [Software Engineering Internship - Tampere 2027](https://www.scandit.com/careers/job-description/?gh_jid=8379482) | Tampere (Hybrid) |  | 0d |
+| **Wolt** | [Software Engineering Summer Internship 2027 (Helsinki)](https://job-boards.greenhouse.io/wolt/jobs/8414461) | Helsinki, Finland |  | 2d |
+| **AMD** | [AI Engineer Intern (Life Sciences)](https://careers.amd.com/jobs/105267?lang=en-us) | Helsinki, Finland |  | 10d |
 | **ICEYE** | [ICEYE Intern Lab: Product Management](https://jobs.ashbyhq.com/iceye/de5a67b2-af22-41a1-b615-32213e65160c) | Espoo |  | 1mo |
 
 <!-- TABLE_END -->

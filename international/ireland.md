@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**18 currently open roles** · Updated **2026-12-17**
+**18 currently open roles** · Updated **2026-12-18**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,9 +15,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **eBay** | [Intern SWE, Cloud DB & Storage](https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961) | Dublin (Hybrid) |  | 1d |
-| **The Citco Group Limited** | [Fullstack Python Intern](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22285) | Dublin, Co. Dublin, Ireland |  | 1d |
-| **Intel** | [Software Solutions Eng Intern](https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | Ireland, Leixlip | $40K | 13d |
+| **eBay** | [Intern SWE, Cloud DB & Storage](https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961) | Dublin (Hybrid) |  | 2d |
+| **The Citco Group Limited** | [Fullstack Python Intern](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22285) | Dublin, Co. Dublin, Ireland |  | 2d |
+| **Intel** | [Software Solutions Eng Intern](https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | Ireland, Leixlip | $40K | 14d |
 | **Globalizationpartners** | [Software Engineering Intern (6-Month Placement: January – June 2027)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) | Remote (Ireland (Remote-First)) |  | 22d |
 | **Apple** | [QA Automation Test Engineering Intern - Dublin, Ireland](https://jobs.apple.com/en-us/details/200695155/qa-automation-test-engineering-intern-dublin-ireland?team=SFTWR) | Dublin (Hybrid) |  | 1mo |
 | **MongoDB** | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin (Hybrid) |  | 1mo |
@@ -33,8 +33,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Global Campus** | [2027 Cyber (Tech Consulting) Summer Internship- Cork](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) | Cork |  | 15d |
-| **Amazon** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.amazon.jobs/en/jobs/10607897/sr-product-mgr-tech-intern-dublin) | IE, D, Dublin |  | 29d |
+| **Global Campus** | [2027 Cyber (Tech Consulting) Summer Internship- Cork](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) | Cork |  | 16d |
+| **Amazon** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.amazon.jobs/en/jobs/10607897/sr-product-mgr-tech-intern-dublin) | IE, D, Dublin |  | 1mo |
 | **Logitech** | [Data Science Intern (12-months contract)](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Data-Science-Intern_148685) | Cork, Ireland (Hybrid) |  | 1mo |
 | **Honeywell** | [Intern Masters AI (m/f/d)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161883) | Dublin, Co. Dublin, Ireland |  | 1mo |
 | **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship, DUB West](https://www.amazon.jobs/en/jobs/10576777/physical-security-specialist-intern-2027-internship-dub-west) | IE, Dublin |  | 2mo |

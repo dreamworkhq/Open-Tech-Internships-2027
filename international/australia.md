@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**21 currently open roles** · Updated **2026-12-17**
+**21 currently open roles** · Updated **2026-12-18**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,16 +15,16 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Signify** | [Software Development Internship](https://www.seek.com.au/job/96444295) | Sydney NSW |  | 4d |
-| **Colliers** | [Colliers Engineering & Design Graduate & Internship WA 2026](https://jobs.smartrecruiters.com/Colliers/744000165145299-colliers-engineering-design-graduate-internship-wa-2026?oga=true) | Perth, WA, Australia |  | 12d |
-| **TikTok** | [Frontend Engineer Intern (TikTok LIVE) 2027 Start](https://www.seek.com.au/job/95968228) | Sydney NSW |  | 29d |
-| **TikTok** | [Algorithm Engineer Intern (TikTok Live Revenue) 2027 Start](https://www.seek.com.au/job/95972186) | Sydney NSW |  | 29d |
-| **TikTok** | [Backend Engineer Intern (TikTok LIVE) 2027 Start](https://www.seek.com.au/job/95970892) | Sydney NSW |  | 29d |
-| **TikTok** | [Frontend Software Engineer Intern (TikTok Foundation) 2027 Start](https://www.seek.com.au/job/95961252) | Sydney NSW |  | 29d |
-| **TikTok** | [Backend Software Engineer Intern (TikTok Foundation) 2027 Start](https://www.seek.com.au/job/95962372) | Sydney NSW |  | 29d |
-| **TikTok** | [Software Engineer Intern (TikTok Live) 2027 Start](https://www.seek.com.au/job/95964876) | Sydney NSW |  | 29d |
-| **TikTok** | [iOS Software Engineer Intern (TikTok Live Foundation) 2027 Start](https://www.seek.com.au/job/95965513) | Sydney NSW |  | 29d |
-| **TikTok** | [Machine Learning Engineer Intern, Trust and Safety Engineering 2027 Sta…](https://www.seek.com.au/job/95965956) | Sydney NSW |  | 29d |
+| **Signify** | [Software Development Internship](https://www.seek.com.au/job/96444295) | Sydney NSW |  | 5d |
+| **Colliers** | [Colliers Engineering & Design Graduate & Internship WA 2026](https://jobs.smartrecruiters.com/Colliers/744000165145299-colliers-engineering-design-graduate-internship-wa-2026?oga=true) | Perth, WA, Australia |  | 13d |
+| **TikTok** | [Frontend Engineer Intern (TikTok LIVE) 2027 Start](https://www.seek.com.au/job/95968228) | Sydney NSW |  | 1mo |
+| **TikTok** | [Algorithm Engineer Intern (TikTok Live Revenue) 2027 Start](https://www.seek.com.au/job/95972186) | Sydney NSW |  | 1mo |
+| **TikTok** | [Backend Engineer Intern (TikTok LIVE) 2027 Start](https://www.seek.com.au/job/95970892) | Sydney NSW |  | 1mo |
+| **TikTok** | [Frontend Software Engineer Intern (TikTok Foundation) 2027 Start](https://www.seek.com.au/job/95961252) | Sydney NSW |  | 1mo |
+| **TikTok** | [Backend Software Engineer Intern (TikTok Foundation) 2027 Start](https://www.seek.com.au/job/95962372) | Sydney NSW |  | 1mo |
+| **TikTok** | [Software Engineer Intern (TikTok Live) 2027 Start](https://www.seek.com.au/job/95964876) | Sydney NSW |  | 1mo |
+| **TikTok** | [iOS Software Engineer Intern (TikTok Live Foundation) 2027 Start](https://www.seek.com.au/job/95965513) | Sydney NSW |  | 1mo |
+| **TikTok** | [Machine Learning Engineer Intern, Trust and Safety Engineering 2027 Sta…](https://www.seek.com.au/job/95965956) | Sydney NSW |  | 1mo |
 | **TikTok** | [Machine Learning Engineer Intern (TikTok LIVE) 2027 Start (PhD)](https://www.seek.com.au/job/95942023) | Sydney NSW |  | 1mo |
 | **TikTok** | [Hyper-Edge Technology Development Engineer Intern (Data Application) 20…](https://www.seek.com.au/job/95942934) | Sydney NSW |  | 1mo |
 | **TikTok** | [Software Engineer Intern (Multimedia Arch-Live) 2027 Start](https://www.seek.com.au/job/95944085) | Sydney NSW |  | 1mo |
@@ -38,8 +38,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **WTW** | [Risk & Analytics Intern](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607447) | SYDNEY, NSW, Australia |  | 2d |
-| **PayPal** | [Cybersecurity Risk Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787) | Sydney, New South Wales, Australia (Hybrid) |  | 9d |
-| **TikTok** | [AI Product Manager Intern (TikTok Live-Revenue) 2027 Start](https://www.seek.com.au/job/95971231) | Sydney NSW |  | 29d |
+| **WTW** | [Risk & Analytics Intern](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607447) | SYDNEY, NSW, Australia |  | 3d |
+| **PayPal** | [Cybersecurity Risk Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787) | Sydney, New South Wales, Australia (Hybrid) |  | 10d |
+| **TikTok** | [AI Product Manager Intern (TikTok Live-Revenue) 2027 Start](https://www.seek.com.au/job/95971231) | Sydney NSW |  | 1mo |
 
 <!-- TABLE_END -->

@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**9 currently open roles** · Updated **2026-12-17**
+**9 currently open roles** · Updated **2026-12-18**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,11 +15,11 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **TenThousand** | [Intern Full stack Developer](https://djinni.co/jobs/862500-intern-full-stack-developer/) | Kyiv, Ukraine |  | 2d |
-| **RenesasElectronics** | [Intern, Product Engineering](https://jobs.smartrecruiters.com/RenesasElectronics/744000165924760-intern-product-engineering?oga=true) | Lviv, , Ukraine |  | 8d |
-| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/860115-intern-qa-engineer-game/) | Remote (Ukraine) |  | 20d |
-| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/806392-intern-qa-engineer-game/) | Rivne, Khmelnytskyi, Ukraine (Hybrid) |  | 20d |
-| **Playtech** | [QA Engineer (Intern)](https://jobs.smartrecruiters.com/Playtech/744000163909889-qa-engineer-intern-?oga=true) | Kyiv, , Ukraine |  | 20d |
+| **TenThousand** | [Intern Full stack Developer](https://djinni.co/jobs/862500-intern-full-stack-developer/) | Kyiv, Ukraine |  | 3d |
+| **RenesasElectronics** | [Intern, Product Engineering](https://jobs.smartrecruiters.com/RenesasElectronics/744000165924760-intern-product-engineering?oga=true) | Lviv, , Ukraine |  | 9d |
+| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/860115-intern-qa-engineer-game/) | Remote (Ukraine) |  | 21d |
+| **QATestLab** | [Intern QA Engineer (Game)](https://djinni.co/jobs/806392-intern-qa-engineer-game/) | Rivne, Khmelnytskyi, Ukraine (Hybrid) |  | 21d |
+| **Playtech** | [QA Engineer (Intern)](https://jobs.smartrecruiters.com/Playtech/744000163909889-qa-engineer-intern-?oga=true) | Kyiv, , Ukraine |  | 21d |
 | **Playtech** | [QA Engineer (Intern)](https://djinni.co/jobs/848356-qa-engineer-intern/) | Kyiv, Ukraine |  | 3mo |
 | **SysGears** | [Intern Manual QA — індивідуальне стажування](https://djinni.co/jobs/840587-intern-manual-qa-individual-ne-stazhuvannia/) | Dnipro, Lviv, Ukraine |  | 4mo |
 | **JetArt Games** | [Intern QA Game Engineer](https://djinni.co/jobs/812748-intern-qa-game-engineer/) | Kyiv, Ukraine |  | 5mo |
