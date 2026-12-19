@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-18**
+**1 currently open roles** · Updated **2026-12-19**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Securitas** | [Intern utlysning: Heltid kveld/natt hos Meta](https://jobs.smartrecruiters.com/Securitas/744000159379229-intern-utlysning-heltid-kveld-natt-hos-meta?oga=true) | Oslo, Oslo, Norway |  | 22d |
+| **Securitas** | [Intern utlysning: Heltid kveld/natt hos Meta](https://jobs.smartrecruiters.com/Securitas/744000159379229-intern-utlysning-heltid-kveld-natt-hos-meta?oga=true) | Oslo, Oslo, Norway |  | 23d |
 
 <!-- TABLE_END -->
