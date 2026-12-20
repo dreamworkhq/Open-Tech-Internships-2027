@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-12-19**
+**2 currently open roles** · Updated **2026-12-20**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Equifax** | [RPA & Agentic Developer Intern](https://equifax.wd5.myworkdayjobs.com/External/job/CRI-Sabana/RPA---Agentic-Developer-Intern_J00180749) | CRI-Sabana |  | 7d |
-| **Amazon** | [Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) | CR, San Jose |  | 18d |
+| **Equifax** | [RPA & Agentic Developer Intern](https://equifax.wd5.myworkdayjobs.com/External/job/CRI-Sabana/RPA---Agentic-Developer-Intern_J00180749) | CRI-Sabana |  | 8d |
+| **Amazon** | [Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) | CR, San Jose |  | 19d |
 
 <!-- TABLE_END -->
