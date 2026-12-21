@@ -2,30 +2,29 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**33 currently open roles** · Updated **2026-12-20**
+**31 currently open roles** · Updated **2026-12-21**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-23) · 23 roles
+- [Engineering](#engineering-22) · 22 roles
 - [Data Science](#data-science-5) · 5 roles
-- [Other](#other-5) · 5 roles
+- [Other](#other-4) · 4 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (23)
+### Engineering (22)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **FORVIA HELLA** | [Electronics & Automation Intern](https://hella.csod.com/ux/ats/careersite/3/home/requisition/19273?c=hella) | HAM Tlaquepaque |  | 1d |
-| **FORVIA HELLA** | [Software Engineering Intern – Automotive Radar Testing & Automation](https://hella.csod.com/ux/ats/careersite/3/home/requisition/19274?c=hella) | HAM Tlaquepaque |  | 1d |
-| **FORVIA HELLA** | [Engineering Intern – Automotive Radar Testing & Lab Automation](https://hella.csod.com/ux/ats/careersite/3/home/requisition/19275?c=hella) | HAM Tlaquepaque |  | 1d |
-| **General Motors** | [Intern de Desarrollo de Software y Soluciones Digitales](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Silao-Guanajuato-Mexico/Intern-de-Desarrollo-de-Software-y-Soluciones-Digitales_JR-202624964) | Silao, Guanajuato, Mexico |  | 7d |
-| **Oracle** | [Intern Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/352861) | ZAPOPAN, JALISCO, Mexico |  | 16d |
-| **Clarios** | [Intern - Engineering AI](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/Mexico-Nuevo-Len-San-Pedro-Garza-Garcia/Intern---Engineering-AI_WD51577) | Mexico, Nuevo León, San Pedro Garza Garcia (Hybrid) |  | 16d |
-| **Micron** | [Design Engineer - HBM Layout INTERN](https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527) | Jalisco, Mexico |  | 19d |
+| **FORVIA HELLA** | [Electronics & Automation Intern](https://hella.csod.com/ux/ats/careersite/3/home/requisition/19273?c=hella) | HAM Tlaquepaque |  | 2d |
+| **FORVIA HELLA** | [Software Engineering Intern – Automotive Radar Testing & Automation](https://hella.csod.com/ux/ats/careersite/3/home/requisition/19274?c=hella) | HAM Tlaquepaque |  | 2d |
+| **FORVIA HELLA** | [Engineering Intern – Automotive Radar Testing & Lab Automation](https://hella.csod.com/ux/ats/careersite/3/home/requisition/19275?c=hella) | HAM Tlaquepaque |  | 2d |
+| **Oracle** | [Intern Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/352861) | ZAPOPAN, JALISCO, Mexico |  | 17d |
+| **Clarios** | [Intern - Engineering AI](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/Mexico-Nuevo-Len-San-Pedro-Garza-Garcia/Intern---Engineering-AI_WD51577) | Mexico, Nuevo León, San Pedro Garza Garcia (Hybrid) |  | 17d |
+| **Micron** | [Design Engineer - HBM Layout INTERN](https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527) | Jalisco, Mexico |  | 20d |
 | **Honeywell** | [Intern (Bachelors) Automation Engineer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159964) | Juarez, CHH, Mexico (Hybrid) |  | 1mo |
 | **Honeywell** | [Automation Engineering Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159960) | Juarez, CHH, Mexico |  | 1mo |
-| **Thales** | [AI Intern - Business Efficiency - Mobile Connectivity Solutions](https://thales.wd3.myworkdayjobs.com/Careers/job/Mexico-City/AI-Intern---Business-Efficiency---Mobile-Connectivity-Solutions_R0339389) | Mexico City (Hybrid) |  | 1mo |
+| **Thales** | [AI Intern - Business Efficiency - Mobile Connectivity Solutions](https://thales.wd3.myworkdayjobs.com/Careers/job/Mexico-City/AI-Intern---Business-Efficiency---Mobile-Connectivity-Solutions_R0339389) | Mexico City (Hybrid) |  | 2mo |
 | **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisit…](https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition) | MX, Zapopan |  | 2mo |
 | **Micron** | [DRAM Product Engineer Yield & Quality (Intern)](https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/DRAM-Product-Engineer-Yield---Quality--Intern-_JR112997-1) | Jalisco, Mexico |  | 2mo |
 | **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisit…](https://www.amazon.jobs/en/jobs/10574925/software-development-engineer-intern-amazon-university-talent-acquisition) | MX, DIF, Mexico City |  | 2mo |
@@ -44,20 +43,19 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **GE Aerospace** | [R5041604 Data Science and AI Digital Technology Intern](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2) | Queretaro |  | 4d |
-| **Amazon** | [Business Intel Eng Intern](https://www.amazon.jobs/en/jobs/10621454/business-intel-eng-intern) | MX, NLE, Apodaca |  | 15d |
-| **1000** | [Data Specialist Intern - Interlomas´ General Offices](https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Data-Specialist-Intern---Interlomas--General-Offices_R000162522) | MEXICO CITY GENERAL OFFICE |  | 26d |
+| **GE Aerospace** | [R5041604 Data Science and AI Digital Technology Intern](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2) | Queretaro |  | 5d |
+| **Amazon** | [Business Intel Eng Intern](https://www.amazon.jobs/en/jobs/10621454/business-intel-eng-intern) | MX, NLE, Apodaca |  | 17d |
+| **1000** | [Data Specialist Intern - Interlomas´ General Offices](https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Data-Specialist-Intern---Interlomas--General-Offices_R000162522) | MEXICO CITY GENERAL OFFICE |  | 27d |
 | **1000** | [Business Intelligence & Data Analysis Internship - Interlomas](https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Business-Intelligence---Data-Analysis-Internship---Interlomas_R000157317) | MEXICO CITY GENERAL OFFICE |  | 4mo |
-| **Ingredion** | [SCH Data Analytics Intern](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Guadalajara-JAL/SCH-Data-Analytics-Intern_Req-20946) | Guadalajara, JAL |  | 6mo |
+| **Ingredion** | [SCH Data Analytics Intern](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Guadalajara-JAL/SCH-Data-Analytics-Intern_Req-20946) | Guadalajara, JAL |  | 7mo |
 
-### Other (5)
+### Other (4)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **GE Aerospace** | [External Designer Intern (Design)](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/External-Designer-Intern--Design-_R5044228-2) | Queretaro |  | 15d |
+| **GE Aerospace** | [External Designer Intern (Design)](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/External-Designer-Intern--Design-_R5044228-2) | Queretaro |  | 16d |
 | **Sezzle** | [Graphic Design Intern](https://job-boards.greenhouse.io/sezzle/jobs/8195952003) | Remote (Mexico) |  | 1mo |
 | **Sezzle** | [Product Manager Intern, ShopX(Rewards)](https://job-boards.greenhouse.io/sezzle/jobs/8044475003) | Remote (Mexico, Remote) |  | 1mo |
-| **Sezzle** | [Product Management Intern](https://job-boards.greenhouse.io/sezzle/jobs/8003977003) | Remote (Mexico, Remote) |  | 2mo |
 | **Amazon** | [Program Manager Intern](https://www.amazon.jobs/en/jobs/10410587/program-manager-intern) | MX, DIF, Mexico City |  | 7mo |
 
 <!-- TABLE_END -->
