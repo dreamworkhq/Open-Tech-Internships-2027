@@ -2,41 +2,43 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**51 currently open roles** · Updated **2026-12-21**
+**55 currently open roles** · Updated **2026-12-22**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-29) · 29 roles
-- [Data Science](#data-science-10) · 10 roles
+- [Engineering](#engineering-31) · 31 roles
+- [Data Science](#data-science-11) · 11 roles
 - [Design](#design-7) · 7 roles
-- [Other](#other-5) · 5 roles
+- [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (29)
+### Engineering (31)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Heineken** | [Internship - Robotics Connected Brewery](https://career5.successfactors.eu/careers?company=C0000032666P&career_ns=job_listing&career_job_req_id=170334) | — (Hybrid) |  | 2d |
-| **Rabobank** | [Internship Software Engineering Payments Cards](https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Winthontlaan-1/Internship-Software-Engineering-Payments-Cards_JR_00149299) | Utrecht Winthontlaan 1 (Hybrid) |  | 3d |
-| **KPN** | [Internship Shape the Future of Mobile Networks](https://jobs.smartrecruiters.com/KPN/744000167642610-internship-shape-the-future-of-mobile-networks?oga=true) | Rotterdam, ZH, Netherlands (Hybrid) |  | 4d |
-| **Porticus** | [Prompt Engineer and AI Solutions Intern](https://jobs.smartrecruiters.com/ConstanterPhilanthropyServices/744000166934739-prompt-engineer-and-ai-solutions-intern?oga=true) | Amsterdam, North Holland, Netherlands (Hybrid) |  | 5d |
-| **GlobalFoundries** | [Intern - AI Runtime Software](https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008) | NLD - North Brabant - Eindhoven |  | 6d |
-| **Philips** | [From Idea to AI Agent: Engineering Internship (Master)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226) | Eindhoven |  | 7d |
-| **Damen** | [Internship: Solution Developer](https://damen.wd3.myworkdayjobs.com/Damen_Careers/job/Gorinchem/Internship--Solution-Developer_JR0019384) | Gorinchem |  | 10d |
-| **Thermo Fisher Scientific** | [AI intern autonomous diagnostics](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111) | Eindhoven, Netherlands |  | 17d |
-| **Thermo Fisher Scientific** | [Intern Software Engineer – AI Escalation Support](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038) | Eindhoven, Netherlands |  | 18d |
-| **Thales** | [Internship / Graduation assignment: Software & Real-Time 3D Visualizati…](https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520) | Hengelo |  | 18d |
-| **Væridion** | [Mandatory Internship Overall Aircraft Design (all genders)](https://jobs.ashbyhq.com/vaeridion/fa0e535d-2ad2-4fad-82a7-a30ea71c3934) | Delft |  | 23d |
-| **The Social Hub** | [IT Service Desk Intern](https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5016655101) | NL-Hub (Hybrid) |  | 25d |
-| **Keenfinity** | [Imaging Software Intern](https://jobs.smartrecruiters.com/Keenfinity/744000163626266-imaging-software-intern?oga=true) | Eindhoven, NB, Netherlands (Hybrid) |  | 26d |
-| **International Criminal Court** | [Internship - Facilities Management & Building Infrastructure](https://career5.successfactors.eu/careers?company=1657261P&career_ns=job_listing&career_job_req_id=24617) | The Hague - NL |  | 26d |
-| **GlobalFoundries** | [Intern ASIC Digital Design - System IP Verification](https://gf.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern-ASIC-Digital-Design---System-IP-Verification_JR-2604015) | NLD - North Brabant - Eindhoven |  | 28d |
+| **KPN** | [Internship Shape the Future of Mobile Networks](https://jobs.smartrecruiters.com/KPN/744000168238900-internship-shape-the-future-of-mobile-networks?oga=true) | Rotterdam, ZH, Netherlands (Hybrid) |  | 0d |
+| **ICSGBLCOR** | [Internship - Mechanical Engineering - AI-Ready Data Centre Cooling](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/WP-Rotterdam---Wilgenplas/Internship---Mechanical-Engineering---AI-Ready-Data-Centre-Cooling_REQ-10126523) | WP (Rotterdam - Wilgenplas) (Hybrid) |  | 0d |
+| **Philips** | [Internship System Test Automation](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship-System-Test-Automation_597122) | Best (Hybrid) |  | 0d |
+| **Heineken** | [Internship - Robotics Connected Brewery](https://career5.successfactors.eu/careers?company=C0000032666P&career_ns=job_listing&career_job_req_id=170334) | — (Hybrid) |  | 3d |
+| **Rabobank** | [Internship Software Engineering Payments Cards](https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Winthontlaan-1/Internship-Software-Engineering-Payments-Cards_JR_00149299) | Utrecht Winthontlaan 1 (Hybrid) |  | 4d |
+| **Porticus** | [Prompt Engineer and AI Solutions Intern](https://jobs.smartrecruiters.com/ConstanterPhilanthropyServices/744000166934739-prompt-engineer-and-ai-solutions-intern?oga=true) | Amsterdam, North Holland, Netherlands (Hybrid) |  | 6d |
+| **Philips** | [From Idea to AI Agent: Engineering Internship (Master)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226) | Eindhoven |  | 8d |
+| **GlobalFoundries** | [Intern - AI Runtime Software](https://gf.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008) | NLD - North Brabant - Eindhoven |  | 11d |
+| **Damen** | [Internship: Solution Developer](https://damen.wd3.myworkdayjobs.com/Damen_Careers/job/Gorinchem/Internship--Solution-Developer_JR0019384) | Gorinchem |  | 11d |
+| **Thermo Fisher Scientific** | [AI intern autonomous diagnostics](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111) | Eindhoven, Netherlands |  | 18d |
+| **Thermo Fisher Scientific** | [Intern Software Engineer – AI Escalation Support](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038) | Eindhoven, Netherlands |  | 19d |
+| **Thales** | [Internship / Graduation assignment: Software & Real-Time 3D Visualizati…](https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520) | Hengelo |  | 19d |
+| **Væridion** | [Mandatory Internship Overall Aircraft Design (all genders)](https://jobs.ashbyhq.com/vaeridion/fa0e535d-2ad2-4fad-82a7-a30ea71c3934) | Delft |  | 24d |
+| **The Social Hub** | [IT Service Desk Intern](https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5016655101) | NL-Hub (Hybrid) |  | 26d |
+| **Keenfinity** | [Imaging Software Intern](https://jobs.smartrecruiters.com/Keenfinity/744000163626266-imaging-software-intern?oga=true) | Eindhoven, NB, Netherlands (Hybrid) |  | 27d |
+| **International Criminal Court** | [Internship - Facilities Management & Building Infrastructure](https://career5.successfactors.eu/careers?company=1657261P&career_ns=job_listing&career_job_req_id=24617) | The Hague - NL |  | 27d |
+| **GlobalFoundries** | [Intern ASIC Digital Design - System IP Verification](https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern-ASIC-Digital-Design---System-IP-Verification_JR-2604015) | NLD - North Brabant - Eindhoven |  | 1mo |
 | **Thermo Fisher Scientific** | [Internship: GenAI-Assisted Software Modernization](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/Internship--GenAI-Assisted-Software-Modernization_R-01374113-1) | Eindhoven, Netherlands |  | 1mo |
 | **Dept** | [Intern Backend Developer](https://job-boards.greenhouse.io/dept/jobs/8364817) | Amsterdam, Rotterdam |  | 1mo |
 | **Dept** | [Intern Frontend Developer](https://job-boards.greenhouse.io/dept/jobs/8364818) | Amsterdam, Rotterdam (Hybrid) |  | 1mo |
 | **Lighting** | [Mechanical Engineer Intern (3D Printing & Product Design)](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Mechanical-Engineer-Intern--3D-Printing---Product-Design-_365677) | Eindhoven |  | 1mo |
-| **Tencent** | [SRE Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Netherlands-Amsterdam/SRE-Intern_R108291) | Netherlands-Amsterdam |  | 1mo |
+| **Tencent** | [SRE Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Netherlands-Amsterdam/SRE-Intern_R108291) | Netherlands-Amsterdam |  | 2mo |
 | **Amazon** | [2027 Software Dev Engineer Intern - Netherlands](https://www.amazon.jobs/en/jobs/10568017/2027-software-dev-engineer-intern-netherlands) | NL, Amsterdam |  | 2mo |
 | **Databricks** | [Software Engineering Intern (2027 Start) - Amsterdam](https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002) | Amsterdam, Netherlands |  | 2mo |
 | **Kinaxis** | [Intern Software Developer Quality Assurance](https://careers-kinaxis.icims.com/jobs/35310/intern-software-developer-quality-assurance/job) | Rotterdam, NL (Hybrid) |  | 3mo |
@@ -47,18 +49,19 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Methylium** | [Developer Internship](https://methylium.homerun.co/developer-internship) | The Hague |  | 5mo |
 | **International Criminal Court** | [Internship - Database and ERP Administration](https://career5.successfactors.eu/careers?company=1657261P&career_ns=job_listing&career_job_req_id=24259) | The Hague - NL |  | 5mo |
 
-### Data Science (10)
+### Data Science (11)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **ICSGBLCOR** | [MSc Internship Financial Markets \| Quantitative Analytics](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/TRC-Amsterdam---Treasury-Center/MSc-Internship-Financial-Markets---Quantitative-Analytics_REQ-10126414) | TRC (Amsterdam - Treasury Center) (Hybrid) |  | 3d |
-| **Arcadis** | [Internship Wind Turbine Noise & SCADA Data Analysis](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46592) | Arnhem, Gelderland, Netherlands |  | 4d |
-| **SyngentaGroup** | [Internship - Pipeline Data Science](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266-internship-pipeline-data-science?oga=true) | Enkhuizen, North Holland, Netherlands (Hybrid) |  | 5d |
-| **Air Liquide** | [Commercial Excellence Intern (Infusion)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Netherlands-Lelystad/Commercial-Excellence-Intern--Infusion-_R10106831) | Netherlands, Lelystad |  | 6d |
-| **Scaler** | [Data & Insights Intern (AMS)](https://jobs.ashbyhq.com/scaler/3f15210d-61dd-4962-9eed-3ff7cbabc8ed) | Amsterdam (Hybrid) (Hybrid) |  | 9d |
-| **JDE Peet's** | [Data & AI Business Graduation Internship (WO Master) \| Sales Excellenc…](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000165782533-data-ai-business-graduation-internship-wo-master-sales-excellence-nl?oga=true) | Utrecht, UT, Netherlands |  | 13d |
-| **Thermo Fisher Scientific** | [Intern, Computational / Data Scientist for Transmission Electron Micros…](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080) | Eindhoven, Netherlands |  | 27d |
+| **ICSGBLCOR** | [Internship - HR People Analytics](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship----HR-People-Analytics_REQ-10126660) | CDR (Amsterdam - Cedar) (Hybrid) |  | 0d |
+| **Arcadis** | [Internship Wind Turbine Noise & SCADA Data Analysis](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46592) | Arnhem, Gelderland, Netherlands |  | 5d |
+| **SyngentaGroup** | [Internship - Pipeline Data Science](https://jobs.smartrecruiters.com/SyngentaGroup/744000167175266-internship-pipeline-data-science?oga=true) | Enkhuizen, North Holland, Netherlands (Hybrid) |  | 6d |
+| **Air Liquide** | [Commercial Excellence Intern (Infusion)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Netherlands-Lelystad/Commercial-Excellence-Intern--Infusion-_R10106831) | Netherlands, Lelystad |  | 7d |
+| **Scaler** | [Data & Insights Intern (AMS)](https://jobs.ashbyhq.com/scaler/3f15210d-61dd-4962-9eed-3ff7cbabc8ed) | Amsterdam (Hybrid) (Hybrid) |  | 10d |
+| **JDE Peet's** | [Data & AI Business Graduation Internship (WO Master) \| Sales Excellenc…](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000165782533-data-ai-business-graduation-internship-wo-master-sales-excellence-nl?oga=true) | Utrecht, UT, Netherlands |  | 14d |
+| **Thermo Fisher Scientific** | [Intern, Computational / Data Scientist for Transmission Electron Micros…](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080) | Eindhoven, Netherlands |  | 28d |
 | **1000** | [Analytics & Insights Internship](https://pg.wd5.myworkdayjobs.com/1000/job/ROTTERDAM-OFFICE/Analytics---Insights-Internship_R000162247) | ROTTERDAM OFFICE |  | 1mo |
+| **Accenture** | [AI & Data – Data Science/ML Engineering Thesis Internship](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/XMLNAME---Data---AI---Data-Science-ML-Engineering-Graduation-Internship-_R00368686) | Amsterdam (Hybrid) |  | 1mo |
 | **Heinz** | [Data Analyst Intern](https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Amsterdam/Data-Analyst-Intern_R-108038) | Amsterdam |  | 1mo |
 | **Lighting** | [Data Analyst Intern](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Data-Analyst-Intern_366375) | Eindhoven (Hybrid) |  | 2mo |
 
@@ -66,19 +69,20 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **JDE Peet's** | [R&D Learning Experience Design Intern](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000167842227-r-d-learning-experience-design-intern?oga=true) | Utrecht, UT, Netherlands (Hybrid) |  | 3d |
-| **McArthurGlen UK** | [Visual Merchandiser Intern](https://jobs.smartrecruiters.com/McArthurGlenUKLtd1/744000166458350-visual-merchandiser-intern?oga=true) | Roosendaal, North Brabant, Netherlands |  | 10d |
-| **ICSGBLCOR** | [Creative Videographer Internship](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/ACT-Amsterdam---Acanthus/Creative-Videographer-Internship_REQ-10125366) | ACT (Amsterdam - Acanthus) (Hybrid) |  | 25d |
-| **Beyond Sports** | [Creative Design intern](https://jobs.ashbyhq.com/wearebeyondsports/f25a02ca-207e-4088-bcf1-ae2b37edf114) | Alkmaar |  | 25d |
-| **Beyond Sports** | [3D Artist Intern](https://jobs.ashbyhq.com/wearebeyondsports/8e43f399-ba2c-4d90-b9eb-f5ce2029e373) | Alkmaar |  | 25d |
-| **KEEN Footwear** | [Graphic/Digital Design Intern](https://www.keenfootwear.com/careers-list.html?4675420005&gh_jid=4675420005) | Remote (Rotterdam, Netherlands) |  | 25d |
+| **JDE Peet's** | [R&D Learning Experience Design Intern](https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000167842227-r-d-learning-experience-design-intern?oga=true) | Utrecht, UT, Netherlands (Hybrid) |  | 4d |
+| **McArthurGlen UK** | [Visual Merchandiser Intern](https://jobs.smartrecruiters.com/McArthurGlenUKLtd1/744000166458350-visual-merchandiser-intern?oga=true) | Roosendaal, North Brabant, Netherlands |  | 11d |
+| **ICSGBLCOR** | [Creative Videographer Internship](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/ACT-Amsterdam---Acanthus/Creative-Videographer-Internship_REQ-10125366) | ACT (Amsterdam - Acanthus) (Hybrid) |  | 26d |
+| **Beyond Sports** | [Creative Design intern](https://jobs.ashbyhq.com/wearebeyondsports/f25a02ca-207e-4088-bcf1-ae2b37edf114) | Alkmaar |  | 26d |
+| **Beyond Sports** | [3D Artist Intern](https://jobs.ashbyhq.com/wearebeyondsports/8e43f399-ba2c-4d90-b9eb-f5ce2029e373) | Alkmaar |  | 26d |
+| **KEEN Footwear** | [Graphic/Digital Design Intern](https://www.keenfootwear.com/careers-list.html?4675420005&gh_jid=4675420005) | Remote (Rotterdam, Netherlands) |  | 26d |
 | **ASICS** | [Apparel and Accessories Design Intern](https://career5.successfactors.eu/careers?company=S003910448P&career_ns=job_listing&career_job_req_id=76777) | Amsterdam, Netherlands (Hybrid) |  | 1mo |
 
-### Other (5)
+### Other (6)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Keysight** | [Hardware Security Research Internship – Embedded Systems, Fault Injecti…](https://jobs.keysight.com/jobs/58026?lang=en-us) | Delft, Netherlands |  | 26d |
+| **ICSGBLCOR** | [Internship - Generative AI Product Testing](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) | CDR (Amsterdam - Cedar) (Hybrid) |  | 0d |
+| **Keysight** | [Hardware Security Research Internship – Embedded Systems, Fault Injecti…](https://jobs.keysight.com/jobs/58026?lang=en-us) | Delft, Netherlands |  | 27d |
 | **Accenture** | [Products Working Internship](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Products-Working-Internship_R00367736) | Amsterdam (Hybrid) |  | 1mo |
 | **Tencent** | [Product Manager Intern, User Acquisition](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Netherlands-Amsterdam/Product-Manager-Intern--User-Acqusition_R108259) | Netherlands-Amsterdam |  | 2mo |
 | **Databricks** | [Product Management Intern (2027) - Amsterdam](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002) | Amsterdam, Netherlands |  | 2mo |

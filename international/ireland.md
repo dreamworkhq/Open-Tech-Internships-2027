@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**15 currently open roles** · Updated **2026-12-21**
+**15 currently open roles** · Updated **2026-12-22**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **eBay** | [Intern SWE, Cloud DB & Storage](https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961) | Dublin (Hybrid) |  | 5d |
+| **eBay** | [Intern SWE, Cloud DB & Storage](https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961) | Dublin (Hybrid) |  | 6d |
 | **The Citco Group Limited** | [Fullstack Python Intern](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22285) | Dublin, Co. Dublin, Ireland |  | 6d |
 | **MongoDB** | [2027 - Summer Software Engineer Intern, Dublin](https://www.mongodb.com/careers/job/?gh_jid=8267099) | Dublin (Hybrid) |  | 1mo |
 | **Amazon** | [Data Center Infra Engineer - 2027 Internship, Logistics Team](https://www.amazon.jobs/en/jobs/10576883/data-center-infra-engineer-2027-internship-logistics-team) | IE, D, Dublin |  | 2mo |
@@ -30,7 +30,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Global Campus** | [2027 Cyber (Tech Consulting) Summer Internship- Cork](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) | Cork |  | 20d |
+| **Global Campus** | [2027 Cyber (Tech Consulting) Summer Internship- Cork](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cork/XMLNAME-2027-Cyber--Tech-Consulting--Summer-Internship--Cork_775466WD) | Cork |  | 21d |
 | **Amazon** | [Sr. Product Mgr - Tech Intern (Dublin)](https://www.amazon.jobs/en/jobs/10607897/sr-product-mgr-tech-intern-dublin) | IE, D, Dublin |  | 1mo |
 | **Logitech** | [Data Science Intern (12-months contract)](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Data-Science-Intern_148685) | Cork, Ireland (Hybrid) |  | 1mo |
 | **Honeywell** | [Intern Masters AI (m/f/d)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161883) | Dublin, Co. Dublin, Ireland |  | 1mo |

@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**12 currently open roles** · Updated **2026-12-21**
+**12 currently open roles** · Updated **2026-12-22**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,7 +15,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Aboitiz Foods** | [Software Engineer Intern](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167538889-software-engineer-intern?oga=true) | Makati, Metro Manila, Philippines (Hybrid) |  | 4d |
+| **Aboitiz Foods** | [Software Engineer Intern](https://jobs.smartrecruiters.com/PilmicoFoodsCorporation/744000167538889-software-engineer-intern?oga=true) | Makati, Metro Manila, Philippines (Hybrid) |  | 5d |
 | **QIMA** | [AI Engineer - Internship](https://jobs.smartrecruiters.com/QIMA/744000164005739-ai-engineer-internship?oga=true) | Cebu City, Central Visayas, Philippines |  | 24d |
 | **Western Digital** | [Intern - Data Analytics](https://jobs.smartrecruiters.com/WesternDigital/744000162620199-intern-data-analytics?oga=true) | Biñan City, LAGUNA, Philippines |  | 1mo |
 | **RealPage** | [Intern (Technical Internship) \| Software, Analytics & AI for Property …](https://careers-international-realpagepms.icims.com/jobs/14422/intern-%28technical-internship%29-%7c-software%2c-analytics-%26-ai-for-property-management-operations/job) | Manila, Pasig, PH (Hybrid) |  | 3mo |
@@ -27,8 +27,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Kenvue** | [Data Science Intern - Global Consumer Care](https://kenvue.wd5.myworkdayjobs.com/kenvue/job/Asia-Pacific-Philippines-Metro-Manila-Taguig/Data-Science-Intern---Global-Consumer-Care_2607050331W) | Asia Pacific, Philippines, Metro Manila, Ta… (Hybrid) |  | 19d |
-| **Finastra** | [Technical Solutions Consultant Intern](https://finastra.wd3.myworkdayjobs.com/FINC/job/Manila/Technical-Solutions-Consultant-Intern_REQ1126_0038492) | Manila (Hybrid) |  | 23d |
+| **Kenvue** | [Data Science Intern - Global Consumer Care](https://kenvue.wd5.myworkdayjobs.com/kenvue/job/Asia-Pacific-Philippines-Metro-Manila-Taguig/Data-Science-Intern---Global-Consumer-Care_2607050331W) | Asia Pacific, Philippines, Metro Manila, Ta… (Hybrid) |  | 20d |
+| **Finastra** | [Technical Solutions Consultant Intern](https://finastra.wd3.myworkdayjobs.com/FINC/job/Manila/Technical-Solutions-Consultant-Intern_REQ1126_0038492) | Manila (Hybrid) |  | 24d |
 | **AIA** | [Data Analytics Intern](https://aia.wd3.myworkdayjobs.com/External/job/Makati-PH-AIA-Philippines/Data-Analytics-Intern_JR-71444-1) | Makati, PH-AIA Philippines |  | 1mo |
 | **Trend Micro** | [Cybersecurity Intern](https://trendmicro.wd3.myworkdayjobs.com/External/job/Manila/Cybersecurity-Intern_R0005760) | Manila |  | 3mo |
 | **Amadeus** | [Cybersecurity Intern](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Taguig-Metro-Manila/Cybersecurity-Intern_R31596) | Taguig, Metro Manila |  | 7mo |
