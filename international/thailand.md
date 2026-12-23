@@ -2,23 +2,39 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**20 currently open roles** · Updated **2026-12-22**
+**41 currently open roles** · Updated **2026-12-23**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-16) · 16 roles
-- [Other](#other-4) · 4 roles
+- [Engineering](#engineering-31) · 31 roles
+- [Data Science](#data-science-8) · 8 roles
+- [Other](#other-2) · 2 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (16)
+### Engineering (31)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Coda** | [Payments Data and Automation Intern](https://jobs.lever.co/Coda/e5c25039-1431-4d35-834d-1610f8b071fb) | Bangkok, Thailand |  | 0d |
-| **Bosch** | [Internship 2027, R&D Engineering Design, Power Solutions (PS-GH/ENG1-TH)](https://jobs.smartrecruiters.com/BoschGroup/744000167091830-internship-2027-r-d-engineering-design-power-solutions-ps-gh-eng1-th-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 7d |
-| **Bosch** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://jobs.smartrecruiters.com/BoschGroup/744000166377818--internship-2027-ps-gh-eng5-th-test-software-engineer-r-d-engineering-laboratory-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 12d |
-| **Sertis** | [Software Engineer Intern](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | Bangkok, Bangkok Metropolis, Thailand |  | 17d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Solution Architect Intern, A…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Thailand-Bangkok/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Solution-Architect-Intern--AI-native-products_R108530) | Thailand-Bangkok |  | 0d |
+| **Seagate Technology** | [Web Application Developer Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15198) | — |  | 0d |
+| **Seagate Technology** | [Software Engineering Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15408) | — |  | 0d |
+| **Seagate Technology** | [Product Engineering Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=14647) | — |  | 0d |
+| **Seagate Technology** | [Reliability Technology Intern/Software Engineering Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15182) | — |  | 0d |
+| **Seagate Technology** | [Mechanical & Data Analysis Intern (Master and Ph.D Students)](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15409) | — |  | 0d |
+| **Seagate Technology** | [Failure Analysis Intern III (Auto Failure Analysis & Data Analytics)](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=14648) | — |  | 0d |
+| **Seagate Technology** | [HSA Automation Engineering Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15204) | — |  | 0d |
+| **Seagate Technology** | [Intern - HOC Metrology Support (Materials Characterization & Data Analy…](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15455) | — |  | 0d |
+| **Seagate Technology** | [Engineering Intern - Drive Backend Test Process Engineering](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15227) | — |  | 0d |
+| **Seagate Technology** | [Computer Engineering / Computer Science Intern - Infrastructure and Dev…](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15362) | — |  | 0d |
+| **Seagate Technology** | [Computer Engineering / IT Intern - Slider Engineering](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=14866) | — |  | 0d |
+| **Seagate Technology** | [Data Engineer Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15697) | — |  | 0d |
+| **Seagate Technology** | [AI Adoption Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15158) | — |  | 0d |
+| **Seagate Technology** | [AI Data Engineering Intern (Slider PPE Korat)](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=13682) | — |  | 0d |
+| **Coda** | [Payments Data and Automation Intern](https://jobs.lever.co/Coda/e5c25039-1431-4d35-834d-1610f8b071fb) | Bangkok, Thailand |  | 1d |
+| **Bosch** | [Internship 2027, R&D Engineering Design, Power Solutions (PS-GH/ENG1-TH)](https://jobs.smartrecruiters.com/BoschGroup/744000167091830-internship-2027-r-d-engineering-design-power-solutions-ps-gh-eng1-th-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 8d |
+| **Bosch** | [Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering…](https://jobs.smartrecruiters.com/BoschGroup/744000166377818--internship-2027-ps-gh-eng5-th-test-software-engineer-r-d-engineering-laboratory-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 13d |
+| **Sertis** | [Software Engineer Intern](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | Bangkok, Bangkok Metropolis, Thailand |  | 18d |
 | **Agoda** | [\[Summer Internship 2027\] Full-stack Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335922) | Bangkok based |  | 1mo |
 | **Agoda** | [\[Summer Internship 2027\] Data Platform Intern, Devops](https://job-boards.greenhouse.io/agoda/jobs/8335927) | Bangkok based |  | 1mo |
 | **Agoda** | [\[Summer Internship 2027\] Supply Full-stack Internship BKK](https://job-boards.greenhouse.io/agoda/jobs/8335924) | Bangkok based |  | 1mo |
@@ -32,13 +48,24 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Bosch** | [Internship 2026, Product Quality Management, Power Solutions (PS/QMM1.1…](https://jobs.smartrecruiters.com/BoschGroup/744000105052540-internship-2026-product-quality-management-power-solutions-ps-qmm1-1-hmjp-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 7mo |
 | **Bosch** | [Internship 2026, Product Quality Management, Power Solutions (PS/QMM1.2…](https://jobs.smartrecruiters.com/BoschGroup/744000105052049-internship-2026-product-quality-management-power-solutions-ps-qmm1-2-hmjp-?oga=true) | Hemaraj Eastern Seaboard Industrial Estate,… |  | 7mo |
 
-### Other (4)
+### Data Science (8)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **AnyMind Group** | [\[INTERNSHIP\] Graphic Designer](https://anymindgroup.com/career/job/8436711?gh_jid=8436711) | Bangkok |  | 20d |
+| **Seagate Technology** | [R&D Data Analytics, AI and ML Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15403) | — |  | 0d |
+| **Seagate Technology** | [HSA Process for data and system Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15203) | — |  | 0d |
+| **Seagate Technology** | [AI ML Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15064) | — |  | 0d |
+| **Seagate Technology** | [Data Scientist Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15442) | — |  | 0d |
+| **Seagate Technology** | [Data Analyst Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15696) | — |  | 0d |
+| **Seagate Technology** | [Drive PPE Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=14634) | — |  | 0d |
 | **Agoda** | [\[Summer Internship 2027\] CEG Data Analytics Intern (Bangkok Based)](https://job-boards.greenhouse.io/agoda/jobs/8335899) | Bangkok |  | 1mo |
-| **Agoda** | [\[Cooperative Internship 2027\] Security Analyst Intern, Security team](https://job-boards.greenhouse.io/agoda/jobs/8305482) | Bangkok |  | 1mo |
 | **Sertis** | [Data Scientist Intern](https://job-boards.greenhouse.io/sertis/jobs/8843973002) | Bangkok, Bangkok Metropolis, Thailand |  | 2mo |
+
+### Other (2)
+
+| Company | Role | Location | Pay | Added |
+| --- | --- | --- | --- | --- |
+| **AnyMind Group** | [\[INTERNSHIP\] Graphic Designer](https://anymindgroup.com/career/job/8436711?gh_jid=8436711) | Bangkok |  | 21d |
+| **Agoda** | [\[Cooperative Internship 2027\] Security Analyst Intern, Security team](https://job-boards.greenhouse.io/agoda/jobs/8305482) | Bangkok |  | 1mo |
 
 <!-- TABLE_END -->

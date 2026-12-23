@@ -2,65 +2,73 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**122 currently open roles** · Updated **2026-12-22**
+**133 currently open roles** · Updated **2026-12-23**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-96) · 96 roles
-- [Data Science](#data-science-16) · 16 roles
-- [Design](#design-6) · 6 roles
-- [Other](#other-4) · 4 roles
+- [Engineering](#engineering-103) · 103 roles
+- [Data Science](#data-science-20) · 20 roles
+- [Design](#design-8) · 8 roles
+- [Other](#other-2) · 2 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (96)
+### Engineering (103)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Fours** | [QA Engineering Intern](https://jobs.ashbyhq.com/fours/355c0538-6c93-4520-ad86-c8101ad56f4d) | Vancouver, BC (Hybrid) | $29K | 0d |
-| **Precision Drilling Corporation** | [IT Systems & Endpoint Intern](https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=33992) | Calgary, Alberta, Canada |  | 0d |
-| **Precision Drilling Corporation** | [Data Developer Intern](https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34005) | Calgary, Alberta, Canada |  | 0d |
-| **Precision Drilling Corporation** | [IT Service Desk Intern](https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=33991) | Calgary, Alberta, Canada |  | 0d |
-| **Precision Drilling Corporation** | [Software Engineering Intern](https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34002) | Nisku, Alberta, Canada |  | 0d |
-| **Celestica International LP** | [Student Intern, Salesforce Developer 1](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=141238) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 0d |
-| **Celestica International LP** | [Student Intern, Automation Support / Development Engineering](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=141060) | Newmarket, Ontario, Canada (Hybrid) | $34K–$44K | 0d |
-| **Celestica International LP** | [Student Intern, Engineering AI Development](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=142513) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 0d |
-| **Motorola Solutions** | [Firmware Validation, Co-Op](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836) | Vancouver, Canada | $32K–$46K | 4d |
-| **Marvell Technology** | [Silicon Photonics & Validation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | Ottawa, Canada | $58K–$79K | 4d |
-| **CGI** | [Coop - AI Developer](https://clients.njoyn.com/corp/xweb/xweb.asp?page=jobdetails&clid=021001&jobid=j1226-1268) | Edmonton, Alberta, Canada | $26K–$47K | 4d |
-| **IGM Financial** | [Summer Intern 2027 - AI Internship Program](https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438) | Canada (Hybrid) | $35K–$37K | 4d |
-| **BBA Consultants** | [Automation Co-Op - Summer 2027](https://bba.csod.com/ux/ats/careersite/7/home/requisition/3403?c=bba) | Sudbury (Hybrid) | $34K–$42K | 5d |
-| **Lakeshore** | [IT Technical Analyst - Co-op](https://jobs.dayforcehcm.com/lakeshore/candidateportal/jobs/1606) | 419 Notre Dame St, Belle River, ON N8L 0P8,… | $36K | 5d |
-| **Lakeshore** | [Engineering & Infrastructure - Engineering Co-op Student](https://jobs.dayforcehcm.com/lakeshore/candidateportal/jobs/1602) | 304 Rourke Line Rd, Belle River, ON N8L 0R6… | $36K | 5d |
-| **Lumeto** | [Intern - Quality Assurance (QA)](https://lumeto.bamboohr.com/careers/67) | Toronto, Ontario, M1L 3K2, Canada | $26K–$34K | 6d |
-| **Solace** | [Software Developer in Test (Co-op Student)](https://solace.bamboohr.com/careers/840) | Ottawa, Ontario, K2K 3K1, Canada (Hybrid) | $38K–$53K | 6d |
-| **Mastercard** | [Software Engineer Intern, Summer 2027 - Vancouver, Canada](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) | Vancouver, Canada |  | 7d |
-| **Rbcglobal1** | [2027 Summer - HR, AI Engineer Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | TORONTO, Ontario, Canada (Hybrid) |  | 8d |
-| **Rbcglobal1** | [2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 M…](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089) | TORONTO, Ontario, Canada (Hybrid) |  | 8d |
-| **Alayacare** | [Intern - Fullstack Developer (Python - Summer 2027)](https://alayacare.com/open-positions?gh_jid=8982651002) | Montréal, Quebec, Canada (Hybrid) |  | 9d |
-| **Mastercard** | [Software Engineer Intern, Summer 2027 - Toronto, Canada](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) | Toronto, Canada |  | 10d |
-| **Huawei Canada** | [Intern Engineer - AI Evaluation](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) | Waterloo, Ontario, Canada | $41K–$73K | 10d |
-| **Huawei Canada** | [Intern Engineer - ML Infrastructure](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Waterloo, Ontario, Canada | $41K–$73K | 10d |
-| **Proofpoint** | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Toronto-Canada/AI-Integration-Intern_R15131) | Toronto, Canada |  | 10d |
-| **Asana** | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Vancouver, BC (Hybrid) | $77K | 11d |
-| **Hitachi** | [Software Analyst Intern (Winter 2027, 8months)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 11d |
-| **Kepler Communications** | [IT Intern (May 2027) (4 - 8 months)](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) | Toronto, Ontario | $31K–$38K | 12d |
-| **Rivianvw.Tech** | [Data Engineering Intern - AI & Analytics (May - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) | Toronto, Ontario (Hybrid) | $44K–$49K | 19d |
-| **Nvidia** | [Software Engineering Intern, AI Inference Systems - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Canada, Toronto; Canada, Remote | $42K–$77K | 19d |
-| **Magna** | [AI Vision & Machine Learning Co-op Student](https://magna.wd3.myworkdayjobs.com/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | Brampton, Ontario, CA | $32K–$39K | 20d |
-| **Nvidia** | [Deep Learning Software Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | Canada, Toronto; Canada, Remote | $42K–$101K | 20d |
-| **Aon3d** | [Software Developer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) | Montréal, Quebec, Canada |  | 21d |
-| **Brave** | [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Remote (Canada) | $51K | 27d |
-| **Marvell Technology** | [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621) | Ottawa, Canada | $53K–$70K | 29d |
+| **MaRS Discovery District** | [Intern, IT & Software Engineering - Summer 2027](https://marsdd.bamboohr.com/careers/138) | Toronto, Ontario, Canada (Hybrid) | $46K–$54K | 0d |
+| **NRT Technology** | [QA Coordinator Co-op (JG Loyalty Platform)](https://jobs.dayforcehcm.com/nrt/candidateportal/jobs/5990) | Toronto, 10 Compass Court, Toronto, Ontario… |  | 0d |
+| **Vitesco Technologies** | [Co-Op/Intern - Design Engineering - Aerospace (May 2027; 16 months)](https://career5.successfactors.eu/careers?company=schaeffler&career_ns=job_listing&career_job_req_id=48547) | — | $35K–$44K | 0d |
+| **Eaton** | [Intern, Software Engineering (12-month) - Burlington, ON](https://career41.sapsf.com/careers?company=eatoncorpo&career_ns=job_listing&career_job_req_id=78422) | — | $37K–$44K | 0d |
+| **Scotiabank** | [Global Banking and Markets - Global Analytic Financial Engineering (GAF…](https://career17.sapsf.com/careers?company=scotiabank&career_ns=job_listing&career_job_req_id=281603) | — |  | 0d |
+| **Gerdau Corsa** | [IT INTERN](https://career19.sapsf.com/careers?company=gerdauacos&career_ns=job_listing&career_job_req_id=67833) | Onsite, Ontario, Canada | $39K | 0d |
+| **TD SYNNEX** | [AI Pioneer Internship Program - Summer 2027 \| Programme de stage Pionn…](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437) | Mississauga, Ontario, Canada | $47K | 0d |
+| **Precision Drilling Corporation** | [Data Developer Intern](https://career4.successfactors.com/careers?company=precisiondril&career_ns=job_listing&career_job_req_id=34005) | Calgary, Alberta, CANADA |  | 0d |
+| **Precision Drilling Corporation** | [IT Systems & Endpoint Intern](https://career4.successfactors.com/careers?company=precisiondril&career_ns=job_listing&career_job_req_id=33992) | Calgary, Alberta, CANADA |  | 0d |
+| **Precision Drilling Corporation** | [SAP Basis & Security - Intern](https://career4.successfactors.com/careers?company=precisiondril&career_ns=job_listing&career_job_req_id=34011) | Calgary, Alberta, CANADA |  | 0d |
+| **Precision Drilling Corporation** | [IT Service Desk Intern](https://career4.successfactors.com/careers?company=precisiondril&career_ns=job_listing&career_job_req_id=33991) | Calgary, Alberta, CANADA |  | 0d |
+| **Techo-Bloc** | [IT Support Technician Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168560784-it-support-technician-intern?oga=true) | Saint-Hubert, QUEBEC, Canada |  | 0d |
+| **Techo-Bloc** | [Data Engineering Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168557576-data-engineering-intern?oga=true) | Saint-Hubert, QUEBEC, Canada |  | 0d |
+| **Fours** | [QA Engineering Intern](https://jobs.ashbyhq.com/fours/355c0538-6c93-4520-ad86-c8101ad56f4d) | Vancouver, BC (Hybrid) | $29K | 1d |
+| **Precision Drilling Corporation** | [Software Engineering Intern](https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34002) | Nisku, Alberta, Canada |  | 1d |
+| **Celestica International LP** | [Student Intern, Salesforce Developer 1](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=141238) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 1d |
+| **Celestica International LP** | [Student Intern, Automation Support / Development Engineering](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=141060) | Newmarket, Ontario, Canada (Hybrid) | $34K–$44K | 1d |
+| **Celestica International LP** | [Student Intern, Engineering AI Development](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=142513) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 1d |
+| **Motorola Solutions** | [Firmware Validation, Co-Op](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836) | Vancouver, Canada | $32K–$46K | 5d |
+| **Marvell Technology** | [Silicon Photonics & Validation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) | Ottawa, Canada | $58K–$79K | 5d |
+| **CGI** | [Coop - AI Developer](https://clients.njoyn.com/corp/xweb/xweb.asp?page=jobdetails&clid=021001&jobid=j1226-1268) | Edmonton, Alberta, Canada | $26K–$47K | 5d |
+| **IGM Financial** | [Summer Intern 2027 - AI Internship Program](https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438) | Canada (Hybrid) | $35K–$37K | 5d |
+| **Lakeshore** | [IT Technical Analyst - Co-op](https://jobs.dayforcehcm.com/lakeshore/candidateportal/jobs/1606) | 419 Notre Dame St, Belle River, ON N8L 0P8,… | $36K | 6d |
+| **Lakeshore** | [Engineering & Infrastructure - Engineering Co-op Student](https://jobs.dayforcehcm.com/lakeshore/candidateportal/jobs/1602) | 304 Rourke Line Rd, Belle River, ON N8L 0R6… | $36K | 6d |
+| **Lumeto** | [Intern - Quality Assurance (QA)](https://lumeto.bamboohr.com/careers/67) | Toronto, Ontario, M1L 3K2, Canada | $26K–$34K | 7d |
+| **Solace** | [Software Developer in Test (Co-op Student)](https://solace.bamboohr.com/careers/840) | Ottawa, Ontario, K2K 3K1, Canada (Hybrid) | $38K–$53K | 7d |
+| **Mastercard** | [Software Engineer Intern, Summer 2027 - Vancouver, Canada](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) | Vancouver, Canada |  | 8d |
+| **Rbcglobal1** | [2027 Summer - HR, AI Engineer Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | TORONTO, Ontario, Canada (Hybrid) |  | 9d |
+| **Rbcglobal1** | [2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 M…](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089) | TORONTO, Ontario, Canada (Hybrid) |  | 9d |
+| **Alayacare** | [Intern - Fullstack Developer (Python - Summer 2027)](https://alayacare.com/open-positions?gh_jid=8982651002) | Montréal, Quebec, Canada (Hybrid) |  | 10d |
+| **Mastercard** | [Software Engineer Intern, Summer 2027 - Toronto, Canada](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) | Toronto, Canada |  | 11d |
+| **Huawei Canada** | [Intern Engineer - AI Evaluation](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) | Waterloo, Ontario, Canada | $41K–$73K | 11d |
+| **Huawei Canada** | [Intern Engineer - ML Infrastructure](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) | Waterloo, Ontario, Canada | $41K–$73K | 11d |
+| **Proofpoint** | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Toronto-Canada/AI-Integration-Intern_R15131) | Toronto, Canada |  | 11d |
+| **Asana** | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Vancouver, BC (Hybrid) | $77K | 12d |
+| **Hitachi** | [Software Analyst Intern (Winter 2027, 8months)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 12d |
+| **Kepler Communications** | [IT Intern (May 2027) (4 - 8 months)](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) | Toronto, Ontario | $31K–$38K | 13d |
+| **Rivianvw.Tech** | [Data Engineering Intern - AI & Analytics (May - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) | Toronto, Ontario (Hybrid) | $44K–$49K | 20d |
+| **Nvidia** | [Software Engineering Intern, AI Inference Systems - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Canada, Toronto; Canada, Remote | $42K–$77K | 20d |
+| **Magna** | [AI Vision & Machine Learning Co-op Student](https://magna.wd3.myworkdayjobs.com/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | Brampton, Ontario, CA | $32K–$39K | 21d |
+| **Nvidia** | [Deep Learning Software Engineering Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | Canada, Toronto; Canada, Remote | $42K–$101K | 21d |
+| **Aon3d** | [Software Developer Intern](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) | Montréal, Quebec, Canada |  | 22d |
+| **Brave** | [Software Development Intern - Waterloo University - Web3 Core](https://job-boards.greenhouse.io/brave/jobs/8412532) | Remote (Canada) | $51K | 28d |
+| **Marvell Technology** | [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621) | Ottawa, Canada | $53K–$70K | 1mo |
 | **Veeda AI** | [Internship - Software Engineering](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb) | Toronto (Hybrid) |  | 1mo |
 | **Canadian Solar** | [Data Engineering Intern](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603) | Kitchener, ON (Hybrid) | $29K–$37K | 1mo |
 | **ICAO** | [Internship – AI Developer (5 positions) (IMS/ADB)](https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/37817) | Montreal, QC, Canada |  | 1mo |
 | **Roblox** | [\[Summer 2027 Canada\] Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Vancouver, British Columbia, Canada | $37K | 1mo |
-| **Ciena** | [AI/ML Layout Engineering Intern (Winter 2027)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102) | Ottawa | $37K–$63K | 1mo |
 | **Analog Devices** | [Product Engineering (Prod Dev) Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447) | Canada, Ottawa |  | 1mo |
 | **Altera** | [FPGA Design Verification Intern](https://altera.wd1.myworkdayjobs.com/Altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440) | Toronto, Ontario, Canada | $67K–$70K | 1mo |
 | **Nelnet** | [Platform Engineer Intern (8 month term)](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/CAN---MISSISSAUGA/Platform-Engineer-Intern--8-month-term-_R23266) | CAN - MISSISSAUGA (Hybrid) | $34K | 1mo |
-| **Aerospace** | [Intern Bachelors AI](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127878) | Kanata, ON, Canada | $35K–$41K | 1mo |
+| **Aerospace** | [Intern Bachelors AI - 16 months internship](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127878) | Kanata, ON, Canada | $35K–$41K | 1mo |
 | **Aerospace** | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127880) | Kanata, ON, Canada | $35K–$41K | 1mo |
 | **Stripe** | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328664) | Toronto | $94K–$114K | 1mo |
 | **Stripe** | [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333122) | Toronto | $94K–$114K | 1mo |
@@ -87,7 +95,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Bosch** | [Factory Automation Engineering Intern - New Grad Opportunity](https://jobs.smartrecruiters.com/BoschGroup/744000152918940-factory-automation-engineering-intern-new-grad-opportunity?oga=true) | Burlington, ON, Canada (Hybrid) | $38K–$41K | 2mo |
 | **Meredith** | [Cloud Platform Engineering Intern](https://meredith.wd5.myworkdayjobs.com/EXT/job/Edmonton-AB---10160-103-St-NW/Cloud-Platform-Engineering-Intern_JR15684) | Edmonton, AB - 10160 103 St. NW; Alberta, C… |  | 2mo |
 | **Marvell Technology** | [Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op](https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---BS---2027-Co-Op_2604525) | Ottawa, Canada; Toronto, Canada | $49K–$65K | 2mo |
-| **Danaher** | [Hardware Engineering Co-op](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Concord-Ontario-Canada/Hardware-Engineering-Co-op_R1317537) | Concord, Ontario, Canada |  | 3mo |
 | **Towerresearchcapital** | [Stagiaire en développement de logiciels (été 2027) / Software Developer…](https://www.tower-research.com/open-positions/?gh_jid=8212179) | Montreal |  | 3mo |
 | **Amazon** | [Software Development Engineer Intern - Summer 2027 (CAN)](https://www.amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can) | CA, BC, Vancouver | $74K | 3mo |
 | **Doordashcanada** | [Software Engineer, Intern (Summer 2027) - TOR](https://job-boards.greenhouse.io/doordashcanada/jobs/8170944) | Toronto, ON | $69K–$86K | 3mo |
@@ -114,45 +121,49 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Cadence Design Systems** | [Analog/Mixed-Signal IC Design Co-Op/Intern (Summer 2026) / Stage/Co-Op …](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/MOUNT-ROYAL-Montreal/Analog-Mixed-Signal-IC-Design-Co-Op-Intern---Summer-2026----Stage-Co-Op-en-Conception-de-CI-Analogiques-Signal-Mixte--t--2026-_R53993) | Remote (MOUNT-ROYAL (Montreal)) | $46K–$68K | 7mo |
 | **Cresta** | [Forward Deployed Engineering Intern (AI Agent)](https://job-boards.greenhouse.io/cresta/jobs/5106468008) | Toronto, Canada (Hybrid) (Hybrid) | $46K–$76K | 7mo |
 
-### Data Science (16)
+### Data Science (20)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Celestica International LP** | [Student Intern, Engineering Data Analytics](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=142421) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 0d |
-| **Celestica International LP** | [Student Intern, Analytics Centre of Excellence](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=142617) | Toronto, Ontario, Canada (Hybrid) | $35K–$44K | 0d |
-| **Royal Bank of Canada** | [2027 CFO, Summer AI & Data Scientist Intern (12 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-cfo--summer-ai---data-scientist-intern--12-months-_r-0000194718) | RBC CENTRE, 155 WELLINGTON ST W:TORONTO |  | 3d |
-| **Orennia** | [Analytics Intern](https://boards.greenhouse.io/orennia/jobs/5510007008?gh_jid=5510007008) | Calgary Headquarters |  | 7d |
-| **Rbcglobal1** | [2027 Summer - CDO, Reference Data Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994) | HALIFAX, Nova Scotia, Canada (Hybrid) |  | 7d |
-| **Rbcglobal1** | [2027 Summer - CDO, Data Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806) | HALIFAX, Nova Scotia, Canada (Hybrid) |  | 8d |
-| **Rbcglobal1** | [2027 Summer - CLAO, Data Analyst Intern (8 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050) | TORONTO, Ontario, Canada (Hybrid) |  | 8d |
-| **Rbcglobal1** | [2027 Summer - ECCO, Data Scientist Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2) | TORONTO, Ontario, Canada (Hybrid) |  | 8d |
-| **Rbcglobal1** | [2027 Summer - ECCO, Data Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150) | TORONTO, Ontario, Canada (Hybrid) |  | 8d |
-| **Standard Aero** | [Student/Intern - Data Analyst](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | Winnipeg, MB, Canada |  | 12d |
-| **External Career CBOE** | [Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op…](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | Toronto, Canada |  | 13d |
+| **Scotiabank** | [Wealth Management - Data Analytics Internship/Co-op - Summer 2027](https://career17.sapsf.com/careers?company=scotiabank&career_ns=job_listing&career_job_req_id=281628) | — |  | 0d |
+| **Scotiabank** | [Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027](https://career17.sapsf.com/careers?company=scotiabank&career_ns=job_listing&career_job_req_id=282201) | — |  | 0d |
+| **Semtech** | [Salesforce QA & Data Analyst Co-Op](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767) | CAN - Burlington, ON | $38K–$42K | 0d |
+| **Chubb** | [Summer Intern, Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Markham, ON, Canada | $38K–$39K | 0d |
+| **Celestica International LP** | [Student Intern, Engineering Data Analytics](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=142421) | Toronto, Ontario, Canada (Hybrid) | $34K–$44K | 1d |
+| **Celestica International LP** | [Student Intern, Analytics Centre of Excellence](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=142617) | Toronto, Ontario, Canada (Hybrid) | $35K–$44K | 1d |
+| **Royal Bank of Canada** | [2027 CFO, Summer AI & Data Scientist Intern (12 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-cfo--summer-ai---data-scientist-intern--12-months-_r-0000194718) | RBC CENTRE, 155 WELLINGTON ST W:TORONTO |  | 4d |
+| **Orennia** | [Analytics Intern](https://boards.greenhouse.io/orennia/jobs/5510007008?gh_jid=5510007008) | Calgary Headquarters |  | 8d |
+| **Rbcglobal1** | [2027 Summer - CDO, Reference Data Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994) | HALIFAX, Nova Scotia, Canada (Hybrid) |  | 8d |
+| **Rbcglobal1** | [2027 Summer - CDO, Data Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806) | HALIFAX, Nova Scotia, Canada (Hybrid) |  | 9d |
+| **Rbcglobal1** | [2027 Summer - CLAO, Data Analyst Intern (8 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050) | TORONTO, Ontario, Canada (Hybrid) |  | 9d |
+| **Rbcglobal1** | [2027 Summer - ECCO, Data Scientist Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2) | TORONTO, Ontario, Canada (Hybrid) |  | 9d |
+| **Rbcglobal1** | [2027 Summer - ECCO, Data Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150) | TORONTO, Ontario, Canada (Hybrid) |  | 9d |
+| **Standard Aero** | [Student/Intern - Data Analyst](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | Winnipeg, MB, Canada |  | 13d |
+| **External Career CBOE** | [Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op…](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | Toronto, Canada |  | 14d |
 | **Towerresearchcapital** | [Stagiaire en machine learning / Machine Learning Intern](https://www.tower-research.com/open-positions/?gh_jid=7077280) | Montreal |  | 2mo |
 | **Waabi** | [Safety Methodologies Internship/Co-op 2027](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f) | Toronto, ON | $60K–$77K | 2mo |
 | **Stripe** | [PhD Data Scientist, Intern](https://stripe.com/jobs/search?gh_jid=8194285) | Toronto | $110K | 2mo |
 | **Stripe** | [Data Analyst, Intern](https://stripe.com/jobs/search?gh_jid=8194287) | Toronto | $72K | 2mo |
 | **Lyft** | [Data Science Intern, Algorithms (Summer 2027 - Toronto)](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | Toronto, Canada (Hybrid) | $68K–$73K | 3mo |
 
-### Design (6)
+### Design (8)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Rbcglobal1** | [2027 Wealth Management, Summer UX Designer Intern (4-8 months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-UX-Designer-Intern--4-8-months-_R-0000194779-1) | TORONTO, Ontario, Canada |  | 8d |
-| **BrandActive** | [Design and Research Intern](https://brandactive.bamboohr.com/careers/105) | Toronto, Ontario, M5G 1S5, Canada | $37K | 10d |
+| **Vitesco Technologies** | [Co-Op/Intern - Tool Design - Automotive (May 2027; 16 months)](https://career5.successfactors.eu/careers?company=schaeffler&career_ns=job_listing&career_job_req_id=48643) | — | $35K–$44K | 0d |
+| **Scotiabank** | [Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027](https://career17.sapsf.com/careers?company=scotiabank&career_ns=job_listing&career_job_req_id=282202) | — |  | 0d |
+| **Rbcglobal1** | [2027 Wealth Management, Summer UX Designer Intern (4-8 months)](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-UX-Designer-Intern--4-8-months-_R-0000194779-1) | TORONTO, Ontario, Canada |  | 9d |
+| **BrandActive** | [Design and Research Intern](https://brandactive.bamboohr.com/careers/105) | Toronto, Ontario, M5G 1S5, Canada | $37K | 11d |
 | **Stripe** | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683) | Toronto | $75K | 1mo |
 | **Standard Aero** | [Technical Training Development Intern](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10297) | Winnipeg, MB, Canada |  | 1mo |
 | **Lyft** | [Content Design Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) | Toronto, Canada (Hybrid) | $61K–$70K | 2mo |
 | **Stantec** | [Intern Architect](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007540) | Whitehorse, YT, Canada |  | 3mo |
 
-### Other (4)
+### Other (2)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Precision Drilling Corporation** | [SAP Basis & Security - Intern](https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34011) | Calgary, Alberta, Canada |  | 0d |
-| **Sanctuary AI** | [Product Management Internship](https://careers.kula.ai/sanctuary-ai/69935-product-management-internship) | Vancouver, British Columbia, Canada |  | 3d |
-| **CGI** | [WiSE Summer 2027: AI Transformation Analyst Co-op (4 months)](https://clients.njoyn.com/corp/xweb/xweb.asp?page=jobdetails&clid=21001&jobid=j1226-1271) | Markham, Ontario, Canada (Hybrid) | $27K–$48K | 5d |
-| **ProCogia** | [Product Management Intern](https://procogia.com/about-us/careers/?gh_jid=5510009008) | Vancouver, BC (on-site) | $34K | 7d |
+| **Sanctuary AI** | [Product Management Internship](https://careers.kula.ai/sanctuary-ai/69935-product-management-internship) | Vancouver, British Columbia, Canada |  | 4d |
+| **ProCogia** | [Product Management Intern](https://procogia.com/about-us/careers/?gh_jid=5510009008) | Vancouver, BC (on-site) | $34K | 8d |
 
 <!-- TABLE_END -->

@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-22**
+**1 currently open roles** · Updated **2026-12-23**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **cbc** | [PROCESS AND DATA ANALYTICS INTERNSHIP (NO REMUNERADO)](https://jobs.smartrecruiters.com/GrupoMariposa1/3743990017500706-process-and-data-analytics-internship-no-remunerado-?oga=true) | Ciudad de Guatemala, Guatemala, Guatemala (Hybrid) |  | 5d |
+| **cbc** | [PROCESS AND DATA ANALYTICS INTERNSHIP (NO REMUNERADO)](https://jobs.smartrecruiters.com/GrupoMariposa1/3743990017500706-process-and-data-analytics-internship-no-remunerado-?oga=true) | Ciudad de Guatemala, Guatemala, Guatemala (Hybrid) |  | 6d |
 
 <!-- TABLE_END -->

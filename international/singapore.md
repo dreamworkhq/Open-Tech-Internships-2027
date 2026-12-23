@@ -2,79 +2,88 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**229 currently open roles** · Updated **2026-12-22**
+**250 currently open roles** · Updated **2026-12-23**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-141) · 141 roles
-- [Data Science](#data-science-46) · 46 roles
-- [Security](#security-32) · 32 roles
+- [Engineering](#engineering-150) · 150 roles
+- [Data Science](#data-science-50) · 50 roles
+- [Security](#security-34) · 34 roles
+- [Product](#product-11) · 11 roles
 - [Design](#design-5) · 5 roles
-- [Product](#product-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (141)
+### Engineering (150)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Adventus** | [IT Infrastructure Intern](https://adventus.teamtailor.com/jobs/8380788-it-infrastructure-intern) | Singapore, Singapore, SG |  | 0d |
-| **Deloitte** | [T&T - IT Intern -Jan 2027 intake - SG](https://career10.successfactors.com/careers?company=deloitteseP&career_ns=job_listing&career_job_req_id=116984) | — |  | 0d |
-| **Amperesand** | [Firmware Intern](https://job-boards.greenhouse.io/amperesand/jobs/4113043009) | Singapore (Hybrid) |  | 3d |
-| **Thales** | [Software Engineer Intern (AI)](https://thales.wd3.myworkdayjobs.com/Careers/job/SINGAPORE/Software-Engineer-Intern--AI-_R0350757) | SINGAPORE (Hybrid) |  | 4d |
-| **Thales** | [Software Engineer Intern (Embedded)](https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Engineer-Intern--Embedded-_R0349984) | Singapore (Hybrid) |  | 4d |
-| **Motional** | [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) | Remote (Singapore, Central, Singapore) |  | 4d |
-| **Ensigninfosecurity** | [Intern, AI Engineer](https://ensigninfosecurity.wd3.myworkdayjobs.com/Ensign_Careers/job/Singapore/Intern--AI-Engineer_JOBREQ-0003753-1) | Singapore |  | 4d |
-| **Trustbank** | [Technology Intern (Backend Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236742003) | Singapore |  | 5d |
-| **Trustbank** | [Technology Intern (Mobile Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236744003) | Singapore |  | 5d |
-| **Venti Technologies** | [Systems Analyst Intern – Performance Analytics](https://jobs.ashbyhq.com/goventi/d37f0740-7a60-4f1d-b421-a94fa239ff72) | Singapore |  | 5d |
-| **Rockwell Automation** | [AI Agent & System Test Automation Intern](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Singapore-Singapore/AI-Agent---System-Test-Automation-Intern_R26-6228) | Singapore, Singapore |  | 6d |
-| **Go Venti** | [Systems Analyst Intern – Performance Analytics](https://jobs.ashbyhq.com/GoVenti/d37f0740-7a60-4f1d-b421-a94fa239ff72) | Singapore |  | 6d |
-| **Zurich Insurance** | [AI Engineering Intern](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=139034) | Singapore |  | 6d |
-| **Tencent** | [Tencent Cloud - Edge Platform Product Solutions Architecture Intern - S…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Tencent-Cloud---Edge-Platform-Product-Solutions-Architecture-Intern---Singapore_R108485) | Singapore-CapitaSky |  | 6d |
-| **Micron** | [Intern, NAND PI Design Rule](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--NAND-PI-Design-Rule_JR119364) | Fab 10N/X, Singapore |  | 7d |
-| **Micron** | [Intern - Digital Automation and Solutions Team Robotics](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203) | Fab 10N/X, Singapore |  | 8d |
-| **Venti Technologies** | [C++ Software Engineer Intern](https://jobs.ashbyhq.com/goventi/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | Singapore |  | 9d |
-| **Wsa Apac** | [Wireless System Design Intern](https://wsa3.teamtailor.com/jobs/8869772-wireless-system-design-intern) | 18 Tai Seng, Singapore, 539775 Singapore |  | 9d |
-| **Micron** | [Intern - NAND Product Engineering - Probe AI/ML](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401) | Fab 10N/X, Singapore |  | 10d |
-| **Go Venti** | [C++ Software Engineer Intern](https://jobs.ashbyhq.com/GoVenti/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | Singapore |  | 11d |
-| **Global Campus** | [Consulting - (IoT) Cloud, Engineering, Data & Analytics Off Cycle Inter…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779280WD) | Singapore |  | 11d |
-| **Global Campus** | [Consulting - (Cloud) Cloud, Engineering, Data & Analytics Off Cycle Int…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779282WD) | Singapore |  | 11d |
-| **Global Campus** | [Consulting - (IoT) Cloud, Engineering, Data & Analytics Mid Year Intern…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779279WD) | Singapore |  | 11d |
-| **Global Campus** | [Consulting - (Cloud) Cloud, Engineering, Data & Analytics Mid Year Inte…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--Jan---Jun-27-_779281WD) | Singapore |  | 11d |
-| **Micron** | [Intern - CETL HBM System/Product Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538) | Fab 10A, Singapore |  | 12d |
-| **Micron** | [Intern – Information Technology](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071) | Fab 10W, Singapore |  | 12d |
-| **Plaud** | [Applied AI Engineer Intern SG](https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e) | Singapore |  | 12d |
-| **Amperesand** | [Full Stack Software Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4541145009) | Singapore (Hybrid) |  | 13d |
-| **Micron** | [Intern - Digital Automation and Solutions Team](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team_JR118996) | Fab 10N/X, Singapore |  | 15d |
-| **Razer** | [Software Testing Intern (Automation)](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Testing-Intern--Automation-_JR2026008180) | Singapore |  | 15d |
-| **Razer** | [IT Support Intern](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Support-Intern_JR2026008144) | Singapore |  | 15d |
-| **Fuku** | [Data Engineer Intern](https://apply.workable.com/fuku/j/A10008A52F/) | Singapore, Singapore, Singapore |  | 17d |
-| **Aumovio** | [Resilient AI Engineering Intern \[IDA:00055\]](https://jobs.smartrecruiters.com/Aumovio/744000165158959-resilient-ai-engineering-intern-ida-00055-?oga=true) | Singapore, , Singapore |  | 18d |
-| **DXC Technology** | [ServiceNow Developer Intern](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/SGP---SINGAPORE/ServiceNow-Developer-Intern_51594416) | SGP - SINGAPORE (Hybrid) |  | 19d |
-| **Micron** | [Intern - Advanced Packaging Technology Design and Data Analysis](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749) | Fab 10A, Singapore |  | 21d |
-| **Micron** | [Intern - HIG-HBM Product System Engineering](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602) | Fab 10A, Singapore |  | 21d |
-| **Micron** | [Intern - HIG HBM Product & System Engineering, Media Health Manufacturi…](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471) | Fab 10A, Singapore |  | 21d |
-| **Agoda** | [\[Tech Cooperative Internship 2027\] Software Engineer in Back End inte…](https://job-boards.greenhouse.io/agoda/jobs/8416604) | Singapore |  | 22d |
-| **Fuku** | [Robotics Engineer Intern - Embodied AI](https://apply.workable.com/fuku/j/938A879A4D/) | Singapore, Singapore, Singapore |  | 25d |
-| **Fuku** | [IT Support Intern](https://apply.workable.com/fuku/j/E7EC403D4E/) | Singapore, Singapore, Singapore |  | 25d |
-| **Micron** | [Intern - Probe Automation](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Probe-Automation_JR118502) | Fab 10N/X, Singapore |  | 25d |
-| **Fuku** | [Data Warehouse Intern](https://apply.workable.com/fuku/j/B11778DF6F/) | Singapore, Singapore, Singapore |  | 25d |
-| **KLA** | [AI/ML Engineer (Internship)](https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698) | Singapore, Singapore |  | 26d |
-| **KLA** | [Electrical AI Robotic Engineer (Internship)](https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499) | Singapore, Singapore |  | 26d |
-| **AMD** | [2027 Term 2 Internship - IC Design Exploration](https://careers.amd.com/jobs/103689?lang=en-us) | Singapore, Singapore |  | 26d |
-| **Meta** | [Software Engineer Intern, Machine Learning (PhD)](https://www.metacareers.com/profile/job_details/992384923485156) | Singapore |  | 26d |
-| **Marvell Technology** | [Product Engineer Intern - Bachelor's Degree Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/SG---Singapore/Product-Engineer-Intern---Bachelor-s-Degree-Summer-2027_2604978) | SG - Singapore |  | 27d |
-| **Patsnap** | [Frontend Engineer Intern](https://careers.patsnap.com/o/frontend-engineer-intern) | Singapore, Central Singapore, Singapore |  | 27d |
-| **PayPal** | [Full Stack Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) | Central Singapore, Singapore (Hybrid) |  | 28d |
-| **PayPal** | [Software Engineer Intern - Backend](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) | Central Singapore, Singapore (Hybrid) |  | 28d |
-| **Income Insurance Limited** | [Summer Internship 2027 - Data & AI Ops](https://etvy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23001092) | Singapore |  | 28d |
-| **Micron** | [Intern - Firmware and Product Test Engineer](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117289) | MSB, Singapore |  | 28d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Site Reliability Engineer In…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Site-Reliability-Engineer-Intern--International-Services_R108532) | Singapore-CapitaSky |  | 0d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Product Solution Architect I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Agent-Runtime_R108516) | Singapore-CapitaSky |  | 0d |
+| **Amdocs** | [Software Engineer- Intern](https://career4.successfactors.com/careers?company=amdocs&career_ns=job_listing&career_job_req_id=214752) | Singapore |  | 0d |
+| **Seagate Technology** | [Software Engineering Intern (Java & AI)](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15478) | — |  | 0d |
+| **Seagate Technology** | [R&D Firmware and Software Engineering Test Developer - Internship](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=14938) | — |  | 0d |
+| **Seagate Technology** | [GFIT Intern, Computer Vision Machine Learning](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15097) | — |  | 0d |
+| **Seagate Technology** | [HDD Head Disc Mechanical (HDM) Integration & Data Analytics Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15253) | — |  | 0d |
+| **Wsa Apac** | [Wireless System Design Intern](https://careersapac.wsa.com/jobs/8869772-wireless-system-design-intern) | Singapore, Singapore, SG |  | 0d |
+| **Adventus** | [IT Infrastructure Intern](https://adventus.teamtailor.com/jobs/8380788-it-infrastructure-intern) | Singapore, Singapore, SG |  | 1d |
+| **Deloitte** | [T&T - IT Intern -Jan 2027 intake - SG](https://career10.successfactors.com/careers?company=deloitteseP&career_ns=job_listing&career_job_req_id=116984) | — |  | 1d |
+| **Amperesand** | [Firmware Intern](https://job-boards.greenhouse.io/amperesand/jobs/4113043009) | Singapore (Hybrid) |  | 4d |
+| **Thales** | [Software Engineer Intern (AI)](https://thales.wd3.myworkdayjobs.com/Careers/job/SINGAPORE/Software-Engineer-Intern--AI-_R0350757) | SINGAPORE (Hybrid) |  | 5d |
+| **Thales** | [Software Engineer Intern (Embedded)](https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Engineer-Intern--Embedded-_R0349984) | Singapore (Hybrid) |  | 5d |
+| **Motional** | [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) | Remote (Singapore, Central, Singapore) |  | 5d |
+| **Ensigninfosecurity** | [Intern, AI Engineer](https://ensigninfosecurity.wd3.myworkdayjobs.com/Ensign_Careers/job/Singapore/Intern--AI-Engineer_JOBREQ-0003753-1) | Singapore |  | 5d |
+| **Trustbank** | [Technology Intern (Backend Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236742003) | Singapore |  | 6d |
+| **Trustbank** | [Technology Intern (Mobile Engineering)](https://job-boards.greenhouse.io/trustbank/jobs/8236744003) | Singapore |  | 6d |
+| **Venti Technologies** | [Systems Analyst Intern – Performance Analytics](https://jobs.ashbyhq.com/goventi/d37f0740-7a60-4f1d-b421-a94fa239ff72) | Singapore |  | 6d |
+| **Rockwell Automation** | [AI Agent & System Test Automation Intern](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Singapore-Singapore/AI-Agent---System-Test-Automation-Intern_R26-6228) | Singapore, Singapore |  | 7d |
+| **Go Venti** | [Systems Analyst Intern – Performance Analytics](https://jobs.ashbyhq.com/GoVenti/d37f0740-7a60-4f1d-b421-a94fa239ff72) | Singapore |  | 7d |
+| **Zurich Insurance** | [AI Engineering Intern](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=139034) | Singapore |  | 7d |
+| **Tencent** | [Tencent Cloud - Edge Platform Product Solutions Architecture Intern - S…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Tencent-Cloud---Edge-Platform-Product-Solutions-Architecture-Intern---Singapore_R108485) | Singapore-CapitaSky |  | 7d |
+| **Micron** | [Intern, NAND PI Design Rule](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--NAND-PI-Design-Rule_JR119364) | Fab 10N/X, Singapore |  | 8d |
+| **Micron** | [Intern - Digital Automation and Solutions Team Robotics](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203) | Fab 10N/X, Singapore |  | 9d |
+| **Venti Technologies** | [C++ Software Engineer Intern](https://jobs.ashbyhq.com/goventi/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | Singapore |  | 10d |
+| **Wsa Apac** | [Wireless System Design Intern](https://wsa3.teamtailor.com/jobs/8869772-wireless-system-design-intern) | 18 Tai Seng, Singapore, 539775 Singapore |  | 10d |
+| **Micron** | [Intern - NAND Product Engineering - Probe AI/ML](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401) | Fab 10N/X, Singapore |  | 11d |
+| **Go Venti** | [C++ Software Engineer Intern](https://jobs.ashbyhq.com/GoVenti/a1fc537e-5311-4ca2-bb0d-9538e9bd366f) | Singapore |  | 12d |
+| **Global Campus** | [Consulting - (IoT) Cloud, Engineering, Data & Analytics Off Cycle Inter…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779280WD) | Singapore |  | 12d |
+| **Global Campus** | [Consulting - (Cloud) Cloud, Engineering, Data & Analytics Off Cycle Int…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779282WD) | Singapore |  | 12d |
+| **Global Campus** | [Consulting - (IoT) Cloud, Engineering, Data & Analytics Mid Year Intern…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----IoT--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779279WD) | Singapore |  | 12d |
+| **Global Campus** | [Consulting - (Cloud) Cloud, Engineering, Data & Analytics Mid Year Inte…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Cloud--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--Jan---Jun-27-_779281WD) | Singapore |  | 12d |
+| **Micron** | [Intern - CETL HBM System/Product Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538) | Fab 10A, Singapore |  | 13d |
+| **Micron** | [Intern – Information Technology](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071) | Fab 10W, Singapore |  | 13d |
+| **Plaud** | [Applied AI Engineer Intern SG](https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e) | Singapore |  | 13d |
+| **Amperesand** | [Full Stack Software Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4541145009) | Singapore (Hybrid) |  | 14d |
+| **Micron** | [Intern - Digital Automation and Solutions Team](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team_JR118996) | Fab 10N/X, Singapore |  | 16d |
+| **Razer** | [Software Testing Intern (Automation)](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Testing-Intern--Automation-_JR2026008180) | Singapore |  | 16d |
+| **Razer** | [IT Support Intern](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Support-Intern_JR2026008144) | Singapore |  | 16d |
+| **Fuku** | [Data Engineer Intern](https://apply.workable.com/fuku/j/A10008A52F/) | Singapore, Singapore, Singapore |  | 18d |
+| **Aumovio** | [Resilient AI Engineering Intern \[IDA:00055\]](https://jobs.smartrecruiters.com/Aumovio/744000165158959-resilient-ai-engineering-intern-ida-00055-?oga=true) | Singapore, , Singapore |  | 19d |
+| **DXC Technology** | [ServiceNow Developer Intern](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/SGP---SINGAPORE/ServiceNow-Developer-Intern_51594416) | SGP - SINGAPORE (Hybrid) |  | 20d |
+| **Micron** | [Intern - Advanced Packaging Technology Design and Data Analysis](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749) | Fab 10A, Singapore |  | 22d |
+| **Micron** | [Intern - HIG-HBM Product System Engineering](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602) | Fab 10A, Singapore |  | 22d |
+| **Micron** | [Intern - HIG HBM Product & System Engineering, Media Health Manufacturi…](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471) | Fab 10A, Singapore |  | 22d |
+| **Agoda** | [\[Tech Cooperative Internship 2027\] Software Engineer in Back End inte…](https://job-boards.greenhouse.io/agoda/jobs/8416604) | Singapore |  | 23d |
+| **Fuku** | [Robotics Engineer Intern - Embodied AI](https://apply.workable.com/fuku/j/938A879A4D/) | Singapore, Singapore, Singapore |  | 26d |
+| **Fuku** | [IT Support Intern](https://apply.workable.com/fuku/j/E7EC403D4E/) | Singapore, Singapore, Singapore |  | 26d |
+| **Micron** | [Intern - Probe Automation](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Probe-Automation_JR118502) | Fab 10N/X, Singapore |  | 26d |
+| **Fuku** | [Data Warehouse Intern](https://apply.workable.com/fuku/j/B11778DF6F/) | Singapore, Singapore, Singapore |  | 26d |
+| **KLA** | [AI/ML Engineer (Internship)](https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698) | Singapore, Singapore |  | 27d |
+| **KLA** | [Electrical AI Robotic Engineer (Internship)](https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499) | Singapore, Singapore |  | 27d |
+| **AMD** | [2027 Term 2 Internship - IC Design Exploration](https://careers.amd.com/jobs/103689?lang=en-us) | Singapore, Singapore |  | 27d |
+| **Meta** | [Software Engineer Intern, Machine Learning (PhD)](https://www.metacareers.com/profile/job_details/992384923485156) | Singapore |  | 27d |
+| **Marvell Technology** | [Product Engineer Intern - Bachelor's Degree Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/SG---Singapore/Product-Engineer-Intern---Bachelor-s-Degree-Summer-2027_2604978) | SG - Singapore |  | 28d |
+| **Patsnap** | [Frontend Engineer Intern](https://careers.patsnap.com/o/frontend-engineer-intern) | Singapore, Central Singapore, Singapore |  | 28d |
+| **PayPal** | [Full Stack Software Engineer Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Full-Stack-Software-Engineer-Intern_R0138930) | Central Singapore, Singapore (Hybrid) |  | 29d |
+| **PayPal** | [Software Engineer Intern - Backend](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Software-Engineer-Intern---Backend_R0138931) | Central Singapore, Singapore (Hybrid) |  | 29d |
+| **Income Insurance Limited** | [Summer Internship 2027 - Data & AI Ops](https://etvy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23001092) | Singapore |  | 29d |
+| **Micron** | [Intern - Firmware and Product Test Engineer](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---Firmware-and-Product-Test-Engineer_JR117289) | MSB, Singapore |  | 29d |
 | **Hitachi** | [Software Engineer Intern (Simulation & Validator Systems)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Simulation---Validator-Systems-_R0151696) | Singapore, Central Singapore, Singapore (Hybrid) |  | 1mo |
 | **Hitachi** | [Software Engineer Intern (Cross Project Tools)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Cross-Project-Tools-_R0151682) | Singapore, Central Singapore, Singapore (Hybrid) |  | 1mo |
 | **Razer** | [Manual Software Testing Intern](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Manual-Software-Testing-Intern_JR2026008108) | Singapore |  | 1mo |
 | **Razer** | [PQ Automation Intern (Keyboards & Mice)](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/PQ-Automation-Intern--Keyboards---Mice-_JR2026008056) | Singapore |  | 1mo |
 | **Razer** | [PQ Automation Intern (Audio & Others)](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/PQ-Automation-Intern--Audio---Others-_JR2026008054) | Singapore |  | 1mo |
+| **AIA** | [AI Engineering Intern](https://aia.wd3.myworkdayjobs.com/External/job/Singapore-SG-AIA-Singapore/AI-Engineering-Intern_JR-71960) | Singapore, SG-AIA Singapore |  | 1mo |
 | **Schonfeld** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356747) | Singapore, Central, Singapore |  | 1mo |
 | **Schonfeld** | [2027 Enterprise Data Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8356741) | Singapore, Central, Singapore |  | 1mo |
 | **JCI** | [Intern, Design & Estimation Engineering](https://jci.wd5.myworkdayjobs.com/JCI/job/Singapore-Singapore-Singapore/Intern--Design---Estimation-Engineering_WD30284733) | Singapore-Singapore-Singapore |  | 1mo |
@@ -115,7 +124,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Marinabaysands** | [Intern, Developer (Middleware)](https://marinabaysands.wd102.myworkdayjobs.com/External/job/Perennial-Business-City-Singapore/Intern--Developer--Middleware-_JR10007967) | Perennial Business City, Singapore |  | 2mo |
 | **Marinabaysands** | [Intern, Developer .NET](https://marinabaysands.wd102.myworkdayjobs.com/External/job/Perennial-Business-City-Singapore/Intern--Developer-NET_JR10007965) | Perennial Business City, Singapore |  | 2mo |
 | **Marinabaysands** | [Intern, Software Quality Assurance](https://marinabaysands.wd102.myworkdayjobs.com/External/job/Marina-Bay-Sands-Singapore/Inter--Software-Quality-Assurance_JR10006968) | Marina Bay Sands, Singapore |  | 2mo |
-| **Palantir** | [Software Engineer, Internship](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) | Singapore, Singapore (Hybrid) | $75K | 2mo |
+| **Palantir** | [Software Engineer, Internship](https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1) | Singapore, Singapore (Hybrid) | $75K | 3mo |
 | **Micron** | [Intern - Vertical Product Engineer (VPE)](https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---Vertical-Product-Engineer--VPE-_JR111178) | MSB, Singapore |  | 3mo |
 | **Micron** | [Intern, Facilities AI Engineering](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--Facilities-AI-Engineering_JR111170) | Fab 10N/X, Singapore |  | 3mo |
 | **Go Venti** | [C++ Software Engineer Intern (Control)](https://jobs.ashbyhq.com/GoVenti/52c162ad-20c4-4db0-ae4f-cc4d1218bc67) | Singapore |  | 3mo |
@@ -148,41 +157,45 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Tencent** | [Cloud Engineer Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Cloud-Engineer-Intern_R107771) | Singapore-CapitaSky |  | 5mo |
 | **II VI Aerospace & Defense \| Co…** | [Intern - Engineering (Automation)](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2004/job/2012988) | Singapore |  | 5mo |
 | **GlobalFoundries** | [2H University Intern, AI-Driven Process Intern (Advanced Process Contro…](https://gf.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern--AI-Driven-Process-Intern--Advanced-Process-Control-_JR-2502691) | SGP - Woodlands |  | 5mo |
-| **Aumovio** | [Tools and AI Applications Value Creator Intern \[IDA: 00047\]](https://jobs.smartrecruiters.com/Aumovio/744000134176119-tools-and-ai-applications-value-creator-intern-ida-00047-?oga=true) | Singapore, , Singapore |  | 5mo |
+| **Aumovio** | [Tools and AI Applications Value Creator Intern \[IDA: 00047\]](https://jobs.smartrecruiters.com/Aumovio/744000134176119-tools-and-ai-applications-value-creator-intern-ida-00047-?oga=true) | Singapore, , Singapore |  | 6mo |
 | **Aumovio** | [AI Security Test Engineer Intern \[IDA: 00077\]](https://jobs.smartrecruiters.com/Aumovio/744000132349975-ai-security-test-engineer-intern-ida-00077-?oga=true) | Singapore, , Singapore |  | 6mo |
 | **Go Venti** | [Data Annotation Intern](https://jobs.ashbyhq.com/GoVenti/86982898-750b-4571-a333-3a436e310c1f) | Singapore |  | 6mo |
 | **Go Venti** | [Full-Stack Software Engineer Intern](https://jobs.ashbyhq.com/GoVenti/9e776d34-6b28-4498-815e-dc7cb5f73134) | Singapore |  | 6mo |
 | **Go Venti** | [Autonomous Vehicle Integration & Validation Intern (Software Tools)](https://jobs.ashbyhq.com/GoVenti/60954aca-104b-4810-b0d4-70682f64742a) | Singapore |  | 6mo |
 | **Go Venti** | [QA Engineer Intern](https://jobs.ashbyhq.com/GoVenti/9a871e5e-0675-42b2-8ee1-248f46a2b279) | Singapore |  | 6mo |
-| **Tencent** | [Game Site Reliability Engineer Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Game-Site-Reliability-Engineer-Intern_R107377) | Singapore-CapitaSky |  | 6mo |
-| **HPE** | [Hardware Test Automation Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Singapore-Central-Singapore-Singapore/Hardware-Test-Automation-Intern_1160820) | Singapore, Central Singapore, Singapore |  | 6mo |
-| **HPE** | [Software Engineer Intern, Embedded Firmware](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Embedded-Firmware_1194562) | Singapore, Central Singapore, Singapore |  | 6mo |
+| **Tencent** | [Game Site Reliability Engineer Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Game-Site-Reliability-Engineer-Intern_R107377) | Singapore-CapitaSky |  | 7mo |
+| **HPE** | [Hardware Test Automation Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Singapore-Central-Singapore-Singapore/Hardware-Test-Automation-Intern_1160820) | Singapore, Central Singapore, Singapore |  | 7mo |
+| **HPE** | [Software Engineer Intern, Embedded Firmware](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Singapore-Central-Singapore-Singapore/Software-Engineer-Intern--Embedded-Firmware_1194562) | Singapore, Central Singapore, Singapore |  | 7mo |
 | **Razer** | [AI Engineer Intern](https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/AI-Engineer-Intern_JR2026006947) | Singapore |  | 7mo |
 | **Tencent** | [Database Administrator Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Database-Administrator-Intern_R107379-1) | Singapore-CapitaSky |  | 7mo |
 
-### Data Science (46)
+### Data Science (50)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Coda** | [Payments Data and Automation Intern](https://jobs.lever.co/Coda/779815e4-ff8c-4703-b7a0-4b38342f0a1c) | Singapore, Singapore |  | 0d |
-| **Tencent** | [Data Science Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern_R108312) | Singapore-CapitaSky |  | 4d |
-| **Micron** | [Intern - Data Scientist](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1) | Fab 10N/X, Singapore |  | 7d |
-| **SCOR** | [Data Science & Engineering Intern (6 Months)](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5670) | Singapore |  | 11d |
-| **Global Campus** | [Consulting - (Data) Cloud, Engineering, Data & Analytics Mid Year Inter…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779265WD) | Singapore |  | 11d |
-| **Global Campus** | [Consulting - (Data) Cloud, Engineering, Data & Analytics Off Cycle Inte…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779278WD) | Singapore |  | 11d |
-| **Wsa Apac** | [Intern - Business and Data Analyst (Jan 2027)](https://wsa3.teamtailor.com/jobs/8864071-intern-business-and-data-analyst-jan-2027) | 18 Tai Seng, Singapore, 539775 Singapore |  | 11d |
-| **Micron** | [Intern- Data Scientist](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293) | Fab 10A, Singapore |  | 12d |
-| **Micron** | [Intern - Manufacturing Diffusion](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Diffusion_JR118869) | Fab 10N/X, Singapore |  | 12d |
-| **American Express** | [Data Science Intern](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017298) | Singapore |  | 14d |
-| **Quberesearchandtechnologies** | [2027 – Internship, Data Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) | Hong Kong, Singapore |  | 14d |
-| **Global Campus** | [Operations and Change Management - Data Analyst Off-Cycle Internship (J…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jul---Dec-27-_777376WD) | Singapore - Marina One |  | 21d |
-| **Global Campus** | [Risk Services - Risk AI Services Off-Cycle Internship (Jul - Dec 27)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD) | Singapore |  | 21d |
-| **Global Campus** | [Risk Services - AI Factory Data Scientist Off-Cycle Internship (Jul - D…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Risk-Services---AI-Factory-Data-Scientist-Off-Cycle-Internship--Jul---Dec-27-_777043WD) | Singapore - Marina One |  | 21d |
-| **Fuku** | [BI Analyst Intern](https://apply.workable.com/fuku/j/E70E12F1BA/) | Singapore, Singapore, Singapore |  | 25d |
-| **LVMH** | [Data Analytics & Project Management Intern, Travel Retail](https://jobs.smartrecruiters.com/LVMH2/744000151759079-data-analytics-project-management-intern-travel-retail?oga=true) | Singapore, , Singapore (Hybrid) |  | 26d |
-| **Manulife** | [Summer Internship - Distribution Insights & Analytics Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Singapore/Summer-Internship---Distribution-Insights---Analytics-Intern_JR26111293) | Singapore |  | 26d |
-| **Manulife** | [Summer Internship - Distribution Lead Generation & Analytics Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Singapore/Summer-Internship---Distribution-Lead-Generation---Analytics-Intern_JR26111294) | Singapore |  | 26d |
-| **AnyMind Group** | [Research and Analytics Intern](https://anymindgroup.com/career/job/7656974?gh_jid=7656974) | Singapore |  | 26d |
+| **GSKCareers** | [Internship - Data Analytics and Gen AI for Audit & Assurance, Singapore…](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Rochester-Park/Internship---Data-Analytics-and-Gen-AI-for-Audit---Assurance--Singapore--July-to-December-2027-_453995-1) | Remote (Singapore - Rochester Park) |  | 0d |
+| **GSKCareers** | [Internship - Digital Data Analytics, Singapore (July to December 2027)](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Jurong/Internship---Digital-Data-Analytics--Singapore--July-to-December-2027-_454016) | Singapore - Jurong |  | 0d |
+| **Bosch** | [Intern, Sales Excellence Data Analyst](https://jobs.smartrecruiters.com/BoschGroup/744000168674009-intern-sales-excellence-data-analyst?oga=true) | Singapore, , Singapore |  | 0d |
+| **Wsa Apac** | [Intern - Business and Data Analyst (Jan 2027)](https://careersapac.wsa.com/jobs/8864071-intern-business-and-data-analyst-jan-2027) | Singapore, Singapore, SG |  | 0d |
+| **Coda** | [Payments Data and Automation Intern](https://jobs.lever.co/Coda/779815e4-ff8c-4703-b7a0-4b38342f0a1c) | Singapore, Singapore |  | 1d |
+| **Tencent** | [Data Science Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Data-Science-Intern_R108312) | Singapore-CapitaSky |  | 5d |
+| **Micron** | [Intern - Data Scientist](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1) | Fab 10N/X, Singapore |  | 8d |
+| **SCOR** | [Data Science & Engineering Intern (6 Months)](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5670) | Singapore |  | 12d |
+| **Global Campus** | [Consulting - (Data) Cloud, Engineering, Data & Analytics Mid Year Inter…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Mid-Year-Internship--May-to-July-2027-_779265WD) | Singapore |  | 12d |
+| **Global Campus** | [Consulting - (Data) Cloud, Engineering, Data & Analytics Off Cycle Inte…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting----Data--Cloud--Engineering--Data---Analytics-Off-Cycle-Internship--July-to-December-2027-_779278WD) | Singapore |  | 12d |
+| **Wsa Apac** | [Intern - Business and Data Analyst (Jan 2027)](https://wsa3.teamtailor.com/jobs/8864071-intern-business-and-data-analyst-jan-2027) | 18 Tai Seng, Singapore, 539775 Singapore |  | 12d |
+| **Micron** | [Intern- Data Scientist](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293) | Fab 10A, Singapore |  | 13d |
+| **Micron** | [Intern - Manufacturing Diffusion](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Diffusion_JR118869) | Fab 10N/X, Singapore |  | 13d |
+| **American Express** | [Data Science Intern](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017298) | Singapore |  | 15d |
+| **Quberesearchandtechnologies** | [2027 – Internship, Data Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) | Hong Kong, Singapore |  | 15d |
+| **Global Campus** | [Operations and Change Management - Data Analyst Off-Cycle Internship (J…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Operations-and-Change-Management---Data-Analyst-Off-Cycle-Internship--Jul---Dec-27-_777376WD) | Singapore - Marina One |  | 22d |
+| **Global Campus** | [Risk Services - Risk AI Services Off-Cycle Internship (Jul - Dec 27)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD) | Singapore |  | 22d |
+| **Global Campus** | [Risk Services - AI Factory Data Scientist Off-Cycle Internship (Jul - D…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore---Marina-One/Risk-Services---AI-Factory-Data-Scientist-Off-Cycle-Internship--Jul---Dec-27-_777043WD) | Singapore - Marina One |  | 22d |
+| **Fuku** | [BI Analyst Intern](https://apply.workable.com/fuku/j/E70E12F1BA/) | Singapore, Singapore, Singapore |  | 26d |
+| **LVMH** | [Data Analytics & Project Management Intern, Travel Retail](https://jobs.smartrecruiters.com/LVMH2/744000151759079-data-analytics-project-management-intern-travel-retail?oga=true) | Singapore, , Singapore (Hybrid) |  | 27d |
+| **Manulife** | [Summer Internship - Distribution Insights & Analytics Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Singapore/Summer-Internship---Distribution-Insights---Analytics-Intern_JR26111293) | Singapore |  | 27d |
+| **Manulife** | [Summer Internship - Distribution Lead Generation & Analytics Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Singapore/Summer-Internship---Distribution-Lead-Generation---Analytics-Intern_JR26111294) | Singapore |  | 27d |
+| **AnyMind Group** | [Research and Analytics Intern](https://anymindgroup.com/career/job/7656974?gh_jid=7656974) | Singapore |  | 27d |
 | **Hitachi** | [Generative AI Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Generative-AI-Intern_R0151693-1) | Singapore, Central Singapore, Singapore (Hybrid) |  | 1mo |
 | **Tencent** | [WXG - Data Scientist Intern (Safety Strategies)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/WXG---Data-Scientist-Intern--Safety-Strategies-_R108394) | Singapore-CapitaSky |  | 1mo |
 | **Tencent** | [WeChat - Data & AI Analytics Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/WeChat---Data---AI-Analytics-Intern_R108390) | Singapore-CapitaSky |  | 1mo |
@@ -211,19 +224,21 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Global Campus** | [Tax - Digital Tax (Data Scientist) Off-Cycle Internship (Jan - Jun 27)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Tax---Digital-Tax--Data-Scientist--Off-Cycle-Internship--Jan---Jun-27-_743516WD) | Singapore |  | 5mo |
 | **Shopback 2** | [Data Analyst (Internship) (H1 2027)](https://jobs.lever.co/shopback-2/b216d68c-48b0-4fa5-8f1e-9e0375b993e1) | Singapore, Singapore |  | 6mo |
 
-### Security (32)
+### Security (34)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Global Campus** | [Consulting - Cyber Consulting Off Cycle Internship (July to December 20…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting---Cyber-Consulting-Off-Cycle-Internship--July-to-December-2027-_779258WD) | Singapore |  | 11d |
-| **Global Campus** | [Consulting - Cyber Consulting Mid Year Internship (May to July 2027)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting---Cyber-Consulting-Mid-Year-Internship--May-to-July-2027-_779257WD) | Singapore |  | 11d |
-| **Ensigninfosecurity** | [Intern, Cyber Resilience Lab](https://ensigninfosecurity.wd3.myworkdayjobs.com/Ensign_Careers/job/Singapore/Intern--Cyber-Resilience-Lab_JOBREQ-0003748) | Singapore |  | 13d |
-| **Apple** | [2027 Apple Internship - Information Systems and Technology (Security)](https://jobs.apple.com/en-us/details/200697663/2027-apple-internship-information-systems-and-technology-security?team=SFTWR) | Singapore |  | 18d |
-| **Global Campus** | [Network Information Security Off-Cycle Internship (Jul - Dec 27)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Network-Information-Security-Off-Cycle-Internship--Jul---Dec-27-_777380WD) | Singapore |  | 21d |
-| **Thales** | [IT Security Intern – Process Automation & Analytics](https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662) | Singapore |  | 22d |
-| **PayPal** | [Cybersecurity Risk Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933) | Central Singapore, Singapore (Hybrid) |  | 22d |
-| **PayPal** | [Cyber Defense Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Cyber-Defense-Intern_R0138932) | Central Singapore, Singapore (Hybrid) |  | 28d |
-| **Income Insurance Limited** | [Summer Internship 2027 - Cyber Threat and Vulnerability Analyst](https://etvy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23001094) | Singapore |  | 28d |
+| **Seagate Technology** | [Application Security and SSO Remediation Intern, Infosec Software Devel…](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15426) | — |  | 0d |
+| **Seagate Technology** | [Data Trust Security Analysis Intern (Postgraduate Internship)](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=13494) | — |  | 0d |
+| **Global Campus** | [Consulting - Cyber Consulting Off Cycle Internship (July to December 20…](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting---Cyber-Consulting-Off-Cycle-Internship--July-to-December-2027-_779258WD) | Singapore |  | 12d |
+| **Global Campus** | [Consulting - Cyber Consulting Mid Year Internship (May to July 2027)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Consulting---Cyber-Consulting-Mid-Year-Internship--May-to-July-2027-_779257WD) | Singapore |  | 12d |
+| **Ensigninfosecurity** | [Intern, Cyber Resilience Lab](https://ensigninfosecurity.wd3.myworkdayjobs.com/Ensign_Careers/job/Singapore/Intern--Cyber-Resilience-Lab_JOBREQ-0003748) | Singapore |  | 14d |
+| **Apple** | [2027 Apple Internship - Information Systems and Technology (Security)](https://jobs.apple.com/en-us/details/200697663/2027-apple-internship-information-systems-and-technology-security?team=SFTWR) | Singapore |  | 19d |
+| **Global Campus** | [Network Information Security Off-Cycle Internship (Jul - Dec 27)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Network-Information-Security-Off-Cycle-Internship--Jul---Dec-27-_777380WD) | Singapore |  | 22d |
+| **Thales** | [IT Security Intern – Process Automation & Analytics](https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662) | Singapore |  | 23d |
+| **PayPal** | [Cybersecurity Risk Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933) | Central Singapore, Singapore (Hybrid) |  | 23d |
+| **PayPal** | [Cyber Defense Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Cyber-Defense-Intern_R0138932) | Central Singapore, Singapore (Hybrid) |  | 29d |
+| **Income Insurance Limited** | [Summer Internship 2027 - Cyber Threat and Vulnerability Analyst](https://etvy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23001094) | Singapore |  | 29d |
 | **Hitachi** | [Cybersecurity Engineer Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Singapore-Central-Singapore-Singapore/Cybersecurity-Engineer-Intern_R0151699) | Singapore, Central Singapore, Singapore (Hybrid) |  | 1mo |
 | **Trellix** | [Associate Security Researcher Intern](https://trellix.wd1.myworkdayjobs.com/EnterpriseCareers/job/Remote-Singapore/Associate-Security-Researcher_JR0038127) | Remote (Remote Singapore) |  | 1mo |
 | **Income Insurance Limited** | [Summer Internship 2027 - Security Analyst](https://etvy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23001061) | Singapore |  | 1mo |
@@ -248,24 +263,30 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **NCS** | [\[Uni - Jan till Jun 2027\] Physical AI Security Intern](https://jobs.smartrecruiters.com/NCS3/6000000001344206--uni-jan-till-jun-2027-physical-ai-security-intern?oga=true) | Singapore, , Singapore |  | 3mo |
 | **Global Campus** | [Network Information Security Off-Cycle Internship (Jan - Jun 27)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Network-Information-Security-Off-Cycle-Internship--Jan---Jun-27-_742370WD) | Singapore |  | 5mo |
 
-### Design (5)
+### Product (11)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **SPORTFIVE** | [Creative Intern](https://career55.sapsf.eu/careers?company=sportfiveg&career_ns=job_listing&career_job_req_id=2794) | — |  | 0d |
-| **LVMH** | [Visual Merchandising Intern, Travel Retail](https://jobs.smartrecruiters.com/LVMH2/744000151754309-visual-merchandising-intern-travel-retail?oga=true) | Singapore, , Singapore (Hybrid) |  | 26d |
-| **LVMH** | [Visual Merchandising Intern](https://jobs.smartrecruiters.com/LVMH2/744000161264550-visual-merchandising-intern?oga=true) | Singapore, , Singapore |  | 26d |
-| **Carousell Group** | [Product Design Intern (Design Systems & AI Workflows)_Jan 2027](https://jobs.smartrecruiters.com/CarousellGroup/744000163422109-product-design-intern-design-systems-ai-workflows-jan-2027?oga=true) | Singapore, , Singapore |  | 26d |
-| **Simular** | [Design Engineer Intern](https://jobs.ashbyhq.com/simular/3c53a046-4fc0-4b67-9295-1912abf16262) | Singapore |  | 4mo |
-
-### Product (5)
-
-| Company | Role | Location | Pay | Added |
-| --- | --- | --- | --- | --- |
-| **MANN+HUMMEL** | [Global New Business Intern](https://career5.successfactors.eu/careers?company=mannhummel&career_ns=job_listing&career_job_req_id=8798) | Singapore |  | 0d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Technology Product Manager I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--Data---AI-Platform_R108524) | Singapore-CapitaSky |  | 0d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Technology Product Manager I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--WeData_R108525) | Singapore-CapitaSky |  | 0d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Technology Product Manager I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--Cloud-Storage_R108511) | Singapore-CapitaSky |  | 0d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Product Solution Architect I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--MaaS_R108513) | Singapore-CapitaSky |  | 0d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Technology Product Manager I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--Tencent-Cloud-Enterprise_R108519) | Singapore-CapitaSky |  | 0d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Technology Product Manager I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Technology-Product-Manager-Intern--Agent-Runtime_R108518) | Singapore-CapitaSky |  | 0d |
+| **MANN+HUMMEL** | [Global New Business Intern](https://career5.successfactors.eu/careers?company=mannhummel&career_ns=job_listing&career_job_req_id=8798) | Singapore |  | 1d |
 | **Micron** | [Intern - AI Product Management](https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---AI-Product-Management_JR112782) | Fab 10A, Singapore |  | 1mo |
 | **Avanade** | [Product Development & Business Analysis Intern](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Singapore/Product-Development---Business-Analysis-Intern_R00360609) | Singapore |  | 2mo |
 | **Manulife** | [AI Product Innovation Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Singapore/AI-Product---Pricing-Intern_JR26091605) | Singapore (Hybrid) |  | 2mo |
 | **Zurich Insurance** | [AI Builder Intern](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=134401) | Singapore |  | 5mo |
+
+### Design (5)
+
+| Company | Role | Location | Pay | Added |
+| --- | --- | --- | --- | --- |
+| **SPORTFIVE** | [Creative Intern](https://career55.sapsf.eu/careers?company=sportfiveg&career_ns=job_listing&career_job_req_id=2794) | — |  | 1d |
+| **LVMH** | [Visual Merchandising Intern, Travel Retail](https://jobs.smartrecruiters.com/LVMH2/744000151754309-visual-merchandising-intern-travel-retail?oga=true) | Singapore, , Singapore (Hybrid) |  | 27d |
+| **LVMH** | [Visual Merchandising Intern](https://jobs.smartrecruiters.com/LVMH2/744000161264550-visual-merchandising-intern?oga=true) | Singapore, , Singapore |  | 27d |
+| **Carousell Group** | [Product Design Intern (Design Systems & AI Workflows)_Jan 2027](https://jobs.smartrecruiters.com/CarousellGroup/744000163422109-product-design-intern-design-systems-ai-workflows-jan-2027?oga=true) | Singapore, , Singapore |  | 27d |
+| **Simular** | [Design Engineer Intern](https://jobs.ashbyhq.com/simular/3c53a046-4fc0-4b67-9295-1912abf16262) | Singapore |  | 4mo |
 
 <!-- TABLE_END -->

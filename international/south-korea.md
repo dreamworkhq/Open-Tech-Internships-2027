@@ -2,12 +2,12 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**7 currently open roles** · Updated **2026-12-22**
+**8 currently open roles** · Updated **2026-12-23**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-5) · 5 roles
-- [Other](#other-2) · 2 roles
+- [Other](#other-3) · 3 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -21,11 +21,12 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **42dot** | [\[MS/PhD Intern\] AI Engineer (정규직 전환형)](https://jobs.ashbyhq.com/42dot/c4af7536-c24f-4754-9fe9-d92d237403f3) | Pangyo (Software Dream Center), South Korea (Hybrid) |  | 5mo |
 | **Sendbird** | [AI Agent Engineer, Intern](https://sendbird.com/careers?gh_jid=8276676002) | Seoul, South Korea |  | 6mo |
 
-### Other (2)
+### Other (3)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Zoyi** | [Security Engineer Intern](https://jobs.lever.co/zoyi/3d2ea22d-be02-4c26-a491-2d4c9db531d1) | Gangnam District, Seoul | $35K | 28d |
+| **Green Climate Fund** | [Intern – Independent Evaluation Unit (Science and Data)](https://iaayou.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3410) | Incheon, Korea, Republic of |  | 0d |
+| **Zoyi** | [Security Engineer Intern](https://jobs.lever.co/zoyi/3d2ea22d-be02-4c26-a491-2d4c9db531d1) | Gangnam District, Seoul | $35K | 29d |
 | **Sendbird** | [Forward Deployed Product Manager, Intern](https://sendbird.com/careers?gh_jid=8276047002) | Seoul, South Korea |  | 6mo |
 
 <!-- TABLE_END -->

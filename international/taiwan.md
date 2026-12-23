@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**46 currently open roles** · Updated **2026-12-22**
+**46 currently open roles** · Updated **2026-12-23**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,18 +15,18 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Nvidia** | [Enterprise Software Test Development Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2031980) | Taiwan, Taipei |  | 0d |
-| **Amazon** | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Servi…](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) | TW, TPE, Taipei |  | 4d |
-| **Trend Micro** | [QA Automation & Cloud Deployment Intern (V1SPC)](https://trendmicro.wd3.myworkdayjobs.com/External/job/Taipei/QA-Automation---Cloud-Deployment-Intern--V1SPC-_R0010544) | Taipei |  | 6d |
-| **Nvidia** | [Mixed Signal Design Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031204) | Taiwan, Taipei; Taiwan, Hsinchu |  | 6d |
-| **Nvidia** | [Mixed Signal Design Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027) | Taiwan, Hsinchu; Taiwan, Taipei |  | 13d |
-| **Nvidia** | [System Software Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194) | Taiwan, Taipei |  | 14d |
-| **AIFT** | [Web3 Internship- Software Engineering Intern, OneSavieLab](https://job-boards.greenhouse.io/aift/jobs/5034882004) | Taipei, Taiwan |  | 19d |
-| **Nvidia** | [Mixed Signal Design Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726) | Taiwan, Hsinchu; Taiwan, Taipei |  | 20d |
-| **Nvidia** | [Digital Design Verification Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Digital-Design-Verification-Engineer--RDSS-Intern-_JR2030817-1) | Taiwan, Hsinchu; Taiwan, Taipei |  | 20d |
-| **Nvidia** | [Mixed Signal Design Verification Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Engineer--RDSS-Intern-_JR2030816) | Taiwan, Hsinchu; Taiwan, Taipei |  | 20d |
-| **GlobalFoundries** | [Digital Design Intern (System IP Verification), Taiwan](https://globalfoundries.wd1.myworkdayjobs.com/External/job/TWN---Tai-wan---Hsinchu/Digital-Design-Intern--System-IP-Verification---Taiwan_JR-2604021) | TWN - T'ai-wan - Hsinchu |  | 29d |
-| **Nvidia** | [Product Test Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Product-Test-Engineer--RDSS-Intern-_JR2028595) | Taiwan, Hsinchu |  | 29d |
+| **Nvidia** | [Enterprise Software Test Development Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2031980) | Taiwan, Taipei |  | 1d |
+| **Amazon** | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Servi…](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) | TW, TPE, Taipei |  | 5d |
+| **Trend Micro** | [QA Automation & Cloud Deployment Intern (V1SPC)](https://trendmicro.wd3.myworkdayjobs.com/External/job/Taipei/QA-Automation---Cloud-Deployment-Intern--V1SPC-_R0010544) | Taipei |  | 7d |
+| **Nvidia** | [Mixed Signal Design Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031204) | Taiwan, Taipei; Taiwan, Hsinchu |  | 7d |
+| **Nvidia** | [Mixed Signal Design Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027) | Taiwan, Hsinchu; Taiwan, Taipei |  | 14d |
+| **Nvidia** | [System Software Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194) | Taiwan, Taipei |  | 15d |
+| **AIFT** | [Web3 Internship- Software Engineering Intern, OneSavieLab](https://job-boards.greenhouse.io/aift/jobs/5034882004) | Taipei, Taiwan |  | 20d |
+| **Nvidia** | [Mixed Signal Design Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726) | Taiwan, Hsinchu; Taiwan, Taipei |  | 21d |
+| **Nvidia** | [Digital Design Verification Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Digital-Design-Verification-Engineer--RDSS-Intern-_JR2030817-1) | Taiwan, Hsinchu; Taiwan, Taipei |  | 21d |
+| **Nvidia** | [Mixed Signal Design Verification Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Engineer--RDSS-Intern-_JR2030816) | Taiwan, Hsinchu; Taiwan, Taipei |  | 21d |
+| **GlobalFoundries** | [Digital Design Intern (System IP Verification), Taiwan](https://globalfoundries.wd1.myworkdayjobs.com/External/job/TWN---Tai-wan---Hsinchu/Digital-Design-Intern--System-IP-Verification---Taiwan_JR-2604021) | TWN - T'ai-wan - Hsinchu |  | 1mo |
+| **Nvidia** | [Product Test Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Product-Test-Engineer--RDSS-Intern-_JR2028595) | Taiwan, Hsinchu |  | 1mo |
 | **Nvidia** | [GPU Firmware Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959) | Taiwan, Taipei |  | 1mo |
 | **Marvell Technology** | [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Analog-Design-Intern_2603750) | Hsinchu City |  | 1mo |
 | **Marvell Technology** | [Hardware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Hardware-Engineer-Intern_2603824) | Taipei |  | 1mo |
@@ -50,8 +50,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Nvidia** | [System Software Engineering Intern, GPU and SOC - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineering-Intern--GPU-and-SOC---Summer-2027_JR2026406) | Taiwan, Taipei |  | 2mo |
 | **Nvidia** | [System Software Engineer - Embedded and Automotive (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---Embedded-and-Automotive--RDSS-Intern-_JR2026965) | Taiwan, Taipei |  | 2mo |
 | **Apple** | [Software Engineer Intern - Core OS](https://jobs.apple.com/en-us/details/200683709/software-engineer-intern-core-os?team=SFTWR) | Taipei |  | 3mo |
-| **Nvidia** | [ASIC Physical Design Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Engineer--RDSS-Intern-_JR2024046) | Taiwan, Hsinchu |  | 3mo |
-| **Nvidia** | [ASIC Physical Design Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Intern---2027_JR2024050) | Taiwan, Hsinchu |  | 3mo |
+| **Nvidia** | [ASIC Physical Design Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Engineer--RDSS-Intern-_JR2024046) | Taiwan, Hsinchu |  | 4mo |
+| **Nvidia** | [ASIC Physical Design Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/ASIC-Physical-Design-Intern---2027_JR2024050) | Taiwan, Hsinchu |  | 4mo |
 | **Nvidia** | [System Software Engineer – Embedded Power Management (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---Embedded-Power-Management--RDSS-Intern-_JR2023967) | Taiwan, Taipei |  | 4mo |
 | **Google** | [Software Engineering Intern, PhD, Summer 2027](https://www.google.com/about/careers/applications/jobs/results/104551723757904582) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 4mo |
 | **Nvidia** | [System Software Engineer – GPU and SOC (2027 RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---GPU-and-SOC--2027-RDSS-Intern-_JR2023628) | Taiwan, Taipei |  | 4mo |
@@ -62,8 +62,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **AIFT** | [Web3 Internship- Product Management Intern, OneSavie Lab](https://job-boards.greenhouse.io/aift/jobs/5034883004) | Taipei, Taiwan |  | 19d |
-| **AIFT** | [AI Security Intern, Vulcan](https://job-boards.greenhouse.io/aift/jobs/6266044004) | Taipei / SouthEast Asia |  | 19d |
+| **AIFT** | [Web3 Internship- Product Management Intern, OneSavie Lab](https://job-boards.greenhouse.io/aift/jobs/5034883004) | Taipei, Taiwan |  | 20d |
+| **AIFT** | [AI Security Intern, Vulcan](https://job-boards.greenhouse.io/aift/jobs/6266044004) | Taipei / SouthEast Asia |  | 20d |
 | **Google** | [Product Design Engineering Intern, 2027](https://www.google.com/about/careers/applications/jobs/results/136501832733074118) | Taipei, Taiwan, New Taipei, Banqiao Distric… |  | 1mo |
 | **Cerence AI** | [Intern - UX](https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---Taiwan/Student-Worker-UX_R0006035) | Remote (Remote - Taiwan) |  | 2mo |
 

@@ -2,22 +2,23 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**10 currently open roles** · Updated **2026-12-22**
+**11 currently open roles** · Updated **2026-12-23**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-9) · 9 roles
+- [Engineering](#engineering-10) · 10 roles
 - [Other](#other-1) · 1 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (9)
+### Engineering (10)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Emerson** | [Machine Learning Engineer Intern (Holon)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015700) | Israel (Hybrid) |  | 6d |
-| **Amazon** | [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo) | IL, Tel Aviv |  | 7d |
-| **Amazon** | [Data Engineer Intern](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) | IL, Tel Aviv (Hybrid) |  | 19d |
+| **CheckPointSoftwareTechnologies2** | [Software Developer Intern](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168553579-software-developer-intern?oga=true) | Tel Aviv-Yafo, , Israel (Hybrid) |  | 0d |
+| **Emerson** | [Machine Learning Engineer Intern (Holon)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/26015700) | Israel (Hybrid) |  | 7d |
+| **Amazon** | [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo) | IL, Tel Aviv |  | 8d |
+| **Amazon** | [Data Engineer Intern](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) | IL, Tel Aviv (Hybrid) |  | 20d |
 | **Marvell Technology** | [Physical Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557) | Yokneam |  | 1mo |
 | **Amazon** | [2027 Software Dev Engineer Intern - Tel-Aviv, Israel](https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel) | IL, Tel Aviv |  | 1mo |
 | **Amazon** | [2027 Software Dev Engineer Intern - Haifa, Israel](https://www.amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel) | IL, Haifa |  | 1mo |
