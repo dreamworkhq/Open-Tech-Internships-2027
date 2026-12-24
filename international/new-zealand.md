@@ -2,18 +2,19 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-23**
+**2 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Other](#other-1) · 1 roles
+- [Other](#other-2) · 2 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Other (1)
+### Other (2)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
+| **Rocket Lab** | [Spacecraft Operations Automation Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) | Auckland, NZ |  | 0d |
 | **Tencent** | [Game Backend Development Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/New-Zealand-Auckland/Game-Backend-Development-Intern_R106470-1) | New Zealand-Auckland |  | 7mo |
 
 <!-- TABLE_END -->

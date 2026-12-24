@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-12-23**
+**2 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Luminorbank** | [IT Onsite Support Intern LT](https://luminorbank.teamtailor.com/jobs/8893395-it-onsite-support-intern-lt) | Vilnius, LT |  | 0d |
-| **Eneba** | [Software Engineer (paid internship)](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60) | Kaunas |  | 25d |
+| **Luminorbank** | [IT Onsite Support Intern LT](https://luminorbank.teamtailor.com/jobs/8893395-it-onsite-support-intern-lt) | Vilnius, LT |  | 1d |
+| **Eneba** | [Software Engineer (paid internship)](https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60) | Kaunas |  | 26d |
 
 <!-- TABLE_END -->

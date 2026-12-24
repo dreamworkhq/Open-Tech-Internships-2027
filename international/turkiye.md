@@ -2,18 +2,19 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**4 currently open roles** · Updated **2026-12-23**
+**5 currently open roles** · Updated **2026-12-24**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Other](#other-4) · 4 roles
+- [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Other (4)
+### Other (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
+| **P.I. Works Inc** | [Telecommunication Data Solutions Delivery Intern](https://piworks.bamboohr.com/careers/257) | Istanbul, Turkey |  | 0d |
 | **Novartis** | [Long Term IT Intern, AI & Power Platform](https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/stanbul-Kurtky/Long-Term-IT-Intern--AI---Power-Platform_REQ-10091870-1) | İstanbul Kurtköy |  | 1mo |
 | **Analog Devices** | [RF Design Engineering Summer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/RF-Design-Engineering-Summer-Intern_R266999-1) | Turkey, Istanbul, Bilisim Vadisi |  | 1mo |
 | **Analog Devices** | [RF Design Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Turkey-Istanbul-Bilisim-Vadisi/RF-Design-Engineering-Intern_R266998) | Turkey, Istanbul, Bilisim Vadisi |  | 1mo |
