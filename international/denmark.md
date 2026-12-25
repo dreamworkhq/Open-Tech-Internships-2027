@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**2 currently open roles** · Updated **2026-12-24**
+**2 currently open roles** · Updated **2026-12-25**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Novo Nordisk** | [Intern](https://career2.successfactors.eu/careers?company=novonordisk&career_ns=job_listing&career_job_req_id=349537) | Høje-Taastrup, Capital Region of Denmark, D… |  | 3d |
+| **Novo Nordisk** | [Intern](https://career2.successfactors.eu/careers?company=novonordisk&career_ns=job_listing&career_job_req_id=349537) | Høje-Taastrup, Capital Region of Denmark, D… |  | 4d |
 | **Databricks** | [Software Engineering Intern (2027 Start) - Aarhus](https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002) | Aarhus, Denmark |  | 2mo |
 
 <!-- TABLE_END -->
