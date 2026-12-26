@@ -2,34 +2,32 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**69 currently open roles** · Updated **2026-12-25**
+**65 currently open roles** · Updated **2026-12-26**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-58) · 58 roles
+- [Engineering](#engineering-54) · 54 roles
 - [Data Science](#data-science-5) · 5 roles
 - [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (58)
+### Engineering (54)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Apple** | [Software Engineer Intern - Core OS](https://jobs.apple.com/en-us/details/200702434/software-engineer-intern-core-os?team=SFTWR) | Shanghai |  | 1d |
-| **Amazon** | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis …](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) | CN, 44, Shenzhen |  | 2d |
-| **Dolby** | [AI音频算法模型评测实习生 - QA Intern](https://career4.successfactors.com/careers?company=Dolby&career_ns=job_listing&career_job_req_id=41811) | Beijing, China |  | 2d |
-| **Seagate Technology** | [Infrastructure and DevOps Engineer Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15593) | — |  | 2d |
-| **State Street** | [Software Engineering Intern](https://statestreet.wd1.myworkdayjobs.com/global/job/Hangzhou-China/Software-Engineering-Intern_R-802587) | Hangzhou, China |  | 3d |
-| **Apple** | [AI Developer Intern - LLM](https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm?team=OPMFG) | Shanghai |  | 8d |
-| **Bosch** | [Internship for Software Engineer - Mobility Electronic Engineering (ME/…](https://jobs.smartrecruiters.com/BoschGroup/744000166385185-internship-for-software-engineer-mobility-electronic-engineering-me-eta-hk-6-months-?oga=true) | Hong Kong, Hong Kong, China |  | 15d |
-| **Nvidia** | [Arch Intern, AI Video Enhancement - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025) | China, Shanghai |  | 16d |
-| **Nvidia** | [ASIC Intern - AI Design Agents, 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026) | China, Shanghai |  | 16d |
-| **Intel** | [AI Software Engineer Intern](https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) | PRC, Shanghai |  | 17d |
+| **Apple** | [Software Engineer Intern - Core OS](https://jobs.apple.com/en-us/details/200702434/software-engineer-intern-core-os?team=SFTWR) | Shanghai |  | 2d |
+| **Amazon** | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis …](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) | CN, 44, Shenzhen |  | 3d |
+| **Dolby** | [AI音频算法模型评测实习生 - QA Intern](https://career4.successfactors.com/careers?company=Dolby&career_ns=job_listing&career_job_req_id=41811) | Beijing, China |  | 3d |
+| **Seagate Technology** | [Infrastructure and DevOps Engineer Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15593) | — |  | 3d |
+| **Apple** | [AI Developer Intern - LLM](https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm?team=OPMFG) | Shanghai |  | 9d |
+| **Bosch** | [Internship for Software Engineer - Mobility Electronic Engineering (ME/…](https://jobs.smartrecruiters.com/BoschGroup/744000166385185-internship-for-software-engineer-mobility-electronic-engineering-me-eta-hk-6-months-?oga=true) | Hong Kong, Hong Kong, China |  | 16d |
+| **Nvidia** | [Arch Intern, AI Video Enhancement - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025) | China, Shanghai |  | 17d |
+| **Nvidia** | [ASIC Intern - AI Design Agents, 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026) | China, Shanghai |  | 17d |
+| **Intel** | [AI Software Engineer Intern](https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) | PRC, Shanghai |  | 18d |
 | **Cadence Design Systems** | [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57432) | Nanjing |  | 19d |
 | **Apple** | [Software Engineering Intern - AI Tools for Hardware Engineering PM](https://jobs.apple.com/en-us/details/200695874/software-engineering-intern-ai-tools-for-hardware-engineering-pm?team=HRDWR) | Shanghai |  | 1mo |
 | **Ericsson** | [AI Intern- Chengdu](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=794923) | Sichuan, China |  | 1mo |
-| **Ericsson** | [AI Developer Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=790660) | Beijing, China |  | 1mo |
 | **Apple** | [Software Engineering Intern (Full-Stack & AI Integration) - Shanghai](https://jobs.apple.com/en-us/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai?team=STDNT) | Shanghai |  | 1mo |
 | **Razer** | [Software Testing Intern](https://razer.wd3.myworkdayjobs.com/Careers/job/Shenzhen/Software-Testing-Intern_JR2026008030) | Shenzhen |  | 1mo |
 | **Nvidia** | [System Software Engineer Intern - Autonomous Vehicles – 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/System-Software-Engineer-Intern---Autonomous-Vehicles---2027_JR2028135) | China, Shanghai |  | 1mo |
@@ -40,9 +38,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Nvidia** | [AI Agent Engineer Intern, AI Enablement Process - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Beijing/AI-Agent-Engineer-Intern--AI-Enablement-Process---2027_JR2025834-1) | China, Beijing |  | 2mo |
 | **Nvidia** | [Software Engineering Intern, AI Agent Test Development - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--AI-Agent-Test-Development---2027_JR2027478) | China, Shanghai |  | 2mo |
 | **Nvidia** | [AI Developer Intern — Interconnect Hardware Frontend, 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/AI-Developer-Intern---Interconnect-Hardware-Frontend--2027_JR2027468) | China, Shanghai |  | 2mo |
-| **Apple** | [Wireless Software & AI/ML Engineer Intern - Beijing](https://jobs.apple.com/en-us/details/200688346/wireless-software-ai-ml-engineer-intern-beijing?team=STDNT) | Beijing |  | 2mo |
 | **Apple** | [Software Engineering Intern – AI Tools for Hardware Engineering](https://jobs.apple.com/en-us/details/200688946/software-engineering-intern-ai-tools-for-hardware-engineering?team=STDNT) | Shanghai |  | 2mo |
-| **Apple** | [iPad System EE - Hardware Engineering Intern](https://jobs.apple.com/en-us/details/200688951/ipad-system-ee-hardware-engineering-intern?team=HRDWR) | Shenzhen |  | 2mo |
 | **Nvidia** | [Software Engineering Intern, Multi-Agent Systems - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--Multi-Agent-Systems---2027_JR2027701-1) | China, Shanghai |  | 2mo |
 | **Nvidia** | [Software Engineering Intern, DGX Cloud Test Development - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--DGX-Cloud-Test-Development---2027_JR2027479) | China, Shanghai |  | 2mo |
 | **Apple** | [Mac Hardware System Design Engineer Intern (AI Tools for Hardware Engin…](https://jobs.apple.com/en-us/details/200686707/mac-hardware-system-design-engineer-intern-ai-tools-for-hardware-engineering?team=HRDWR) | Shanghai |  | 2mo |
@@ -72,15 +68,15 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Apple** | [Software Engineer Intern(Core OS)-Shanghai](https://jobs.apple.com/en-us/details/200494844/software-engineer-intern-core-os-shanghai?team=SFTWR) | Shanghai |  | 5mo |
 | **Global Campus** | [FY22 Junior Software Engineer (CS-ORCL&WD+technical intern+SH)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Shanghai/FY22-Junior-Software-Engineer---CS-ORCL-WD-technical-intern-SH-_280979WD) | Shanghai |  | 5mo |
 | **SAP** | [SAP China iXp Intern - Quality Engineer for Web Application - Xi'an](https://career5.successfactors.eu/careers?company=SAP&career_ns=job_listing&career_job_req_id=454157) | Xi 'an, China (Hybrid) |  | 5mo |
-| **Cadence Design Systems** | [Intern-Product Validation](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SHANGHAI/Intern-Product-Validation_R51682) | SHANGHAI | $44K–$59K | 5mo |
+| **Cadence Design Systems** | [Intern-Product Validation](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SHANGHAI/Intern-Product-Validation_R51682) | SHANGHAI | $44K–$59K | 6mo |
 | **Cadence Design Systems** | [Product validation engineer Intern](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SHANGHAI/Product-validation-engineer-Intern_R45768) | SHANGHAI |  | 6mo |
 
 ### Data Science (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Amazon** | [Business Analyst Intern](https://www.amazon.jobs/en/jobs/10637599/business-analyst-intern) | CN, 31, Shanghai |  | 0d |
-| **Magna** | [Data Annotation Intern](https://magna.wd3.myworkdayjobs.com/Magna/job/Changning-Shanghai-CN/Data-Annotation-Intern_R00272367) | Changning, Shanghai, CN |  | 10d |
+| **Amazon** | [Business Analyst Intern](https://www.amazon.jobs/en/jobs/10637599/business-analyst-intern) | CN, 31, Shanghai |  | 1d |
+| **Magna** | [Data Annotation Intern](https://magna.wd3.myworkdayjobs.com/Magna/job/Changning-Shanghai-CN/Data-Annotation-Intern_R00272367) | Changning, Shanghai, CN |  | 11d |
 | **Sanofi** | [Digital AI & Data Science Intern](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Shanghai/Digital-AI---Data-Science-Intern_R2878356) | Shanghai |  | 1mo |
 | **Apple** | [Manufacturing Quality Assurance Intern](https://jobs.apple.com/en-us/details/200690946/manufacturing-quality-assurance-intern?team=OPMFG) | Shanghai |  | 1mo |
 | **Mangroup** | [Quant Research Analyst Intern](https://job-boards.eu.greenhouse.io/mangroup/jobs/4982410101) | Shanghai |  | 3mo |
@@ -89,8 +85,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Lubrizol** | [LFE Product Management Intern](https://career4.successfactors.com/careers?company=Lubrizolprod&career_ns=job_listing&career_job_req_id=102272) | Shanghai, China |  | 3d |
-| **volkswagen** | [C/OG-S Intern](https://career15.sapsf.cn/career?career_ns=job_listing&company=volkswag09&career_job_req_id=17269) | Beijing |  | 5d |
+| **Lubrizol** | [LFE Product Management Intern](https://career4.successfactors.com/careers?company=Lubrizolprod&career_ns=job_listing&career_job_req_id=102272) | Shanghai, China |  | 4d |
+| **volkswagen** | [C/OG-S Intern](https://career15.sapsf.cn/career?career_ns=job_listing&company=volkswag09&career_job_req_id=17269) | Beijing |  | 6d |
 | **Arcadis** | [Intern Architect](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46004) | Shanghai, Shanghai, China |  | 1mo |
 | **thatgamecompany** | [Game Designer Intern](https://jobs.ashbyhq.com/thatgamecompany/b4b954bd-475a-422f-85fc-b47c32c55c19) | China - Shanghai |  | 1mo |
 | **Apple** | [Audio Product Design Intern](https://jobs.apple.com/en-us/details/200669923/audio-product-design-intern?team=HRDWR) | Shanghai |  | 6mo |
