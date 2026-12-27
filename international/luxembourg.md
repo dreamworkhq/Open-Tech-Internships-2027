@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**12 currently open roles** · Updated **2026-12-26**
+**12 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,11 +14,11 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Ferrero** | [INTERNSHIP Business Intelligence & Data Analyst (Starting from March)](https://career5.successfactors.eu/careers?company=ferreroint&career_ns=job_listing&career_job_req_id=78536) | Luxembourg |  | 4d |
-| **Ferrero** | [INTERNSHIP Agri Competence Center (Starting from March)](https://career5.successfactors.eu/careers?company=ferreroint&career_ns=job_listing&career_job_req_id=78810) | Luxembourg |  | 4d |
-| **ICSGBLCOR** | [INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Luxembourg-Sige-Lux-House/INTERNSHIP---IT-Infrastructure--Cybersecurity---Project-Management_REQ-10125009) | Luxembourg (Siège Lux House) (Hybrid) |  | 9d |
-| **Arcelor Mittal** | [AI Engineering Intern – Generative AI & Agents (MSc, 6 months)](https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44010) | Luxembourg |  | 15d |
-| **Nttlimited** | [Cybersecurity GTM & AI Automation Intern](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/Capellen-Luxembourg/Cybersecurity-GTM---AI-Automation-Intern_R-153599) | Capellen, Luxembourg (Hybrid) |  | 18d |
+| **Ferrero** | [INTERNSHIP Business Intelligence & Data Analyst (Starting from March)](https://career5.successfactors.eu/careers?company=ferreroint&career_ns=job_listing&career_job_req_id=78536) | Luxembourg |  | 5d |
+| **Ferrero** | [INTERNSHIP Agri Competence Center (Starting from March)](https://career5.successfactors.eu/careers?company=ferreroint&career_ns=job_listing&career_job_req_id=78810) | Luxembourg |  | 5d |
+| **ICSGBLCOR** | [INTERNSHIP - IT Infrastructure, Cybersecurity & Project Management](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Luxembourg-Sige-Lux-House/INTERNSHIP---IT-Infrastructure--Cybersecurity---Project-Management_REQ-10125009) | Luxembourg (Siège Lux House) (Hybrid) |  | 10d |
+| **Arcelor Mittal** | [AI Engineering Intern – Generative AI & Agents (MSc, 6 months)](https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44010) | Luxembourg |  | 16d |
+| **Nttlimited** | [Cybersecurity GTM & AI Automation Intern](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/Capellen-Luxembourg/Cybersecurity-GTM---AI-Automation-Intern_R-153599) | Capellen, Luxembourg (Hybrid) |  | 19d |
 | **Nttlimited** | [AI Engineer - Internship](https://nttlimited.wd3.myworkdayjobs.com/ntt_careers/job/Capellen-Luxembourg/AI-Engineer---Internship_R-152544-1) | Capellen, Luxembourg |  | 1mo |
 | **Amazon** | [Business Intelligence Intern Luxembourg](https://www.amazon.jobs/en/jobs/10609138/business-intelligence-intern-luxembourg) | LU, Luxembourg |  | 1mo |
 | **Amazon** | [Data Engineer Internship](https://www.amazon.jobs/en/jobs/10602204/data-engineer-internship) | LU, Luxembourg (Hybrid) |  | 1mo |

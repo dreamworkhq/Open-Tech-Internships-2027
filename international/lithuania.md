@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-26**
+**1 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Luminorbank** | [IT Onsite Support Intern LT](https://luminorbank.teamtailor.com/jobs/8893395-it-onsite-support-intern-lt) | Vilnius, LT |  | 3d |
+| **Luminorbank** | [IT Onsite Support Intern LT](https://luminorbank.teamtailor.com/jobs/8893395-it-onsite-support-intern-lt) | Vilnius, Lithuania |  | 4d |
 
 <!-- TABLE_END -->

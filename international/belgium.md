@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**18 currently open roles** · Updated **2026-12-26**
+**18 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,9 +16,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Fa Evmr Saasfaprod1** | [Master Internship on hardware implementation for data movement of AI/ML…](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818) | Belgium |  | 7d |
-| **Fa Evmr Saasfaprod1** | [PhD Internship on the hardware implementation of complex digital signal…](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42817) | Belgium |  | 7d |
-| **Fa Evmr Saasfaprod1** | [Master Internship on the hardware implementation of complex digital sig…](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819) | Belgium |  | 7d |
+| **Fa Evmr Saasfaprod1** | [Master Internship on hardware implementation for data movement of AI/ML…](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818) | Belgium |  | 8d |
+| **Fa Evmr Saasfaprod1** | [PhD Internship on the hardware implementation of complex digital signal…](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42817) | Belgium |  | 8d |
+| **Fa Evmr Saasfaprod1** | [Master Internship on the hardware implementation of complex digital sig…](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819) | Belgium |  | 8d |
 | **Keysight** | [Digital ASIC Design & DSP Internship](https://jobs.keysight.com/jobs/54295?lang=en-us) | Leuven, Leuven, Belgium |  | 1mo |
 | **Keysight** | [R&D Software Engineer C++/Python Internship](https://jobs.keysight.com/jobs/54266?lang=en-us) | Gent, West Vlaanderen, Belgium |  | 1mo |
 | **SQLI** | [Software Testing & QA Internship](https://jobs.smartrecruiters.com/SQLI1/744000160904189-software-testing-qa-internship?oga=true) | Diepenbeek, Vlaanderen, Belgium |  | 1mo |
@@ -32,7 +32,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Telenet** | [Data Scientist Intern](https://ebza.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/6155) | Mechelen, Belgium |  | 2d |
+| **Telenet** | [Data Scientist Intern](https://ebza.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/6155) | Mechelen, Belgium |  | 3d |
 | **Ogilvyuk** | [Intelligence Internship Opportunity](https://job-boards.greenhouse.io/sociallab/jobs/4744960005) | Brussels, Belgium |  | 1mo |
 | **Sanofi** | [Data Visualization & Process Tooling Intern](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Data-Visualization---Process-Tooling-Intern_R2880422) | Gent |  | 1mo |
 | **Jj** | [Internship - Integrated Data Analytics and Reporting](https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Internship---Integrated-Data-Analytics-and-Reporting_R-109909) | Beerse, Antwerp, Belgium (Hybrid) |  | 1mo |

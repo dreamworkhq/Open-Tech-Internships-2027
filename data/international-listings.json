@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T18:26:21.620Z",
+  "generatedAt": "2026-12-27T18:50:00.520Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "international",
-  "count": 1509,
+  "count": 1502,
   "partial": true,
   "countryCounts": {
     "AE": 8,
@@ -16,32 +16,31 @@
     "BG": 2,
     "BR": 23,
     "BY": 10,
-    "CA": 139,
+    "CA": 135,
     "CH": 23,
     "CL": 2,
-    "CN": 65,
+    "CN": 64,
     "CO": 3,
     "CR": 5,
     "CZ": 6,
-    "DE": 47,
+    "DE": 46,
     "DK": 2,
-    "EE": 1,
-    "EG": 3,
+    "EG": 4,
     "ES": 35,
     "FI": 4,
-    "FR": 59,
-    "GB": 96,
+    "FR": 57,
+    "GB": 97,
     "GR": 2,
     "GT": 1,
     "HK": 18,
     "HR": 1,
-    "HU": 7,
+    "HU": 6,
     "ID": 15,
     "IE": 16,
     "IL": 10,
-    "IN": 70,
+    "IN": 66,
     "IS": 1,
-    "IT": 50,
+    "IT": 51,
     "JP": 22,
     "KH": 1,
     "KR": 6,
@@ -50,15 +49,15 @@
     "LU": 12,
     "LV": 2,
     "MA": 6,
-    "MX": 25,
-    "MY": 73,
-    "NL": 60,
+    "MX": 24,
+    "MY": 74,
+    "NL": 61,
     "NO": 4,
     "NZ": 2,
     "PE": 5,
     "PH": 13,
     "PK": 1,
-    "PL": 46,
+    "PL": 47,
     "PR": 7,
     "PT": 16,
     "QA": 1,
@@ -67,19 +66,201 @@
     "RU": 1,
     "SA": 7,
     "SE": 7,
-    "SG": 263,
+    "SG": 265,
     "SK": 3,
     "SR": 2,
     "TH": 42,
     "TR": 6,
-    "TW": 45,
+    "TW": 44,
     "UA": 5,
-    "VN": 37,
+    "VN": 38,
     "ZA": 5,
     "ZW": 1
   },
   "globalRemoteCount": 1,
   "listings": [
+    {
+      "id": "b55586b9-ce22-4484-951b-7057d77a5675",
+      "title": "QA Intern (Anti-Spoofing Testing)",
+      "company": "Geocomply 2",
+      "companyDomain": "geocomply.com",
+      "location": "Ho Chi Minh, Vietnam",
+      "locationCountryCode": "VN",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-11-20T07:18:15.066Z",
+      "firstIndexedAt": "2026-12-27T15:31:02.667Z",
+      "url": "https://jobs.lever.co/geocomply-2/1f8eab30-b4c4-4db1-8d8e-df35a928ab6f"
+    },
+    {
+      "id": "9f653228-7f40-4268-9409-8175b74b5647",
+      "title": "Manufacturing IT Engineer Intern",
+      "company": "Dell Technologies",
+      "companyDomain": "dell.com",
+      "location": "Bukit Mertajam, Pulau Pinang, Malaysia",
+      "locationCountryCode": "MY",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-11-24T02:58:34.000Z",
+      "firstIndexedAt": "2026-12-27T02:32:19.121Z",
+      "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11418"
+    },
+    {
+      "id": "61b23091-fedd-4cb2-99ca-ba1b6cb1c3de",
+      "title": "Data Science Undergraduate Intern",
+      "company": "Dell Technologies",
+      "companyDomain": "dell.com",
+      "location": "Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-11-23T04:02:50.000Z",
+      "firstIndexedAt": "2026-12-27T02:32:19.121Z",
+      "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11255"
+    },
+    {
+      "id": "375b60b8-d5e3-436c-baa4-a63b44cfc5d2",
+      "title": "AI Engineering Undergraduate Intern",
+      "company": "Dell Technologies",
+      "companyDomain": "dell.com",
+      "location": "Singapore",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-17T04:02:46.000Z",
+      "firstIndexedAt": "2026-12-27T02:31:53.464Z",
+      "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11245"
+    },
+    {
+      "id": "ad7022cc-5e02-4232-b68b-f32cf7cdf5e4",
+      "title": "Data Validation Intern",
+      "company": "Arete Incident Response",
+      "companyDomain": "arete-ir.com",
+      "location": "Hyderabad, India",
+      "locationCountryCode": "IN",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-26T13:48:27.000Z",
+      "firstIndexedAt": "2026-12-27T02:31:05.314Z",
+      "url": "https://areteir.wd1.myworkdayjobs.com/arete-careers/job/hyderabad-india/data-validation-intern_req-2026-1415"
+    },
+    {
+      "id": "73af269e-16d0-4cbe-b7e4-e422c034c1ad",
+      "title": "Product Building Intern - Insurance",
+      "company": "Insify",
+      "companyDomain": "insify.com",
+      "location": "Amsterdam",
+      "locationCountryCode": "NL",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-11-23T09:19:40.113Z",
+      "firstIndexedAt": "2026-12-27T01:00:53.393Z",
+      "url": "https://jobs.lever.co/insify/a57ed4f9-dea1-4ed2-b52e-de1371bab552"
+    },
+    {
+      "id": "748ca4a5-2fd0-4770-9267-28f356eed808",
+      "title": "IT Intern",
+      "company": "Four Seasons Hotels",
+      "companyDomain": "fourseasons.com",
+      "location": "Four Seasons Milan",
+      "locationCountryCode": "IT",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": null,
+      "firstIndexedAt": "2026-12-27T00:55:20.925Z",
+      "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/IT-Intern_REQ10396765"
+    },
+    {
+      "id": "efb4020f-55a5-4a23-8e3e-81a517670754",
+      "title": "2027 DBS Internship (Technology and AI & Data Science)",
+      "company": "DBS Bank",
+      "companyDomain": "dbs.com",
+      "location": "Singapore - Central; Singapore - East",
+      "locationCountryCode": "SG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-06T14:18:39.911Z",
+      "firstIndexedAt": "2026-12-27T00:53:05.579Z",
+      "url": "https://dbs.wd3.myworkdayjobs.com/dbs_careers/job/Singapore---Central/XMLNAME-2027-DBS-Internship--Technology-and-AI---Data-Science-_WD89681"
+    },
+    {
+      "id": "4b701b3f-4348-403a-9fb7-a675c7f58bb3",
+      "title": "Software Intern",
+      "company": "ReOrbit",
+      "companyDomain": "reorbit.space",
+      "location": "Bengaluru, India",
+      "locationCountryCode": "IN",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-12-24T11:25:36.000Z",
+      "firstIndexedAt": "2026-12-27T00:47:55.468Z",
+      "url": "https://careers.reorbit.space/jobs/8944419-software-intern"
+    },
+    {
+      "id": "44fbd04e-7aae-446f-82f6-2f1a970cfa5c",
+      "title": "Software Engineer Intern (2027 Start) - London",
+      "company": "Hadean",
+      "companyDomain": "hadean.com",
+      "location": "London, United Kingdom",
+      "locationCountryCode": "GB",
+      "remoteType": null,
+      "globalRemote": false,
+      "postedAt": "2026-11-03T17:34:19.000Z",
+      "firstIndexedAt": "2026-12-27T00:47:43.047Z",
+      "url": "https://hadean.teamtailor.com/jobs/8660838-software-engineer-intern-2027-start-london"
+    },
+    {
+      "id": "86fb4fd0-e7b9-4193-8efd-ce114dbd1c6a",
+      "title": "Electromechanical Engineering Intern - Equipment Data Management",
+      "company": "Lesaffre Group",
+      "companyDomain": "lesaffre.com",
+      "location": "An Nubariyah, Beheira Governorate, Egypt",
+      "locationCountryCode": "EG",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-06-20T10:40:02.012Z",
+      "firstIndexedAt": "2026-12-27T00:47:10.272Z",
+      "url": "https://jobs.smartrecruiters.com/Lesaffre/744000133184393-electromechanical-engineering-intern-equipment-data-management?oga=true"
+    },
+    {
+      "id": "8dffd3ed-b23b-4423-a05d-7ca6edc1be5e",
+      "title": "Data Analyst Internship (M/F) - 6 Months",
+      "company": "Lesaffre Group",
+      "companyDomain": "lesaffre.com",
+      "location": "Marcq-en-Barœul, Hauts-de-France, France",
+      "locationCountryCode": "FR",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-08-28T12:39:24.814Z",
+      "firstIndexedAt": "2026-12-27T00:47:10.272Z",
+      "url": "https://jobs.smartrecruiters.com/Lesaffre/744000146177729-data-analyst-internship-m-f-6-months?oga=true"
+    },
+    {
+      "id": "2beeb26a-4e4f-4eb3-9945-8e0586ae2dba",
+      "title": "Software Engineer Intern - Card Issuing Team",
+      "company": "StraitsX",
+      "companyDomain": "straitsx.com",
+      "location": "Singapore; Taipei, Taiwan",
+      "locationCountryCode": "TW",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-08-03T14:38:40.000Z",
+      "firstIndexedAt": "2026-12-27T00:45:46.378Z",
+      "url": "https://job-boards.eu.greenhouse.io/straitsx/jobs/4942133101"
+    },
+    {
+      "id": "20998fa2-29a5-4ab6-a378-aa36e3a9cfa1",
+      "title": "Product Analyst Intern – Price & Transaction",
+      "company": "Kpler",
+      "companyDomain": "kpler.com",
+      "location": "Paris",
+      "locationCountryCode": "FR",
+      "remoteType": "onsite",
+      "globalRemote": false,
+      "postedAt": "2026-11-09T14:02:58.514Z",
+      "firstIndexedAt": "2026-12-26T19:45:37.790Z",
+      "url": "https://jobs.lever.co/kpler/7c05bdbd-4fe3-4063-9a81-3c80abe0b661"
+    },
     {
       "id": "7c43c059-1f1b-4a34-b60e-9f2e263cf986",
       "title": "Graphic Design Intern",
@@ -87,7 +268,7 @@
       "companyDomain": "shyftlabs.com",
       "location": "Toronto, Ontario",
       "locationCountryCode": "CA",
-      "remoteType": null,
+      "remoteType": "onsite",
       "globalRemote": false,
       "postedAt": "2026-10-28T18:49:04.696Z",
       "firstIndexedAt": "2026-12-26T17:31:17.356Z",
@@ -300,19 +481,6 @@
       "postedAt": "2026-12-25T10:53:39.000Z",
       "firstIndexedAt": "2026-12-26T02:36:06.952Z",
       "url": "https://mmc.wd1.myworkdayjobs.com/careers/job/noida---sector-135/intern---digital-media---graphic-design_r_374035"
-    },
-    {
-      "id": "e74f5a03-ad91-4cf5-a15f-8dddb25e6cd0",
-      "title": "Software Intern",
-      "company": "ReOrbit",
-      "companyDomain": "reorbit.space",
-      "location": "Bengaluru, India",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-25T13:25:03.000Z",
-      "firstIndexedAt": "2026-12-26T02:36:06.952Z",
-      "url": "https://reorbit.teamtailor.com/jobs/8944419-software-intern"
     },
     {
       "id": "993f5d59-fcf6-494b-9249-9d020bb191cf",
@@ -1376,7 +1544,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T16:47:50.340Z",
+      "postedAt": "2026-12-23T08:02:35.415Z",
       "firstIndexedAt": "2026-12-23T19:37:35.134Z",
       "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship-Model-Validation--Agentic-AI---Data-Science-Research_REQ-10126686"
     },
@@ -1389,7 +1557,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T11:57:42.757Z",
+      "postedAt": "2026-12-23T13:55:35.079Z",
       "firstIndexedAt": "2026-12-23T17:46:27.431Z",
       "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Wroclaw-Dominikanski-Center/Rust-Developer-Internship-Program--She-He-They-_R00383723-1"
     },
@@ -1441,7 +1609,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-23T11:57:42.757Z",
+      "postedAt": "2026-12-23T13:55:35.078Z",
       "firstIndexedAt": "2026-12-23T15:27:40.768Z",
       "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772"
     },
@@ -1519,7 +1687,7 @@
       "locationCountryCode": "SA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T16:22:45.848Z",
+      "postedAt": "2026-12-23T16:32:07.703Z",
       "firstIndexedAt": "2026-12-23T12:13:53.463Z",
       "url": "https://aspentech.wd5.myworkdayjobs.com/AspenTech/job/Saudi-Arabia/Computer-Science-Engineering-Intern_R10061"
     },
@@ -1545,7 +1713,7 @@
       "locationCountryCode": "SG",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-12-22T13:49:50.227Z",
+      "postedAt": "2026-12-22T14:11:45.087Z",
       "firstIndexedAt": "2026-12-23T09:37:52.481Z",
       "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Rochester-Park/Internship---Data-Analytics-and-Gen-AI-for-Audit---Assurance--Singapore--July-to-December-2027-_453995-1"
     },
@@ -1558,7 +1726,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T13:49:50.809Z",
+      "postedAt": "2026-12-22T14:11:45.087Z",
       "firstIndexedAt": "2026-12-23T09:37:52.481Z",
       "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Jurong/Internship---Digital-Data-Analytics--Singapore--July-to-December-2027-_454016"
     },
@@ -1717,19 +1885,6 @@
       "postedAt": "2026-12-22T06:32:36.000Z",
       "firstIndexedAt": "2026-12-23T02:40:23.699Z",
       "url": "https://bdoedge.zohorecruit.in/jobs/careers/177181000007564103"
-    },
-    {
-      "id": "d1ffd4dc-f476-42bc-9e59-c52197ff0fc2",
-      "title": "Embedded Intern",
-      "company": "Analog Devices",
-      "companyDomain": "analog.com",
-      "location": "India, Bangalore, Nova",
-      "locationCountryCode": "IN",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-12-22T08:20:40.000Z",
-      "firstIndexedAt": "2026-12-23T02:36:42.411Z",
-      "url": "https://analogdevices.wd1.myworkdayjobs.com/external/job/india-bangalore-nova/embedded-intern_r269123"
     },
     {
       "id": "df3ccc38-f095-4ea0-b0cf-6a35ca6113e7",
@@ -2226,24 +2381,11 @@
       "url": "https://jobs.smartrecruiters.com/Statkraft1/744000168174609-summer-internship-2027-data-driven-wind-turbine-health-assessment?oga=true"
     },
     {
-      "id": "8c9f0f02-b0f3-40d8-84bf-f0ff46a8a44f",
-      "title": "IT Onsite Support Intern",
-      "company": "Luminorbank",
-      "companyDomain": "luminor.com",
-      "location": "Tallinn, EE",
-      "locationCountryCode": "EE",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-15T14:50:22.000Z",
-      "firstIndexedAt": "2026-12-23T01:18:43.332Z",
-      "url": "https://luminorbank.teamtailor.com/jobs/8890258-it-onsite-support-intern"
-    },
-    {
       "id": "0705b7d6-f6f9-4126-bf54-d5d2f54c452a",
       "title": "IT Onsite Support Intern LT",
       "company": "Luminorbank",
       "companyDomain": "luminor.com",
-      "location": "Vilnius, LT",
+      "location": "Vilnius, Lithuania",
       "locationCountryCode": "LT",
       "remoteType": "onsite",
       "globalRemote": false,
@@ -2351,7 +2493,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T06:32:19.981Z",
+      "postedAt": "2026-12-23T06:47:53.602Z",
       "firstIndexedAt": "2026-12-23T00:53:57.836Z",
       "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437"
     },
@@ -2949,7 +3091,7 @@
       "locationCountryCode": "PL",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-22T15:52:15.146Z",
+      "postedAt": "2026-12-22T18:49:51.645Z",
       "firstIndexedAt": "2026-12-23T00:02:54.671Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Krakow-Lesser-Poland-Poland/Snowflake-Data-Platform-Intern_JR00057482"
     },
@@ -2975,7 +3117,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-22T09:27:27.630Z",
+      "postedAt": "2026-12-22T09:34:50.968Z",
       "firstIndexedAt": "2026-12-22T21:27:27.623Z",
       "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767"
     },
@@ -3131,7 +3273,7 @@
       "locationCountryCode": "IN",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-22T20:53:12.081Z",
+      "postedAt": "2026-12-22T21:04:13.989Z",
       "firstIndexedAt": "2026-12-22T18:56:53.916Z",
       "url": "https://paypal.wd1.myworkdayjobs.com/Jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912"
     },
@@ -3248,7 +3390,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-22T16:47:51.147Z",
+      "postedAt": "2026-12-22T08:02:35.415Z",
       "firstIndexedAt": "2026-12-22T14:57:26.793Z",
       "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship----HR-People-Analytics_REQ-10126660"
     },
@@ -3261,7 +3403,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T16:47:51.147Z",
+      "postedAt": "2026-12-21T08:02:35.415Z",
       "firstIndexedAt": "2026-12-22T14:57:26.793Z",
       "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/WP-Rotterdam---Wilgenplas/Internship---Mechanical-Engineering---AI-Ready-Data-Centre-Cooling_REQ-10126523"
     },
@@ -3274,7 +3416,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T16:47:51.147Z",
+      "postedAt": "2026-12-21T08:02:35.415Z",
       "firstIndexedAt": "2026-12-22T14:57:26.793Z",
       "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496"
     },
@@ -3300,7 +3442,7 @@
       "locationCountryCode": "DE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T05:19:02.685Z",
+      "postedAt": "2026-12-23T05:32:16.121Z",
       "firstIndexedAt": "2026-12-22T12:54:19.332Z",
       "url": "https://nexperia.wd3.myworkdayjobs.com/careers/job/Hamburg/Intern--m-w-d----AI-FMEA_R-20016345"
     },
@@ -3326,7 +3468,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T03:15:48.234Z",
+      "postedAt": "2026-12-23T03:31:15.015Z",
       "firstIndexedAt": "2026-12-22T11:30:59.023Z",
       "url": "https://sandoz.wd103.myworkdayjobs.com/Sandoz_Careers/job/Kuala-Lumpur-Sandoz/Portfolio---Launch-Intern_REQ-10033985"
     },
@@ -3404,7 +3546,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T15:16:58.187Z",
+      "postedAt": "2026-12-22T07:33:29.708Z",
       "firstIndexedAt": "2026-12-22T06:52:04.314Z",
       "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845"
     },
@@ -3417,7 +3559,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T15:16:58.187Z",
+      "postedAt": "2026-12-22T07:33:29.708Z",
       "firstIndexedAt": "2026-12-22T06:52:04.314Z",
       "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Frontend-_2034846"
     },
@@ -3864,45 +4006,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168058164--bosch-hcp-internship-ai-deployment-quality-digitalization-intern?oga=true"
     },
     {
-      "id": "712522f1-c82a-4911-9b5e-7be80d0da011",
-      "title": "Graphic Design Intern",
-      "company": "Fruitbowl Digital",
-      "companyDomain": "fruitbowl.digital",
-      "location": "Mumbai, Maharashtra, India",
-      "locationCountryCode": "IN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-19T21:21:43.000Z",
-      "firstIndexedAt": "2026-12-20T02:44:40.883Z",
-      "url": "https://app.pyjamahr.com/careers?company=FruitbowlDigital&job_id=444396&company_uuid=E81408CA1A"
-    },
-    {
-      "id": "11c41cff-cbc7-41cc-8293-b07a9e691c29",
-      "title": "C/OG-S Intern",
-      "company": "volkswagen",
-      "companyDomain": "volkswagen.com.mx",
-      "location": "Beijing",
-      "locationCountryCode": "CN",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-19T19:44:40.000Z",
-      "firstIndexedAt": "2026-12-20T02:39:01.379Z",
-      "url": "https://career15.sapsf.cn/career?career_ns=job_listing&company=volkswag09&career_job_req_id=17269"
-    },
-    {
-      "id": "2570635e-fc91-4a92-a7ff-c4b42cd0ad0e",
-      "title": "Java Developer Intern",
-      "company": "Trask",
-      "companyDomain": "hirefast.com",
-      "location": "New Delhi, Delhi, India",
-      "locationCountryCode": "IN",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-12-19T20:03:28.000Z",
-      "firstIndexedAt": "2026-12-20T02:38:41.480Z",
-      "url": "https://trask.openings.co/trask/jobview/java-developer-intern-new-delhi-delhi-india-intern-java-developer-trainee-2026121922441570?id=1228748"
-    },
-    {
       "id": "28f4b709-0585-47ac-9c86-445d2550836e",
       "title": "Security Engineer - Final year Intern",
       "company": "Maki",
@@ -3955,19 +4058,6 @@
       "url": "https://career5.successfactors.eu/careers?company=beiersdorfP&career_ns=job_listing&career_job_req_id=22637"
     },
     {
-      "id": "264fa902-f20a-4d43-a600-f41439a456d1",
-      "title": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
-      "company": "Royal Bank of Canada",
-      "companyDomain": "rbc.com",
-      "location": "RBC CENTRE, 155 WELLINGTON ST W:TORONTO",
-      "locationCountryCode": "CA",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-18T20:59:07.000Z",
-      "firstIndexedAt": "2026-12-19T02:51:06.988Z",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/toronto-ontario-canada/xmlname-2027-cfo--summer-ai---data-scientist-intern--12-months-_r-0000194718"
-    },
-    {
       "id": "a1953555-2fcd-44b0-a129-6793f9ae33f5",
       "title": "design intern",
       "company": "Dr Reddy's Laboratories Limited",
@@ -3979,19 +4069,6 @@
       "postedAt": "2026-12-18T20:27:38.000Z",
       "firstIndexedAt": "2026-12-19T02:38:51.232Z",
       "url": "https://jobs.smartrecruiters.com/drreddyslaboratorieslimited/744000167594998"
-    },
-    {
-      "id": "37f209ff-c88b-47c1-8e2f-c5d2604e5fb4",
-      "title": "Design Verification Intern - Master's Degree",
-      "company": "Marvell Technology",
-      "companyDomain": "marvell.com",
-      "location": "IN - Bangalore",
-      "locationCountryCode": "IN",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-12-18T04:26:07.000Z",
-      "firstIndexedAt": "2026-12-19T02:33:48.937Z",
-      "url": "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/bangalore/design-verification-intern---master-s-degree_2603753"
     },
     {
       "id": "37838d41-b6c0-42e1-80c0-c7ab340c3055",
@@ -4132,7 +4209,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-18T17:31:46.429Z",
+      "postedAt": "2026-12-18T17:47:34.215Z",
       "firstIndexedAt": "2026-12-18T18:01:36.068Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620"
     },
@@ -4236,7 +4313,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T14:07:19.120Z",
+      "postedAt": "2026-12-18T16:36:49.328Z",
       "firstIndexedAt": "2026-12-18T11:52:01.496Z",
       "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/SINGAPORE/Software-Engineer-Intern--AI-_R0350757"
     },
@@ -4249,7 +4326,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T14:07:19.120Z",
+      "postedAt": "2026-12-18T16:36:49.328Z",
       "firstIndexedAt": "2026-12-18T11:52:01.496Z",
       "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Engineer-Intern--Embedded-_R0349984"
     },
@@ -4314,7 +4391,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-18T20:54:02.218Z",
+      "postedAt": "2026-12-18T21:04:05.600Z",
       "firstIndexedAt": "2026-12-18T10:36:21.700Z",
       "url": "https://prudential.wd3.myworkdayjobs.com/prudential/job/Kuala-Lumpur-Takaful/PBTB---Intern--Data-Engineer_26120326"
     },
@@ -4423,19 +4500,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services"
     },
     {
-      "id": "b73426c7-2db7-45ed-985a-58f611eda80c",
-      "title": "Intern/ Trainee",
-      "company": "PricewaterhouseCoopers",
-      "companyDomain": "strategyand.pwc.com",
-      "location": "Mumbai Shivaji Park",
-      "locationCountryCode": "IN",
-      "remoteType": null,
-      "globalRemote": false,
-      "postedAt": "2026-12-17T19:04:15.000Z",
-      "firstIndexedAt": "2026-12-18T02:38:26.844Z",
-      "url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/mumbai-shivaji-park/intern--trainee_780189wd"
-    },
-    {
       "id": "67e237a2-b952-467d-ae67-cf9b175835fb",
       "title": "R&D Internship in Semiconductor Power Module (f/m/d)",
       "company": "Hitachi",
@@ -4444,7 +4508,7 @@
       "locationCountryCode": "CH",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T17:40:15.289Z",
+      "postedAt": "2026-12-17T17:58:17.583Z",
       "firstIndexedAt": "2026-12-18T00:56:48.122Z",
       "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lenzburg-Aargau-Switzerland/R-D-Internship-in-Semiconductor-Power-Module--f-m-d-_R0155901"
     },
@@ -4509,7 +4573,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-17T14:02:14.786Z",
+      "postedAt": "2026-12-17T14:23:00.820Z",
       "firstIndexedAt": "2026-12-17T18:44:45.424Z",
       "url": "https://cerved.wd3.myworkdayjobs.com/Cerved/job/San-Donato-Milanese-Italy/AI-Software-Developer-Intern_R-0000003702"
     },
@@ -4530,7 +4594,7 @@
       "id": "4af23ff7-d32f-4c45-bc61-ac080dfcdd8a",
       "title": "Technology Intern (Backend Engineering)",
       "company": "Trustbank",
-      "companyDomain": "trustbank.sg",
+      "companyDomain": "trustbank.net",
       "location": "Singapore",
       "locationCountryCode": "SG",
       "remoteType": null,
@@ -4543,7 +4607,7 @@
       "id": "d280c464-9d5a-48b9-8651-dc0562dfd6b1",
       "title": "Technology Intern (Mobile Engineering)",
       "company": "Trustbank",
-      "companyDomain": "trustbank.sg",
+      "companyDomain": "trustbank.net",
       "location": "Singapore",
       "locationCountryCode": "SG",
       "remoteType": "onsite",
@@ -4561,7 +4625,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-17T15:52:15.146Z",
+      "postedAt": "2026-12-17T18:49:51.646Z",
       "firstIndexedAt": "2026-12-17T16:09:12.293Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Krakow-Lesser-Poland-Poland/Data---Process-Analyst-Intern_JR00037528"
     },
@@ -4613,7 +4677,7 @@
       "locationCountryCode": "ES",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T02:24:04.052Z",
+      "postedAt": "2026-12-18T02:37:18.713Z",
       "firstIndexedAt": "2026-12-17T14:31:46.963Z",
       "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/CAD-Design-Engineer-Intern_REQ38387"
     },
@@ -4626,7 +4690,7 @@
       "locationCountryCode": "AT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T12:33:49.879Z",
+      "postedAt": "2026-12-23T16:02:19.104Z",
       "firstIndexedAt": "2026-12-17T13:49:31.211Z",
       "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineering_R4050564-1"
     },
@@ -4639,7 +4703,7 @@
       "locationCountryCode": "AT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T12:33:49.879Z",
+      "postedAt": "2026-12-23T16:02:19.104Z",
       "firstIndexedAt": "2026-12-17T13:49:31.211Z",
       "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Zipf/Internship-Software-Engineer_R4050795-1"
     },
@@ -4826,19 +4890,6 @@
       "url": "https://jobs.ashbyhq.com/goventi/d37f0740-7a60-4f1d-b421-a94fa239ff72"
     },
     {
-      "id": "121cdb23-5964-4541-b9aa-381773055460",
-      "title": "Data Analyst Intern (6 months - Internship only)",
-      "company": "Equativ",
-      "companyDomain": "equativ.com",
-      "location": "Paris",
-      "locationCountryCode": "FR",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-15T16:19:53.566Z",
-      "firstIndexedAt": "2026-12-17T02:30:27.234Z",
-      "url": "https://jobs.lever.co/equativ/679fec51-4309-4e92-85d2-d5288e3191a6"
-    },
-    {
       "id": "68569415-8644-470d-a7d8-c86c31ab7e21",
       "title": "Final Year Internship - Consultant - CIO, Data & AI Advisory",
       "company": "Sia",
@@ -4899,7 +4950,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:40:15.289Z",
+      "postedAt": "2026-12-16T17:58:17.583Z",
       "firstIndexedAt": "2026-12-16T20:16:17.345Z",
       "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Krakow-Lesser-Poland-Poland/Internship---FPGA-Developer_R0155545-1"
     },
@@ -4912,7 +4963,7 @@
       "locationCountryCode": "LU",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T16:47:51.147Z",
+      "postedAt": "2026-12-16T08:02:35.415Z",
       "firstIndexedAt": "2026-12-16T19:02:19.253Z",
       "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Luxembourg-Sige-Lux-House/INTERNSHIP---IT-Infrastructure--Cybersecurity---Project-Management_REQ-10125009"
     },
@@ -4951,7 +5002,7 @@
       "locationCountryCode": "AT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T14:22:25.700Z",
+      "postedAt": "2026-12-16T14:32:24.101Z",
       "firstIndexedAt": "2026-12-16T16:14:00.265Z",
       "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Schaftenau/Intern---Digital-Solutions---Data-Stewardship-in-Drug-Product-Development---Schaftenau--Tirol_REQ-10090727-1"
     },
@@ -4964,7 +5015,7 @@
       "locationCountryCode": "CZ",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-17T14:07:19.120Z",
+      "postedAt": "2026-12-17T16:36:49.328Z",
       "firstIndexedAt": "2026-12-16T15:20:59.675Z",
       "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/INTERNSHIP---Modernizing-an-E-Government-Portal-with-Full-Stack-Development-and-DevOps_R0351904"
     },
@@ -5003,7 +5054,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T00:32:22.177Z",
+      "postedAt": "2026-12-17T00:52:09.780Z",
       "firstIndexedAt": "2026-12-16T14:26:49.363Z",
       "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Gen-AI---Knowledge-Systems-Intern--Lab-Digitalization-_202612-132355"
     },
@@ -5055,7 +5106,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-15T04:16:26.928Z",
+      "postedAt": "2026-12-14T08:01:59.179Z",
       "firstIndexedAt": "2026-12-16T09:47:21.916Z",
       "url": "https://trendmicro.wd3.myworkdayjobs.com/External/job/Taipei/QA-Automation---Cloud-Deployment-Intern--V1SPC-_R0010544"
     },
@@ -5164,19 +5215,6 @@
       "url": "https://lumeto.bamboohr.com/careers/67"
     },
     {
-      "id": "ddce481d-d75f-4a41-96f9-c9987e697b36",
-      "title": "Software Developer in Test (Co-op Student)",
-      "company": "Solace",
-      "companyDomain": "solace.com",
-      "location": "Ottawa, Ontario, K2K 3K1, Canada",
-      "locationCountryCode": "CA",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-12-15T11:13:13.000Z",
-      "firstIndexedAt": "2026-12-16T02:31:44.098Z",
-      "url": "https://solace.bamboohr.com/careers/840"
-    },
-    {
       "id": "0dcb9478-633f-4407-84bf-b51213206de4",
       "title": "Internship - Pipeline Data Science",
       "company": "Syngenta Group",
@@ -5211,7 +5249,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:41:54.115Z",
+      "postedAt": "2026-12-16T17:54:55.907Z",
       "firstIndexedAt": "2026-12-16T02:09:51.991Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426"
     },
@@ -5224,7 +5262,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:41:54.115Z",
+      "postedAt": "2026-12-16T17:54:25.614Z",
       "firstIndexedAt": "2026-12-16T02:09:51.991Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031204"
     },
@@ -5237,7 +5275,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:41:54.115Z",
+      "postedAt": "2026-12-16T17:54:55.907Z",
       "firstIndexedAt": "2026-12-16T02:09:51.991Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549"
     },
@@ -5354,7 +5392,7 @@
       "locationCountryCode": "PL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-16T01:03:33.084Z",
+      "postedAt": "2026-12-16T01:18:44.718Z",
       "firstIndexedAt": "2026-12-15T15:39:34.872Z",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982"
     },
@@ -5367,7 +5405,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:40:44.431Z",
+      "postedAt": "2026-12-14T12:55:28.086Z",
       "firstIndexedAt": "2026-12-15T14:59:07.371Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--NAND-PI-Design-Rule_JR119364"
     },
@@ -5380,7 +5418,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-15T12:40:44.431Z",
+      "postedAt": "2026-12-15T12:55:28.086Z",
       "firstIndexedAt": "2026-12-15T14:59:03.925Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Data-Scientist_JR118294-1"
     },
@@ -5393,7 +5431,7 @@
       "locationCountryCode": "IN",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-15T20:53:12.081Z",
+      "postedAt": "2026-12-15T21:04:13.990Z",
       "firstIndexedAt": "2026-12-15T14:31:47.395Z",
       "url": "https://paypal.wd1.myworkdayjobs.com/Jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639"
     },
@@ -5484,7 +5522,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T15:52:15.147Z",
+      "postedAt": "2026-12-14T18:49:51.646Z",
       "firstIndexedAt": "2026-12-15T07:31:51.656Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Frosinone-Frosinone-Italy/Internship---AI-Specialist_JR00055011"
     },
@@ -5497,7 +5535,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T15:52:15.147Z",
+      "postedAt": "2026-12-14T18:49:51.646Z",
       "firstIndexedAt": "2026-12-15T07:31:51.656Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Frosinone-Frosinone-Italy/Internship---Process-Cyber-Security-Specialist_JR00055012"
     },
@@ -5536,7 +5574,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:42:00.040Z",
+      "postedAt": "2026-12-14T16:49:49.749Z",
       "firstIndexedAt": "2026-12-14T21:27:34.976Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994"
     },
@@ -5575,7 +5613,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:42:00.040Z",
+      "postedAt": "2026-12-14T16:49:49.903Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Data-Analyst-Intern--4-Months-_R-0000194806"
     },
@@ -5588,7 +5626,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:41:59.465Z",
+      "postedAt": "2026-12-14T16:49:50.857Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050"
     },
@@ -5601,7 +5639,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:42:00.040Z",
+      "postedAt": "2026-12-14T16:49:50.155Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607"
     },
@@ -5614,7 +5652,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:42:00.040Z",
+      "postedAt": "2026-12-14T16:49:50.857Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2"
     },
@@ -5627,7 +5665,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:42:00.040Z",
+      "postedAt": "2026-12-14T16:49:50.857Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150"
     },
@@ -5640,7 +5678,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:42:00.040Z",
+      "postedAt": "2026-12-14T16:49:50.857Z",
       "firstIndexedAt": "2026-12-14T19:34:07.238Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089"
     },
@@ -5679,7 +5717,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:40:44.431Z",
+      "postedAt": "2026-12-14T12:55:28.086Z",
       "firstIndexedAt": "2026-12-14T12:48:37.893Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team-Robotics_JR120203"
     },
@@ -5692,7 +5730,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T17:41:54.115Z",
+      "postedAt": "2026-12-14T17:54:55.907Z",
       "firstIndexedAt": "2026-12-14T09:55:28.102Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448"
     },
@@ -5705,7 +5743,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T16:41:59.976Z",
+      "postedAt": "2026-12-14T16:49:50.857Z",
       "firstIndexedAt": "2026-12-14T06:02:27.005Z",
       "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-UX-Designer-Intern--4-8-months-_R-0000194779-1"
     },
@@ -5796,7 +5834,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T12:40:44.428Z",
+      "postedAt": "2026-12-23T12:55:28.084Z",
       "firstIndexedAt": "2026-12-12T18:44:19.534Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401"
     },
@@ -5809,7 +5847,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-18T14:02:14.786Z",
+      "postedAt": "2026-12-18T14:23:00.820Z",
       "firstIndexedAt": "2026-12-12T17:55:21.626Z",
       "url": "https://cerved.wd3.myworkdayjobs.com/Cerved/job/San-Donato-Milanese-Italy/Product-Data-Analyst-Intern_R-0000003697"
     },
@@ -5978,7 +6016,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:41:54.115Z",
+      "postedAt": "2026-12-11T17:54:32.592Z",
       "firstIndexedAt": "2026-12-11T20:33:26.911Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1"
     },
@@ -5991,7 +6029,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:41:54.115Z",
+      "postedAt": "2026-12-11T17:54:55.908Z",
       "firstIndexedAt": "2026-12-11T20:33:26.911Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453"
     },
@@ -6004,7 +6042,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T18:24:32.176Z",
+      "postedAt": "2026-12-11T18:35:00.903Z",
       "firstIndexedAt": "2026-12-11T19:11:16.444Z",
       "url": "https://gf.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008"
     },
@@ -6264,7 +6302,7 @@
       "locationCountryCode": "ES",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T12:35:59.973Z",
+      "postedAt": "2026-12-23T12:49:11.299Z",
       "firstIndexedAt": "2026-12-11T02:00:33.534Z",
       "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56889"
     },
@@ -6277,7 +6315,7 @@
       "locationCountryCode": "ES",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T12:36:00.030Z",
+      "postedAt": "2026-12-11T12:49:11.299Z",
       "firstIndexedAt": "2026-12-11T02:00:33.534Z",
       "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Software-Engineering-Intern_Job_Req_56891"
     },
@@ -6355,7 +6393,7 @@
       "locationCountryCode": "MY",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-10T16:46:33.129Z",
+      "postedAt": "2026-12-10T17:03:11.799Z",
       "firstIndexedAt": "2026-12-10T21:07:05.299Z",
       "url": "https://materialise.wd103.myworkdayjobs.com/Materialise_Jobs/job/Kuala-Lumpur/Software-Test-Engineer--Internship-_JR104814"
     },
@@ -6368,7 +6406,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T12:40:44.432Z",
+      "postedAt": "2026-12-07T12:55:28.087Z",
       "firstIndexedAt": "2026-12-10T18:37:56.655Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---CETL-HBM-System-Product-Engineer_JR112538"
     },
@@ -6381,7 +6419,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T12:40:44.432Z",
+      "postedAt": "2026-12-08T12:55:28.087Z",
       "firstIndexedAt": "2026-12-10T18:37:54.289Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---Information-Technology_JR118071"
     },
@@ -6394,7 +6432,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T12:40:44.432Z",
+      "postedAt": "2026-12-09T12:55:28.087Z",
       "firstIndexedAt": "2026-12-10T18:37:50.070Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern--Data-Scientist_JR118293"
     },
@@ -6407,7 +6445,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T12:40:44.432Z",
+      "postedAt": "2026-12-10T12:55:28.087Z",
       "firstIndexedAt": "2026-12-10T18:37:43.360Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Diffusion_JR118869"
     },
@@ -6420,7 +6458,7 @@
       "locationCountryCode": "IT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T09:38:39.446Z",
+      "postedAt": "2026-12-10T09:52:49.694Z",
       "firstIndexedAt": "2026-12-10T18:08:14.564Z",
       "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship---Cat-Protette--L-68-99-_R000164542"
     },
@@ -6433,7 +6471,7 @@
       "locationCountryCode": "IT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T09:38:39.705Z",
+      "postedAt": "2026-12-10T09:52:49.694Z",
       "firstIndexedAt": "2026-12-10T18:08:14.564Z",
       "url": "https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship_R000164536"
     },
@@ -6446,7 +6484,7 @@
       "locationCountryCode": "PL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T17:41:54.116Z",
+      "postedAt": "2026-12-10T17:54:55.908Z",
       "firstIndexedAt": "2026-12-10T17:07:35.077Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1"
     },
@@ -6589,7 +6627,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:41:54.116Z",
+      "postedAt": "2026-12-09T17:54:55.908Z",
       "firstIndexedAt": "2026-12-09T17:29:32.979Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/Arch-Intern--AI-Video-Enhancement---2027_JR2031025"
     },
@@ -6602,7 +6640,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:41:54.116Z",
+      "postedAt": "2026-12-09T17:54:55.908Z",
       "firstIndexedAt": "2026-12-09T17:29:32.979Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/ASIC-Intern---AI-Design-Agents--2027_JR2031026"
     },
@@ -6615,7 +6653,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:41:54.116Z",
+      "postedAt": "2026-12-09T17:54:55.908Z",
       "firstIndexedAt": "2026-12-09T17:29:32.979Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027"
     },
@@ -6667,7 +6705,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T12:16:59.027Z",
+      "postedAt": "2026-12-07T12:35:00.021Z",
       "firstIndexedAt": "2026-12-09T06:53:50.659Z",
       "url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895"
     },
@@ -6680,7 +6718,7 @@
       "locationCountryCode": "FR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T10:16:28.984Z",
+      "postedAt": "2026-12-08T10:30:50.753Z",
       "firstIndexedAt": "2026-12-09T05:01:27.946Z",
       "url": "https://murex.wd3.myworkdayjobs.com/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103478"
     },
@@ -6810,7 +6848,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-08T17:41:54.116Z",
+      "postedAt": "2026-12-08T17:54:55.908Z",
       "firstIndexedAt": "2026-12-08T12:20:19.287Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194"
     },
@@ -6849,7 +6887,7 @@
       "locationCountryCode": "AU",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-07T20:53:09.449Z",
+      "postedAt": "2026-12-07T21:04:13.990Z",
       "firstIndexedAt": "2026-12-08T10:29:55.701Z",
       "url": "https://paypal.wd1.myworkdayjobs.com/Jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787"
     },
@@ -6862,7 +6900,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-23T01:03:33.083Z",
+      "postedAt": "2026-12-23T01:18:44.716Z",
       "firstIndexedAt": "2026-12-08T09:43:21.856Z",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837"
     },
@@ -7062,19 +7100,6 @@
       "url": "https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=795763"
     },
     {
-      "id": "9f880424-5f06-4dc7-97e8-2d2ecd1fa5fc",
-      "title": "Intern - Digital Automation and Solutions Team",
-      "company": "Micron",
-      "companyDomain": "micron.com",
-      "location": "Fab 10N/X, Singapore",
-      "locationCountryCode": "SG",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-12-07T15:21:06.009Z",
-      "firstIndexedAt": "2026-12-07T07:48:53.738Z",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Digital-Automation-and-Solutions-Team_JR118996"
-    },
-    {
       "id": "466bb898-28dd-4f44-b170-ec8cb9f3de3d",
       "title": "Software Testing Intern (Automation)",
       "company": "Razer",
@@ -7083,7 +7108,7 @@
       "locationCountryCode": "SG",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-07T21:46:49.876Z",
+      "postedAt": "2026-12-07T22:01:42.737Z",
       "firstIndexedAt": "2026-12-07T06:16:15.727Z",
       "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Testing-Intern--Automation-_JR2026008180"
     },
@@ -7096,7 +7121,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T21:46:49.876Z",
+      "postedAt": "2026-12-07T22:01:42.737Z",
       "firstIndexedAt": "2026-12-07T06:16:15.727Z",
       "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Support-Intern_JR2026008144"
     },
@@ -7109,7 +7134,7 @@
       "locationCountryCode": "CN",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-07T12:27:38.921Z",
+      "postedAt": "2026-12-07T16:47:59.866Z",
       "firstIndexedAt": "2026-12-06T18:36:22.469Z",
       "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57432"
     },
@@ -7239,7 +7264,7 @@
       "locationCountryCode": "MY",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-04T13:03:05.406Z",
+      "postedAt": "2026-12-04T19:34:33.960Z",
       "firstIndexedAt": "2026-12-04T18:21:49.027Z",
       "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Business-Intelligence--BI--Intern---2027_51590965"
     },
@@ -7252,7 +7277,7 @@
       "locationCountryCode": "MY",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-04T13:03:05.406Z",
+      "postedAt": "2026-12-04T19:34:33.960Z",
       "firstIndexedAt": "2026-12-04T18:21:49.027Z",
       "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Cybersecurity-Internship---2027-Intake_51591000"
     },
@@ -7304,7 +7329,7 @@
       "locationCountryCode": "GB",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-12-04T20:37:54.434Z",
+      "postedAt": "2026-12-04T20:51:13.594Z",
       "firstIndexedAt": "2026-12-04T11:24:21.019Z",
       "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002"
     },
@@ -7330,7 +7355,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-03T13:03:05.406Z",
+      "postedAt": "2026-12-03T19:34:33.960Z",
       "firstIndexedAt": "2026-12-03T18:04:55.298Z",
       "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/SGP---SINGAPORE/ServiceNow-Developer-Intern_51594416"
     },
@@ -7421,7 +7446,7 @@
       "locationCountryCode": "NL",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-03T14:07:19.120Z",
+      "postedAt": "2026-12-03T16:36:49.329Z",
       "firstIndexedAt": "2026-12-03T13:40:55.088Z",
       "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520"
     },
@@ -7525,7 +7550,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:41:54.116Z",
+      "postedAt": "2026-12-02T17:54:24.009Z",
       "firstIndexedAt": "2026-12-02T21:16:54.313Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447"
     },
@@ -7590,7 +7615,7 @@
       "locationCountryCode": "VN",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:34:32.779Z",
+      "postedAt": "2026-12-02T17:50:51.467Z",
       "firstIndexedAt": "2026-12-02T13:19:16.000Z",
       "url": "https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Ho-Chi-Minh-City-Vietnam/Graphic-Design-Intern_JR103976-1"
     },
@@ -7694,7 +7719,7 @@
       "locationCountryCode": "CA",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T17:41:54.116Z",
+      "postedAt": "2026-12-01T17:54:55.908Z",
       "firstIndexedAt": "2026-12-02T05:23:53.931Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1"
     },
@@ -7746,7 +7771,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:41:54.116Z",
+      "postedAt": "2026-12-02T17:54:55.908Z",
       "firstIndexedAt": "2026-12-02T03:58:36.960Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Intern---2027_JR2030726"
     },
@@ -7759,7 +7784,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:41:54.116Z",
+      "postedAt": "2026-12-02T17:54:55.908Z",
       "firstIndexedAt": "2026-12-02T03:58:36.960Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Digital-Design-Verification-Engineer--RDSS-Intern-_JR2030817-1"
     },
@@ -7772,7 +7797,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T17:41:54.116Z",
+      "postedAt": "2026-12-02T17:54:55.908Z",
       "firstIndexedAt": "2026-12-02T03:58:36.960Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Verification-Engineer--RDSS-Intern-_JR2030816"
     },
@@ -7876,7 +7901,7 @@
       "locationCountryCode": "MY",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T12:40:44.433Z",
+      "postedAt": "2026-12-01T12:55:28.088Z",
       "firstIndexedAt": "2026-12-01T14:04:53.051Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Penang-Malaysia---Grande/Intern---NAND-Product-Engineering_JR118148"
     },
@@ -7889,7 +7914,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T12:40:44.433Z",
+      "postedAt": "2026-12-01T12:55:28.088Z",
       "firstIndexedAt": "2026-12-01T14:04:53.051Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749"
     },
@@ -7902,7 +7927,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T12:40:44.433Z",
+      "postedAt": "2026-12-01T12:55:28.088Z",
       "firstIndexedAt": "2026-12-01T14:04:53.051Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602"
     },
@@ -7928,7 +7953,7 @@
       "locationCountryCode": "IN",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-01T17:34:32.779Z",
+      "postedAt": "2026-12-01T17:50:51.467Z",
       "firstIndexedAt": "2026-12-01T11:09:17.461Z",
       "url": "https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Mumbai-India/Studio-Intern_JR103927"
     },
@@ -7993,7 +8018,7 @@
       "locationCountryCode": "BR",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T15:18:09.636Z",
+      "postedAt": "2026-12-01T07:16:57.276Z",
       "firstIndexedAt": "2026-12-01T04:01:30.388Z",
       "url": "https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111"
     },
@@ -8032,7 +8057,7 @@
       "locationCountryCode": "DE",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T17:41:54.118Z",
+      "postedAt": "2026-11-30T17:54:55.908Z",
       "firstIndexedAt": "2026-12-01T01:22:51.339Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593"
     },
@@ -8058,7 +8083,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-11-30T12:40:44.433Z",
+      "postedAt": "2026-11-30T12:55:28.088Z",
       "firstIndexedAt": "2026-11-30T23:19:58.732Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527"
     },
@@ -8084,7 +8109,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T12:40:44.433Z",
+      "postedAt": "2026-11-30T12:55:28.088Z",
       "firstIndexedAt": "2026-11-30T22:04:44.349Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471"
     },
@@ -8123,7 +8148,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T14:07:19.120Z",
+      "postedAt": "2026-12-01T16:36:49.329Z",
       "firstIndexedAt": "2026-11-30T16:11:51.302Z",
       "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662"
     },
@@ -8175,7 +8200,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-07T20:53:12.081Z",
+      "postedAt": "2026-12-07T21:04:13.990Z",
       "firstIndexedAt": "2026-11-30T02:46:33.409Z",
       "url": "https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Cybersecurity-Risk-Intern_R0138933"
     },
@@ -8253,7 +8278,7 @@
       "locationCountryCode": "GB",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-30T09:27:27.631Z",
+      "postedAt": "2026-11-30T09:34:51.311Z",
       "firstIndexedAt": "2026-11-27T19:19:13.714Z",
       "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724"
     },
@@ -8461,7 +8486,7 @@
       "locationCountryCode": "IT",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-11-27T00:57:05.253Z",
+      "postedAt": "2026-11-27T01:02:11.504Z",
       "firstIndexedAt": "2026-11-26T16:26:22.728Z",
       "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Infrastructure-Intern-January-2027-Milan--M-F-_JR1002358"
     },
@@ -9194,19 +9219,6 @@
       "url": "https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22"
     },
     {
-      "id": "c745344f-7918-49e6-9721-51f370d88bb1",
-      "title": "Software Engineer Intern (Full stack)",
-      "company": "Formlabs",
-      "companyDomain": "formlabs.com",
-      "location": "Budapest, Hungary",
-      "locationCountryCode": "HU",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-25T10:33:51.000Z",
-      "firstIndexedAt": "2026-11-25T14:19:39.999Z",
-      "url": "https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639"
-    },
-    {
       "id": "2635e56d-d46b-4575-bb85-5b396a394698",
       "title": "Software Engineering Intern - AI Tools for Hardware Engineering PM",
       "company": "Apple",
@@ -9228,7 +9240,7 @@
       "locationCountryCode": "SG",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-15T17:31:46.429Z",
+      "postedAt": "2026-12-15T17:47:34.215Z",
       "firstIndexedAt": "2026-11-25T12:06:10.585Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/SG---Singapore/Product-Engineer-Intern---Bachelor-s-Degree-Summer-2027_2604978"
     },
@@ -9436,7 +9448,7 @@
       "locationCountryCode": "SG",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-11-30T20:53:12.082Z",
+      "postedAt": "2026-11-30T21:04:13.991Z",
       "firstIndexedAt": "2026-11-24T12:32:24.851Z",
       "url": "https://paypal.wd1.myworkdayjobs.com/Jobs/job/Central-Singapore-Singapore/Cyber-Defense-Intern_R0138932"
     },
@@ -9532,19 +9544,6 @@
       "url": "https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/Data-Automation-Specialist-Intern_R000163443"
     },
     {
-      "id": "cc91fafe-f9e7-4242-80f6-6763f3dc6b17",
-      "title": "Data Specialist Intern - Interlomas´ General Offices",
-      "company": "1000",
-      "companyDomain": "1000company.com.br",
-      "location": "MEXICO CITY GENERAL OFFICE",
-      "locationCountryCode": "MX",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-11-23T15:42:05.696Z",
-      "firstIndexedAt": "2026-11-24T06:17:35.923Z",
-      "url": "https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Data-Specialist-Intern---Interlomas--General-Offices_R000162522"
-    },
-    {
       "id": "d5a667d7-6042-41a3-87f9-072dca1020a1",
       "title": "Android Engineer Intern",
       "company": "Geocomply 2",
@@ -9579,7 +9578,7 @@
       "locationCountryCode": "CA",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-12T17:31:46.429Z",
+      "postedAt": "2026-12-12T17:47:34.215Z",
       "firstIndexedAt": "2026-11-23T16:31:30.921Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621"
     },
@@ -9738,19 +9737,6 @@
       "postedAt": null,
       "firstIndexedAt": "2026-11-21T00:15:51.260Z",
       "url": "https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=201299"
-    },
-    {
-      "id": "effaa237-b211-44e8-8f0d-96f6a77902b4",
-      "title": "Data Engineering Intern",
-      "company": "Canadian Solar",
-      "companyDomain": "canadiansolar.com",
-      "location": "Kitchener, ON",
-      "locationCountryCode": "CA",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-20T06:06:02.436Z",
-      "firstIndexedAt": "2026-11-20T21:13:06.503Z",
-      "url": "https://canadiansolar.wd5.myworkdayjobs.com/estorage/job/Kitchener-ON/Data-Engineering-Intern_10001603-2"
     },
     {
       "id": "48863741-7b7a-4eaf-abc4-b71d342535de",
@@ -10190,7 +10176,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T17:31:46.429Z",
+      "postedAt": "2026-12-21T17:47:34.215Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Hardware-Engineer-Intern_2603824"
     },
@@ -10203,7 +10189,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T17:31:46.429Z",
+      "postedAt": "2026-12-21T17:47:34.215Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Product-Quality-Engineer-Intern_2604438"
     },
@@ -10216,7 +10202,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-21T17:31:46.429Z",
+      "postedAt": "2026-12-21T17:47:34.215Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hsinchu-City/Intern--Product-and-Testing-Engineering--SiPho-and-Optical-Module-_2604619"
     },
@@ -10229,7 +10215,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T17:31:46.430Z",
+      "postedAt": "2026-12-07T17:47:34.216Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Intern--Firmware-Engineer_2604259"
     },
@@ -10268,7 +10254,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-16T17:31:46.429Z",
+      "postedAt": "2026-12-16T17:47:34.215Z",
       "firstIndexedAt": "2026-11-18T20:15:24.672Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Taipei/Hardware-Design-Intern_2604260"
     },
@@ -10632,7 +10618,7 @@
       "locationCountryCode": "VN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T15:52:15.147Z",
+      "postedAt": "2026-12-09T18:49:51.646Z",
       "firstIndexedAt": "2026-11-16T12:50:29.055Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ho-Chi-Minh-City-Viet-Nam/Technical-Intern-2_JR00051975"
     },
@@ -10671,7 +10657,7 @@
       "locationCountryCode": "IL",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-20T17:31:46.429Z",
+      "postedAt": "2026-12-20T17:47:34.215Z",
       "firstIndexedAt": "2026-11-15T18:46:26.435Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557"
     },
@@ -11373,7 +11359,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T21:46:49.876Z",
+      "postedAt": "2026-12-09T22:01:42.737Z",
       "firstIndexedAt": "2026-11-10T10:30:34.796Z",
       "url": "https://razer.wd3.myworkdayjobs.com/Careers/job/Shenzhen/Software-Testing-Intern_JR2026008030"
     },
@@ -11711,7 +11697,7 @@
       "locationCountryCode": "TW",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-02T08:12:48.808Z",
+      "postedAt": "2026-12-02T08:17:43.900Z",
       "firstIndexedAt": "2026-11-06T07:37:53.996Z",
       "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Hsinchu-Taiwan/AI-Assisted-Materials-Engineering-Intern_148667"
     },
@@ -11776,7 +11762,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-15T16:48:39.118Z",
+      "postedAt": "2026-12-15T17:03:53.175Z",
       "firstIndexedAt": "2026-11-05T17:43:33.671Z",
       "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/CAN---MISSISSAUGA/Platform-Engineer-Intern--8-month-term-_R23266"
     },
@@ -11789,7 +11775,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T12:27:38.921Z",
+      "postedAt": "2026-12-01T16:47:59.866Z",
       "firstIndexedAt": "2026-11-05T14:33:33.147Z",
       "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SHANGHAI/Intern---Design-Engineering_R56890"
     },
@@ -12028,19 +12014,6 @@
       "url": "https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=137953"
     },
     {
-      "id": "8a94ae6a-5ced-4618-a73b-d0172bb34a80",
-      "title": "(Spring Internship) AI Application Intern, 2027",
-      "company": "Logitech",
-      "companyDomain": "logitech.com",
-      "location": "Hsinchu, Taiwan",
-      "locationCountryCode": "TW",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-11-05T15:35:22.474Z",
-      "firstIndexedAt": "2026-11-04T10:21:09.225Z",
-      "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Hsinchu-Taiwan/AI-Application-Intern--2027_148647-1"
-    },
-    {
       "id": "a8d35700-3aca-442e-ae41-72bb47c99eb7",
       "title": "Long Term IT Intern, AI & Power Platform",
       "company": "Novartis",
@@ -12205,7 +12178,7 @@
       "locationCountryCode": "NL",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-21T22:40:55.976Z",
+      "postedAt": "2026-12-21T13:55:35.079Z",
       "firstIndexedAt": "2026-11-02T14:35:33.776Z",
       "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/XMLNAME---Data---AI---Data-Science-ML-Engineering-Graduation-Internship-_R00368686"
     },
@@ -12223,19 +12196,6 @@
       "url": "https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Site-Reliability-Engineering_R273165"
     },
     {
-      "id": "4768bc45-8f20-42b5-a068-850a9a45b1fe",
-      "title": "(Spring Internship) AI Automation Test Intern Engineer, 2027",
-      "company": "Logitech",
-      "companyDomain": "logitech.com",
-      "location": "Hsinchu, Taiwan",
-      "locationCountryCode": "TW",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-11-05T15:35:22.470Z",
-      "firstIndexedAt": "2026-10-31T19:21:04.537Z",
-      "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Hsinchu-Taiwan/AI-Automation-Test-Intern-Engineer_148639"
-    },
-    {
       "id": "1f77f7fb-c311-43c6-b04c-32511b132bc9",
       "title": "Internship - Software Engineer (Back, Fullstack)",
       "company": "Pigment",
@@ -12247,19 +12207,6 @@
       "postedAt": "2025-09-19T13:40:22.375Z",
       "firstIndexedAt": "2026-10-31T12:15:27.524Z",
       "url": "https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a"
-    },
-    {
-      "id": "9bed06aa-210e-426a-93e2-bdf78c8dfdf9",
-      "title": "Data Scientist Internship",
-      "company": "Pigment",
-      "companyDomain": "pigment.com",
-      "location": "Paris",
-      "locationCountryCode": "FR",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2025-10-16T07:16:48.304Z",
-      "firstIndexedAt": "2026-10-31T12:15:27.524Z",
-      "url": "https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf"
     },
     {
       "id": "d10b1261-8b0f-49d6-aacc-d5fc1bdcf6c9",
@@ -12335,7 +12282,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-09T17:31:46.429Z",
+      "postedAt": "2026-12-09T17:47:34.215Z",
       "firstIndexedAt": "2026-10-30T08:36:26.225Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Singapore/Hardware-Engineer-Intern---Bachelor-s-Degree_2603825"
     },
@@ -12504,7 +12451,7 @@
       "locationCountryCode": "IT",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-02T16:55:37.113Z",
+      "postedAt": "2026-12-03T07:34:31.123Z",
       "firstIndexedAt": "2026-10-29T02:49:10.376Z",
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977"
     },
@@ -12873,19 +12820,6 @@
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/System-Software-Engineer-Intern--Embedded---2027_JR2028298"
     },
     {
-      "id": "05d83918-aa67-449e-b842-048fffdcf9f0",
-      "title": "Intern Integration of AI Agents in Vehicle Systems (f/m/x)",
-      "company": "BMW AG",
-      "companyDomain": "bmw.com",
-      "location": null,
-      "locationCountryCode": "DE",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": null,
-      "firstIndexedAt": "2026-10-23T18:15:36.236Z",
-      "url": "https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=180706"
-    },
-    {
       "id": "7233fcbf-e98d-42cd-bc99-17fc127e0616",
       "title": "Graduation/Internship: AI Process Optimization in Engineering",
       "company": "Vanderlande",
@@ -12962,19 +12896,6 @@
       "postedAt": "2026-10-23T10:49:59.949Z",
       "firstIndexedAt": "2026-10-23T12:02:35.509Z",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157442289-ai-manufacturing-engineer-curricular-internship-m-f-d-?oga=true"
-    },
-    {
-      "id": "4053e9cd-e455-4fa6-ac78-7c58d71f950c",
-      "title": "DevSecOps Engineer - Final year Internship - Stage PFE",
-      "company": "Escape",
-      "companyDomain": "escape.tech",
-      "location": "Paris Office",
-      "locationCountryCode": "FR",
-      "remoteType": "hybrid",
-      "globalRemote": false,
-      "postedAt": "2026-10-21T11:29:53.881Z",
-      "firstIndexedAt": "2026-10-23T08:31:05.167Z",
-      "url": "https://jobs.ashbyhq.com/Escape/07b934bc-7468-4a04-ac8f-385f4e9f4c46"
     },
     {
       "id": "20c03b16-6fd9-4b21-8349-d5b0dbf6b531",
@@ -13102,7 +13023,7 @@
       "locationCountryCode": "CA",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-10T16:55:37.112Z",
+      "postedAt": "2026-12-11T07:34:31.122Z",
       "firstIndexedAt": "2026-10-22T11:22:10.419Z",
       "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1"
     },
@@ -13118,19 +13039,6 @@
       "postedAt": "2026-10-22T06:16:03.258Z",
       "firstIndexedAt": "2026-10-22T11:15:32.756Z",
       "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157041948-aip-intern-software-quality-assurance-track?oga=true"
-    },
-    {
-      "id": "20842dbd-e8c4-4f10-9ff0-82df10868426",
-      "title": "Nanofabrication AOI software Intern M/F",
-      "company": "Alice Bob",
-      "companyDomain": "alice-bob.com",
-      "location": "Aubervilliers",
-      "locationCountryCode": "FR",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-10-20T09:16:11.626Z",
-      "firstIndexedAt": "2026-10-22T09:15:19.033Z",
-      "url": "https://jobs.lever.co/alice-bob/e291b0c7-adb2-4ac7-8f51-59d650be431c"
     },
     {
       "id": "02e821a1-fb2a-40c3-9955-2025895f1f69",
@@ -13726,7 +13634,7 @@
       "locationCountryCode": "RU",
       "remoteType": "hybrid",
       "globalRemote": false,
-      "postedAt": "2026-12-08T09:38:38.836Z",
+      "postedAt": "2026-12-08T09:52:49.694Z",
       "firstIndexedAt": "2026-10-14T10:36:01.226Z",
       "url": "https://pg.wd5.myworkdayjobs.com/1000/job/Moscow/IT-Internship-Program--Analytics---Data-Engineering_R000160982"
     },
@@ -13882,7 +13790,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:40:44.431Z",
+      "postedAt": "2026-12-14T12:55:28.086Z",
       "firstIndexedAt": "2026-10-13T04:48:32.683Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/DRAM-Product-Engineer-Yield---Quality--Intern-_JR112997-1"
     },
@@ -14168,7 +14076,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-07T12:40:44.432Z",
+      "postedAt": "2026-12-07T12:55:28.087Z",
       "firstIndexedAt": "2026-10-08T14:11:18.090Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---HVM-PEE-Photo--AI-_JR112979"
     },
@@ -14207,7 +14115,7 @@
       "locationCountryCode": "GR",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-12-11T17:31:46.429Z",
+      "postedAt": "2026-12-11T17:47:34.215Z",
       "firstIndexedAt": "2026-10-08T13:09:30.301Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Thessaloniki-Greece/Photonics-Design-and-Test_2603864"
     },
@@ -14727,7 +14635,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-11T12:40:44.431Z",
+      "postedAt": "2026-12-11T12:55:28.086Z",
       "firstIndexedAt": "2026-10-06T19:10:34.629Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern--PIE-RAM--Agentic-AI-_JR112779"
     },
@@ -14948,7 +14856,7 @@
       "locationCountryCode": "ES",
       "remoteType": "remote",
       "globalRemote": false,
-      "postedAt": "2026-11-27T23:31:34.284Z",
+      "postedAt": "2026-11-27T23:45:43.865Z",
       "firstIndexedAt": "2026-10-03T10:31:16.054Z",
       "url": "https://papernest.wd502.myworkdayjobs.com/external_careers_global/job/Barcelona/Data-Analyst_JR100024-3"
     },
@@ -15221,7 +15129,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-18T17:31:46.429Z",
+      "postedAt": "2026-12-18T17:47:34.215Z",
       "firstIndexedAt": "2026-09-30T18:09:57.620Z",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Singapore/Business-Planning-System-Analyst-Intern---Bachelor-s-Degree_2603816"
     },
@@ -15533,7 +15441,7 @@
       "locationCountryCode": "MX",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-14T15:52:15.147Z",
+      "postedAt": "2026-12-14T18:49:51.646Z",
       "firstIndexedAt": "2026-09-26T00:31:55.735Z",
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Apodaca-Nuevo-Len-Mexico/Product-Engineering-Internship_JR00047853"
     },
@@ -16435,6 +16343,19 @@
       "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Bli-med-p-vrt-Summer-Internship-2027-i-Design-_R00349987"
     },
     {
+      "id": "3c618db9-f20a-4443-9f26-fa18152867bd",
+      "title": "Intern Product Designer (AI Prototyping) (Talent Pool)",
+      "company": "Masterborn 2",
+      "companyDomain": "masterborn.com",
+      "location": "Wrocław",
+      "locationCountryCode": "PL",
+      "remoteType": "hybrid",
+      "globalRemote": false,
+      "postedAt": "2026-09-10T16:02:22.902Z",
+      "firstIndexedAt": "2026-09-12T00:00:48.837Z",
+      "url": "https://jobs.lever.co/masterborn-2/452e0679-85a2-40cd-96a8-ed77d0068ea2"
+    },
+    {
       "id": "e47e16f3-eca0-4665-bc8b-470a47763afb",
       "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
       "company": "Amazon",
@@ -16690,7 +16611,7 @@
       "locationCountryCode": "CN",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-01T17:41:54.118Z",
+      "postedAt": "2026-12-01T17:54:55.908Z",
       "firstIndexedAt": "2026-09-09T03:47:03.127Z",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/China-Shanghai/Physical-Design-Intern--VLSI---2027_JR2025022-1"
     },
@@ -16981,19 +16902,6 @@
       "url": "https://huaweicanada.recruitee.com/o/co-op-engineer-computer-network-for-ai"
     },
     {
-      "id": "55346904-c622-47aa-8b72-28dbd886ac39",
-      "title": "Intern Architect",
-      "company": "Stantec",
-      "companyDomain": "stantec.com",
-      "location": "Whitehorse, YT, Canada",
-      "locationCountryCode": "CA",
-      "remoteType": "onsite",
-      "globalRemote": false,
-      "postedAt": "2026-09-02T17:50:50.000Z",
-      "firstIndexedAt": "2026-09-03T01:31:39.481Z",
-      "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007540"
-    },
-    {
       "id": "57438b53-8283-4bfa-8321-fc50453383a9",
       "title": "Product Development Engineering Co-op",
       "company": "Danaher",
@@ -17099,7 +17007,7 @@
     },
     {
       "id": "c6605801-14a0-410c-b71d-4a405de9295d",
-      "title": "Intern Product Owner - Join our Product Squad!",
+      "title": "Intern Product Owner (Talent Pool)",
       "company": "Masterborn 2",
       "companyDomain": "masterborn.com",
       "location": "Remote",
@@ -17184,7 +17092,7 @@
       "locationCountryCode": "SG",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-17T12:40:44.429Z",
+      "postedAt": "2026-12-17T12:55:28.085Z",
       "firstIndexedAt": "2026-08-26T07:09:04.062Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---Product-Development-Engineer_JR108915"
     },
@@ -17431,7 +17339,7 @@
       "locationCountryCode": "MX",
       "remoteType": "onsite",
       "globalRemote": false,
-      "postedAt": "2026-12-10T09:38:38.802Z",
+      "postedAt": "2026-12-10T09:52:49.694Z",
       "firstIndexedAt": "2026-08-21T04:21:00.850Z",
       "url": "https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Business-Intelligence---Data-Analysis-Internship---Interlomas_R000157317"
     },
@@ -17613,7 +17521,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:40:44.431Z",
+      "postedAt": "2026-12-14T12:55:28.086Z",
       "firstIndexedAt": "2026-08-18T22:55:09.820Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/DRAM-Design-Engineer--Intern-_JR108061"
     },
@@ -17626,7 +17534,7 @@
       "locationCountryCode": "MX",
       "remoteType": null,
       "globalRemote": false,
-      "postedAt": "2026-12-14T12:40:44.431Z",
+      "postedAt": "2026-12-14T12:55:28.086Z",
       "firstIndexedAt": "2026-08-18T22:55:09.820Z",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Verification-Engineer-Intern_JR107487"
     },

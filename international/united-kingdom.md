@@ -2,11 +2,11 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**96 currently open roles** · Updated **2026-12-26**
+**97 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-64) · 64 roles
+- [Engineering](#engineering-65) · 65 roles
 - [Data Science](#data-science-18) · 18 roles
 - [Security](#security-5) · 5 roles
 - [Product](#product-5) · 5 roles
@@ -14,25 +14,26 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (64)
+### Engineering (65)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Seagate Technology** | [Infrastructure and DevOps Engineer - Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15233) | — |  | 3d |
-| **Seagate Technology** | [IT Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15653) | — |  | 3d |
-| **Oracle** | [Cloud Service Centre Site Reliability Developer Intern](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354955) | READING, United Kingdom |  | 5d |
-| **Apple** | [Software Engineer Intern – AI & Data Platforms (AiDP), London](https://jobs.apple.com/en-us/details/200699899/software-engineer-intern-ai-data-platforms-aidp-london?team=SFTWR) | London |  | 7d |
-| **Motorola Solutions** | [C# Developer - Intern Placement 12 Months - Summer 27](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541) | Glasgow, UK (ZUK118) (Hybrid) |  | 7d |
-| **Gresearch** | [Architecture and Innovation Software Engineering Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891) | London, UK |  | 8d |
-| **Cambridge Consultants** | [RF Engineering Internship – Defence & Security - 12 months (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101) | United Kingdom |  | 13d |
-| **Ciena** | [Software Engineering Internship (Summer 2027)](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) | UK- Edinburgh - 19A Canning St |  | 15d |
-| **Woven by Toyota** | [Software Engineer, Data Search (Internship)](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) | London |  | 18d |
-| **SAS** | [AI and Analytics Intern-Telco/Utilities - CareerStart@SAS 2027](https://globalcareers-sas.icims.com/jobs/43373/ai-and-analytics--intern-telco-utilities---careerstart%40sas-2027/job) | Marlow, UK (Hybrid) |  | 23d |
-| **SAS** | [Cloud Architecture Intern \| CareerStart Internship Program 2027](https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job) | Marlow, UK (Hybrid) |  | 25d |
-| **Quberesearchandtechnologies** | [2027 – Placement Year Internship, Networks Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) | London |  | 25d |
-| **Semtech** | [Product Engineer Internship (University Placement Year 2027)](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724) | GBR - Bristol |  | 28d |
-| **Pqshield** | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred (Hybrid) |  | 29d |
-| **Pqshield** | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford preferred |  | 29d |
+| **Hadean** | [Software Engineer Intern (2027 Start) - London](https://hadean.teamtailor.com/jobs/8660838-software-engineer-intern-2027-start-london) | London, United Kingdom |  | 0d |
+| **Seagate Technology** | [Infrastructure and DevOps Engineer - Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15233) | — |  | 4d |
+| **Seagate Technology** | [IT Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15653) | — |  | 4d |
+| **Oracle** | [Cloud Service Centre Site Reliability Developer Intern](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354955) | READING, United Kingdom |  | 6d |
+| **Apple** | [Software Engineer Intern – AI & Data Platforms (AiDP), London](https://jobs.apple.com/en-us/details/200699899/software-engineer-intern-ai-data-platforms-aidp-london?team=SFTWR) | London |  | 8d |
+| **Motorola Solutions** | [C# Developer - Intern Placement 12 Months - Summer 27](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541) | Glasgow, UK (ZUK118) (Hybrid) |  | 8d |
+| **Gresearch** | [Architecture and Innovation Software Engineering Internship](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891) | London, UK |  | 9d |
+| **Cambridge Consultants** | [RF Engineering Internship – Defence & Security - 12 months (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101) | United Kingdom |  | 14d |
+| **Ciena** | [Software Engineering Internship (Summer 2027)](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) | UK- Edinburgh - 19A Canning St |  | 16d |
+| **Woven by Toyota** | [Software Engineer, Data Search (Internship)](https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587) | London |  | 19d |
+| **SAS** | [AI and Analytics Intern-Telco/Utilities - CareerStart@SAS 2027](https://globalcareers-sas.icims.com/jobs/43373/ai-and-analytics--intern-telco-utilities---careerstart%40sas-2027/job) | Marlow, UK (Hybrid) |  | 24d |
+| **SAS** | [Cloud Architecture Intern \| CareerStart Internship Program 2027](https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job) | Marlow, UK (Hybrid) |  | 26d |
+| **Quberesearchandtechnologies** | [2027 – Placement Year Internship, Networks Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) | London |  | 26d |
+| **Semtech** | [Product Engineer Internship (University Placement Year 2027)](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724) | GBR - Bristol |  | 29d |
+| **Pqshield** | [Internship - Hardware Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford preferred (Hybrid) |  | 1mo |
+| **Pqshield** | [Internship - Software Engineer (Placement Year 2027)](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford preferred |  | 1mo |
 | **TTP** | [Summer Internship - Cyber / AI Consultant - 2027](https://jobs.smartrecruiters.com/TTP1/744000153148930-summer-internship-cyber-ai-consultant-2027?oga=true) | Melbourn, England, United Kingdom |  | 1mo |
 | **Keysight** | [Hardware Engineering Intern](https://jobs.keysight.com/jobs/58027?lang=en-us) | Paignton, United Kingdom |  | 1mo |
 | **Cambridge Consultants** | [Software Engineering Internship - Healthcare (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971704101) | United Kingdom |  | 1mo |
@@ -87,15 +88,15 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Affinity Water** | [Summer 2027 Internship Programme - Customer Processing](https://www.affinitywatercareers.co.uk/jobs/8878970-summer-2027-internship-programme-customer-processing) | Hatfield, United Kingdom | $34K | 2d |
-| **Affinity Water** | [Summer 2027 Internship Programme - Quality Assurance](https://www.affinitywatercareers.co.uk/jobs/8879018-summer-2027-internship-programme-quality-assurance) | Hatfield, United Kingdom | $34K | 2d |
-| **Seagate Technology** | [AI Machine Learning Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15647) | — |  | 3d |
-| **Lubrizol** | [Data Scientist Intern (PhD level)](https://career4.successfactors.com/careers?company=Lubrizolprod&career_ns=job_listing&career_job_req_id=100444) | Hazelwood, Derby, United Kingdom |  | 4d |
-| **Affinity Water** | [Summer 2027 Internship Programme - Quality Assurance](https://affinitywater.teamtailor.com/jobs/8879018-summer-2027-internship-programme-quality-assurance) | Tamblin Way Hatfield, AL10 United Kingdom | $34K | 9d |
-| **Barclays** | [2027 Customer and Digital - Data Science Summer Internship Programme Lo…](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301) | Canary Wharf, 1 Churchill Place |  | 11d |
-| **Newmark** | [Real Estate Data Analyst - Internship Programme 2027](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889) | London, Greater London, United Kingdom |  | 14d |
-| **Jj** | [Summer Intern - AI/ML](https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002) | Remote (Tempo Maidenhead, Berkshire, United Kin…) |  | 22d |
-| **SAS** | [CareerStart 2027 -AI and Analytics intern](https://globalcareers-sas.icims.com/jobs/43372/careerstart-2027--ai-and-analytics-intern/job) | Marlow, UK (Hybrid) |  | 23d |
+| **Affinity Water** | [Summer 2027 Internship Programme - Customer Processing](https://www.affinitywatercareers.co.uk/jobs/8878970-summer-2027-internship-programme-customer-processing) | Hatfield, United Kingdom | $34K | 3d |
+| **Affinity Water** | [Summer 2027 Internship Programme - Quality Assurance](https://www.affinitywatercareers.co.uk/jobs/8879018-summer-2027-internship-programme-quality-assurance) | Hatfield, United Kingdom | $34K | 3d |
+| **Seagate Technology** | [AI Machine Learning Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15647) | — |  | 4d |
+| **Lubrizol** | [Data Scientist Intern (PhD level)](https://career4.successfactors.com/careers?company=Lubrizolprod&career_ns=job_listing&career_job_req_id=100444) | Hazelwood, Derby, United Kingdom |  | 5d |
+| **Affinity Water** | [Summer 2027 Internship Programme - Quality Assurance](https://affinitywater.teamtailor.com/jobs/8879018-summer-2027-internship-programme-quality-assurance) | Tamblin Way Hatfield, AL10 United Kingdom | $34K | 10d |
+| **Barclays** | [2027 Customer and Digital - Data Science Summer Internship Programme Lo…](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301) | Canary Wharf, 1 Churchill Place |  | 12d |
+| **Newmark** | [Real Estate Data Analyst - Internship Programme 2027](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889) | London, Greater London, United Kingdom |  | 15d |
+| **Jj** | [Summer Intern - AI/ML](https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002) | Remote (Tempo Maidenhead, Berkshire, United Kin…) |  | 23d |
+| **SAS** | [CareerStart 2027 -AI and Analytics intern](https://globalcareers-sas.icims.com/jobs/43372/careerstart-2027--ai-and-analytics-intern/job) | Marlow, UK (Hybrid) |  | 24d |
 | **Zable** | [Credit Analyst Intern (June 2027)](https://jobs.ashbyhq.com/Zable/a2214edc-39e3-4c70-8a09-875bb991062f) | London (Hybrid) | $66K | 1mo |
 | **Ncratleos** | [Data Analytics Intern - Media Handling](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Hardware-Engineer-Internship_R1155210) | DUNDEE, GBR |  | 1mo |
 | **Addepar1** | [Portfolio Data Analyst Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) | Edinburgh, UK |  | 1mo |
@@ -110,7 +111,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Seagate Technology** | [Identity and Access Management (IAM) Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15497) | — |  | 3d |
+| **Seagate Technology** | [Identity and Access Management (IAM) Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15497) | — |  | 4d |
 | **PA Consulting** | [2027 Summer Internship - Digital (Digital Trust & Cyber Security) - Lon…](https://jobs.smartrecruiters.com/PAConsulting/744000163421819-2027-summer-internship-digital-digital-trust-cyber-security-london?oga=true) | London, , United Kingdom (Hybrid) |  | 1mo |
 | **Tencent** | [Cyber Security Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Cyber-Security-Intern_R108126) | United Kingdom-London |  | 3mo |
 | **Quberesearchandtechnologies** | [2027 Internship – Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002) | London, Paris |  | 3mo |
@@ -120,7 +121,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Travelport** | [Product Intern](https://ejzg.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2814) | LANGLEY, BERKSHIRE, United Kingdom (Hybrid) |  | 3d |
+| **Travelport** | [Product Intern](https://ejzg.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2814) | LANGLEY, BERKSHIRE, United Kingdom (Hybrid) |  | 4d |
 | **NBCUniversal** | [Product Management UX Intern (Hayu)](https://jobs.smartrecruiters.com/NBCUniversal3/744000159681142-product-management-ux-intern-hayu-?oga=true) | London, , United Kingdom (Hybrid) |  | 1mo |
 | **Cloudflare** | [Product Manager Intern (2027) - London, UK](https://boards.greenhouse.io/cloudflare/jobs/8328914?gh_jid=8328914) | In-Office |  | 1mo |
 | **Clearwater Analytics** | [Technical Product Management Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---London/Technical-Product-Management-Intern_R12197) | Office - London |  | 3mo |
@@ -130,7 +131,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **NBCUniversal** | [Creative Intern](https://jobs.smartrecruiters.com/nbcuniversal3/744000168887149) | St. Giles High Street,1 Central St. Giles, … (Hybrid) |  | 0d |
+| **NBCUniversal** | [Creative Intern](https://jobs.smartrecruiters.com/nbcuniversal3/744000168887149) | St. Giles High Street,1 Central St. Giles, … (Hybrid) |  | 1d |
 | **Cambridge Consultants** | [Industrial Design Internship (2027 start)](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4970056101) | United Kingdom |  | 1mo |
 | **Prophet** | [Design Intern](https://job-boards.greenhouse.io/prophet/jobs/4297897005) | London (Hybrid) |  | 1mo |
 | **Palantir** | [Product Designer, Internship](https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63) | London, United Kingdom (Hybrid) |  | 4mo |

@@ -2,41 +2,42 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**73 currently open roles** · Updated **2026-12-26**
+**74 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-48) · 48 roles
+- [Engineering](#engineering-49) · 49 roles
 - [Data Science](#data-science-14) · 14 roles
 - [Design](#design-6) · 6 roles
 - [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (48)
+### Engineering (49)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Bybit** | [Backend Engineering Intern - Golang/Java](https://job-boards.eu.greenhouse.io/bybit/jobs/5088792101) | Hong Kong SAR; Kuala Lumpur, Malaysia |  | 1d |
-| **The NETS Group** | [Software Developer Intern](https://career10.successfactors.com/careers?company=NETS&career_ns=job_listing&career_job_req_id=1630) | JKG Tower, Malaysia |  | 1d |
-| **The NETS Group** | [Software Tester Intern](https://career10.successfactors.com/careers?company=NETS&career_ns=job_listing&career_job_req_id=1629) | JKG Tower, Malaysia |  | 1d |
-| **Upgrowthhr** | [IT Internship](https://upgrowthhr.teamtailor.com/jobs/7542003-it-internship) | Kuala Lumpur, MY |  | 3d |
-| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Site Reliability Engineer In…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Site-Reliability-Engineer-Intern--International-Services_R108531) | Malaysia-Kuala Lumpur |  | 3d |
-| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Solution Architect Intern, A…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Solution-Architect-Intern--AI-native-products_R108529) | Malaysia-Kuala Lumpur |  | 3d |
-| **Seagate Technology** | [GFIT Intern, AI Software Development](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15127) | — |  | 3d |
-| **Altera** | [FPGA IP Logic Design Engineer Intern](https://altera.wd1.myworkdayjobs.com/Altera/job/Penang-15-Penang-Malaysia/FPGA-IP-Logic-Design-Engineer-Intern_R03596) | Penang 15, Penang, Malaysia |  | 3d |
-| **TE Connectivity** | [R&D/PRODUCT DVL INTERN](https://career8.successfactors.com/careers?company=TEConnect&career_ns=job_listing&career_job_req_id=162580) | Malaysia |  | 4d |
-| **Bybit** | [Database Reliability Engineer Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) | Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur… |  | 8d |
-| **Bybit** | [Infrastructure Operations Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101) | Hong Kong SAR; Kuala Lumpur, Malaysia |  | 8d |
-| **Bybit** | [Java Backend Development Intern - Monitoring Platform](https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101) | Hong Kong SAR; Kuala Lumpur, Malaysia |  | 8d |
-| **Roche** | [Gen AI & Knowledge Systems Intern (Lab Digitalization)](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Gen-AI---Knowledge-Systems-Intern--Lab-Digitalization-_202612-132355) | Petaling Jaya |  | 10d |
-| **Western Digital** | [Intern, Firmware Engineering](https://jobs.smartrecruiters.com/WesternDigital/744000167364669-intern-firmware-engineering?oga=true) | Petaling Jaya, Selangor, Malaysia |  | 10d |
-| **Materialise** | [Software Test Engineer (Internship)](https://materialise.wd103.myworkdayjobs.com/Materialise_Jobs/job/Kuala-Lumpur/Software-Test-Engineer--Internship-_JR104814) | Kuala Lumpur (Hybrid) |  | 15d |
-| **Keysight** | [Firmware Engineering Intern](https://jobs.keysight.com/jobs/60105?lang=en-us) | Penang, Malaysia |  | 23d |
-| **Amazon** | [Data Center Engineering Operations Intern, AWS Infrastructure Operations](https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations) | MY, 15, Kuala Lumpur |  | 24d |
-| **Micron** | [Intern - NAND Product Engineering](https://micron.wd1.myworkdayjobs.com/External/job/Penang-Malaysia---Grande/Intern---NAND-Product-Engineering_JR118148) | Penang, Malaysia - Grande |  | 25d |
-| **Fuku** | [IT & Digital Internship](https://apply.workable.com/fuku/j/C1F724018B/) | Kuala Lumpur, Federal Territory of Kuala Lu… |  | 29d |
-| **PETRONAS** | [Internship 2027 for Program Phoenix, PETRONAS Digital Sdn. Bhd., Projec…](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/29803) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 29d |
+| **Dell Technologies** | [Manufacturing IT Engineer Intern](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/D11418) | Bukit Mertajam, Pulau Pinang, Malaysia |  | 0d |
+| **Bybit** | [Backend Engineering Intern - Golang/Java](https://job-boards.eu.greenhouse.io/bybit/jobs/5088792101) | Hong Kong SAR; Kuala Lumpur, Malaysia |  | 2d |
+| **The NETS Group** | [Software Developer Intern](https://career10.successfactors.com/careers?company=NETS&career_ns=job_listing&career_job_req_id=1630) | JKG Tower, Malaysia |  | 2d |
+| **The NETS Group** | [Software Tester Intern](https://career10.successfactors.com/careers?company=NETS&career_ns=job_listing&career_job_req_id=1629) | JKG Tower, Malaysia |  | 2d |
+| **Upgrowthhr** | [IT Internship](https://upgrowthhr.teamtailor.com/jobs/7542003-it-internship) | Kuala Lumpur, MY |  | 4d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Site Reliability Engineer In…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Site-Reliability-Engineer-Intern--International-Services_R108531) | Malaysia-Kuala Lumpur |  | 4d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Solution Architect Intern, A…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Solution-Architect-Intern--AI-native-products_R108529) | Malaysia-Kuala Lumpur |  | 4d |
+| **Seagate Technology** | [GFIT Intern, AI Software Development](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15127) | — |  | 4d |
+| **Altera** | [FPGA IP Logic Design Engineer Intern](https://altera.wd1.myworkdayjobs.com/Altera/job/Penang-15-Penang-Malaysia/FPGA-IP-Logic-Design-Engineer-Intern_R03596) | Penang 15, Penang, Malaysia |  | 4d |
+| **TE Connectivity** | [R&D/PRODUCT DVL INTERN](https://career8.successfactors.com/careers?company=TEConnect&career_ns=job_listing&career_job_req_id=162580) | Malaysia |  | 5d |
+| **Bybit** | [Database Reliability Engineer Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) | Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur… |  | 9d |
+| **Bybit** | [Infrastructure Operations Intern](https://job-boards.eu.greenhouse.io/bybit/jobs/5084233101) | Hong Kong SAR; Kuala Lumpur, Malaysia |  | 9d |
+| **Bybit** | [Java Backend Development Intern - Monitoring Platform](https://job-boards.eu.greenhouse.io/bybit/jobs/5083488101) | Hong Kong SAR; Kuala Lumpur, Malaysia |  | 9d |
+| **Roche** | [Gen AI & Knowledge Systems Intern (Lab Digitalization)](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Gen-AI---Knowledge-Systems-Intern--Lab-Digitalization-_202612-132355) | Petaling Jaya |  | 11d |
+| **Western Digital** | [Intern, Firmware Engineering](https://jobs.smartrecruiters.com/WesternDigital/744000167364669-intern-firmware-engineering?oga=true) | Petaling Jaya, Selangor, Malaysia |  | 11d |
+| **Materialise** | [Software Test Engineer (Internship)](https://materialise.wd103.myworkdayjobs.com/Materialise_Jobs/job/Kuala-Lumpur/Software-Test-Engineer--Internship-_JR104814) | Kuala Lumpur (Hybrid) |  | 16d |
+| **Keysight** | [Firmware Engineering Intern](https://jobs.keysight.com/jobs/60105?lang=en-us) | Penang, Malaysia |  | 24d |
+| **Amazon** | [Data Center Engineering Operations Intern, AWS Infrastructure Operations](https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations) | MY, 15, Kuala Lumpur |  | 25d |
+| **Micron** | [Intern - NAND Product Engineering](https://micron.wd1.myworkdayjobs.com/External/job/Penang-Malaysia---Grande/Intern---NAND-Product-Engineering_JR118148) | Penang, Malaysia - Grande |  | 26d |
+| **Fuku** | [IT & Digital Internship](https://apply.workable.com/fuku/j/C1F724018B/) | Kuala Lumpur, Federal Territory of Kuala Lu… |  | 1mo |
+| **PETRONAS** | [Internship 2027 for Program Phoenix, PETRONAS Digital Sdn. Bhd., Projec…](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/29803) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 1mo |
 | **Ninja Van** | [Internship (IT)](https://jobs.lever.co/ninjavan/134f70fa-94ec-4028-80ad-6e240e3c9802) | Subang Jaya, Selangor, Malaysia |  | 1mo |
 | **Jabil Circuit** | [IT Intern - Computer Science/Software](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Penang/IT-Intern---Computer-Science-Software_J2473400) | Penang |  | 1mo |
 | **Rytbank** | [Fullstack Engineer Intern (Enterprise Engineering)](https://rytbank.wd3.myworkdayjobs.com/External_Career/job/Kuala-Lumpur/Fullstack-Engineer-Intern--Enterprise-Engineering-_JR00000677) | Kuala Lumpur |  | 1mo |
@@ -70,15 +71,15 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Gamuda** | [Intern](https://career44.sapsf.com/careers?company=gamudaberh&career_ns=job_listing&career_job_req_id=13061) | Malaysia |  | 0d |
-| **Global Campus** | [Intern - Risk Services, Data & Analytics (D&A)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Kuala-Lumpur/Intern---Risk-Services--Data---Analytics--D-A-_782113WD) | Kuala Lumpur |  | 3d |
-| **PETRONAS** | [Internship 2027 for PETRONAS Carigali Sdn. Bhd., Upstream, (Bachelor's …](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/31608) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 3d |
-| **PETRONAS** | [Intern for HSE Operations (Media & Analytic)](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/31565) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 4d |
-| **Lam Research** | [Business Function Intern 1 (IT/Data Analytics/Business Analytics/Comput…](https://career4.successfactors.com/careers?company=LAM&career_ns=job_listing&career_job_req_id=206003) | Malaysia (Hybrid) |  | 4d |
-| **Prudential** | [PBTB \| Intern, Data Engineer](https://prudential.wd3.myworkdayjobs.com/prudential/job/Kuala-Lumpur-Takaful/PBTB---Intern--Data-Engineer_26120326) | Kuala Lumpur (Takaful) |  | 8d |
-| **Delivery Hero** | [Intern, QC Analytics](https://jobs.smartrecruiters.com/DeliveryHero/744000166373469-intern-qc-analytics?oga=true) | Kuala Lumpur, , Malaysia |  | 16d |
-| **DXC Technology** | [Business Intelligence (BI) Intern - 2027](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Business-Intelligence--BI--Intern---2027_51590965) | MYS - PETALING JAYA (Hybrid) |  | 22d |
-| **PETRONAS** | [Internship for Analytic Adoption & Change Management PDB in KLCC](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/31440) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 25d |
+| **Gamuda** | [Intern](https://career44.sapsf.com/careers?company=gamudaberh&career_ns=job_listing&career_job_req_id=13061) | Malaysia |  | 1d |
+| **Global Campus** | [Intern - Risk Services, Data & Analytics (D&A)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Kuala-Lumpur/Intern---Risk-Services--Data---Analytics--D-A-_782113WD) | Kuala Lumpur |  | 4d |
+| **PETRONAS** | [Internship 2027 for PETRONAS Carigali Sdn. Bhd., Upstream, (Bachelor's …](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/31608) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 4d |
+| **PETRONAS** | [Intern for HSE Operations (Media & Analytic)](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/31565) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 5d |
+| **Lam Research** | [Business Function Intern 1 (IT/Data Analytics/Business Analytics/Comput…](https://career4.successfactors.com/careers?company=LAM&career_ns=job_listing&career_job_req_id=206003) | Malaysia (Hybrid) |  | 5d |
+| **Prudential** | [PBTB \| Intern, Data Engineer](https://prudential.wd3.myworkdayjobs.com/prudential/job/Kuala-Lumpur-Takaful/PBTB---Intern--Data-Engineer_26120326) | Kuala Lumpur (Takaful) |  | 9d |
+| **Delivery Hero** | [Intern, QC Analytics](https://jobs.smartrecruiters.com/DeliveryHero/744000166373469-intern-qc-analytics?oga=true) | Kuala Lumpur, , Malaysia |  | 17d |
+| **DXC Technology** | [Business Intelligence (BI) Intern - 2027](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Business-Intelligence--BI--Intern---2027_51590965) | MYS - PETALING JAYA (Hybrid) |  | 23d |
+| **PETRONAS** | [Internship for Analytic Adoption & Change Management PDB in KLCC](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/31440) | Wilayah Persekutuan Kuala Lumpur, Malaysia |  | 26d |
 | **Global Campus** | [Intern - Assurance (Data CoE) (March 2027 Intake)](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Kuala-Lumpur/Intern---Assurance--Data-CoE---March-2027-Intake-_771803WD) | Kuala Lumpur |  | 1mo |
 | **PETRONAS** | [Internship for Science Computer, IT and Data Scientist](https://epuc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/27952) | Melaka, Malaysia |  | 3mo |
 | **Zurich Insurance** | [Data Science & AI Internship](https://career2.successfactors.eu/careers?company=SF2013&career_ns=job_listing&career_job_req_id=136253) | Malaysia |  | 4mo |
@@ -89,8 +90,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Upgrowthhr** | [Designer Internship](https://upgrowthhr.teamtailor.com/jobs/7542057-designer-internship) | Kuala Lumpur, MY |  | 3d |
-| **Upgrowthhr** | [Branding and Creative (Design) Internship](https://upgrowthhr.teamtailor.com/jobs/8336899-branding-and-creative-design-internship) | Kuala Lumpur, MY |  | 3d |
+| **Upgrowthhr** | [Designer Internship](https://upgrowthhr.teamtailor.com/jobs/7542057-designer-internship) | Kuala Lumpur, MY |  | 4d |
+| **Upgrowthhr** | [Branding and Creative (Design) Internship](https://upgrowthhr.teamtailor.com/jobs/8336899-branding-and-creative-design-internship) | Kuala Lumpur, MY |  | 4d |
 | **AnyMind Group** | [Graphic Design Intern](https://anymindgroup.com/career/job/5611516?gh_jid=5611516) | Kuala Lumpur |  | 1mo |
 | **Ninja Van** | [Internship, Creative (Marketing)](https://jobs.lever.co/ninjavan/baed2108-7b88-4538-b748-b8d1c0c837c6) | Subang Jaya, Selangor, Malaysia |  | 1mo |
 | **Astro** | [AI Creative Intern](https://astro.wd3.myworkdayjobs.com/Astro_Careers/job/All-Asia-Broadcast-Centre/AI-Creative-Intern_JR10045-1) | All Asia Broadcast Centre |  | 1mo |
@@ -100,9 +101,9 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Product Solution Architect I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Data---AI_R108528) | Malaysia-Kuala Lumpur |  | 3d |
-| **Sandoz** | [Portfolio & Launch Intern](https://sandoz.wd103.myworkdayjobs.com/Sandoz_Careers/job/Kuala-Lumpur-Sandoz/Portfolio---Launch-Intern_REQ-10033985) | Kuala Lumpur (Sandoz) |  | 4d |
-| **DXC Technology** | [Cybersecurity Internship - 2027 Intake](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Cybersecurity-Internship---2027-Intake_51591000) | MYS - PETALING JAYA (Hybrid) |  | 22d |
+| **Tencent** | [\[Tencent Cloud 2028 Bright Star Program\] Product Solution Architect I…](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Malaysia-Kuala-Lumpur/XMLNAME--Tencent-Cloud-2028-Bright-Star-Program--Product-Solution-Architect-Intern--Data---AI_R108528) | Malaysia-Kuala Lumpur |  | 4d |
+| **Sandoz** | [Portfolio & Launch Intern](https://sandoz.wd103.myworkdayjobs.com/Sandoz_Careers/job/Kuala-Lumpur-Sandoz/Portfolio---Launch-Intern_REQ-10033985) | Kuala Lumpur (Sandoz) |  | 5d |
+| **DXC Technology** | [Cybersecurity Internship - 2027 Intake](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Cybersecurity-Internship---2027-Intake_51591000) | MYS - PETALING JAYA (Hybrid) |  | 23d |
 | **Ensigninfosecurity** | [Cybersecurity Engineering Internship](https://ensigninfosecurity.wd3.myworkdayjobs.com/Ensign_Careers/job/Malaysia-Selangor/Cybersecurity-Engineering-Internship_JOBREQ-0002253) | Malaysia (Selangor) |  | 2mo |
 | **AIA** | [Intern, Cloud Application Transformation](https://aia.wd3.myworkdayjobs.com/External/job/Kuala-Lumpur-AIA-Digital-Malaysia/Intern---Cloud-Application-Transformation_JR-61493-2) | Kuala Lumpur, AIA Digital+ Malaysia |  | 7mo |
 

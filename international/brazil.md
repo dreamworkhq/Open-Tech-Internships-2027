@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**23 currently open roles** · Updated **2026-12-26**
+**23 currently open roles** · Updated **2026-12-27**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -15,15 +15,15 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Komatsu** | [Software Engineer Intern MTS BR](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=37294) | — |  | 2d |
-| **Komatsu** | [Hardware Technician Intern](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=36945) | — |  | 2d |
-| **Pronto** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/pronto/jobs/8982039002) | Nova Lima, Brazil |  | 14d |
-| **Pronto** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/pronto/jobs/8982042002) | Nova Lima, Brazil |  | 14d |
-| **Cssmerge** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) | Nova Lima, BRA |  | 14d |
-| **Cssmerge** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/cssmerge/jobs/8982043002) | Nova Lima, Brazil |  | 14d |
-| **DocuSign** | [Intern - Cloud Platform Engineer](https://careers.docusign.com/jobs/33929?lang=en-us) | Sao Paulo, São Paulo, Brazil (Hybrid) |  | 15d |
-| **DocuSign** | [Intern - Cloud Platform Engineer](https://hubcareers-docusign.icims.com/jobs/33929/intern---cloud-platform-engineer/job) | Sao Paulo, SP, BR (Hybrid) |  | 15d |
-| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia - MSO |  | 25d |
+| **Komatsu** | [Software Engineer Intern MTS BR](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=37294) | — |  | 3d |
+| **Komatsu** | [Hardware Technician Intern](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=36945) | — |  | 3d |
+| **Pronto** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/pronto/jobs/8982039002) | Nova Lima, Brazil |  | 15d |
+| **Pronto** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/pronto/jobs/8982042002) | Nova Lima, Brazil |  | 15d |
+| **Cssmerge** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) | Nova Lima, BRA |  | 15d |
+| **Cssmerge** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/cssmerge/jobs/8982043002) | Nova Lima, Brazil |  | 15d |
+| **DocuSign** | [Intern - Cloud Platform Engineer](https://careers.docusign.com/jobs/33929?lang=en-us) | Sao Paulo, São Paulo, Brazil (Hybrid) |  | 16d |
+| **DocuSign** | [Intern - Cloud Platform Engineer](https://hubcareers-docusign.icims.com/jobs/33929/intern---cloud-platform-engineer/job) | Sao Paulo, SP, BR (Hybrid) |  | 16d |
+| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia - MSO |  | 26d |
 | **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Sao-Paulo/Cloud-Services-Intern_R-059109) | Sao Paulo |  | 1mo |
 | **Brex** | [Software Engineer, Internship - 2027](https://www.brex.com/careers/8935242002?gh_jid=8935242002) | São Paulo, São Paulo, Brazil (Hybrid) |  | 1mo |
 | **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisit…](https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition) | BR, SP, Sao Paulo |  | 1mo |
