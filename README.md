@@ -2,7 +2,7 @@
 
 Verified-open US software, data, security, product, and design internships linked directly to company career pages, updated daily.
 
-**1845 open internships** · **782 companies** · **16 added in the last 24 hours** · Updated **2026-12-27**
+**1822 open internships** · **771 companies** · **12 added in the last 24 hours** · Updated **2026-12-28**
 
 This list is partial: 1 of its searches reached the public listings API's 1,000-row limit, so some open roles are missing.
 
@@ -15,334 +15,337 @@ Looking beyond technical roles? Browse [Business internships](BUSINESS.md) in fi
 Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, web3, and digital-currency companies worldwide.
 
 
-- [Engineering](#engineering-891) · 891 roles
+- [Engineering](#engineering-879) · 879 roles
 - [Data Science](#data-science-366) · 366 roles
-- [Design](#design-272) · 272 roles
-- [Security](#security-174) · 174 roles
-- [Product](#product-142) · 142 roles
+- [Design](#design-269) · 269 roles
+- [Security](#security-170) · 170 roles
+- [Product](#product-138) · 138 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (891)
+### Engineering (879)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Tri** | [Robotics Intern, Teleoperation and Spatial Computing](https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871) | Cambridge, MA (Hybrid) | $83K–$131K | 0d |
-| **Tri** | [Robotics Intern, Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Los Altos, CA (Hybrid) | $94K–$146K | 0d |
-| **Tri** | [Robotics Intern, Prototyping and Research Operations](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628) | Cambridge, MA (Hybrid) | $83K–$131K | 0d |
-| **Cintas** | [IT Intern - SAP OTC](https://career4.successfactors.com/careers?company=cintasP2&career_ns=job_listing&career_job_req_id=240102) | Ohio, United States |  | 0d |
-| **Until** | [Hardware Intern, Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46) | Bay Area | $104K | 0d |
-| **Stanleygroup** | [Student Intern 2027 - Transportation Design](https://jobs.lever.co/stanleygroup/9417e337-1386-481d-96dd-7bb73bd119e9) | West Palm Beach, FL |  | 1d |
-| **PSEG** | [Summer 2027 IT Intern - EAPS Integration](https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=PSEGHCM20&career_job_req_id=84718) | United States (Hybrid) | $38K–$57K | 1d |
-| **Apple** | [Software Engineer Intern - Core OS](https://jobs.apple.com/en-us/details/200702434) | Shanghai, 200335, United States |  | 1d |
-| **Guardant Health** | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/software-ai-intern_r-101696-1) | Palo Alto, CA (Hybrid) |  | 1d |
-| **PSEG** | [Summer 2027 IT Intern - Meter to Cash Team](https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=PSEGHCM20&career_job_req_id=84719) | United States (Hybrid) | $38K–$57K | 1d |
-| **Guardant Health** | [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/software-engineer-intern--_r-101699-1) | Palo Alto, CA (Hybrid) |  | 1d |
-| **Chartway Credit Union** | [Summer Internship - Core Developer](https://chartway.csod.com/ux/ats/careersite/8/home/requisition/2372?c=chartway) | Headquarters | $37K | 1d |
-| **Nextgenfed** | [Information Technology Intern](https://jobs.lever.co/nextgenfed/477e6b0c-b6d0-4253-8fac-873a3df64932) | Morgantown, West Virginia (Hybrid) |  | 1d |
-| **Westinghouse Electric Company, …** | [Summer Intern - Reactor Core Thermal Hydraulic Design](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=34626) | — (Hybrid) | $53K–$60K | 1d |
-| **Westinghouse Electric Company, …** | [Summer Intern - SharePoint & Power Platform](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=36322) | — (Hybrid) | $53K–$60K | 1d |
-| **Westinghouse Electric Company, …** | [Summer Intern -Computer Engineering / Software Engineering](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=34373) | — (Hybrid) | $53K–$60K | 1d |
-| **Westinghouse Electric Company, …** | [Summer Intern - Nuclear Core Design Engineering](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=35701) | — (Hybrid) | $53K–$60K | 1d |
-| **Kiewit** | [Structural Design Intern - Kiewit Power Engineering (Summer 2027)](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=182144) | — |  | 1d |
-| **Kiewit** | [Civil Design Intern - Kiewit Power Engineering (Summer 2027)](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=181414) | — |  | 1d |
-| **Teleflex** | [Software Engineering Intern (Summer 2027)](https://career8.successfactors.com/careers?company=teleflex&career_ns=job_listing&career_job_req_id=14912) | — (Hybrid) |  | 1d |
-| **Nabors** | [Intern - Robotics/Mechatronics Engineering (Canrig)](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002030) | Houston, TX, United States |  | 2d |
-| **Nabors** | [Intern - AI Center of Excellence](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002012) | Houston, TX, United States |  | 2d |
-| **Craftwater** | [Civil Design Intern](https://jobs.lever.co/craftwater/8cae4b48-42ee-4345-b3c3-b81209da4c98) | Pasadena (Hybrid) | $42K–$56K | 2d |
-| **Anyware Robotics** | [Robotics Infrastructure Software Intern](https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177) | Fremont, CA | $48K–$90K | 2d |
-| **Evolv Technologies Holdings** | [ML Engineer Intern, Edge AI & Model Optimization (Summer 27)](https://apply.workable.com/evolv-technology/j/46D1F60503) | Waltham, Massachusetts, United States (Hybrid) | $42K–$56K | 2d |
-| **Parker Hannifin Corporation** | [Software Engineering Intern](https://parkercareers.ttcportals.com/jobs/18603097) | USA FLUID SYSTEMS DIV - H | $44K–$73K | 2d |
-| **Adobe** | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-intern---gtm-ai-engineer-intern_r173509) | San Jose (Hybrid) | $79K–$106K | 2d |
-| **Nexteer** | [Electrical Hardware Engineer (Electronic Control Unit) Co-Op - 2027](https://career4.successfactors.com/careers?company=nexteer&career_ns=job_listing&career_job_req_id=55901) | Saginaw, Michigan, United States |  | 2d |
-| **Nexteer** | [Systems Engineer- Functional Safety and Cybersecurity Co-Op 2026](https://career4.successfactors.com/careers?company=nexteer&career_ns=job_listing&career_job_req_id=55933) | Saginaw, Michigan, United States |  | 2d |
-| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Process Data Engineer Intern](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) | Lexington, MA (Hybrid) | $44K–$96K | 2d |
-| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Automation Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Automation-Intern_R0194230) | USA - MA - Lexington - BIO OPS (Hybrid) | $44K–$96K | 2d |
-| **YAZAKI** | [Intern, Electrical or Computer Engineer, Test System Development](https://career55.sapsf.eu/careers?company=yazaki&career_ns=job_listing&career_job_req_id=165313) | Canton, MI, United States |  | 2d |
-| **CYLNDR Studios** | [CYLNDR Studios Internship - Jr. Developer](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) | Durham, NC, New York, NY (Hybrid) |  | 2d |
-| **Nowadays** | [Winter Product Engineer Co-op](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a) | San Francisco |  | 2d |
-| **Viavisolutions** | [Software Engineering Co-Op](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) | Bothell, WA USA |  | 3d |
-| **Cummins** | [Product Systems Validation – Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444439) | Columbus, IN, United States | $49K–$60K | 3d |
-| **Cummins** | [Information Technology Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444402) | Columbus, IN, United States | $50K–$59K | 3d |
-| **Cummins** | [Product Systems Validation - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444484) | Columbus, IN, United States |  | 3d |
-| **Cummins** | [Product Engineering - Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444420) | Columbus, IN, United States |  | 3d |
-| **Cummins** | [Information Technology Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444399) | Columbus, IN, United States | $50K–$59K | 3d |
-| **Cummins** | [Product Functional Test - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444422) | Columbus, IN, United States |  | 3d |
-| **Cummins** | [Product Systems Design - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444424) | Columbus, IN, United States |  | 3d |
-| **Cobot** | [Robotics Integration Engineering Intern](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa) | Santa Clara | $73K–$83K | 3d |
-| **Analog Devices** | [Analog Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) | US, AZ, Chandler, East Elliot |  | 3d |
-| **Takeda** | [2027 Summer Internship Program: Automation Intern](https://takeda.wd502.myworkdayjobs.com/external/job/usa---ma---lexington---bio-ops/xmlname-2027-summer-internship-program--automation-intern_r0194230) | USA - MA - Lexington - BIO OPS (Hybrid) | $96K | 3d |
-| **Apple** | [Software Development/iOS Accessibility QA Engineer Intern](https://jobs.apple.com/en-us/details/200702468) | Beijing, 100045, United States |  | 3d |
-| **Faithtechnologies** | [AI Engineer Intern -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/ai-engineer-intern--summer-2027_r13516) | WI - Menasha (Hybrid) |  | 3d |
-| **Analog Devices** | [AI and Agentic Engineering Intern (PhD)](https://analogdevices.wd1.myworkdayjobs.com/external/job/us-ca-san-jose-rio-robles/ai-and-agentic-engineering-intern--phd-_r2610126) | US, CA, San Jose, Rio Robles | $52K–$96K | 3d |
-| **ESP Associates** | [Stormwater Design Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=19f60eaf-98fb-417a-968b-76169b26daaf&jobId=592155) | Morrisville, NC, US |  | 3d |
-| **Taleo Social Sourcing** | [Facilities Design Intern](https://hdr.referrals.selectminds.com/jobs/facilities-design-intern-47944) | United States, California, Los Angeles (Hybrid) |  | 3d |
-| **ECS Federal** | [Summer Intern - DevSecOps Engineer](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001243854406) | 2700 PROSPERITY AVENUE |  | 3d |
-| **Faithtechnologies** | [AGV/Data Center engineering intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/in---pittsboro/agv-data-center-engineering-intern_r13495-1) | IN - Pittsboro |  | 3d |
-| **Glenmede Trust Co** | [Automation and AI Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=561085) | Philadelphia, PA, US (Hybrid) |  | 3d |
-| **SPS Commerce** | [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/sps/job/us-mn-minneapolis-office/software-engineer-intern_r-001689-1) | US MN Minneapolis (Hybrid) | $54K | 3d |
-| **Amcor** | [Automation Intern](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/rpsna-evansville-evv-in/automation-intern_req_99463) | RPSNA Evansville (EVV) IN |  | 3d |
-| **Baird** | [Internship - Business Automation & AI Solutions (Year-Round)](https://baird.wd1.myworkdayjobs.com/hidden/job/wi-milwaukee/internship---business-automation---ai-solutions--year-round-_r20261262) | Milwaukee - 14 (Hybrid) |  | 3d |
-| **Coretek Services** | [AI & Automation Development Intern](https://apply.workable.com/coretek-services/j/8D69C6C871) | Farmington Hills, Michigan, United States |  | 3d |
-| **ITW** | [Software Development Intern- Summer 2027](https://itw.wd5.myworkdayjobs.com/external/job/remote-fl---job-posting-location-only/software-development-intern--summer-2027_jr11781) | Remote (Remote FL - Job Posting Location Only) | $50K–$58K | 3d |
-| **aps** | [Palo Verde Engineering Summer Internship (Electrical/Computer Engineer)](https://career4.successfactors.com/careers?company=APS&career_ns=job_listing&career_job_req_id=12724) | — |  | 3d |
-| **J. F. Ahern** | [Mechanical Design Intern](https://career4.successfactors.com/careers?company=JFAhern&career_ns=job_listing&career_job_req_id=25459) | Fond du Lac, WI |  | 3d |
-| **Silnahealth.Com** | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4) | NYC |  | 3d |
-| **Advanceauto** | [IT Network Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/IT-Network-Intern_R-0624724) | Raleigh, NC |  | 3d |
-| **Worthington Enterprises** | [IT Intern](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43365) | Columbus, OH, United States |  | 3d |
-| **Booz Allen Hamilton** | [Software Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Software-Engineer-Intern_R0255712) | McLean, VA (Hybrid) | $53K–$108K | 4d |
-| **Faithtechnologies** | [AGV/Data Center engineering intern](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/IN---Pittsboro/AGV-Data-Center-engineering-intern_R13495-1) | IN - Pittsboro; IN - Lebanon |  | 4d |
-| **Verkada** | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States | $94K | 4d |
-| **Kodiak Robotics** | [Software Internships - General Application](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Mountain View, CA |  | 4d |
-| **ITW** | [Software Consultant- Summer 2027 Intern](https://itw.wd5.myworkdayjobs.com/external/job/remote-tx---job-posting-location-only/software-consultant--summer-2027-intern_jr11778) | Remote (Remote TX - Job Posting Location Only) | $46K–$50K | 4d |
-| **Copart** | [Software Engineering Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/software-engineering-intern_jr113335) | Dallas, TX - Headquarters |  | 4d |
-| **State Street** | [Software Engineer/AI Engineering, Technology Intern - Full-time Interns…](https://statestreet.wd1.myworkdayjobs.com/global/job/boston-massachusetts/software-engineer-ai-engineering--technology-intern---full-time-internship--jan---june-2027-_r-802460) | Boston, Massachusetts (Hybrid) | $42K–$65K | 4d |
-| **Boise Cascade** | [Data Integration Intern](https://recruiting2.ultipro.com/boi1001bois/jobboard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/opportunitydetail?opportunityid=d89b2c0c-72f1-4514-be38-7811b328abad) | Boise, Idaho, 83702, United States (Hybrid) | $42K | 4d |
-| **Bessemer Trust** | [Software Engineering Intern](https://myjobs.adp.com/bessemer/cx/job-details?reqId=5001244571500) | 100 Woodbridge Center Drive | $83K–$94K | 4d |
-| **Kodiak** | [Software Internships - General Application](https://boards.greenhouse.io/kodiak/jobs/4560162009) | Mountain View, CA |  | 4d |
-| **PURIS Corporation** | [Software Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) | Minneapolis, MN | $42K | 4d |
-| **Idaho National Laboratory** | [Embedded Software Engineering Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2517) | Idaho Falls, ID, United States | $56K–$67K | 4d |
-| **PCC Talent Acquisition Portal** | [IT Support Intern (Co-Op)](https://pcctalentacquisitionportal.tal.net/vx/candidate/so/pm/1/pl/3/opp/25406-it-support-intern-co-op) | North Hollywood, California, United States | $52K | 4d |
-| **New Western Corporate** | [Software Development Intern](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0) | Irving, TX (Hybrid) | $52K | 4d |
-| **Baxter** | [Intern - R&D - Embedded Software](https://baxter.wd1.myworkdayjobs.com/baxter/job/round-lake-illinois/intern---r-d---embedded-software_jr-214617-1) | ILRL12 - RL Technology II | $54K | 4d |
-| **ASML** | [Internship-Algorithm Apps Engineer](https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-jose-ca-usa/internship-algoritm-apps-engineer_j-00361586) | San Jose CA ASML office, USA |  | 4d |
-| **Port Authority of NY & NJ** | [Summer Intern, Hardware Technology](https://jobs.jobvite.com/panynj/job/ot9dBfwa) | Port Newark, New Jersey (Hybrid) | $38K–$63K | 4d |
-| **Microchip** | [Intern-Engineering (Product Validation)](https://microchiphr.wd5.myworkdayjobs.com/external/job/az---chandler/intern-engineering--product-validation-_r4824-26) | AZ - Chandler |  | 4d |
-| **Murata** | [Intern, RFIC Design - Fall 2026](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=17967) | United States | $67K–$121K | 4d |
-| **Murata** | [Intern, RFIC Design Validation and Characterization - Spring 2027](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=18001) | United States | $53K–$101K | 4d |
-| **Murata** | [Intern, Analog Design, Technology Platforms - Spring 2027](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=17992) | United States | $67K–$121K | 4d |
-| **Murata** | [Intern, Test Engineering Software Development](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=18028) | United States | $53K–$101K | 4d |
-| **Eaton** | [Product Design Engineer Intern - Coolers/Nitrogen](https://career41.sapsf.com/careers?company=eatoncorpo&career_ns=job_listing&career_job_req_id=76924) | — | $46K–$58K | 4d |
-| **Eaton** | [Product Development Engineering Co-op - Fall 2027](https://career41.sapsf.com/careers?company=eatoncorpo&career_ns=job_listing&career_job_req_id=73114) | — | $46K–$58K | 4d |
-| **AMETEK** | [Intern- Integrated Production Services Design](https://career4.successfactors.com/careers?company=ametekinc&career_ns=job_listing&career_job_req_id=216390) | United States |  | 4d |
-| **AMETEK** | [Engineering Automation and AI Intern](https://career4.successfactors.com/careers?company=ametekinc&career_ns=job_listing&career_job_req_id=215807) | United States |  | 4d |
-| **AMETEK** | [Artificial Intelligence (AI) Co-Op](https://career4.successfactors.com/careers?company=ametekinc&career_ns=job_listing&career_job_req_id=216421) | United States |  | 4d |
-| **AeroVironment** | [Digital Business Technology Infrastructure (DBT) Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883) | Germantown, MD | $37K–$96K | 4d |
-| **Aptar** | [Product Development Engineer Co-Op](https://career2.successfactors.eu/careers?company=aptaritali&career_ns=job_listing&career_job_req_id=50740) | — |  | 4d |
-| **TD SYNNEX** | [AI Pioneer Internship Program \| Summer 2027](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) | Greenville, SC; Clearwater, Florida, United… | $67K | 4d |
-| **Seagate Technology** | [Software Engineering Summer 2027 Intern - Edge Engineering Client Softw…](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15480) | Remote | $56K–$67K | 4d |
-| **Seagate Technology** | [Embedded Software Engineering Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15345) | — | $62K–$73K | 4d |
-| **Snc** | [AI Intern (Summer 2027)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) | Lone Tree, CO (Hybrid) | $49K–$67K | 4d |
-| **El Paso Electric** | [INTERN-SUMMER - DISTRIBUTION DESIGN](https://ibrvjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2796) | El Paso, TX, United States | $31K–$42K | 4d |
-| **Centerfield** | [Software Engineer Intern (6-Month)](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) | Los Angeles, California (Hybrid) | $62K | 4d |
-| **Motorola Solutions** | [Software System Technologist Intern (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840) | Chicago, IL | $43K–$50K | 4d |
-| **Shield AI** | [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) | Seattle, WA, US | $73K–$156K | 4d |
-| **Shield AI** | [2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b) | Seattle, WA, US | $73K–$156K | 4d |
-| **Shield AI** | [2027 June Co-op - Electrical Engineering, Hardware Test - 6382](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef) | Seattle, WA, US | $73K–$135K | 4d |
-| **Shield AI** | [June 2027 Co-Op - Software Engineer Intern](https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2) | Dallas, TX, US | $73K–$198K | 4d |
-| **Shield AI** | [Summer 2027 - Software Engineer Intern](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a) | San Diego, CA, US |  | 4d |
-| **Howmet Aerospace** | [Co-Op - Design Engineering (Spring 2027)](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120895) | Cleveland, OH, United States |  | 4d |
-| **Motional** | [2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating Sy…](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) | Boston, Massachusetts, United States; Pitts… (Hybrid) |  | 4d |
-| **Motional** | [2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) | Pittsburgh, Pennsylvania, United States (Hybrid) |  | 4d |
-| **Defenseunicorns** | [SkillBridge Intern - Platform Engineer](https://jobs.ashbyhq.com/defenseunicorns/42ae4634-4585-474d-843a-57108a018f09) | Remote (Remote, United States) |  | 5d |
-| **Cisco** | [Site Reliability Engineer I (Intern) - United States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | RTP, North Carolina, US (Hybrid) | $44K–$185K | 5d |
-| **Booz Allen Hamilton** | [Software Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/mclean-va/software-engineer-intern_r0255712) | USA, VA, McLean (8285 Greensboro Dr, Booz) (Hybrid) | $53K–$108K | 5d |
-| **Lam Research** | [2027 Summer - Computational Software Engineering Intern - PhD](https://career4.successfactors.com/careers?company=LAM&career_ns=job_listing&career_job_req_id=207174) | United States (Hybrid) |  | 5d |
-| **TE Connectivity** | [Product Engineering Intern](https://career8.successfactors.com/careers?company=TEConnect&career_ns=job_listing&career_job_req_id=160187) | United States | $43K–$94K | 5d |
-| **Sealed Air** | [Product Development Engineer Summer Intern 2027](https://career8.successfactors.com/careers?company=sealedaircP1&career_ns=job_listing&career_job_req_id=57304) | North Carolina, United States |  | 5d |
-| **Davey Tree Expert** | [Software Engineering Intern](https://career8.successfactors.com/careers?company=DaveyTree&career_ns=job_listing&career_job_req_id=208299) | Remote |  | 5d |
-| **Moody's** | [Software Engineering Summer Intern](https://career8.successfactors.com/careers?company=MoodysProd&career_ns=job_listing&career_job_req_id=14597) | — | $73K | 5d |
-| **Celestica International LP** | [Student Intern, Software Testing](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=141386) | Austin, Texas, USA (Hybrid) |  | 5d |
-| **Celestica International LP** | [Student Intern, Software & Hardware Engineer](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=140556) | Austin, Texas, USA (Hybrid) |  | 5d |
-| **CRH** | [Data Engineering Intern](https://career2.successfactors.eu/careers?company=CRH&career_ns=job_listing&career_job_req_id=531666) | — (Hybrid) |  | 5d |
-| **sephora.com** | [Intern, Technology, DevOps & Site Reliability Engineering (SRE)](https://career55.sapsf.eu/careers?company=SephoraUS&career_ns=job_listing&career_job_req_id=297533) | San Francisco, CA-FSC SF Off (0174), United… (Hybrid) | $62K | 5d |
-| **sephora.com** | [Intern, Applied AI & Automation](https://career55.sapsf.eu/careers?company=SephoraUS&career_ns=job_listing&career_job_req_id=297536) | San Francisco, CA-FSC SF Off (0174), United… (Hybrid) | $62K | 5d |
-| **HII** | [Summer 2027 Internship - DevOps Engineer (Hybrid) - 31260](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=31260) | — (Hybrid) | $46K–$67K | 5d |
-| **HII** | [Software Engineer, Intern - Summer 2027 - 30942](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=30942) | — | $40K–$65K | 5d |
-| **Hatchcareers** | [IT Service Desk Technician Intern](https://career4.successfactors.com/careers?company=hatchassocP&career_ns=job_listing&career_job_req_id=101834) | — (Hybrid) |  | 5d |
-| **HII** | [DevOps Engineer (Skillbridge Intern) - 28114](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=28114) | — (Hybrid) |  | 5d |
-| **HII** | [Data Engineer (Skillbridge Intern) - 28499](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=28499) | — (Hybrid) |  | 5d |
-| **Hatchcareers** | [Controls & Automation Engineering Intern](https://career4.successfactors.com/careers?company=hatchassocP&career_ns=job_listing&career_job_req_id=101744) | — (Hybrid) |  | 5d |
-| **Paccar Inc** | [Summer Internship 2027 - Vehicle Software and Diagnostics Engineer](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74272) | Mt. Vernon, Washington, United States |  | 5d |
-| **Paccar Inc** | [Design Engineer Intern](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=73964) | Chillicothe, Ohio, United States |  | 5d |
-| **Paccar Inc** | [Information Technology Intern Spring 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74242) | Columbus, Mississippi, United States |  | 5d |
-| **Paccar Inc** | [Data Engineering Intern](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=73957) | Chillicothe, Ohio, United States |  | 5d |
-| **State Street** | [Software Engineer/AI Engineering, Technology Intern - Full-time Interns…](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) | Boston, Massachusetts; Quincy, Massachusetts (Hybrid) | $42K–$65K | 5d |
-| **Taleo Social Sourcing** | [Computational Design Intern](https://hdr.referrals.selectminds.com/jobs/computational-design-intern-47889) | United States, Nebraska, Omaha |  | 6d |
-| **Setpoint Medical Corporation** | [Software/Firmware Engineering Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) | Valencia, CA | $50K–$56K | 6d |
-| **Niterra North America** | [Product Design Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=23354965-305e-4328-8f00-d2192aa6b2d5&jobId=579051) | MI, Wixom, MI, US (Hybrid) | $35K–$50K | 6d |
-| **Setpoint Medical Corporation** | [Quality, Design Assurance Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746254) | Valencia, CA | $50K–$56K | 6d |
-| **AbbVie** | [2027 Business Technology Solutions Intern - Data & Software Engineering…](https://jobs.smartrecruiters.com/AbbVie/3743990017553036-2027-business-technology-solutions-intern-data-software-engineering-undergraduate-?oga=true) | North Chicago, IL, United States (Hybrid) | $44K–$79K | 6d |
-| **Copart** | [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/software-engineer-intern_jr113397) | Dallas, TX - Headquarters |  | 7d |
-| **Exowatt** | [Physical Systems & AI Spring Intern (Austin)](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e) | Austin, TX |  | 7d |
-| **Sunset Studios** | [2027 NextGen Summer Internship - Information Technology (IT)](https://jobs.ashbyhq.com/sunset-studios/72cbb0ec-9575-4431-9518-aec1d95cca99) | Hollywood CA | $52K | 7d |
-| **Savannah River National Laborat…** | [Global Security ASPIRE Engineer Undergraduate Intern](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2268) | Aiken, SC, United States |  | 7d |
-| **Whatnot** | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd) | San Francisco, CA (Hybrid) | $135K | 8d |
-| **Verkada** | [Product Design Mechanical Engineer (Summer Co-op)](https://job-boards.greenhouse.io/verkada/jobs/5326620007) | San Mateo, CA United States (Hybrid) | $94K | 8d |
-| **Uber** | [Software Engineering Intern (PhD)](https://jobs.uber.com/en/jobs/306243/) | San Francisco, California + 2 locations (Hybrid) | $150K | 8d |
-| **Corsair** | [Software Engineering: eCommerce Platform Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [Finance Automation Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9071) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [Test Automation Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9074) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [Software Engineering Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [Jr. Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [HR Automation Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9070) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [Site Reliability Engineering Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [Software Engineering Intern: Web Platform](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Barracuda Networks** | [QA Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/omncBfwg) | Campbell, California (Hybrid) | $52K–$75K | 8d |
-| **Planet** | [Intern, Geometric Software Engineer](https://boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA (Hybrid) | $83K | 8d |
-| **Planet** | [Intern, Edge AI](https://boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA (Hybrid) | $83K | 8d |
-| **Planet** | [Intern, Radiometry Software Engineering - Calibration & Validation](https://boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA (Hybrid) | $83K | 8d |
-| **ITW** | [DevOps Summer Intern 2027](https://itw.wd5.myworkdayjobs.com/external/job/remote-fl---job-posting-location-only/devops-summer-intern-2027_jr11780) | Remote (Remote FL - Job Posting Location Only) |  | 8d |
-| **Uber** | [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | San Francisco, CA, United States (Hybrid) | $150K | 8d |
-| **Leidos** | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788) | Remote (6314 Remote/Teleworker US) | $50K–$89K | 8d |
-| **Rubrik** | [Software Engineering Intern, Summer 2027](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) | Palo Alto, CA | $125K–$131K | 8d |
-| **Amcor** | [Product Development Engineering Intern](https://amcor.wd5.myworkdayjobs.com/Amcor_External_Career_Site/job/CORP-Evansville-Head-Division-Office-IN/Product-Development-Engineering-Intern_REQ_99825) | CORP Evansville Head Division Office IN |  | 8d |
-| **GM Financial** | [Intern - Software Development Engineer](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) | Irving, TX, United States (Hybrid) |  | 8d |
-| **Boston Dynamics** | [Software Intern, General Software - Logistics Robotics, Stretch Team](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548) | Waltham Office (POST) | $67K–$77K | 9d |
-| **Formlabs** | [Print Pipeline Software Intern (Summer 2027)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362) | Somerville, MA | $96K–$117K | 9d |
-| **GM Financial** | [Intern - Data Engineer](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) | Fort Worth, TX, United States (Hybrid) |  | 9d |
-| **Amcor** | [Product Development Engineering Intern - Summer](https://amcor.wd5.myworkdayjobs.com/Amcor_External_Career_Site/job/CORP-Evansville-Head-Division-Office-IN/Product-Development-Engineering-Intern---Summer_REQ_99851-2) | CORP Evansville Head Division Office IN |  | 9d |
-| **Prophet** | [Software Engineer Intern — AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005) | New York (Hybrid) |  | 9d |
-| **Copart** | [AI Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/ai-engineer-intern_jr113247) | Dallas, TX - Headquarters |  | 9d |
-| **Barracuda Networks** | [Data Engineer Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq) | Campbell, California (Hybrid) | $62K–$83K | 9d |
-| **Planet Labs** | [Intern, Edge AI](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA (Hybrid) | $83K | 9d |
-| **TerraPower** | [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) | Bellevue, WA (Hybrid) | $48K–$61K | 9d |
-| **Planet Labs** | [Intern, Radiometry Software Engineering - Calibration & Validation](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA (Hybrid) | $83K | 9d |
-| **Planet Labs** | [Intern, Geometric Software Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA (Hybrid) | $83K | 9d |
-| **Monolithicpower** | [iOS / iPadOS Engineering Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose - California (Hybrid) | $62K–$94K | 9d |
-| **Honeywell** | [Full Stack Software Engineer Co-op - Masters (Atlanta, GA)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) | Atlanta, GA, United States | $42K–$94K | 9d |
-| **Roche** | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operat…](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | $58K–$108K | 10d |
-| **Mueller Water Products** | [Product Engineering Intern](https://muellerwaterproducts.wd5.myworkdayjobs.com/Mueller/job/Cleveland-TN/Product-Engineering-Intern_R6979) | Remote (Cleveland, TN) |  | 10d |
-| **EP Wealth Advisors** | [IT Service Desk Intern](https://jobs.lever.co/epwealth/59bcae35-8a8c-4829-bede-8b9d4b9f10a6) | Torrance CA | $52K | 10d |
-| **Nvidia** | [AI Factory Digital Twin Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587) | US, CA, Santa Clara; US, OH, Remote; US, PA… | $42K–$196K | 10d |
-| **AbbVie** | [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/abbvie/3743990017461776) | North Chicago, IL, USA | $44K–$79K | 10d |
-| **City of New York** | [IT Intern](https://jobs.smartrecruiters.com/cityofnewyork/3743990017447536) | New York City, NY | $42K–$62K | 10d |
-| **Bank Iowa** | [IT Internship - Summer 2027](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734469) | West Des Moines, IA |  | 10d |
-| **Neptunemedical** | [FPGA & Embedded Vision Engineer Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) | Burlingame, California, United States | $79K–$104K | 10d |
-| **Handshake** | [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) | San Francisco, CA (Hybrid) | $102K | 10d |
-| **Figure** | [Test Automation Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | San Jose, CA | $83K–$94K | 10d |
-| **Figure** | [Embedded Software Engineering Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | San Jose, CA | $83K–$94K | 10d |
-| **EP Wealth Advisors** | [Data AI Engineering Intern](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b) | Torrance CA | $52K | 10d |
-| **Jabil Circuit** | [Automation Engineer (MDC) Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651) | Clinton, MA | $33K–$67K | 10d |
-| **Gd Ots** | [Intern, Technical Support (Tool & Design)](https://careers-gd-ots.icims.com/jobs/38954/intern%2c-technical-support-%28tool-%26-design%29/job) | Lincoln, NE, US |  | 10d |
-| **NW** | [Software Developer Intern/Coop](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) | AL600: 600 Boulevard South, Huntsville, AL |  | 10d |
-| **Freddie Mac** | [Software Engineering and Data Intern - Summer 2027](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | McLean, VA | $67K | 11d |
-| **Snap** | [Machine Learning Engineer Intern, Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) | Los Angeles, California; Bellevue, Washingt… | $216K–$240K | 11d |
-| **Gd Ots** | [Intern, Technical Support (QA Engineer)](https://careers-gd-ots.icims.com/jobs/38829/intern%2c-technical-support-%28qa-engineer%29/job) | Lincoln, NE, US |  | 11d |
-| **Woven by Toyota** | [Machine Learning Platform Engineer (Internship)](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) | Palo Alto, CA | $62K–$114K | 11d |
-| **T-Mobile** | [Summer 2027 AI Engineering Internship](https://tmobile.wd1.myworkdayjobs.com/external/job/bellevue-washington/summer-2027-ai-engineering-internship_req384737) | WA-Headquarters, Building 5 | $54K–$98K | 11d |
-| **BioMerieux** | [Machine Learning Co-Op](https://jobs.jobvite.com/biofiredx/job/ol94AfwS) | Durham, North Carolina | $46K | 11d |
-| **Tampa International Forest Prod…** | [AI & Business Systems Development Internship](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) | Tampa, FL (Hybrid) |  | 11d |
-| **LLNL** | [National Security Engineering Division (NSED) Undergraduate Intern - Su…](https://jobs.smartrecruiters.com/LLNL/3743990017471946-national-security-engineering-division-nsed-undergraduate-intern-summer-2027?oga=true) | Livermore, CA, United States (Hybrid) | $48K–$66K | 11d |
-| **Rehlko** | [Product Engineering Intern 2027](https://rehlko.wd12.myworkdayjobs.com/Reh/job/KohlerWI/Product-Engineering-Intern-2027_R05299) | Kohler,WI |  | 11d |
-| **Amazon** | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern) | US, CA, San Francisco | $126K | 11d |
-| **Ralliant** | [AI Product Quality & Innovation Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11333) | Beaverton, OR, United States |  | 11d |
-| **Ralliant** | [Firmware Engineering Co-Op (Fall 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10505) | Solon, OH, United States |  | 11d |
-| **Instacart** | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | Remote (United States - Remote) | $83K–$94K | 11d |
-| **Roche** | [2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning I…](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847) | South San Francisco | $58K–$108K | 11d |
-| **Angi** | [Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531) | Remote (Remote - United States) | $52K–$62K | 11d |
-| **Skydio** | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States (Hybrid) | $98K | 12d |
-| **Emcorgroup** | [BAS Design Engineer Co-Op](https://careers-emcorgroup.icims.com/jobs/59603/bas-design-engineer-co-op/job) | Columbus, OH, US | $42K–$52K | 12d |
-| **Trimble** | [Hardware/Software Test Engineer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763) | US - OH, Dayton | $44K–$56K | 12d |
-| **Airbus** | [Long-term Internship - Engineering Applications Developer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) | Wichita, KS |  | 12d |
-| **Kendra Scott** | [IT Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445797) | Corporate Office Employees (Hybrid) |  | 13d |
-| **Terranova** | [Controls/Robotics Intern – Summer 2027](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656) | Berkeley | $52K–$73K | 13d |
-| **Terranova** | [Embedded Systems Intern – Summer 2027](https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f) | Berkeley | $52K–$73K | 13d |
-| **Veradigm** | [Software Development Intern](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) | Raleigh, NC (Hybrid) |  | 14d |
-| **Rescale** | [Intern - Software Engineer, Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) | Remote (Remote (United States)) | $101K | 14d |
-| **Port Authority of NY & NJ** | [Summer Intern, Climate Resilience & Sustainable Design](https://jobs.jobvite.com/panynj/job/oWUcBfwn) | New York, New York (Hybrid) | $38K–$63K | 14d |
-| **PassiveLogic** | [Embedded System Engineer Intern (Wireless Product)](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product) | 6510 Millrock Dr Holladay, 84121 United Sta… |  | 14d |
-| **By Light** | [AI Intern](https://jobs-vincir.icims.com/jobs/11365/ai-intern/job) | Orlando, FL, US |  | 15d |
-| **Humble Robotics** | [Autonomy Engineer, Data - 2027 Internship](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb) | San Francisco |  | 15d |
-| **Lifetime Benefit Solutions** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/lifetimebenefitsolutionscareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463-3) | Remote (Rochester HQ) | $42K | 15d |
-| **Univera Healthcare** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/univerahealthcarecareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463-1) | Remote (Rochester HQ) | $42K | 15d |
-| **Lifetime Workforce Solutions** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/cdphpcareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463) | Remote (Rochester HQ) | $42K | 15d |
-| **Excellus BCBS** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/excellusbcbscareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463-2) | Remote (Rochester HQ) | $42K | 15d |
-| **Planet Labs** | [Intern, Software Engineer - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | San Francisco, CA (Hybrid) | $83K | 16d |
-| **Trimble** | [Software Testing Engineer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077) | US - CO, Westminster | $47K–$59K | 16d |
-| **City of New York** | [Business Analyst Intern (QA College Aide)](https://jobs.smartrecruiters.com/cityofnewyork/3743990017333816) | New York, NY | $36K–$37K | 16d |
-| **HPE** | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) | Sunnyvale, California, United States of Ame… (Hybrid) | $73K–$96K | 16d |
-| **General Dynamics Mission Systems** | [Software Test Engineering Intern](https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job) | Dedham, MA, US (Hybrid) | $57K–$64K | 16d |
-| **KLA** | [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) | Ann Arbor, MI | $44K–$60K | 16d |
-| **Salesforce** | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | California - San Francisco; Washington - Be… | $89K–$108K | 16d |
-| **RR Donnelley** | [IT Production Support Specialist Summer Intern](https://jobs.smartrecruiters.com/RRDonnelley/744000166509372-it-production-support-specialist-summer-intern?oga=true) | Logan, UT, United States (Hybrid) | $50K | 16d |
-| **OCLC Careers** | [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) | Dublin, OH / Hybrid (Hybrid) |  | 17d |
-| **Forwardnetworks** | [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | Santa Clara | $83K | 17d |
-| **Forwardnetworks** | [Software Engineer Intern, Java – Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | Santa Clara | $83K | 17d |
-| **Ambiqmicroinc** | [Physical Design Summer Intern](https://boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) | Austin, Texas, United States |  | 17d |
-| **Booz Allen Hamilton** | [University, 2027 Summer Games Software Developer Intern - McLean, VA](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033) | McLean, VA (Hybrid) | $53K–$108K | 17d |
-| **Motorola Solutions** | [Audio Software Engineering Intern (Summer 2027)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Plantation, FL (Hybrid) |  | 17d |
-| **Motorola Solutions** | [Edge AI Engineering Intern (Summer 2027)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) | Plantation, FL (Hybrid) |  | 17d |
-| **General Dynamics Mission Systems** | [Software Engineering Intern](https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job) | Dedham, MA, US (Hybrid) | $57K | 17d |
-| **General Dynamics Mission Systems** | [Test Automation Engineering Intern](https://careers-gdms.icims.com/jobs/88072/test-automation-engineering-intern/job) | Scottsdale, AZ, US | $61K | 17d |
-| **Iridium** | [Data Engineering Internship – Summer 2027](https://careers-iridium.icims.com/jobs/5353/data-engineering-internship-%e2%80%93-summer-2027/job) | Chandler, AZ, US (Hybrid) | $54K | 18d |
-| **Uhaul** | [Software Development Spring Internship](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023) | Phoenix, Arizona | $35K | 18d |
-| **Bristolmyerssquibb** | [Radiopharmaceutical Engineering and Design - Fall Co-op](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417) | Indianapolis - RayzeBio - IN |  | 18d |
-| **Emerson** | [Cloud Software Engineering Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) | Austin, TX, United States (Hybrid) |  | 18d |
-| **Pinterest** | [Software Engineer Intern, AI Enablement (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | San Francisco, CA, US; Seattle, WA, US (Hybrid) | $99K–$132K | 18d |
-| **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Mountain View, California (Hybrid) | $125K | 18d |
-| **Sourcebooks** | [Summer Intern - IT Support (Naperville, IL)](https://sourcebooks.applytojob.com/apply/K5mQaOmaOg/Summer-Intern-IT-Support-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 18d |
-| **Nebo** | [Full Stack Engineering Intern](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) | Atlanta, GA (Hybrid) |  | 18d |
-| **Scout AI** | [Embedded Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292) | Sunnyvale, CA | $83K–$125K | 18d |
-| **Dodmg** | [GNC Embedded Software Engineer - Co-Op](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) | Malibu, CA | $89K–$100K | 18d |
-| **Marmon** | [AI Development Intern, Data Services Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) | Chicago, IL (Hybrid) |  | 18d |
-| **Proofpoint** | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Draper, UT; Toronto, Canada; Pittsburgh, PA |  | 18d |
-| **Boston Dynamics** | [Platform Electrical Engineer Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) | Waltham Office (POST) | $67K–$77K | 18d |
-| **Boston Dynamics** | [Mechanical Engineer Co-op, Atlas Hardware- Head](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489) | Waltham Office (POST) | $67K–$77K | 18d |
-| **Analog Devices** | [PCB Design Co-Op (Jan-June)](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) | US, MA, Chelmsford, Elizabeth | $46K–$85K | 18d |
-| **Ralliant** | [Hardware Engineering Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11206) | Beaverton, OR, United States |  | 19d |
-| **Bristolmyerssquibb** | [Spatial Omics Data Platform & AI Agents Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335) | Cambridge Crossing - MA - US; Princeton - N… |  | 19d |
-| **Internships** | [Summer 2027 Software Development Intern](https://boards.greenhouse.io/eginterns/jobs/8770427002) | Indianapolis, IN |  | 19d |
-| **BMW AG** | [3D Additive Design Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200431) | — |  | 19d |
-| **BMW AG** | [IT Infrastructure Engineer Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200284) | — |  | 20d |
-| **BMW AG** | [IT Software Engineer (Data/AI) Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200519) | — |  | 20d |
-| **BMW AG** | [IT Infrastructure Engineer Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200282) | — |  | 20d |
-| **BMW AG** | [IT Digital Identity Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200600) | — |  | 20d |
-| **Microsoft** | [Software Engineer: Intern Opportunities for University Students, CoreAI…](https://apply.careers.microsoft.com/careers/job/1970393557114913?l=en_us) | Redmond, Washington, United States |  | 20d |
-| **USAFacts** | [AI & Software Engineering Intern](https://job-boards.greenhouse.io/usafacts/jobs/4472154009) | Bellevue, WA (Hybrid) | $79K | 20d |
-| **Peak Energy** | [Mechanical Design Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) | Burlingame, California | $73K | 20d |
-| **City of New York** | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267046-design-engineer-intern?oga=true) | Queens, NY, United States | $60K–$72K | 21d |
-| **Sourcebooks** | [Summer Intern - IT Support](https://sourcebooks.applytojob.com/apply/K5mQaOmaOg/Summer-Intern-IT-Support) | Naperville, IL (Hybrid) | $35K | 21d |
-| **Colorfuel** | [Software Developer Intern](https://colorfuel.bamboohr.com/careers/59) | Minneapolis, Minnesota, 55413, United States (Hybrid) | $46K–$58K | 21d |
-| **Ardmore Roderick** | [Civil Engineering Design Intern-2612230YKI02](https://ardmoreroderick.applytojob.com/apply/dbgXyOEzO0/Civil-Engineering-Design-Intern2612230YKI02) | Chicago, IL (Hybrid) | $52K | 21d |
-| **Crane Company** | [Software Engineering Intern](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) | Lynnwood, Washington | $54K–$64K | 21d |
-| **Sevenresearch** | [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | New York | $200K–$300K | 21d |
-| **Starfish Space** | [Software Engineering Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e) | Tukwila, Washington (Hybrid) | $62K–$73K | 22d |
-| **Rescale** | [Intern - Software Engineer, AI](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912) | Remote (Remote (United States)) | $101K | 22d |
-| **Rescale** | [Intern - Agentic AI Solutions](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) | Remote (Remote (United States)) | $87K | 22d |
-| **Mill** | [Data Infrastructure Intern, Spring 2027](https://job-boards.greenhouse.io/mill/jobs/4760480005) | San Bruno, California (Hybrid) | $73K–$94K | 22d |
-| **Tactile Medical** | [Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | Minneapolis, Minnesota (Hybrid) | $50K | 22d |
-| **Tactile Medical** | [Salesforce Software Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) | Minneapolis, Minnesota (Hybrid) | $50K | 22d |
-| **Toyota Research Institute** | [Robotics Intern, Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Los Altos, CA (Hybrid) | $94K–$146K | 22d |
-| **Gelbergroup** | [Infrastructure Internship (Part-Time School Year / 2027 Graduation)](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | Chicago, IL (Hybrid) | $52K | 22d |
-| **General Motors** | [2027 Summer Intern - AI Acceleration Engineering](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) | Warren, Michigan, United States of America (Hybrid) |  | 22d |
-| **Atlas Copco** | [Intern - IT Onsite Engineer](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=178074) | United States |  | 22d |
-| **Formlabs** | [Hardware Systems Integration Intern (Summer 2027)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381595) | Somerville, MA | $82K–$101K | 22d |
-| **Honeywell** | [Intern (Master's) Data Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159289) | Atlanta, GA, United States |  | 22d |
-| **Honeywell** | [Full Stack Data Engineer (Masters Coop)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301) | Atlanta, GA, United States |  | 22d |
-| **Honeywell** | [Data Science Engineer (PhD Coop)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159328) | Atlanta, GA, United States |  | 22d |
-| **Nebraskastatecareers** | [Roadway Design Engineering Intern](https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931) | Lincoln, NE | $40K | 23d |
-| **Draper** | [Systems Concepts & Design Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210) | Cambridge, MA | $42K–$94K | 23d |
-| **NLR** | [Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardw…](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676) | Golden, CO (Hybrid) | $45K–$71K | 23d |
-| **Oceaneering** | [Design Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/12068) | Houston, TX, United States (Hybrid) |  | 23d |
-| **Empire State Realty Trust** | [Network & Infrastructure Intern](https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340) | New York, New York, United States |  | 23d |
-| **Minitab** | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, Pennsylvania, United States (Hybrid) |  | 23d |
-| **Rivianvw.Tech** | [Software Engineering Intern - Applications, Infotainment & Mobile (May/…](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, California (Hybrid) | $83K–$106K | 24d |
-| **Rivianvw.Tech** | [Software Engineering Intern - Connected Systems (May/June - December 20…](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) | Irvine, California (Hybrid) | $83K–$106K | 24d |
-| **Rivianvw.Tech** | [Software Engineering Intern - Vehicle Controls (May/June - December 202…](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | Irvine, California (Hybrid) | $83K–$106K | 24d |
-| **Rivianvw.Tech** | [Data Engineering Intern - AI & Analytics (May/June - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, California (Hybrid) | $83K–$106K | 24d |
-| **Intel** | [SOC Design Verification Intern (2026 intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) | US, California, Santa Clara (Hybrid) | $106K–$106K | 24d |
-| **SK hynix** | [ECC Design Engineering Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | San Jose | $73K–$94K | 24d |
-| **GoFundMe** | [Software Engineer Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380406) | San Francisco, CA (Hybrid) | $73K | 24d |
-| **GoFundMe** | [Machine Learning Engineer Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8438752) | San Francisco, CA (Hybrid) | $156K | 24d |
-| **KLA** | [Computer Vision / Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) | Milpitas, CA |  | 24d |
-| **Houston Engineering** | [IT Support Intern](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000164834990-it-support-intern?oga=true) | Fargo, ND, United States |  | 24d |
-| **Careersenus Itt Inc** | [QA Engineering Co-op (Spring/Summer 2027)](https://careersenus-itt-inc.icims.com/jobs/18441/qa-engineering-co-op-%28spring-summer-2027%29/job) | Seneca Falls, NY, US | $52K–$62K | 24d |
-| **General Dynamics Mission Systems** | [Network Developer Intern](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job) | Scottsdale, AZ, US (Hybrid) | $61K | 25d |
-| **Tri** | [Robotics Intern, Mobile Manipulation](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) | Los Altos, CA (Hybrid) | $94K–$135K | 25d |
-| **Oceaneering** | [2027 Software Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988) | Hanover, MD, United States (Hybrid) | $62K | 25d |
-| **Hook Music** | [QA Intern](https://jobs.ashbyhq.com/hookmusic/4a8aecb9-9876-4019-83d9-8479dd364ff1) | New York City (Hybrid) |  | 25d |
-| **Robinhood** | [Software Engineering Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Menlo Park, CA (Hybrid) | $125K | 25d |
-| **Standinsurance** | [Software Engineer Intern, Applied Science (Summer 2027)](https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58) | San Francisco (Hybrid) | $83K–$104K | 25d |
-| **Amentum** | [DOD SkillBridge Intern - Software Engineering](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161) | US-TX-Houston |  | 25d |
-| **Blacksmith** | [Software Engineering Intern](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374) | New York City | $166K | 26d |
-| **R.E. Mason** | [IT Student Intern Opportunity - Part Time](https://job-boards.greenhouse.io/remason/jobs/4523845009) | Charlotte, North Carolina, United States (Hybrid) |  | 26d |
-| **Ralliant** | [Software Engineering Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11320) | Beaverton, OR, United States |  | 26d |
-| **Nvidia** | [Hardware Applications Engineering Intern, Physical AI – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) | US, CA, Santa Clara | $42K–$179K | 26d |
-| **KLA** | [Software Quality Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2) | Milpitas, CA | $102K | 26d |
-| **Seaworldentertainment** | [Summer Internship - IT Technician](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---IT-Technician_JR136863) | SeaWorld Orlando |  | 27d |
-| **General Dynamics Mission Systems** | [Electrical Design Intern Engineer -Hardware](https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job) | Pittsfield, MA, US | $54K–$61K | 28d |
+| **ASML** | [Internship-Firmware Engineer](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) | San Jose, CA, USA |  | 0d |
+| **ASML** | [Internship - Optical Design Engineer](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Design-Engineer_J-00358233) | Wilton, CT, USA | $37K–$100K | 0d |
+| **ASML** | [Internship-EUV Software Engineer](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) | San Diego, CA, USA |  | 0d |
+| **ASML** | [Internship - Software Engineer](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) | Wilton, CT, USA | $37K–$100K | 0d |
+| **JBT Marel** | [Software/Controls Engineering Intern](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1) | US - Sandusky, OH |  | 0d |
+| **Tri** | [Robotics Intern, Teleoperation and Spatial Computing](https://jobs.lever.co/tri/4ea8d663-1060-4c55-aede-91fd8f945871) | Cambridge, MA (Hybrid) | $83K–$131K | 1d |
+| **Tri** | [Robotics Intern, Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Los Altos, CA (Hybrid) | $94K–$146K | 1d |
+| **Tri** | [Robotics Intern, Prototyping and Research Operations](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628) | Cambridge, MA (Hybrid) | $83K–$131K | 1d |
+| **Cintas** | [IT Intern - SAP OTC](https://career4.successfactors.com/careers?company=cintasP2&career_ns=job_listing&career_job_req_id=240102) | Ohio, United States |  | 1d |
+| **Until** | [Hardware Intern, Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46) | Bay Area | $104K | 1d |
+| **Stanleygroup** | [Student Intern 2027 - Transportation Design](https://jobs.lever.co/stanleygroup/9417e337-1386-481d-96dd-7bb73bd119e9) | West Palm Beach, FL |  | 2d |
+| **PSEG** | [Summer 2027 IT Intern - EAPS Integration](https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=PSEGHCM20&career_job_req_id=84718) | United States (Hybrid) | $38K–$57K | 2d |
+| **Apple** | [Software Engineer Intern - Core OS](https://jobs.apple.com/en-us/details/200702434) | Shanghai, 200335, United States |  | 2d |
+| **Guardant Health** | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/software-ai-intern_r-101696-1) | Palo Alto, CA (Hybrid) |  | 2d |
+| **PSEG** | [Summer 2027 IT Intern - Meter to Cash Team](https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=PSEGHCM20&career_job_req_id=84719) | United States (Hybrid) | $38K–$57K | 2d |
+| **Guardant Health** | [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/software-engineer-intern--_r-101699-1) | Palo Alto, CA (Hybrid) |  | 2d |
+| **Chartway Credit Union** | [Summer Internship - Core Developer](https://chartway.csod.com/ux/ats/careersite/8/home/requisition/2372?c=chartway) | Headquarters | $37K | 2d |
+| **Nextgenfed** | [Information Technology Intern](https://jobs.lever.co/nextgenfed/477e6b0c-b6d0-4253-8fac-873a3df64932) | Morgantown, West Virginia (Hybrid) |  | 2d |
+| **Westinghouse Electric Company, …** | [Summer Intern - Reactor Core Thermal Hydraulic Design](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=34626) | — (Hybrid) | $53K–$60K | 2d |
+| **Westinghouse Electric Company, …** | [Summer Intern - SharePoint & Power Platform](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=36322) | — (Hybrid) | $53K–$60K | 2d |
+| **Westinghouse Electric Company, …** | [Summer Intern -Computer Engineering / Software Engineering](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=34373) | — (Hybrid) | $53K–$60K | 2d |
+| **Westinghouse Electric Company, …** | [Summer Intern - Nuclear Core Design Engineering](https://career4.successfactors.com/careers?company=WestinghouseP&career_ns=job_listing&career_job_req_id=35701) | — (Hybrid) | $53K–$60K | 2d |
+| **Kiewit** | [Structural Design Intern - Kiewit Power Engineering (Summer 2027)](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=182144) | — |  | 2d |
+| **Kiewit** | [Civil Design Intern - Kiewit Power Engineering (Summer 2027)](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=181414) | — |  | 2d |
+| **Teleflex** | [Software Engineering Intern (Summer 2027)](https://career8.successfactors.com/careers?company=teleflex&career_ns=job_listing&career_job_req_id=14912) | — (Hybrid) |  | 2d |
+| **Nabors** | [Intern - Robotics/Mechatronics Engineering (Canrig)](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002030) | Houston, TX, United States |  | 3d |
+| **Nabors** | [Intern - AI Center of Excellence](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002012) | Houston, TX, United States |  | 3d |
+| **Craftwater** | [Civil Design Intern](https://jobs.lever.co/craftwater/8cae4b48-42ee-4345-b3c3-b81209da4c98) | Pasadena (Hybrid) | $42K–$56K | 3d |
+| **Anyware Robotics** | [Robotics Infrastructure Software Intern](https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177) | Fremont, CA | $48K–$90K | 3d |
+| **Evolv Technologies Holdings** | [ML Engineer Intern, Edge AI & Model Optimization (Summer 27)](https://apply.workable.com/evolv-technology/j/46D1F60503) | Waltham, Massachusetts, United States (Hybrid) | $42K–$56K | 3d |
+| **Parker Hannifin Corporation** | [Software Engineering Intern](https://parkercareers.ttcportals.com/jobs/18603097) | USA FLUID SYSTEMS DIV - H | $44K–$73K | 3d |
+| **Adobe** | [2027 Intern - GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-intern---gtm-ai-engineer-intern_r173509) | San Jose (Hybrid) | $79K–$106K | 3d |
+| **Nexteer** | [Electrical Hardware Engineer (Electronic Control Unit) Co-Op - 2027](https://career4.successfactors.com/careers?company=nexteer&career_ns=job_listing&career_job_req_id=55901) | Saginaw, Michigan, United States |  | 3d |
+| **Nexteer** | [Systems Engineer- Functional Safety and Cybersecurity Co-Op 2026](https://career4.successfactors.com/careers?company=nexteer&career_ns=job_listing&career_job_req_id=55933) | Saginaw, Michigan, United States |  | 3d |
+| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Process Data Engineer Intern](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) | Lexington, MA (Hybrid) | $44K–$96K | 3d |
+| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Automation Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Automation-Intern_R0194230) | USA - MA - Lexington - BIO OPS (Hybrid) | $44K–$96K | 3d |
+| **YAZAKI** | [Intern, Electrical or Computer Engineer, Test System Development](https://career55.sapsf.eu/careers?company=yazaki&career_ns=job_listing&career_job_req_id=165313) | Canton, MI, United States |  | 3d |
+| **CYLNDR Studios** | [CYLNDR Studios Internship - Jr. Developer](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) | Durham, NC, New York, NY (Hybrid) |  | 3d |
+| **Nowadays** | [Winter Product Engineer Co-op](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a) | San Francisco |  | 3d |
+| **Viavisolutions** | [Software Engineering Co-Op](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) | Bothell, WA USA |  | 4d |
+| **Cummins** | [Product Systems Validation – Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444439) | Columbus, IN, United States | $49K–$60K | 4d |
+| **Cummins** | [Information Technology Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444402) | Columbus, IN, United States | $50K–$59K | 4d |
+| **Cummins** | [Product Systems Validation - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444484) | Columbus, IN, United States |  | 4d |
+| **Cummins** | [Product Engineering - Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444420) | Columbus, IN, United States |  | 4d |
+| **Cummins** | [Information Technology Co-op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444399) | Columbus, IN, United States | $50K–$59K | 4d |
+| **Cummins** | [Product Functional Test - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444422) | Columbus, IN, United States |  | 4d |
+| **Cummins** | [Product Systems Design - Co-Op Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1005/job/2444424) | Columbus, IN, United States |  | 4d |
+| **Cobot** | [Robotics Integration Engineering Intern](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa) | Santa Clara | $73K–$83K | 4d |
+| **Analog Devices** | [Analog Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) | US, AZ, Chandler, East Elliot |  | 4d |
+| **Takeda** | [2027 Summer Internship Program: Automation Intern](https://takeda.wd502.myworkdayjobs.com/external/job/usa---ma---lexington---bio-ops/xmlname-2027-summer-internship-program--automation-intern_r0194230) | USA - MA - Lexington - BIO OPS (Hybrid) | $96K | 4d |
+| **Apple** | [Software Development/iOS Accessibility QA Engineer Intern](https://jobs.apple.com/en-us/details/200702468) | Beijing, 100045, United States |  | 4d |
+| **Faithtechnologies** | [AI Engineer Intern -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/ai-engineer-intern--summer-2027_r13516) | WI - Menasha (Hybrid) |  | 4d |
+| **Analog Devices** | [AI and Agentic Engineering Intern (PhD)](https://analogdevices.wd1.myworkdayjobs.com/external/job/us-ca-san-jose-rio-robles/ai-and-agentic-engineering-intern--phd-_r2610126) | US, CA, San Jose, Rio Robles | $52K–$96K | 4d |
+| **ESP Associates** | [Stormwater Design Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=19f60eaf-98fb-417a-968b-76169b26daaf&jobId=592155) | Morrisville, NC, US |  | 4d |
+| **Taleo Social Sourcing** | [Facilities Design Intern](https://hdr.referrals.selectminds.com/jobs/facilities-design-intern-47944) | United States, California, Los Angeles (Hybrid) |  | 4d |
+| **ECS Federal** | [Summer Intern - DevSecOps Engineer](https://myjobs.adp.com/ecsfederal/cx/job-details?reqId=5001243854406) | 2700 PROSPERITY AVENUE |  | 4d |
+| **Faithtechnologies** | [AGV/Data Center engineering intern](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/in---pittsboro/agv-data-center-engineering-intern_r13495-1) | IN - Pittsboro |  | 4d |
+| **Glenmede Trust Co** | [Automation and AI Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=561085) | Philadelphia, PA, US (Hybrid) |  | 4d |
+| **SPS Commerce** | [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/sps/job/us-mn-minneapolis-office/software-engineer-intern_r-001689-1) | US MN Minneapolis (Hybrid) | $54K | 4d |
+| **Amcor** | [Automation Intern](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/rpsna-evansville-evv-in/automation-intern_req_99463) | RPSNA Evansville (EVV) IN |  | 4d |
+| **Baird** | [Internship - Business Automation & AI Solutions (Year-Round)](https://baird.wd1.myworkdayjobs.com/hidden/job/wi-milwaukee/internship---business-automation---ai-solutions--year-round-_r20261262) | Milwaukee - 14 (Hybrid) |  | 4d |
+| **Coretek Services** | [AI & Automation Development Intern](https://apply.workable.com/coretek-services/j/8D69C6C871) | Farmington Hills, Michigan, United States |  | 4d |
+| **ITW** | [Software Development Intern- Summer 2027](https://itw.wd5.myworkdayjobs.com/external/job/remote-fl---job-posting-location-only/software-development-intern--summer-2027_jr11781) | Remote (Remote FL - Job Posting Location Only) | $50K–$58K | 4d |
+| **aps** | [Palo Verde Engineering Summer Internship (Electrical/Computer Engineer)](https://career4.successfactors.com/careers?company=APS&career_ns=job_listing&career_job_req_id=12724) | — |  | 4d |
+| **J. F. Ahern** | [Mechanical Design Intern](https://career4.successfactors.com/careers?company=JFAhern&career_ns=job_listing&career_job_req_id=25459) | Fond du Lac, WI |  | 4d |
+| **Silnahealth.Com** | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4) | NYC |  | 4d |
+| **Advanceauto** | [IT Network Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/IT-Network-Intern_R-0624724) | Raleigh, NC |  | 5d |
+| **Worthington Enterprises** | [IT Intern](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43365) | Columbus, OH, United States |  | 5d |
+| **Booz Allen Hamilton** | [Software Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Software-Engineer-Intern_R0255712) | McLean, VA (Hybrid) | $53K–$108K | 5d |
+| **Faithtechnologies** | [AGV/Data Center engineering intern](https://faithtechnologies.wd1.myworkdayjobs.com/FTI/job/IN---Pittsboro/AGV-Data-Center-engineering-intern_R13495-1) | IN - Pittsboro; IN - Lebanon |  | 5d |
+| **Verkada** | [Hardware Engineer (Summer Co-Op 2027)](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States | $94K | 5d |
+| **Aspirus Health** | [INTERN - INFORMATION TECHNOLOGY](https://css-aspirus-prd.inforcloudsuite.com/hcm/CandidateSelfService/controller.servlet?context.dataarea=hcm&webappname=CandidateSelfService&context.session.key.HROrganization=10&context.session.key.JobBoard=EXTERNAL&_saveKeys=true&JobPost=2&JobReq=138258&context.session.key.noheader=true) | WI, Wausau |  | 5d |
+| **Kodiak Robotics** | [Software Internships - General Application](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) | Mountain View, CA |  | 5d |
+| **ITW** | [Software Consultant- Summer 2027 Intern](https://itw.wd5.myworkdayjobs.com/external/job/remote-tx---job-posting-location-only/software-consultant--summer-2027-intern_jr11778) | Remote (Remote TX - Job Posting Location Only) | $46K–$50K | 5d |
+| **Copart** | [Software Engineering Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/software-engineering-intern_jr113335) | Dallas, TX - Headquarters |  | 5d |
+| **State Street** | [Software Engineer/AI Engineering, Technology Intern - Full-time Interns…](https://statestreet.wd1.myworkdayjobs.com/global/job/boston-massachusetts/software-engineer-ai-engineering--technology-intern---full-time-internship--jan---june-2027-_r-802460) | Boston, Massachusetts (Hybrid) | $42K–$65K | 5d |
+| **Boise Cascade** | [Data Integration Intern](https://recruiting2.ultipro.com/boi1001bois/jobboard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/opportunitydetail?opportunityid=d89b2c0c-72f1-4514-be38-7811b328abad) | Boise, Idaho, 83702, United States (Hybrid) | $42K | 5d |
+| **Bessemer Trust** | [Software Engineering Intern](https://myjobs.adp.com/bessemer/cx/job-details?reqId=5001244571500) | 100 Woodbridge Center Drive | $83K–$94K | 5d |
+| **Kodiak** | [Software Internships - General Application](https://boards.greenhouse.io/kodiak/jobs/4560162009) | Mountain View, CA |  | 5d |
+| **PURIS Corporation** | [Software Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) | Minneapolis, MN | $42K | 5d |
+| **Idaho National Laboratory** | [Embedded Software Engineering Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2517) | Idaho Falls, ID, United States | $56K–$67K | 5d |
+| **PCC Talent Acquisition Portal** | [IT Support Intern (Co-Op)](https://pcctalentacquisitionportal.tal.net/vx/candidate/so/pm/1/pl/3/opp/25406-it-support-intern-co-op) | North Hollywood, California, United States | $52K | 5d |
+| **New Western Corporate** | [Software Development Intern](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0) | Irving, TX (Hybrid) | $52K | 5d |
+| **Baxter** | [Intern - R&D - Embedded Software](https://baxter.wd1.myworkdayjobs.com/baxter/job/round-lake-illinois/intern---r-d---embedded-software_jr-214617-1) | ILRL12 - RL Technology II | $54K | 5d |
+| **ASML** | [Internship-Algorithm Apps Engineer](https://asml.wd3.myworkdayjobs.com/asmlext1/job/san-jose-ca-usa/internship-algoritm-apps-engineer_j-00361586) | San Jose CA ASML office, USA |  | 5d |
+| **Port Authority of NY & NJ** | [Summer Intern, Hardware Technology](https://jobs.jobvite.com/panynj/job/ot9dBfwa) | Port Newark, New Jersey (Hybrid) | $38K–$63K | 5d |
+| **Microchip** | [Intern-Engineering (Product Validation)](https://microchiphr.wd5.myworkdayjobs.com/external/job/az---chandler/intern-engineering--product-validation-_r4824-26) | AZ - Chandler |  | 5d |
+| **Murata** | [Intern, RFIC Design - Fall 2026](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=17967) | United States | $67K–$121K | 5d |
+| **Murata** | [Intern, RFIC Design Validation and Characterization - Spring 2027](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=18001) | United States | $53K–$101K | 5d |
+| **Murata** | [Intern, Analog Design, Technology Platforms - Spring 2027](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=17992) | United States | $67K–$121K | 5d |
+| **Murata** | [Intern, Test Engineering Software Development](https://career8.successfactors.com/careers?company=murataamer&career_ns=job_listing&career_job_req_id=18028) | United States | $53K–$101K | 5d |
+| **Eaton** | [Product Design Engineer Intern - Coolers/Nitrogen](https://career41.sapsf.com/careers?company=eatoncorpo&career_ns=job_listing&career_job_req_id=76924) | — | $46K–$58K | 5d |
+| **Eaton** | [Product Development Engineering Co-op - Fall 2027](https://career41.sapsf.com/careers?company=eatoncorpo&career_ns=job_listing&career_job_req_id=73114) | — | $46K–$58K | 5d |
+| **AMETEK** | [Intern- Integrated Production Services Design](https://career4.successfactors.com/careers?company=ametekinc&career_ns=job_listing&career_job_req_id=216390) | United States |  | 5d |
+| **AMETEK** | [Engineering Automation and AI Intern](https://career4.successfactors.com/careers?company=ametekinc&career_ns=job_listing&career_job_req_id=215807) | United States |  | 5d |
+| **AMETEK** | [Artificial Intelligence (AI) Co-Op](https://career4.successfactors.com/careers?company=ametekinc&career_ns=job_listing&career_job_req_id=216421) | United States |  | 5d |
+| **AeroVironment** | [Digital Business Technology Infrastructure (DBT) Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883) | Germantown, MD | $37K–$96K | 5d |
+| **Aptar** | [Product Development Engineer Co-Op](https://career2.successfactors.eu/careers?company=aptaritali&career_ns=job_listing&career_job_req_id=50740) | — |  | 5d |
+| **TD SYNNEX** | [AI Pioneer Internship Program \| Summer 2027](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) | Greenville, SC; Clearwater, Florida, United… | $67K | 5d |
+| **Seagate Technology** | [Software Engineering Summer 2027 Intern - Edge Engineering Client Softw…](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15480) | Remote | $56K–$67K | 5d |
+| **Seagate Technology** | [Embedded Software Engineering Intern](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15345) | — | $62K–$73K | 5d |
+| **Snc** | [AI Intern (Summer 2027)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) | Lone Tree, CO (Hybrid) | $49K–$67K | 5d |
+| **El Paso Electric** | [INTERN-SUMMER - DISTRIBUTION DESIGN](https://ibrvjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2796) | El Paso, TX, United States | $31K–$42K | 5d |
+| **Centerfield** | [Software Engineer Intern (6-Month)](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) | Los Angeles, California (Hybrid) | $62K | 5d |
+| **Motorola Solutions** | [Software System Technologist Intern (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840) | Chicago, IL | $43K–$50K | 6d |
+| **Shield AI** | [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) | Seattle, WA, US | $73K–$156K | 6d |
+| **Shield AI** | [2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b) | Seattle, WA, US | $73K–$156K | 6d |
+| **Shield AI** | [2027 June Co-op - Electrical Engineering, Hardware Test - 6382](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef) | Seattle, WA, US | $73K–$135K | 6d |
+| **Shield AI** | [June 2027 Co-Op - Software Engineer Intern](https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2) | Dallas, TX, US | $73K–$198K | 6d |
+| **Shield AI** | [Summer 2027 - Software Engineer Intern](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a) | San Diego, CA, US |  | 6d |
+| **Howmet Aerospace** | [Co-Op - Design Engineering (Spring 2027)](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120895) | Cleveland, OH, United States |  | 6d |
+| **Motional** | [2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating Sy…](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) | Boston, Massachusetts, United States; Pitts… (Hybrid) |  | 6d |
+| **Motional** | [2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) | Pittsburgh, Pennsylvania, United States (Hybrid) |  | 6d |
+| **Defenseunicorns** | [SkillBridge Intern - Platform Engineer](https://jobs.ashbyhq.com/defenseunicorns/42ae4634-4585-474d-843a-57108a018f09) | Remote (Remote, United States) |  | 6d |
+| **Cisco** | [Site Reliability Engineer I (Intern) - United States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867) | RTP, North Carolina, US (Hybrid) | $44K–$185K | 6d |
+| **Booz Allen Hamilton** | [Software Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/mclean-va/software-engineer-intern_r0255712) | USA, VA, McLean (8285 Greensboro Dr, Booz) (Hybrid) | $53K–$108K | 6d |
+| **Lam Research** | [2027 Summer - Computational Software Engineering Intern - PhD](https://career4.successfactors.com/careers?company=LAM&career_ns=job_listing&career_job_req_id=207174) | United States (Hybrid) |  | 6d |
+| **TE Connectivity** | [Product Engineering Intern](https://career8.successfactors.com/careers?company=TEConnect&career_ns=job_listing&career_job_req_id=160187) | United States | $43K–$94K | 6d |
+| **Sealed Air** | [Product Development Engineer Summer Intern 2027](https://career8.successfactors.com/careers?company=sealedaircP1&career_ns=job_listing&career_job_req_id=57304) | North Carolina, United States |  | 6d |
+| **Davey Tree Expert** | [Software Engineering Intern](https://career8.successfactors.com/careers?company=DaveyTree&career_ns=job_listing&career_job_req_id=208299) | Remote |  | 6d |
+| **Moody's** | [Software Engineering Summer Intern](https://career8.successfactors.com/careers?company=MoodysProd&career_ns=job_listing&career_job_req_id=14597) | — | $73K | 6d |
+| **Celestica International LP** | [Student Intern, Software Testing](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=141386) | Austin, Texas, USA (Hybrid) |  | 6d |
+| **Celestica International LP** | [Student Intern, Software & Hardware Engineer](https://career2.successfactors.eu/careers?company=celesticaiP1&career_ns=job_listing&career_job_req_id=140556) | Austin, Texas, USA (Hybrid) |  | 6d |
+| **CRH** | [Data Engineering Intern](https://career2.successfactors.eu/careers?company=CRH&career_ns=job_listing&career_job_req_id=531666) | — (Hybrid) |  | 6d |
+| **sephora.com** | [Intern, Technology, DevOps & Site Reliability Engineering (SRE)](https://career55.sapsf.eu/careers?company=SephoraUS&career_ns=job_listing&career_job_req_id=297533) | San Francisco, CA-FSC SF Off (0174), United… (Hybrid) | $62K | 6d |
+| **sephora.com** | [Intern, Applied AI & Automation](https://career55.sapsf.eu/careers?company=SephoraUS&career_ns=job_listing&career_job_req_id=297536) | San Francisco, CA-FSC SF Off (0174), United… (Hybrid) | $62K | 6d |
+| **HII** | [Summer 2027 Internship - DevOps Engineer (Hybrid) - 31260](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=31260) | — (Hybrid) | $46K–$67K | 6d |
+| **HII** | [Software Engineer, Intern - Summer 2027 - 30942](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=30942) | — | $40K–$65K | 6d |
+| **Hatchcareers** | [IT Service Desk Technician Intern](https://career4.successfactors.com/careers?company=hatchassocP&career_ns=job_listing&career_job_req_id=101834) | — (Hybrid) |  | 6d |
+| **HII** | [DevOps Engineer (Skillbridge Intern) - 28114](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=28114) | — (Hybrid) |  | 6d |
+| **HII** | [Data Engineer (Skillbridge Intern) - 28499](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=28499) | — (Hybrid) |  | 6d |
+| **Hatchcareers** | [Controls & Automation Engineering Intern](https://career4.successfactors.com/careers?company=hatchassocP&career_ns=job_listing&career_job_req_id=101744) | — (Hybrid) |  | 6d |
+| **Paccar Inc** | [Summer Internship 2027 - Vehicle Software and Diagnostics Engineer](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74272) | Mt. Vernon, Washington, United States |  | 6d |
+| **Paccar Inc** | [Design Engineer Intern](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=73964) | Chillicothe, Ohio, United States |  | 6d |
+| **Paccar Inc** | [Information Technology Intern Spring 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74242) | Columbus, Mississippi, United States |  | 6d |
+| **Paccar Inc** | [Data Engineering Intern](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=73957) | Chillicothe, Ohio, United States |  | 6d |
+| **State Street** | [Software Engineer/AI Engineering, Technology Intern - Full-time Interns…](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) | Boston, Massachusetts; Quincy, Massachusetts (Hybrid) | $42K–$65K | 6d |
+| **Setpoint Medical Corporation** | [Software/Firmware Engineering Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) | Valencia, CA | $50K–$56K | 7d |
+| **Setpoint Medical Corporation** | [Quality, Design Assurance Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746254) | Valencia, CA | $50K–$56K | 7d |
+| **AbbVie** | [2027 Business Technology Solutions Intern - Data & Software Engineering…](https://jobs.smartrecruiters.com/AbbVie/3743990017553036-2027-business-technology-solutions-intern-data-software-engineering-undergraduate-?oga=true) | North Chicago, IL, United States (Hybrid) | $44K–$79K | 7d |
+| **Copart** | [Software Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/software-engineer-intern_jr113397) | Dallas, TX - Headquarters |  | 8d |
+| **Exowatt** | [Physical Systems & AI Spring Intern (Austin)](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e) | Austin, TX |  | 8d |
+| **Sunset Studios** | [2027 NextGen Summer Internship - Information Technology (IT)](https://jobs.ashbyhq.com/sunset-studios/72cbb0ec-9575-4431-9518-aec1d95cca99) | Hollywood CA | $52K | 9d |
+| **Savannah River National Laborat…** | [Global Security ASPIRE Engineer Undergraduate Intern](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2268) | Aiken, SC, United States |  | 9d |
+| **Whatnot** | [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd) | San Francisco, CA (Hybrid) | $135K | 9d |
+| **Verkada** | [Product Design Mechanical Engineer (Summer Co-op)](https://job-boards.greenhouse.io/verkada/jobs/5326620007) | San Mateo, CA United States (Hybrid) | $94K | 9d |
+| **Uber** | [Software Engineering Intern (PhD)](https://jobs.uber.com/en/jobs/306243/) | San Francisco, California + 2 locations (Hybrid) | $150K | 9d |
+| **Corsair** | [Software Engineering: eCommerce Platform Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [Finance Automation Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9071) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [Test Automation Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9074) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [Software Engineering Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [Jr. Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [HR Automation Engineer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9070) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [Site Reliability Engineering Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [Software Engineering Intern: Web Platform](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Barracuda Networks** | [QA Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/omncBfwg) | Campbell, California (Hybrid) | $52K–$75K | 9d |
+| **Planet** | [Intern, Geometric Software Engineer](https://boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA (Hybrid) | $83K | 9d |
+| **Planet** | [Intern, Edge AI](https://boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA (Hybrid) | $83K | 9d |
+| **Planet** | [Intern, Radiometry Software Engineering - Calibration & Validation](https://boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA (Hybrid) | $83K | 9d |
+| **ITW** | [DevOps Summer Intern 2027](https://itw.wd5.myworkdayjobs.com/external/job/remote-fl---job-posting-location-only/devops-summer-intern-2027_jr11780) | Remote (Remote FL - Job Posting Location Only) |  | 9d |
+| **Uber** | [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | San Francisco, CA, United States (Hybrid) | $150K | 9d |
+| **Leidos** | [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788) | Remote (6314 Remote/Teleworker US) | $50K–$89K | 9d |
+| **Rubrik** | [Software Engineering Intern, Summer 2027](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) | Palo Alto, CA | $125K–$131K | 9d |
+| **Amcor** | [Product Development Engineering Intern](https://amcor.wd5.myworkdayjobs.com/Amcor_External_Career_Site/job/CORP-Evansville-Head-Division-Office-IN/Product-Development-Engineering-Intern_REQ_99825) | CORP Evansville Head Division Office IN |  | 10d |
+| **GM Financial** | [Intern - Software Development Engineer](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) | Irving, TX, United States (Hybrid) |  | 10d |
+| **Boston Dynamics** | [Software Intern, General Software - Logistics Robotics, Stretch Team](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548) | Waltham Office (POST) | $67K–$77K | 10d |
+| **Formlabs** | [Print Pipeline Software Intern (Summer 2027)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8223362) | Somerville, MA | $96K–$117K | 10d |
+| **GM Financial** | [Intern - Data Engineer](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) | Fort Worth, TX, United States (Hybrid) |  | 10d |
+| **Amcor** | [Product Development Engineering Intern - Summer](https://amcor.wd5.myworkdayjobs.com/Amcor_External_Career_Site/job/CORP-Evansville-Head-Division-Office-IN/Product-Development-Engineering-Intern---Summer_REQ_99851-2) | CORP Evansville Head Division Office IN |  | 10d |
+| **Prophet** | [Software Engineer Intern — AI Foundry & Digital Growth](https://job-boards.greenhouse.io/prophet/jobs/4765482005) | New York (Hybrid) |  | 10d |
+| **Copart** | [AI Engineer Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/ai-engineer-intern_jr113247) | Dallas, TX - Headquarters |  | 10d |
+| **Barracuda Networks** | [Data Engineer Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq) | Campbell, California (Hybrid) | $62K–$83K | 10d |
+| **Planet Labs** | [Intern, Edge AI](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA (Hybrid) | $83K | 11d |
+| **TerraPower** | [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) | Bellevue, WA (Hybrid) | $48K–$61K | 11d |
+| **Planet Labs** | [Intern, Radiometry Software Engineering - Calibration & Validation](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA (Hybrid) | $83K | 11d |
+| **Planet Labs** | [Intern, Geometric Software Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA (Hybrid) | $83K | 11d |
+| **Monolithicpower** | [iOS / iPadOS Engineering Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose - California (Hybrid) | $62K–$94K | 11d |
+| **Honeywell** | [Full Stack Software Engineer Co-op - Masters (Atlanta, GA)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) | Atlanta, GA, United States | $42K–$94K | 11d |
+| **Roche** | [2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operat…](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329) | South San Francisco | $58K–$108K | 11d |
+| **Mueller Water Products** | [Product Engineering Intern](https://muellerwaterproducts.wd5.myworkdayjobs.com/Mueller/job/Cleveland-TN/Product-Engineering-Intern_R6979) | Remote (Cleveland, TN) |  | 11d |
+| **EP Wealth Advisors** | [IT Service Desk Intern](https://jobs.lever.co/epwealth/59bcae35-8a8c-4829-bede-8b9d4b9f10a6) | Torrance CA | $52K | 11d |
+| **Nvidia** | [AI Factory Digital Twin Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587) | US, CA, Santa Clara; US, OH, Remote; US, PA… | $42K–$196K | 11d |
+| **AbbVie** | [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/abbvie/3743990017461776) | North Chicago, IL, USA | $44K–$79K | 11d |
+| **City of New York** | [IT Intern](https://jobs.smartrecruiters.com/cityofnewyork/3743990017447536) | New York City, NY | $42K–$62K | 11d |
+| **Bank Iowa** | [IT Internship - Summer 2027](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734469) | West Des Moines, IA |  | 11d |
+| **Neptunemedical** | [FPGA & Embedded Vision Engineer Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) | Burlingame, California, United States | $79K–$104K | 11d |
+| **Handshake** | [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) | San Francisco, CA (Hybrid) | $102K | 11d |
+| **Figure** | [Test Automation Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | San Jose, CA | $83K–$94K | 11d |
+| **Figure** | [Embedded Software Engineering Intern \[Summer 2027\]](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | San Jose, CA | $83K–$94K | 11d |
+| **EP Wealth Advisors** | [Data AI Engineering Intern](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b) | Torrance CA | $52K | 11d |
+| **Jabil Circuit** | [Automation Engineer (MDC) Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651) | Clinton, MA | $33K–$67K | 11d |
+| **Gd Ots** | [Intern, Technical Support (Tool & Design)](https://careers-gd-ots.icims.com/jobs/38954/intern%2c-technical-support-%28tool-%26-design%29/job) | Lincoln, NE, US |  | 12d |
+| **NW** | [Software Developer Intern/Coop](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) | AL600: 600 Boulevard South, Huntsville, AL |  | 12d |
+| **Freddie Mac** | [Software Engineering and Data Intern - Summer 2027](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | McLean, VA | $67K | 12d |
+| **Snap** | [Machine Learning Engineer Intern, Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) | Los Angeles, California; Bellevue, Washingt… | $216K–$240K | 12d |
+| **Gd Ots** | [Intern, Technical Support (QA Engineer)](https://careers-gd-ots.icims.com/jobs/38829/intern%2c-technical-support-%28qa-engineer%29/job) | Lincoln, NE, US |  | 12d |
+| **Woven by Toyota** | [Machine Learning Platform Engineer (Internship)](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) | Palo Alto, CA | $62K–$114K | 12d |
+| **BioMerieux** | [Machine Learning Co-Op](https://jobs.jobvite.com/biofiredx/job/ol94AfwS) | Durham, North Carolina | $46K | 12d |
+| **Tampa International Forest Prod…** | [AI & Business Systems Development Internship](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) | Tampa, FL (Hybrid) |  | 12d |
+| **LLNL** | [National Security Engineering Division (NSED) Undergraduate Intern - Su…](https://jobs.smartrecruiters.com/LLNL/3743990017471946-national-security-engineering-division-nsed-undergraduate-intern-summer-2027?oga=true) | Livermore, CA, United States (Hybrid) | $48K–$66K | 12d |
+| **Rehlko** | [Product Engineering Intern 2027](https://rehlko.wd12.myworkdayjobs.com/Reh/job/KohlerWI/Product-Engineering-Intern-2027_R05299) | Kohler,WI |  | 12d |
+| **Amazon** | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern) | US, CA, San Francisco | $126K | 12d |
+| **Ralliant** | [AI Product Quality & Innovation Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11333) | Beaverton, OR, United States |  | 12d |
+| **Ralliant** | [Firmware Engineering Co-Op (Fall 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10505) | Solon, OH, United States |  | 12d |
+| **Instacart** | [Machine Learning Engineer, PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | Remote (United States - Remote) | $83K–$94K | 12d |
+| **Roche** | [2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning I…](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847) | South San Francisco | $58K–$108K | 13d |
+| **Angi** | [Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531) | Remote (Remote - United States) | $52K–$62K | 13d |
+| **Skydio** | [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States (Hybrid) | $98K | 13d |
+| **Emcorgroup** | [BAS Design Engineer Co-Op](https://careers-emcorgroup.icims.com/jobs/59603/bas-design-engineer-co-op/job) | Columbus, OH, US | $42K–$52K | 13d |
+| **Trimble** | [Hardware/Software Test Engineer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Hardware-Software-Test-Engineer-Intern_R58763) | US - OH, Dayton | $44K–$56K | 13d |
+| **Airbus** | [Long-term Internship - Engineering Applications Developer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) | Wichita, KS |  | 13d |
+| **Kendra Scott** | [IT Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445797) | Corporate Office Employees (Hybrid) |  | 14d |
+| **Terranova** | [Controls/Robotics Intern – Summer 2027](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656) | Berkeley | $52K–$73K | 14d |
+| **Terranova** | [Embedded Systems Intern – Summer 2027](https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f) | Berkeley | $52K–$73K | 14d |
+| **Veradigm** | [Software Development Intern](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) | Raleigh, NC (Hybrid) |  | 15d |
+| **Rescale** | [Intern - Software Engineer, Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) | Remote (Remote (United States)) | $101K | 15d |
+| **Port Authority of NY & NJ** | [Summer Intern, Climate Resilience & Sustainable Design](https://jobs.jobvite.com/panynj/job/oWUcBfwn) | New York, New York (Hybrid) | $38K–$63K | 15d |
+| **PassiveLogic** | [Embedded System Engineer Intern (Wireless Product)](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product) | 6510 Millrock Dr Holladay, 84121 United Sta… |  | 15d |
+| **By Light** | [AI Intern](https://jobs-vincir.icims.com/jobs/11365/ai-intern/job) | Orlando, FL, US |  | 16d |
+| **Humble Robotics** | [Autonomy Engineer, Data - 2027 Internship](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb) | San Francisco |  | 16d |
+| **Lifetime Benefit Solutions** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/lifetimebenefitsolutionscareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463-3) | Remote (Rochester HQ) | $42K | 16d |
+| **Univera Healthcare** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/univerahealthcarecareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463-1) | Remote (Rochester HQ) | $42K | 16d |
+| **Lifetime Workforce Solutions** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/cdphpcareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463) | Remote (Rochester HQ) | $42K | 16d |
+| **Excellus BCBS** | [College Intern - Spring 2027 - AI Engineering (Multiple Openings Availa…](https://lthc.wd1.myworkdayjobs.com/excellusbcbscareers/job/rochester/college-intern---spring-2027---ai-engineering--multiple-openings-available-_jr104463-2) | Remote (Rochester HQ) | $42K | 16d |
+| **Planet Labs** | [Intern, Software Engineer - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | San Francisco, CA (Hybrid) | $83K | 17d |
+| **Trimble** | [Software Testing Engineer Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077) | US - CO, Westminster | $47K–$59K | 17d |
+| **City of New York** | [Business Analyst Intern (QA College Aide)](https://jobs.smartrecruiters.com/cityofnewyork/3743990017333816) | New York, NY | $36K–$37K | 17d |
+| **HPE** | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) | Sunnyvale, California, United States of Ame… (Hybrid) | $73K–$96K | 17d |
+| **General Dynamics Mission Systems** | [Software Test Engineering Intern](https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job) | Dedham, MA, US (Hybrid) | $57K–$64K | 18d |
+| **KLA** | [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) | Ann Arbor, MI | $44K–$60K | 18d |
+| **Salesforce** | [Summer 2027 Intern - DevOps Engineer - Security & Government](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) | California - San Francisco; Washington - Be… | $89K–$108K | 18d |
+| **RR Donnelley** | [IT Production Support Specialist Summer Intern](https://jobs.smartrecruiters.com/RRDonnelley/744000166509372-it-production-support-specialist-summer-intern?oga=true) | Logan, UT, United States (Hybrid) | $50K | 18d |
+| **OCLC Careers** | [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) | Dublin, OH / Hybrid (Hybrid) |  | 18d |
+| **Forwardnetworks** | [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | Santa Clara | $83K | 18d |
+| **Forwardnetworks** | [Software Engineer Intern, Java – Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | Santa Clara | $83K | 18d |
+| **Ambiqmicroinc** | [Physical Design Summer Intern](https://boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) | Austin, Texas, United States |  | 18d |
+| **Booz Allen Hamilton** | [University, 2027 Summer Games Software Developer Intern - McLean, VA](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033) | McLean, VA (Hybrid) | $53K–$108K | 18d |
+| **Motorola Solutions** | [Audio Software Engineering Intern (Summer 2027)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Plantation, FL (Hybrid) |  | 18d |
+| **Motorola Solutions** | [Edge AI Engineering Intern (Summer 2027)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) | Plantation, FL (Hybrid) |  | 18d |
+| **General Dynamics Mission Systems** | [Software Engineering Intern](https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job) | Dedham, MA, US (Hybrid) | $57K | 18d |
+| **General Dynamics Mission Systems** | [Test Automation Engineering Intern](https://careers-gdms.icims.com/jobs/88072/test-automation-engineering-intern/job) | Scottsdale, AZ, US | $61K | 19d |
+| **Iridium** | [Data Engineering Internship – Summer 2027](https://careers-iridium.icims.com/jobs/5353/data-engineering-internship-%e2%80%93-summer-2027/job) | Chandler, AZ, US (Hybrid) | $54K | 19d |
+| **Uhaul** | [Software Development Spring Internship](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023) | Phoenix, Arizona | $35K | 19d |
+| **Bristolmyerssquibb** | [Radiopharmaceutical Engineering and Design - Fall Co-op](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417) | Indianapolis - RayzeBio - IN |  | 19d |
+| **Emerson** | [Cloud Software Engineering Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) | Austin, TX, United States (Hybrid) |  | 19d |
+| **Pinterest** | [Software Engineer Intern, AI Enablement (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | San Francisco, CA, US; Seattle, WA, US (Hybrid) | $99K–$132K | 19d |
+| **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Engineer](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Mountain View, California (Hybrid) | $125K | 19d |
+| **Sourcebooks** | [Summer Intern - IT Support (Naperville, IL)](https://sourcebooks.applytojob.com/apply/K5mQaOmaOg/Summer-Intern-IT-Support-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 19d |
+| **Nebo** | [Full Stack Engineering Intern](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) | Atlanta, GA (Hybrid) |  | 19d |
+| **Scout AI** | [Embedded Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292) | Sunnyvale, CA | $83K–$125K | 19d |
+| **Dodmg** | [GNC Embedded Software Engineer - Co-Op](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) | Malibu, CA | $89K–$100K | 19d |
+| **Marmon** | [AI Development Intern, Data Services Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) | Chicago, IL (Hybrid) |  | 19d |
+| **Proofpoint** | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Draper, UT; Toronto, Canada; Pittsburgh, PA |  | 20d |
+| **Boston Dynamics** | [Platform Electrical Engineer Co-Op](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) | Waltham Office (POST) | $67K–$77K | 20d |
+| **Boston Dynamics** | [Mechanical Engineer Co-op, Atlas Hardware- Head](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489) | Waltham Office (POST) | $67K–$77K | 20d |
+| **Analog Devices** | [PCB Design Co-Op (Jan-June)](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) | US, MA, Chelmsford, Elizabeth | $46K–$85K | 20d |
+| **Ralliant** | [Hardware Engineering Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11206) | Beaverton, OR, United States |  | 20d |
+| **Bristolmyerssquibb** | [Spatial Omics Data Platform & AI Agents Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335) | Cambridge Crossing - MA - US; Princeton - N… |  | 20d |
+| **Internships** | [Summer 2027 Software Development Intern](https://boards.greenhouse.io/eginterns/jobs/8770427002) | Indianapolis, IN |  | 20d |
+| **BMW AG** | [3D Additive Design Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200431) | — |  | 20d |
+| **BMW AG** | [IT Infrastructure Engineer Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200284) | — |  | 21d |
+| **BMW AG** | [IT Software Engineer (Data/AI) Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200519) | — |  | 21d |
+| **BMW AG** | [IT Infrastructure Engineer Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200282) | — |  | 21d |
+| **BMW AG** | [IT Digital Identity Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200600) | — |  | 21d |
+| **Microsoft** | [Software Engineer: Intern Opportunities for University Students, CoreAI…](https://apply.careers.microsoft.com/careers/job/1970393557114913?l=en_us) | Redmond, Washington, United States |  | 21d |
+| **USAFacts** | [AI & Software Engineering Intern](https://job-boards.greenhouse.io/usafacts/jobs/4472154009) | Bellevue, WA (Hybrid) | $79K | 21d |
+| **Peak Energy** | [Mechanical Design Intern (Summer 2027)](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) | Burlingame, California | $73K | 22d |
+| **City of New York** | [DESIGN ENGINEER INTERN](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267046-design-engineer-intern?oga=true) | Queens, NY, United States | $60K–$72K | 22d |
+| **Sourcebooks** | [Summer Intern - IT Support](https://sourcebooks.applytojob.com/apply/K5mQaOmaOg/Summer-Intern-IT-Support) | Naperville, IL (Hybrid) | $35K | 22d |
+| **Colorfuel** | [Software Developer Intern](https://colorfuel.bamboohr.com/careers/59) | Minneapolis, Minnesota, 55413, United States (Hybrid) | $46K–$58K | 22d |
+| **Ardmore Roderick** | [Civil Engineering Design Intern-2612230YKI02](https://ardmoreroderick.applytojob.com/apply/dbgXyOEzO0/Civil-Engineering-Design-Intern2612230YKI02) | Chicago, IL (Hybrid) | $52K | 22d |
+| **Crane Company** | [Software Engineering Intern](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) | Lynnwood, Washington | $54K–$64K | 23d |
+| **Sevenresearch** | [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | New York | $200K–$300K | 23d |
+| **Starfish Space** | [Software Engineering Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e) | Tukwila, Washington (Hybrid) | $62K–$73K | 23d |
+| **Rescale** | [Intern - Software Engineer, AI](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912) | Remote (Remote (United States)) | $101K | 23d |
+| **Rescale** | [Intern - Agentic AI Solutions](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) | Remote (Remote (United States)) | $87K | 23d |
+| **Mill** | [Data Infrastructure Intern, Spring 2027](https://job-boards.greenhouse.io/mill/jobs/4760480005) | San Bruno, California (Hybrid) | $73K–$94K | 23d |
+| **Tactile Medical** | [Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | Minneapolis, Minnesota (Hybrid) | $50K | 23d |
+| **Tactile Medical** | [Salesforce Software Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) | Minneapolis, Minnesota (Hybrid) | $50K | 23d |
+| **Toyota Research Institute** | [Robotics Intern, Research Transfer and Operations](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) | Los Altos, CA (Hybrid) | $94K–$146K | 23d |
+| **Gelbergroup** | [Infrastructure Internship (Part-Time School Year / 2027 Graduation)](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | Chicago, IL (Hybrid) | $52K | 23d |
+| **General Motors** | [2027 Summer Intern - AI Acceleration Engineering](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) | Warren, Michigan, United States of America (Hybrid) |  | 23d |
+| **Atlas Copco** | [Intern - IT Onsite Engineer](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=178074) | United States |  | 23d |
+| **Formlabs** | [Hardware Systems Integration Intern (Summer 2027)](https://job-boards.greenhouse.io/formlabsinternships/jobs/8381595) | Somerville, MA | $82K–$101K | 23d |
+| **Honeywell** | [Intern (Master's) Data Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159289) | Atlanta, GA, United States |  | 23d |
+| **Honeywell** | [Full Stack Data Engineer (Masters Coop)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301) | Atlanta, GA, United States |  | 23d |
+| **Honeywell** | [Data Science Engineer (PhD Coop)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159328) | Atlanta, GA, United States |  | 23d |
+| **Nebraskastatecareers** | [Roadway Design Engineering Intern](https://son.wd108.myworkdayjobs.com/nebraskastatecareers/job/Lincoln-NE/Roadway-Design-Engineering-Intern_JR2026-00030931) | Lincoln, NE | $40K | 24d |
+| **Draper** | [Systems Concepts & Design Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210) | Cambridge, MA | $42K–$94K | 24d |
+| **NLR** | [Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardw…](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676) | Golden, CO (Hybrid) | $45K–$71K | 24d |
+| **Oceaneering** | [Design Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/12068) | Houston, TX, United States (Hybrid) |  | 24d |
+| **Empire State Realty Trust** | [Network & Infrastructure Intern](https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340) | New York, New York, United States |  | 24d |
+| **Minitab** | [DevOps Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College, Pennsylvania, United States (Hybrid) |  | 24d |
+| **Rivianvw.Tech** | [Software Engineering Intern - Applications, Infotainment & Mobile (May/…](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) | Irvine, California (Hybrid) | $83K–$106K | 25d |
+| **Rivianvw.Tech** | [Software Engineering Intern - Connected Systems (May/June - December 20…](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) | Irvine, California (Hybrid) | $83K–$106K | 25d |
+| **Rivianvw.Tech** | [Software Engineering Intern - Vehicle Controls (May/June - December 202…](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) | Irvine, California (Hybrid) | $83K–$106K | 25d |
+| **Rivianvw.Tech** | [Data Engineering Intern - AI & Analytics (May/June - December 2027)](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, California (Hybrid) | $83K–$106K | 25d |
+| **Intel** | [SOC Design Verification Intern (2026 intern)](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) | US, California, Santa Clara (Hybrid) | $106K–$106K | 25d |
+| **SK hynix** | [ECC Design Engineering Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | San Jose | $73K–$94K | 25d |
+| **GoFundMe** | [Software Engineer Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380406) | San Francisco, CA (Hybrid) | $73K | 25d |
+| **GoFundMe** | [Machine Learning Engineer Intern, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8438752) | San Francisco, CA (Hybrid) | $156K | 25d |
+| **KLA** | [Computer Vision / Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) | Milpitas, CA |  | 25d |
+| **Houston Engineering** | [IT Support Intern](https://jobs.smartrecruiters.com/HoustonEngineeringInc/744000164834990-it-support-intern?oga=true) | Fargo, ND, United States |  | 25d |
+| **Careersenus Itt Inc** | [QA Engineering Co-op (Spring/Summer 2027)](https://careersenus-itt-inc.icims.com/jobs/18441/qa-engineering-co-op-%28spring-summer-2027%29/job) | Seneca Falls, NY, US | $52K–$62K | 26d |
+| **General Dynamics Mission Systems** | [Network Developer Intern](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job) | Scottsdale, AZ, US (Hybrid) | $61K | 26d |
+| **Tri** | [Robotics Intern, Mobile Manipulation](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) | Los Altos, CA (Hybrid) | $94K–$135K | 26d |
+| **Oceaneering** | [2027 Software Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988) | Hanover, MD, United States (Hybrid) | $62K | 26d |
+| **Hook Music** | [QA Intern](https://jobs.ashbyhq.com/hookmusic/4a8aecb9-9876-4019-83d9-8479dd364ff1) | New York City (Hybrid) |  | 26d |
+| **Robinhood** | [Software Engineering Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Menlo Park, CA (Hybrid) | $125K | 26d |
+| **Standinsurance** | [Software Engineer Intern, Applied Science (Summer 2027)](https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58) | San Francisco (Hybrid) | $83K–$104K | 26d |
+| **Amentum** | [DOD SkillBridge Intern - Software Engineering](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161) | US-TX-Houston |  | 27d |
+| **Blacksmith** | [Software Engineering Intern](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374) | New York City | $166K | 27d |
+| **R.E. Mason** | [IT Student Intern Opportunity - Part Time](https://job-boards.greenhouse.io/remason/jobs/4523845009) | Charlotte, North Carolina, United States (Hybrid) |  | 27d |
+| **Ralliant** | [Software Engineering Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11320) | Beaverton, OR, United States |  | 27d |
+| **Nvidia** | [Hardware Applications Engineering Intern, Physical AI – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) | US, CA, Santa Clara | $42K–$179K | 27d |
+| **KLA** | [Software Quality Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2) | Milpitas, CA | $102K | 27d |
+| **Seaworldentertainment** | [Summer Internship - IT Technician](https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---IT-Technician_JR136863) | SeaWorld Orlando |  | 28d |
+| **General Dynamics Mission Systems** | [Electrical Design Intern Engineer -Hardware](https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job) | Pittsfield, MA, US | $54K–$61K | 29d |
 | **Opensesame** | [Software Engineering Internship - Summer 2027](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) | Remote | $52K | 1mo |
 | **Generac** | [Intern AI Engineering](https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17511) | Waukesha, WI - USA |  | 1mo |
 | **Military Spouse Corporate Caree…** | [SkillBridge: Product Development Intern – CyOps Platform](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=16030&siteid=6098&pagetype=jobdetails&jobid=3400676) | Columbia, Maryland, United States (Hybrid) |  | 1mo |
@@ -357,7 +360,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **STEM Boomerang** | [Embedded Software Engineering Intern - Spring/Summer 2027](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009) | Torrance, CA |  | 1mo |
 | **PROCON** | [IT Intern - Local Candidates only](https://jobs.smartrecruiters.com/PROCON/744000153017330-it-intern-local-candidates-only?oga=true) | Hooksett, NH, United States |  | 1mo |
 | **KPFF Consulting Engineers** | [Protective Design Engineer Internship - Summer 2027](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015091226-protective-design-engineer-internship-summer-2027?oga=true) | San Francisco, CA, United States (Hybrid) | $71K–$77K | 1mo |
-| **Waters Corporation** | [IT Intern - Software Development Platform Engineer](https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job) | Milford, MA, US (Hybrid) |  | 1mo |
 | **Veeva** | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) | Massachusetts - Boston (Hybrid) | $73K | 1mo |
 | **Veeva** | [Intern Software Engineer (Summer 2027)](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7) | California - Pleasanton (Hybrid) | $83K | 1mo |
 | **R.E. Mason** | [Co-Op Opportunity - Automation Engineering](https://job-boards.greenhouse.io/remason/jobs/4390458009) | Charlotte, North Carolina, United States; R… (Hybrid) |  | 1mo |
@@ -392,7 +394,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Neptunemedical** | [Robotics Product Development Engineering Co-op](https://job-boards.greenhouse.io/neptunemedical/jobs/4756286005) | Burlingame, California, United States | $79K–$94K | 1mo |
 | **Maticrobots** | [Manufacturing Design Engineer Intern](https://jobs.ashbyhq.com/MaticRobots/92a24480-15df-4413-9736-91a4efd5058a) | Menlo Park, CA | $52K–$73K | 1mo |
 | **Cadence Design Systems** | [Software Engineering Intern - Circuit Simulation infrastructure](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) | SAN JOSE | $66K–$122K | 1mo |
-| **Aero** | [2027 Software Systems Engineer and Acquisition Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175) | El Segundo, CA; Chantilly, VA | $67K–$79K | 1mo |
 | **Lucid Motors** | [Intern, AI/ML, Vehicle Infotainment, Summer 2027](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) | Newark, CA | $110K–$150K | 1mo |
 | **Samsungsemiconductor** | [Intern, Serdes Analog Design Engineer](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003) | San Jose, California, United States | $58K–$141K | 1mo |
 | **Wurljobs** | [Data Engineering Intern (Remote)](https://job-boards.greenhouse.io/wurljobs/jobs/4731130006) | Remote (Remote - United States) | $62K | 1mo |
@@ -425,7 +426,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Tri** | [Robotics Intern, Mechanical Engineering](https://jobs.lever.co/tri/8955d154-acfc-4e6b-a68c-14f1438034c9) | Cambridge, MA (Hybrid) | $83K–$121K | 1mo |
 | **Ralliant** | [Hardware Verification Engineer Co-op (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10491) | Solon, OH, United States |  | 1mo |
 | **Minitab** | [Software Engineering Intern](https://job-boards.greenhouse.io/minitab/jobs/8200708003) | State College, Pennsylvania, United States (Hybrid) |  | 1mo |
-| **Tighebond** | [Civil Engineering Internship - Site Design - Summer 2027](https://careers-tighebond.icims.com/jobs/1928/civil-engineering-internship---site-design---summer-2027/job) | Rhinebeck, NY, US (Hybrid) | $44K–$60K | 1mo |
 | **Questanalytics** | [Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City](https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f) | Overland Park, KS |  | 1mo |
 | **Viavisolutions** | [Software Engineering Co-op](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1) | Germantown, MD USA | $40K–$73K | 1mo |
 | **Nexus Cognitive** | [Data Engineering Intern](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5) | Atlanta HQ (Hybrid) |  | 1mo |
@@ -449,7 +449,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **General Dynamics Mission Systems** | [Software/Systems Engineering Intern (Summer 2027)](https://careers-gdms.icims.com/jobs/75808/software-systems-engineering-intern-%28summer-2027%29/job) | Middletown, RI, US | $57K–$64K | 1mo |
 | **Riot Games** | [Data Engineering Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) | Remote (Los Angeles, USA) | $111K–$144K | 1mo |
 | **Western Digital** | [Summer 2027 Intern - Hardware Engineering](https://jobs.smartrecruiters.com/WesternDigital/744000160975864-summer-2027-intern-hardware-engineering?oga=true) | San Jose, CA, United States (Hybrid) | $72K–$96K | 1mo |
-| **Bose** | [Agentic AI Engineering Co-op – Active Noise Cancellation \| Fall 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391) | US, MA - Framingham (Hybrid) | $83K–$107K | 1mo |
 | **Vertiv** | [Software Engineering Intern (Graduate) (Summer 2027)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20284817) | Huntsville, AL, United States |  | 1mo |
 | **Addepar1** | [Software Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8927531002) | New York, NY | $100K | 1mo |
 | **Addepar1** | [AI Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8927543002) | New York, NY | $112K | 1mo |
@@ -513,11 +512,11 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Nintendo** | [Intern - Software Engineer, Audio (NTD)](https://careers.nintendo.com/?gh_jid=4470048009) | Redmond, WA | $94K | 1mo |
 | **General Motors** | [2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439) | Sunnyvale, California, United States of Ame… (Hybrid) | $115K–$142K | 1mo |
 | **Nvidia** | [VLSI CAD Timing Intern, Applied AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799) | US, CA, Santa Clara | $42K–$148K | 1mo |
-| **Sharkninjaoperatingllc** | [Spring 2027: Product Design Engineering Co-op, Advanced Development (Ja…](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720191006) | Needham, MA, United States | $56K–$75K | 1mo |
-| **Harmonic Inc.** | [Software Engineer – Intern](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260188) | San Jose, CA, United States (Hybrid) | $62K–$73K | 1mo |
-| **Gardacp** | [Software Engineer Intern (C#)](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) | Wayzata, Minnesota, United States | $94K | 1mo |
-| **Oceaneering** | [IMR System Design Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11831) | Houston, TX, United States (Hybrid) |  | 1mo |
-| **Booz Allen Hamilton** | [Design and Verification Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482) | Beavercreek, OH (Hybrid) | $55K–$126K | 1mo |
+| **Sharkninjaoperatingllc** | [Spring 2027: Product Design Engineering Co-op, Advanced Development (Ja…](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720191006) | Needham, MA, United States | $56K–$75K | 2mo |
+| **Harmonic Inc.** | [Software Engineer – Intern](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260188) | San Jose, CA, United States (Hybrid) | $62K–$73K | 2mo |
+| **Gardacp** | [Software Engineer Intern (C#)](https://job-boards.greenhouse.io/gardacp/jobs/6238021004) | Wayzata, Minnesota, United States | $94K | 2mo |
+| **Oceaneering** | [IMR System Design Engineering Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11831) | Houston, TX, United States (Hybrid) |  | 2mo |
+| **Booz Allen Hamilton** | [Design and Verification Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482) | Beavercreek, OH (Hybrid) | $55K–$126K | 2mo |
 | **Parallel** | [Software Engineering Intern (Embedded, Backend, Fullstack)](https://boards.greenhouse.io/parallel/jobs/5275690007?gh_jid=5275690007) | Los Angeles, CA | $104K | 2mo |
 | **Wabtec** | [Wabtec Spring 2027 Software Engineering Co-Op (10-Week)](https://jobs.smartrecruiters.com/Wabtec/3743990016452226-wabtec-spring-2027-software-engineering-co-op-10-week-?oga=true) | Schenectady, NY, United States | $40K–$69K | 2mo |
 | **Gaig** | [Cloud Data Platform Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Cloud-Data-Platform-Intern---Summer-2027_R9795) | Cincinnati, OH (USA) (Hybrid) |  | 2mo |
@@ -576,6 +575,7 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Analog Devices** | [Analog Design Engineering Intern (Audio)](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Audio-_R267095) | United Kingdom, Edinburgh, SC, Freer |  | 2mo |
 | **Palantir** | [Software Engineer, Internship - Query Engines](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) | New York, NY (Hybrid) | $126K | 2mo |
 | **General Dynamics Mission Systems** | [Software Engineer Intern](https://careers-gdms.icims.com/jobs/75637/software-engineer-intern/job) | Pittsburgh, PA, US (Hybrid) |  | 2mo |
+| **Ricoh** | [Applied Machine Learning and AI Engineering Intern](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8491) | Boulder, CO, United States (Hybrid) | $54K–$73K | 2mo |
 | **Salesforce** | [Summer 2027 Intern - Software Engineer (Security/Government)](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1) | California - San Francisco; Washington - Be… (Hybrid) | $89K–$108K | 2mo |
 | **Braze** | [Intern, Software Engineering](https://job-boards.greenhouse.io/braze/jobs/8301086) | New York City (Hybrid) | $125K | 2mo |
 | **Queracomputinginc** | [QPU Build Co-Op – Optics & Data Analysis](https://job-boards.greenhouse.io/queracomputinginc/jobs/5455950008) | Boston, MA, USA |  | 2mo |
@@ -639,13 +639,9 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Modmed** | [Software Engineering Intern](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) | Boca Raton, FL (Hybrid) |  | 2mo |
 | **Keysight** | [R&D Software Engineer Intern](https://jobs.keysight.com/jobs/54640?lang=en-us) | Calabasas, California, United States | $80K–$86K | 2mo |
 | **Oceaneering** | [Azure AKS DevOps Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11636) | Houston, TX, United States |  | 2mo |
-| **Uscareeropenings Alliancelaundry** | [Embedded Firmware Co-op](https://uscareeropenings-alliancelaundry.icims.com/jobs/13348/embedded-firmware-co-op/job) | Ripon, WI, US |  | 2mo |
 | **Happyrobot.Ai** | [Product Engineer Intern](https://jobs.ashbyhq.com/happyrobot.ai/875c5335-97a5-4408-a9ae-9fdefdd3b768) | San Francisco (Hybrid) |  | 2mo |
 | **Entrust** | [Firmware Engineering Co-op](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/United-States---Shakopee-MN-GHQ/Firmware-Engineering-Co-op_R004419) | United States - Shakopee, MN (GHQ) (Hybrid) | $52K | 2mo |
-| **Carollo Engineers** | [Infrastructure Engineering Intern - Civil / Mechanical](https://careers-carollo.icims.com/jobs/4645/infrastructure-engineering-intern---civil---mechanical/job) | Seattle, WA, US | $46K–$60K | 2mo |
-| **Carollo Engineers** | [Infrastructure Engineering Intern - Civil/Environmental](https://careers-carollo.icims.com/jobs/4644/infrastructure-engineering-intern---civil-environmental/job) | Seattle, WA, US | $46K–$60K | 2mo |
 | **Keysight** | [Software Development Engineer Intern - 6G Digital Twin and Visualizatio…](https://jobs.keysight.com/jobs/54319?lang=en-us) | Santa Rosa, California, United States | $80K–$101K | 2mo |
-| **External Career Page** | [AI Engineering, ERP Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) | USA, NC, Cary (Hybrid) | $42K–$71K | 2mo |
 | **External Career Page** | [AI Engineering, Business Systems Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) | USA, NC, Cary (Hybrid) | $42K–$71K | 2mo |
 | **Meta** | [Software Engineering Intern](https://www.metacareers.com/profile/job_details/1952991802037374) | Bellevue, WA | $88K–$152K | 2mo |
 | **Nvidia** | [PCIe Design Verification Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708) | US, TX, Austin | $42K–$148K | 2mo |
@@ -657,9 +653,10 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Micron** | [Intern - Design Engineer, HBM](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111821) | Richardson, TX |  | 2mo |
 | **Micron** | [Intern - Next Gen HBM Platform Arch](https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993) | Folsom, CA | $104K | 2mo |
 | **Range** | [Software Engineering Intern](https://jobs.ashbyhq.com/range/5fe3697d-b5b3-4772-9de4-1551cb726718) | McLean, VA |  | 2mo |
-| **SAS** | [Software Development Intern](https://globalcareers-sas.icims.com/jobs/42665/software-development-intern/job) | Bloomington, MN, US (Hybrid) |  | 2mo |
 | **Shopback 2** | [Software Engineer Intern](https://jobs.lever.co/shopback-2/e5f5e276-e7f7-43e0-a224-5259d242fe98) | Remote (New York City, New York) |  | 2mo |
 | **Shopback 2** | [Software Engineer Intern](https://jobs.lever.co/shopback-2/640ac3fb-dae5-4738-95b9-9cb80cc7ad15) | Remote (San Francisco, California) |  | 2mo |
+| **Ricoh** | [Robotics Engineer Intern](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8474) | Boulder, CO, United States (Hybrid) | $54K–$73K | 2mo |
+| **Ricoh** | [SW Engineer – Microservice Developer Intern](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8580) | Boulder, CO, United States (Hybrid) | $54K–$73K | 2mo |
 | **Affirm** | [Software Engineer Intern (Summer 2027), Early Career](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | San Francisco, California, United States (Hybrid) |  | 2mo |
 | **CACI** | [Software Development Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Ashburn-VA-US/Software-Development-Intern---Summer-2027_333051) | Ashburn, VA, US (Hybrid) | $46K–$92K | 2mo |
 | **HP Inc.** | [AI Applied Engineering Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Vancouver-Washington-United-States-of-America/AI-Applied-Engineering-Intern_UNI4670) | Vancouver, Washington, United States of Ame… | $60K–$73K | 2mo |
@@ -688,15 +685,14 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Q2ebanking** | [2027 Summer Internship - Machine Learning Engineer](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Machine-Learning-Engineer_REQ-12800) | Cary, North Carolina |  | 2mo |
 | **Q2ebanking** | [2027 Summer Internship - Software Engineer](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Software-Engineer_REQ-12798) | Cary, North Carolina |  | 2mo |
 | **Icfexternal** | [2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA)](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1) | Reston, VA (Hybrid) |  | 2mo |
-| **Voyagertechnologiesinc** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009) | Long Beach | $49K–$62K | 2mo |
-| **Meta** | [Data Engineer Intern, Product Analytics (Summer 2027)](https://www.metacareers.com/profile/job_details/1373603594867455) | Menlo Park, CA | $90K–$110K | 2mo |
-| **Careersenus Itt Inc** | [Design Center Engineering Co-op (Spring/Summer 2027)](https://careersenus-itt-inc.icims.com/jobs/17708/design-center-engineering-co-op-%28spring-summer-2027%29/job) | Seneca Falls, NY, US | $52K–$62K | 2mo |
-| **Keenfinity** | [Software Engineering Intern](https://jobs.smartrecruiters.com/Keenfinity/744000152241469-software-engineering-intern?oga=true) | Lincoln, NE, United States | $52K–$56K | 2mo |
+| **Voyagertechnologiesinc** | [2027 Software Engineering Intern](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009) | Long Beach | $49K–$62K | 3mo |
+| **Meta** | [Data Engineer Intern, Product Analytics (Summer 2027)](https://www.metacareers.com/profile/job_details/1373603594867455) | Menlo Park, CA | $90K–$110K | 3mo |
+| **Careersenus Itt Inc** | [Design Center Engineering Co-op (Spring/Summer 2027)](https://careersenus-itt-inc.icims.com/jobs/17708/design-center-engineering-co-op-%28spring-summer-2027%29/job) | Seneca Falls, NY, US | $52K–$62K | 3mo |
+| **Keenfinity** | [Software Engineering Intern](https://jobs.smartrecruiters.com/Keenfinity/744000152241469-software-engineering-intern?oga=true) | Lincoln, NE, United States | $52K–$56K | 3mo |
 | **Vertiv** | [Software Engineering Test Intern (Summer 2027)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20279305) | Delaware, OH, United States |  | 3mo |
 | **Copart** | [Data & AI Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Data---AI-Intern_JR111596) | Dallas, TX - Headquarters |  | 3mo |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Lear…](https://careers.withwaymo.com/jobs?gh_jid=8233746) | Mountain View, CA, USA (Hybrid) |  | 3mo |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Inte…](https://careers.withwaymo.com/jobs?gh_jid=8234161) | Mountain View, CA, USA (Hybrid) |  | 3mo |
-| **Rockwell Automation** | [Intern, AI Software Engineering (June-August 2027)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1) | Mayfield Heights, Ohio, United States; Milw… (Hybrid) | $42K–$67K | 3mo |
 | **Keysight** | [DevOps Intern](https://jobs.keysight.com/jobs/54602?lang=en-us) | Colorado Springs, Colorado, United States | $63K–$68K | 3mo |
 | **Pacificlife** | [Summer 2027 Data Engineering Internship](https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Data-Engineering-Internship_R17828) | Newport Beach CA-700 | $52K–$62K | 3mo |
 | **Pacificlife** | [Summer 2027 Software Engineering Internship](https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Software-Engineering-Internship_R17826) | Newport Beach CA-700 | $52K–$62K | 3mo |
@@ -706,6 +702,7 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Radiance Technologies** | [Software Engineer Intern Spring/Summer 2027](https://radiancetech.wd12.myworkdayjobs.com/radiance_external/job/Dayton-Office/Software-Engineer-Intern-Spring-Summer-2027_HR102443) | Dayton Office (Hybrid) | $44K–$54K | 3mo |
 | **Radiance Technologies** | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://radiancetech.wd12.myworkdayjobs.com/radiance_external/job/Beavercreek-OH/XMLNAME-2027-Modeling--Analytics----Simulation-Sciences--MASS--Engineer-Intern_HR102441) | Beavercreek, OH |  | 3mo |
 | **Udig** | [Software Engineering Intern](https://udig.com/careers/job-listing/?gh_jid=7999436003) | Nashville, TN or Richmond, VA (Hybrid) (Hybrid) | $52K | 3mo |
+| **Arista Networks** | [Hardware Intern](https://jobs.smartrecruiters.com/AristaNetworks/744000151659973-hardware-intern-?oga=true) | Nashua, NH, United States |  | 3mo |
 | **Us Erac** | [Intern - Data Engineer (EFM IT), Summer 2027](https://us-erac.icims.com/jobs/567651/intern---data-engineer-%28efm-it%29%2c-summer-2027/job) | St. Louis, MO, US (Hybrid) |  | 3mo |
 | **Ramp** | [Software Engineering Intern, Frontend](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) | New York, NY (HQ) (Hybrid) | $150K | 3mo |
 | **Oceaneering** | [C++ Software Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11514) | Austin, TX, United States (Hybrid) |  | 3mo |
@@ -729,7 +726,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Zekelman** | [AI Intern](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Wheatland-PA---Council-Ave/AI-Intern_JR002752) | Wheatland, PA - Council Ave |  | 3mo |
 | **Conductorai** | [Software Engineer Intern](https://jobs.ashbyhq.com/conductorai/d6a1b110-10ad-4b5e-83a0-88c5fd7bc891) | New York City (Hybrid) |  | 3mo |
 | **Uscareers Lennox** | [Cloud Advance Admin/Developer Intern](https://uscareers-lennox.icims.com/jobs/54891/cloud-advance-admin-developer-intern/job) | Richardson, TX, US | $47K–$52K | 3mo |
-| **Uscareers Lennox** | [AI-Enabled Full-Stack Software Engineering Intern](https://uscareers-lennox.icims.com/jobs/54888/ai-enabled-full-stack-software-engineering-intern/job) | Richardson, TX, US | $47K–$52K | 3mo |
 | **Alfredbeneschco** | [Railroad Track Design - Civil Engineering Internship](https://www.benesch.com/job-openings/5240157007?gh_jid=5240157007) | Milwaukee, WI; Naperville, IL; Omaha, NE; C… (Hybrid) | $37K–$58K | 3mo |
 | **Bedrock Robotics** | [2027 Internship Software Engineer, Fleet Platform](https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4) | New York, NY |  | 3mo |
 | **Gecko Robotics** | [Software Engineering Intern](https://jobs.ashbyhq.com/gecko-robotics/24561868-f075-4edf-a991-59ff0174e92a) | Pittsburgh |  | 3mo |
@@ -787,11 +783,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Structurepoint** | [Utility Infrastructure Internship - Cleveland, OH](https://careers-structurepoint.icims.com/jobs/3190/utility-infrastructure-internship---cleveland%2c-oh/job) | Cleveland, OH, US |  | 3mo |
 | **Copart** | [QA Engineering Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/QA-Engineering-Intern_JR111181-1) | Dallas, TX - Headquarters |  | 3mo |
 | **Eulerity** | [Backend Developer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4709040006) | New York, New York (Hybrid) |  | 3mo |
-| **Shure** | [Artificial Intelligence (AI) Engineering Intern](https://careersus-shure.icims.com/jobs/4966/artificial-intelligence-%28ai%29-engineering-intern/job) | Niles, IL, US (Hybrid) | $48K–$89K | 3mo |
-| **Shure** | [Cloud Applications Development Intern](https://careersus-shure.icims.com/jobs/4965/cloud-applications-development-intern/job) | Niles, IL, US (Hybrid) | $48K–$89K | 3mo |
-| **Shure** | [Cloud Software Engineering Intern](https://careersus-shure.icims.com/jobs/4976/cloud-software-engineering-intern/job) | Niles, IL, US (Hybrid) | $48K–$89K | 3mo |
-| **Shure** | [Embedded Software Intern](https://careersus-shure.icims.com/jobs/5018/embedded-software-intern/job) | Niles, IL, US (Hybrid) | $48K–$89K | 3mo |
-| **Shure** | [Automated Test Hardware Engineering Intern](https://careersus-shure.icims.com/jobs/4960/automated-test-hardware-engineering-intern/job) | Niles, IL, US (Hybrid) | $48K–$89K | 3mo |
 | **HPE** | [Pre-Silicon Diagnostics Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Pre-Silicon-Diagnostics-Intern_1213394) | Ft. Collins, Colorado, United States of Ame… (Hybrid) | $73K–$84K | 3mo |
 | **Amazon** | [Software Development Engineer Intern/Co-Op, ROBOTICS - 2027](https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027) | US, MA, North Reading | $109K | 3mo |
 | **Adobe** | [2027 Intern - Software Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666) | San Jose; Waltham; San Francisco; Austin; S… (Hybrid) | $79K–$106K | 3mo |
@@ -814,7 +805,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **CACI** | [Embedded Software Engineering Co-op - Spring 2027](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Embedded-Software-Engineering-Co-op---Spring-2027_331368) | Danbury, CT, US | $46K–$92K | 3mo |
 | **Adobe** | [2027 Intern - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519) | San Jose; Waltham; San Francisco; Austin; S… (Hybrid) | $94K–$114K | 3mo |
 | **Olsson** | [Civil Engineering Internship - Data Centers Site Design](https://job-boards.greenhouse.io/olsson/jobs/5408723008) | Des Moines, IA |  | 3mo |
-| **Framatome** | [(Computer Science Engineering) Intern - Univ/Co-Op Technical (Lynchburg…](https://careers-framatome.icims.com/jobs/3294/%28computer-science-engineering%29-intern---univ-co-op-technical-%28lynchburg%2c-va%29/job) | Lynchburg, VA, US | $51K–$67K | 3mo |
 | **Stripe** | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745) | San Francisco, Seattle, New York City | $124K | 3mo |
 | **Aerospace** | [Semiconductor Engineering Intern - Summer 2027](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/119888) | United States | $52K–$93K | 4mo |
 | **Aerospace** | [Semiconductor Engineering Intern - Summer 2027 (U.S. Person Required)](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/119865) | United States | $52K–$93K | 4mo |
@@ -837,9 +827,7 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Cadence Design Systems** | [Product Engineering Internship, Electronics Hardware Design (Fall 2026)](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Burlington-MA/Product-Engineering-Internship--Electronics-Hardware-Design--Fall-2026-_R54158-2) | Burlington, MA |  | 4mo |
 | **Honeywell** | [Artificial Intelligence/Machine Learning - Summer 2027 Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522) | United States | $53K–$94K | 4mo |
 | **Roboforce** | [Robotics Electrical Engineering Intern (Fall/Winter 2026)](https://job-boards.greenhouse.io/roboforce/jobs/5181214008) | Milpitas, CA | $72K–$78K | 4mo |
-| **Analog Devices** | [Digital Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Digital-Design-Engineer-Intern_R265298) | US, NC, Durham; US, CA, San Jose, Rio Robles | $40K–$73K | 4mo |
 | **Analog Devices** | [Analog Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Analog-Design-Engineer-Intern_R265297) | US, MA, Wilmington; US, CA, San Jose, Rio R… | $46K–$85K | 4mo |
-| **Framatome** | [(Computer Science Engineering) Intern - Univ/Co-Op Technical (Richland,…](https://careers-framatome.icims.com/jobs/3295/%28computer-science-engineering%29-intern---univ-co-op-technical-%28richland%2c-wa%29/job) | Richland, WA, US | $56K–$74K | 4mo |
 | **Nvidia** | [NVIDIA 2027 Internships: Computer Architecture](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489) | US, CA, Santa Clara | $42K–$148K | 4mo |
 | **Nvidia** | [NVIDIA 2027 Internships: Digital Circuit Design](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Digital-Circuit-Design_JR2023504) | US, CA, Santa Clara | $42K–$148K | 4mo |
 | **Nvidia** | [NVIDIA 2027 Internships: Autonomous Vehicles and Robotics](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) | US, CA, Santa Clara | $42K–$148K | 4mo |
@@ -886,8 +874,8 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Ctgt** | [Software Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155) | San Francisco | $96K–$144K | 6mo |
 | **Palantir** | [Forward Deployed Software Engineer, Internship - US Government](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) | New York, NY (Hybrid) | $120K | 6mo |
 | **Palantir** | [Forward Deployed Software Engineer, Internship - US Government](https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2) | Washington, D.C. (Hybrid) | $120K | 6mo |
-| **Palo Alto Networks** | [Intern - Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011570) | Office - USA - CA - Headquarters (Hybrid) |  | 6mo |
-| **Psu** | [DevSecOps Digital Engineering Intern](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/DevSecOps-Digital-Engineering-Intern_REQ_0000069912-1) | Penn State University Park (Hybrid) |  | 6mo |
+| **Palo Alto Networks** | [Intern - Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011570) | Office - USA - CA - Headquarters (Hybrid) |  | 7mo |
+| **Psu** | [DevSecOps Digital Engineering Intern](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/DevSecOps-Digital-Engineering-Intern_REQ_0000069912-1) | Penn State University Park (Hybrid) |  | 7mo |
 | **Cisive** | [Software Development Intern](https://cisive.wd108.myworkdayjobs.com/Cisive/job/Remote---Maryland/Software-Development-Intern_JR100290) | Remote (Remote - Maryland) |  | 7mo |
 | **Terranova** | [Embedded Systems Intern](https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da) | Berkeley | $52K–$73K | 7mo |
 | **Parspec** | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504) | Hybrid - San Mateo, California (Hybrid) |  | 7mo |
@@ -923,200 +911,202 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Clear** | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) | New York, New York, United States | $54K | 0d |
-| **ConnectPrep** | [Data Analyst Internship](https://apply.workable.com/connectprep/j/620BFD5091) | Remote (Washington, District of Columbia, Unite…) |  | 0d |
-| **Novogradac** | [Junior Analyst Intern](https://novoco.wd108.myworkdayjobs.com/novogradac/job/Austin-TX/Junior-Analyst-Intern_JR100656) | Austin, TX (Hybrid) | $42K | 0d |
-| **Grainger** | [GTG Intern - Applied Machine Learning, Summer 2027](https://career8.successfactors.com/careers?company=Grainger&career_ns=job_listing&career_job_req_id=332750) | — | $87K | 0d |
-| **Grainger** | [Data Science Intern (Summer 2027)](https://career8.successfactors.com/careers?company=Grainger&career_ns=job_listing&career_job_req_id=337272) | — | $72K | 0d |
-| **Summit Credit Union Career** | [Summer 2027 - Data Analyst Internship](https://recruiting.ultipro.com/sum1007sumcu/jobboard/e30746ba-96e7-4dbb-8472-b4993f78eb75/opportunitydetail?opportunityid=5be5edf2-807b-4b50-94ea-b60118282351) | Cottage Grove, Wisconsin, 53527, United Sta… |  | 1d |
-| **Guardant Health** | [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/performance-analytics-intern_r-101707-2) | Palo Alto, CA (Hybrid) |  | 1d |
-| **Guardant Health** | [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/ai-data-science-intern_r-101701-1) | Palo Alto, CA (Hybrid) |  | 1d |
-| **Guardant Health** | [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/machine-learning-intern_r-101683-1) | Palo Alto, CA (Hybrid) |  | 1d |
-| **Guardant Health** | [Clinical Education Intern](https://gh.wd1.myworkdayjobs.com/gh/job/redwood-city-ca/clinical-education-intern_r-101672-1) | Redwood City, CA (Hybrid) |  | 1d |
-| **WILLIS RE (UK) LIMITED** | [Intern - Catastrophe Analytics & Advisory](https://willisre.wd107.myworkdayjobs.com/careers/job/atlanta-us/intern---catastrophe-analytics---advisory_jr309) | Atlanta, US | $52K | 1d |
-| **City of New York** | [Data Science Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624281-data-science-graduate-intern?oga=true) | New York City, NY, United States | $37K–$56K | 1d |
-| **Kiewit** | [Machine Learning Intern - Kiewit Data Services (Summer 2027)](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=183791) | — (Hybrid) |  | 1d |
-| **Nabors** | [Intern - RigLINE](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002007) | Houston, TX, United States |  | 2d |
-| **Neurocrine** | [R&D IT Analyst & Applied AI Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) | US CA San Diego | $44K–$58K | 2d |
-| **Neurocrine** | [Omnichannel Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) | US CA San Diego One Paseo | $44K–$58K | 2d |
-| **Neurocrine** | [Pipeline Commercial Insights and Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Pipeline-Commercial-Insights-and-Analytics-Intern_R7531) | US CA San Diego One Paseo | $44K–$58K | 2d |
-| **Neurocrine** | [Statistical Programming and Data Standards Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Statistical-Programming-and-Data-Standards-Intern_R7568) | US CA San Diego | $50K–$68K | 2d |
-| **Dalio Family Office** | [Data & AI Intern](https://boards.greenhouse.io/dforeferrals/jobs/6301296004) | New York City, NY (Hybrid) | $42K | 2d |
-| **Moss** | [Data Analytics Spring Internship](https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/fort-lauderdale-fl/data-analytics-spring-internship_r-3305) | Cypress Office (FL) |  | 2d |
-| **Vallourec North America** | [Business Development Data & Analytics Intern](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=5cea6a83-65fd-415d-b9da-adfb5867aaca) | Houston, Texas, 77042, United States |  | 2d |
-| **Port Authority of NY & NJ** | [Summer Intern, Roadside Tolling and Data Analytics](https://jobs.jobvite.com/panynj/job/oaMeBfwv) | New York, New York (Hybrid) | $38K–$63K | 2d |
-| **CCU** | [Enterprise Data Solutions Intern- Summer 2027](https://recruiting2.ultipro.com/con1054conco/jobboard/a658f01c-f89f-4b34-9b92-d0362df70fb4/opportunitydetail?opportunityid=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) | Lake Forest, Illinois, 60045, United States | $45K–$49K | 2d |
-| **Motorola Solutions** | [Data Scientist (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/schaumburg-il/data-scientist--summer-2027-internship-_r71914) | Schaumburg, IL | $50K–$54K | 2d |
-| **Plymouth Rock** | [Data Science Intern](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) | 695 Atlantic Avenue | $62K–$73K | 2d |
-| **Metropolitan Transportation Aut…** | [Ridership Analysis Modeling, Emerging Talent Intern (Summer)](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT) | New York, NY | $44K | 2d |
-| **Vallourec North America** | [Data Analyst Intern](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=eeef7438-8630-4a18-a189-c8309848149b) | Houston, Texas, 77042, United States |  | 2d |
-| **Kipp Dc** | [Data Analysis Intern (Summer 2027)](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) | Washington, DC (Hybrid) | $37K | 2d |
-| **Midwest Heritage Services** | [Financial Data Analyst Internship Summer 2027](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/midwest-heritage-ep-true-parkway-west-des-moines-ia/financial-data-analyst-internship-summer-2027_r266755) | Midwest Heritage, Ep True Parkway, West Des… |  | 2d |
-| **ASICS** | [2027 Summer Internship - Sales AI and Analytics Intern](https://career5.successfactors.eu/career?career_ns=job_listing&company=S003910448P&career_job_req_id=76910) | Irvine, CA Corporate Office (AAC-IRV-RHQ) |  | 2d |
-| **Penta Group** | [Media Intelligence Internship](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a) | Remote (Washington, D.C, New York City, and Rem…) | $42K | 2d |
-| **Dalio Family Office** | [Ocean Data Applications Intern](https://boards.greenhouse.io/dforeferrals/jobs/6301907004) | New York City, NY (Hybrid) | $42K | 2d |
-| **OceanFirst Bank** | [Department Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) | 110 W Front Street | $44K | 2d |
-| **Linde** | [Generative Artificial Intelligence & Machine Learning Intern](https://linde.csod.com/ux/ats/careersite/22/home/requisition/35599?c=linde) | NY0815-Tonawanda NY |  | 2d |
-| **Herc Rentals** | [Information Technology Intern - Business Intelligence](https://career4.successfactors.com/careers?company=hercrental&career_ns=job_listing&career_job_req_id=72796) | — |  | 2d |
-| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Quality Systems & Data Analytics Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710) | USA - MA - Hayden - 45-55 (Hybrid) | $44K–$96K | 2d |
-| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Business Excellence Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739) | USA - IL - Round Lake Innovation Park (Hybrid) | $44K–$96K | 2d |
-| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Deviation Data Analysis and Continuous …](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) | Brooklyn Park, MN | $44K–$96K | 2d |
-| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Manufacturing Science AI/ML Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740) | USA - IL - Round Lake - Drug Delivery | $44K–$96K | 2d |
-| **Northern Tier Retail** | [Development Analyst Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Development-Analyst-Intern_R26_6319) | SSC Irving TX |  | 2d |
-| **Northern Tier Retail** | [Fuel Pricing Data Scientist Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Fuel-Pricing-Data-Scientist-Intern_R26_6022) | SSC Irving TX |  | 2d |
-| **Oceanx** | [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) | New York City, NY (Hybrid) | $42K | 3d |
-| **Oceanx** | [Ocean Data Applications Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301906004) | New York City, NY (Hybrid) | $42K | 3d |
-| **NHA** | [Data Analytics Intern](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/66357) | Grand Rapids, MI, United States | $42K | 3d |
-| **Wavestone** | [Internship Summer 2027 - Undergraduate Level (Data & AI)](https://jobs.smartrecruiters.com/Wavestone1/744000168801429-internship-summer-2027-undergraduate-level-data-ai-?oga=true) | Pittsburgh, PA, United States (Hybrid) |  | 3d |
-| **PharmaEssentia U.** | [Summer MBA Intern, Commercial Analytics and Operations](https://pharmaessentiausa.applytojob.com/apply/5llKZdafpx/Summer-MBA-Intern-Commercial-Analytics-And-Operations) | Burlington, MA (Hybrid) |  | 3d |
-| **Faithtechnologies** | [Data Engineering Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/data-engineering-internships--summer-2027_r13513) | WI - Menasha (Hybrid) |  | 3d |
-| **Copart** | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/strategic-analyst-intern---remote_jr111446) | Remote (Dallas, TX - Headquarters) |  | 3d |
-| **GD Information Technology** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate I…](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/usa-va-falls-church/gdit-summer-internship-program---summer-2027-data-analytics-associate-internship_rq233985-1) | USA VA Falls Church - 3150 Fairview Park Dr… (Hybrid) | $47K–$56K | 3d |
-| **Sealing Devices** | [Intern - Data Analytics & AI](https://secure6.saashr.com/ta/6182592.careers?ShowJob=654826987) | Lancaster, NY, 14086-9716, USA | $35K–$40K | 3d |
-| **Superior Essex** | [Customer Experience Data Analytics Intern](https://myjobs.adp.com/essex-brownell/cx/job-details?reqId=5001244723406) | 3405 Meyer Road |  | 3d |
-| **University of North Dakota** | [Data Analyst Intern](https://careers.pageuppeople.com/1132/cw/en-us/job/500040/data-analyst-intern) | Grand Forks (Hybrid) |  | 3d |
-| **National Heritage Academies** | [Data Analytics Intern](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/66357) | Grand Rapids, MI, United States |  | 3d |
-| **Komatsu** | [Data Science Intern](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=37511) | — |  | 3d |
-| **Weave** | [Data Engineer Intern](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8) | Weave - Headquarters (Lehi, UT) (Hybrid) |  | 3d |
-| **Alliance** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) | Franklin, Tennessee - United States of Amer… |  | 4d |
-| **WSP** | [Data Science Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/TRCR_2026-27074) | Exton, PA, United States |  | 4d |
-| **General Dynamics Information Te…** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate I…](https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/usa-va-falls-church/gdit-summer-internship-program---summer-2027-data-analytics-associate-internship_rq233985) | USA VA Falls Church - 3150 Fairview Park Dr… (Hybrid) | $47K–$56K | 4d |
-| **Acuity** | [Intern - Data & Business Analyst](https://career4.successfactors.com/career?career_ns=job_listing&company=AcuityBrands&career_job_req_id=16615) | Atlanta, GA |  | 4d |
-| **Aspirus Health** | [NON-CLINICAL HEALTHCARE INTERN I - BUSINESS INTELLIGENCE](https://css-aspirus-prd.inforcloudsuite.com/hcm/CandidateSelfService/controller.servlet?context.dataarea=hcm&webappname=CandidateSelfService&context.session.key.HROrganization=10&context.session.key.JobBoard=EXTERNAL&_saveKeys=true&JobPost=2&JobReq=138259&context.session.key.noheader=true) | WI, Wausau |  | 4d |
-| **Insulet** | [Intern, Product Analytics: June-August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/us---massachusetts/intern--product-analytics--june-august-2027--hybrid-_req-2026-18171) | Lisbon, Estremadura (Hybrid) | $52K–$71K | 4d |
-| **Samsung** | [Sales Data Analyst Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-excellence-way-plano-tx-usa/sales-data-analyst-intern_r122815) | 6625 Excellence Way, Plano, TX, USA |  | 4d |
-| **Banco Santander** | [2027 Risk Model Development Summer Intern](https://santander.wd3.myworkdayjobs.com/santandercareers/job/boston/xmlname-2027-risk-model-development-summer-intern_req1643055) | State Street-Corp |  | 4d |
-| **ARA Career** | [Data Science Intern](https://recruiting.ultipro.com/app1010arai/jobboard/07442cec-d18e-4589-ab15-8342edc29af7/opportunitydetail?opportunityid=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) | Alexandria, Virginia, 22314, United States | $54K–$62K | 4d |
-| **Entergy** | [Summer 2027, Student Intern (Data Scientist/Engineering)](https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=ENTHCM20&career_job_req_id=126039) | Louisiana |  | 4d |
-| **MSIG Holdings** | [Underwriting Internship (Surety)](https://msigna.wd5.myworkdayjobs.com/gbl/job/ga-atlanta/underwriting-internship--surety-_jr-001181) | GA-Atlanta (Hybrid) | $52K | 4d |
-| **Hidden** | [Summer 2027 Data Analytics Intern](https://boards.greenhouse.io/attainpartnershidden/jobs/5485427008) | McLean, VA | $35K | 4d |
-| **Nissan** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/franklin-tennessee---united-states-of-america/customer-loyalty-data-analytics-intern---franklin--tn---summer-2027_r00217433) | Franklin, Tennessee - United States of Amer… |  | 4d |
-| **Port Authority of NY & NJ** | [Summer Intern, Business & Data Analytics](https://jobs.jobvite.com/panynj/job/on9dBfw4) | New York, New York (Hybrid) | $38K–$63K | 4d |
-| **Corewell Health** | [Biostatistician Intern](https://spectrumhealth.wd5.myworkdayjobs.com/corewellhealthcareers/job/grand-rapids-mi/biostatistician-intern_r236555) | SITE - Secchia Center - 15 Michigan St NE -… (Hybrid) |  | 4d |
-| **Freeman** | [2027 TFC Summer Internship Program - Strategic Analytics](https://career8.successfactors.com/careers?company=freemanP1&career_ns=job_listing&career_job_req_id=94685) | Texas - Dallas, United States | $52K | 4d |
-| **Seagate Technology** | [R&D Data Analytics, AI and Production Systems - Summer 2027 Internship …](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15405) | — | $73K–$94K | 4d |
-| **Phoenixcontact** | [Business Intelligence Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) | Middletown, Pennsylvania |  | 4d |
-| **Roche** | [2027 Summer Intern - North America Data Support](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) | Branchburg | $58K–$94K | 4d |
-| **Copart** | [Strategic Analyst Intern - Remote](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Remote (Dallas, TX - Headquarters) |  | 4d |
-| **Insulet** | [Intern, Product Analytics: June-August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | US - Massachusetts; ES - Spain; Lisbon, Est… (Hybrid) | $52K–$71K | 4d |
-| **SportsMed Physical Therapy** | [Internship \| Data & Reporting Analyst (On-Site)](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d) | Glen Rock, NJ | $56K–$62K | 4d |
-| **Kimray** | [IT Innovation Intern](https://secure6.saashr.com/ta/6120308.careers?ShowJob=738864515) | Oklahoma City, OK, 73118, USA |  | 5d |
-| **The Wonderful Company** | [Wonderful CSR Internship, Health and Wellness Data and Analytics](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968-wonderful-csr-internship-health-and-wellness-data-and-analytics?oga=true) | Los Angeles, CA, United States | $40K | 5d |
-| **BUNGE** | [Economic Analysis Intern](https://career5.successfactors.eu/careers?company=Bunge&career_ns=job_listing&career_job_req_id=50067) | — |  | 5d |
-| **Moody's** | [Data Services & Economics Summer Intern](https://career8.successfactors.com/careers?company=MoodysProd&career_ns=job_listing&career_job_req_id=14608) | — | $73K | 5d |
-| **Colgate** | [CX Measurement Analyst Intern](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176299) | Overland Park, Hybrid, Kansas, United States (Hybrid) | $50K–$52K | 5d |
-| **Colgate** | [Data Analyst & Visualization Intern](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=177593) | New York, Hybrid, United States (Hybrid) | $73K–$79K | 5d |
-| **CRH** | [Intern - IT](https://career2.successfactors.eu/careers?company=CRH&career_ns=job_listing&career_job_req_id=529912) | — |  | 5d |
-| **CRH** | [Business Intelligence Data Analytics Intern](https://career2.successfactors.eu/careers?company=CRH&career_ns=job_listing&career_job_req_id=531653) | — (Hybrid) |  | 5d |
-| **sephora.com** | [Intern-AI Analyst, Merchandising](https://career55.sapsf.eu/careers?company=SephoraUS&career_ns=job_listing&career_job_req_id=298055) | San Francisco, CA-FSC SF Off (0174), United… (Hybrid) | $62K | 5d |
-| **Paccar Inc** | [Pricing & Sales Analytics Intern - Summer 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74344) | Bellevue, Washington, United States | $52K–$62K | 5d |
-| **Paccar Inc** | [Data Analyst Intern - Summer 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74224) | McKinney, Texas, United States |  | 5d |
-| **Paccar Inc** | [Data Analyst Intern](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=73956) | Chillicothe, Ohio, United States |  | 5d |
-| **Gallo** | [Geospatial Data Science Internship 2027](https://career4.successfactors.com/careers?company=Gallo&career_ns=job_listing&career_job_req_id=107579) | — | $55K–$57K | 5d |
-| **Gdit** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate I…](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) | USA VA Falls Church (Hybrid) | $47K–$56K | 5d |
-| **Airbnb** | [Data Science Intern, Guest & Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | San Francisco, CA (Hybrid) | $234K | 5d |
-| **Galderma** | [Galderma Summer 2027 Intern: Sales Capabilities Data Analyst](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) | Boston | $73K | 8d |
-| **Tanium** | [AI Data Scientist Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8176472) | Durham, NC (Hybrid); Emeryville, CA (Hybrid) (Hybrid) | $114K | 8d |
-| **Elementbiosciences** | [AI Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) | San Diego - Headquarters | $52K–$83K | 8d |
-| **Corsair** | [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [HR Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) | Milpitas, CA, United States (Hybrid) | $52K | 8d |
-| **Corsair** | [E-commerce Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Corsair** | [Systems Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) | Miami, FL, United States (Hybrid) | $62K | 8d |
-| **Santander** | [2027 Data & Analytics Summer Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston; New York |  | 8d |
-| **Barracuda Networks** | [Marketing Data Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW) | Campbell, California (Hybrid) | $75K | 8d |
-| **Lee Enterprises** | [Data Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31639) | St. Louis, MO, USA |  | 8d |
-| **Schonfeld** | [2027 Quantitative Research Intern](https://boards.greenhouse.io/schonfeld/jobs/8498386) | Greenwich, Connecticut, United States | $90K–$120K | 8d |
-| **Guardian Credit Union External** | [INTERN Business Intelligence](https://recruiting2.ultipro.com/gua1001gdcu/jobboard/8db303aa-1a95-4cf2-a2ca-130e16d6bd3e/opportunitydetail?opportunityid=58c946c4-2bba-463e-9cf7-fd2a46649483) | Prattville, Alabama, 36066, United States |  | 8d |
-| **Roblox** | [\[2027\] Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States | $129K | 8d |
-| **Pika** | [Growth Analytics Intern, Applied AI](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Palo Alto HQ |  | 9d |
-| **The Wonderful Company** | [Wonderful CSR Internship, Health and Wellness Data and Analytics](https://jobs.smartrecruiters.com/thewonderfulcompany/744000167501518) | Los Angeles, CA, USA | $40K | 9d |
-| **Port Authority of NY & NJ** | [Summer Intern, Data Analytics & Digital Products](https://jobs.jobvite.com/panynj/job/ok3dBfwV) | New York, New York (Hybrid) | $38K–$63K | 9d |
-| **Red Bull** | [2027 Internship, Summer - RBII Team Analysis](https://jobs.smartrecruiters.com/redbull/744000167520410) | Morristown, NJ, USA |  | 9d |
-| **Imerys Talc Australia** | [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/johns-creek-georgia-usa/engineering-intern_req-12379) | Johns Creek, Georgia, USA | $46K–$72K | 9d |
-| **Connelly Partners** | [Data & Analytics Intern](https://connellypartners.bamboohr.com/careers/223) | Boston, Massachusetts, 02118, United States | $31K | 9d |
-| **Takeda** | [2027 Summer Internship Program: Quality Systems & Data Analytics Intern](https://takeda.wd502.myworkdayjobs.com/external/job/usa---ma---hayden---45-55/xmlname-2027-summer-internship-program--quality-systems---data-analytics-intern_r0193710) | USA - MA - Hayden - 45-55 (Hybrid) | $94K–$114K | 9d |
-| **Port Authority of NY & NJ** | [Summer Intern, Strategic Analysis & Forecasting](https://jobs.jobvite.com/panynj/job/o5gdBfwT) | New York, New York (Hybrid) | $38K–$63K | 9d |
-| **Port Authority of NY & NJ** | [Summer Intern, Data Analytics & Business Intelligence](https://jobs.jobvite.com/panynj/job/o8gdBfwW) | New York, New York (Hybrid) | $38K–$63K | 9d |
-| **Corporate Center** | [Data & AI Governance Analyst Intern- Summer 2027](https://recruiting2.ultipro.com/wis1003/jobboard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/opportunitydetail?opportunityid=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) | Madison, Wisconsin, 53713, United States (Hybrid) | $42K–$46K | 9d |
-| **Instacart** | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | Remote (United States - Remote) | $37K–$41K | 10d |
-| **Corcepttherapeutics** | [Oncology Data Strategy, Digital & Infrastructure Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States | $56K–$69K | 10d |
-| **Corcepttherapeutics** | [Data Science & Engineering Intern (Market Planning & Operations)](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Redwood City, California, United States | $56K–$69K | 10d |
-| **Red Bull** | [2027 Internship, Summer - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000167524309-2027-internship-summer-data-analytics-crm?oga=true) | Remote (Harrison, NJ, United States) |  | 10d |
-| **ATSG** | [Atg Intern Enterprise Data Analytics](https://recruiting.ultipro.com/air1013atsg/jobboard/19b24670-858f-4e9c-83fe-19af689cc30f/opportunitydetail?opportunityid=0598548c-a614-4b32-befe-a6f60d726f65) | Wilmington, Ohio, 45177, United States |  | 10d |
-| **Corporate Center** | [Data Analyst Intern- Summer 2027](https://recruiting2.ultipro.com/wis1003/jobboard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/opportunitydetail?opportunityid=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) | Madison, Wisconsin, 53713, United States (Hybrid) | $48K | 10d |
-| **Catalent** | [Analytics Intern](https://catalent.wd1.myworkdayjobs.com/External/job/Kansas-City-MO/Analytics-Intern_0097801) | Kansas City, MO |  | 10d |
-| **Airbus** | [Short-term Internship - Support & Services Data Analyst](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) | Grand Prairie, TX |  | 10d |
-| **Church** | [Data Scientist - Paid Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/379723) | Salt Lake City, UT, United States (Hybrid) |  | 10d |
-| **Cibc** | [2027 Summer Intern Data Science and Reporting](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1) | Chicago, IL (Hybrid) | $62K | 11d |
-| **Smartsheet** | [Revenue Operations Analytics Internship](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8486422) | Bellevue, WA, USA | $62K | 11d |
-| **Red Bull** | [2027 Internship, Summer - Data Science](https://jobs.smartrecruiters.com/RedBull/744000167090889-2027-internship-summer-data-science?oga=true) | Morristown, NJ, United States |  | 11d |
-| **Lockheed Martin** | [Data Engineer- Intern](https://lockheedmartin.eightfold.ai/careers/job/996478360115) | Remote (Colorado Springs, CO) | $38K–$53K | 11d |
-| **Instacart** | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | Remote (United States - Remote) | $83K–$94K | 11d |
-| **Roche** | [2027 Summer Intern - AI Biology & Translation, Data Science & Statistics](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986) | South San Francisco | $98K–$108K | 11d |
-| **Global** | [Data Science Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) | Newton Office | $37K | 12d |
-| **Bloomenergy** | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | San Jose, California | $75K–$81K | 12d |
-| **Atlas Copco** | [Data Analytics Intern - Rock Hill, SC](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=176232) | United States (Hybrid) |  | 13d |
-| **Port Authority of NY & NJ** | [Summer Intern, Data Analysis & Performance Reporting](https://jobs.jobvite.com/panynj/job/oNWdBfwh) | Jersey City, New Jersey (Hybrid) | $38K–$63K | 14d |
-| **Witf** | [Data Analytics Intern - Summer 2027](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683) | Remote (Harrisburg, PA) | $25K | 14d |
-| **Indianapolis Colts** | [Business Analytics Intern (2027-2028 Season)](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2221) | Indiana Farm Bureau Football Center, 7001 W… |  | 15d |
-| **Richmond National** | [IT Data Internship](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) | Glen Allen, VA | $37K | 15d |
-| **Barrywehmiller** | [Marketing Analytics Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |  | 15d |
-| **Emerson Collective** | [Summer Intern, Chicago CRED: Data](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5) | Chicago, IL | $52K | 15d |
-| **Bristolmyerssquibb** | [PhD Co-op, Spatial and Multimodal Biomarker AI](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609310) | Cambridge Crossing - MA - US |  | 15d |
-| **Bristolmyerssquibb** | [Summer Intern – Scientific Data Platforms (Oncology Omics)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing/Summer-Intern---Scientific-Data-Platforms--Oncology-Omics-_R1609477) | Cambridge Crossing; Remote - United States |  | 15d |
-| **Rivian** | [UIUC Research Park Intern - Data Analytics Intern](https://careers.rivian.com/jobs/41266?lang=en-us) | Champaign, Illinois, United States | $52K–$83K | 16d |
-| **Lucid Motors** | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Newark, CA | $110K–$150K | 16d |
-| **Landmark Credit Union** | [Intern, Data Analytics](https://jobs.dayforcehcm.com/landmarkcu/candidateportal/jobs/19382) | 555 S Executive Dr, Brookfield, WI 53005, U… |  | 16d |
-| **Astrazeneca** | [Process Development AI & Data Science Engineering Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) | US – Santa Monica Colorado Avenue – CA | $100K | 16d |
-| **Legendcareers** | [Data Science, Omics Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) | Somerset, New Jersey, United States |  | 16d |
-| **Legendcareers** | [Process Data Analyst Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | Somerset, New Jersey, United States |  | 16d |
-| **Legendcareers** | [Translational Data Science Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) | Somerset, New Jersey, United States |  | 16d |
-| **Quinstreet** | [Performance Marketing & Analytics Internship Program (Undergraduate - S…](https://www.quinstreet.com/careers/?gh_jid=8471771) | Remote (United States) | $62K | 16d |
-| **KBRA** | [2027 Summer Intern - Quantitative Modeling (NY)](https://boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | New York, New York | $78K | 17d |
-| **Viking Forest Products.** | [Business Analytics Intern](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Eden Prairie, MN |  | 17d |
-| **Lowesfoods** | [Internship - Data Analytics & Analytics](https://careers-lowesfoods.icims.com/jobs/144326/internship---data-analytics-%26-analytics/job) | Winston Salem, NC, US |  | 17d |
-| **Lowesfoods** | [Internship - Merchandising (Data Analytics & Trend Development)](https://careers-lowesfoods.icims.com/jobs/144324/internship---merchandising-%28data-analytics-%26-trend-development%29/job) | Winston Salem, NC, US |  | 17d |
-| **Bayesianhealth** | [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) | Remote | $62K | 17d |
-| **Keysight** | [AI and Business Analytics Intern](https://jobs.keysight.com/jobs/58523?lang=en-us) | Santa Rosa, California, United States | $72K–$77K | 18d |
-| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) | Albuquerque, NM | $37K–$96K | 18d |
-| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) | Simi Valley, CA | $37K–$96K | 18d |
-| **Activision Blizzard** | [Activision 2027 Summer Internships - Physical Health & Safety Data Anal…](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Irvine---Blizzard---Blizzard-Way/Activision-2027-Summer-Internships---Physical-Health---Safety-Data-Analytics_R028468) | Irvine - Blizzard - Blizzard Way | $42K–$104K | 18d |
-| **iCapital** | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://boards.greenhouse.io/icapitalnetwork/jobs/8958773002) | New York, New York, United States |  | 18d |
-| **Solventum** | [Data Science Intern (Solventum) (Summer 2027)](https://healthcare.wd1.myworkdayjobs.com/search/job/us-minnesota-eagan/data-science-intern--solventum---summer-2027-_r01135929) | US, Minnesota, Eagan |  | 18d |
-| **Marmon** | [ERP Data Reporting Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) | Chicago, IL (Hybrid) |  | 18d |
-| **Booz Allen Hamilton** | [Corporate Growth AI & Data Intelligence Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | McLean, VA (Hybrid) | $48K–$98K | 18d |
-| **Bristolmyerssquibb** | [Summer Intern, Data Science – Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) | Cambridge Crossing - MA - US; Tampa - FL - … | $62K–$77K | 19d |
-| **NC Careers** | [Commercial Fisheries Characterization Analyst Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742) | Carteret County, NC |  | 20d |
-| **NC Careers** | [Groundwater Quality Data & Visualization Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) | Raleigh Wake (Hybrid) |  | 20d |
-| **NC Careers** | [WNC Recovery Grants Program Data Analysis & Program Evaluation Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/WNC-Recovery-Grants-Program-Data-Analysis---Program-Evaluation-Intern_JR-129872) | Wake County, NC (Hybrid) |  | 20d |
-| **RTX (Raytheon)** | [Statistics & Data Analytics Intern - Summer 2027](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLD… (Hybrid) | $37K–$82K | 20d |
-| **BMW AG** | [Quality & Data Analytics Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=194972) | — |  | 20d |
-| **USAFacts** | [Graduate Research & Data Analyst Intern](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) | Bellevue, WA (Hybrid) | $69K | 20d |
-| **Marmon Holdings** | [Data Scientist Intern](https://marmon.wd501.myworkdayjobs.com/marmon_internships/job/hartselle-al/data-scientist-intern_jr0000047387) | Remote (USA_AL_Hartselle_1099 Thompson Road Se_…) | $46K–$54K | 21d |
-| **Tactile Medical** | [Data Analytics & Enablement Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) | Minneapolis, Minnesota (Hybrid) | $50K | 22d |
-| **Parsons Corporation** | [Data Science Intern (Summer 2027)](https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) | US - AL, Huntsville | $48K–$83K | 22d |
-| **Bloomenergy** | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) | San Jose, California (Hybrid) | $96K–$127K | 22d |
-| **Jll** | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) | Atlanta, GA |  | 23d |
-| **Motorola Solutions** | [Data Scientist Intern (Summer 2027 Internship Program)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) | Schaumburg, IL | $43K–$50K | 23d |
-| **Tapestry** | [Data Analyst Intern](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Jacksonville, Florida, USA (Jacksonville) | $42K | 23d |
-| **Oshkosh Corporation** | [Supply Chain Data Analytics Intern (Year Round)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907) | Greenville, Wisconsin, United States | $37K–$77K | 23d |
-| **Berkley** | [Data Science Intern](https://careers-berkley.icims.com/jobs/15835/data-science-intern/job) | Chesterfield, MO, US |  | 24d |
-| **General Dynamics Mission Systems** | [Data Engineering and Analytics Intern](https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job) | Scottsdale, AZ, US | $61K | 24d |
-| **Westfield** | [Data Science Intern (Summer 2027)](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12079) | Westfield Center, OH, United States (Hybrid) |  | 24d |
-| **Veradigm** | [Client Success Analytics Intern](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Raleigh, NC (Hybrid) |  | 24d |
-| **GoFundMe** | [Data Science Intern, Masters or PHD Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | San Francisco, CA (Hybrid) | $156K | 25d |
-| **General Dynamics Mission Systems** | [Enterprise Software Asset Management Data Quality - Intern](https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job) | Scottsdale, AZ, US (Hybrid) | $55K–$61K | 25d |
-| **Sharkninjaoperatingllc** | [Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA, United States | $56K–$71K | 25d |
-| **Racetrac** | [Enterprise Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 25d |
-| **Racetrac** | [Fuels and Energy Data and AI Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 25d |
-| **Racetrac** | [Data Science Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 25d |
-| **Zoox** | [PhD Data Scientist Intern \[Summer 2027\]](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Foster City, CA | $102K–$126K | 25d |
-| **Thehartford** | [Intern, Model & AI Risk Management](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) | Hartford, CT (Hybrid) | $52K–$54K | 25d |
-| **Crane Company** | [Intern Data Analytics - IT programs](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) | Lynnwood, Washington | $52K–$62K | 25d |
-| **Cvshealth** | [Analytics Consulting Services Corporate Internship – Summer 2027 (Under…](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959) | IL - Northbrook (Hybrid) | $52K–$54K | 25d |
-| **Patientpoint** | [Data Governance Engineer Intern](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) | Cincinnati, Ohio, United States (Hybrid) |  | 26d |
-| **Travelers** | [Data Science Leadership Development Program (DSLDP) Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) | CT - Hartford; MN - St. Paul (Hybrid) | $75K–$96K | 26d |
-| **Live Nation Entertainment** | [Strategy and Analytics Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) | Beverly Hills, CA, USA | $35K–$42K | 27d |
+| **Cintas** | [Intern - Data Analytics](https://career4.successfactors.com/careers?company=cintasP2&career_ns=job_listing&career_job_req_id=243842) | Ohio, United States |  | 0d |
+| **ASML** | [Internship - Data Scientist](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462) | Wilton, CT, USA | $37K–$100K | 0d |
+| **ASML** | [Internship - Data Analyst](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833) | San Jose, CA, USA | $37K–$100K | 0d |
+| **ASML** | [Internship - Diagnostics and Data Intelligence](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) | Austin, TX, USA |  | 0d |
+| **ASML** | [Internship - Data Science & Computer Vision](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) | San Diego, CA, USA |  | 0d |
+| **Clear** | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) | New York, New York, United States | $54K | 1d |
+| **ConnectPrep** | [Data Analyst Internship](https://apply.workable.com/connectprep/j/620BFD5091) | Remote (Washington, District of Columbia, Unite…) |  | 1d |
+| **Novogradac** | [Junior Analyst Intern](https://novoco.wd108.myworkdayjobs.com/novogradac/job/Austin-TX/Junior-Analyst-Intern_JR100656) | Austin, TX (Hybrid) | $42K | 1d |
+| **Grainger** | [GTG Intern - Applied Machine Learning, Summer 2027](https://career8.successfactors.com/careers?company=Grainger&career_ns=job_listing&career_job_req_id=332750) | — | $87K | 1d |
+| **Grainger** | [Data Science Intern (Summer 2027)](https://career8.successfactors.com/careers?company=Grainger&career_ns=job_listing&career_job_req_id=337272) | — | $72K | 1d |
+| **Summit Credit Union Career** | [Summer 2027 - Data Analyst Internship](https://recruiting.ultipro.com/sum1007sumcu/jobboard/e30746ba-96e7-4dbb-8472-b4993f78eb75/opportunitydetail?opportunityid=5be5edf2-807b-4b50-94ea-b60118282351) | Cottage Grove, Wisconsin, 53527, United Sta… |  | 2d |
+| **Guardant Health** | [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/performance-analytics-intern_r-101707-2) | Palo Alto, CA (Hybrid) |  | 2d |
+| **Guardant Health** | [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/ai-data-science-intern_r-101701-1) | Palo Alto, CA (Hybrid) |  | 2d |
+| **Guardant Health** | [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/palo-alto-ca/machine-learning-intern_r-101683-1) | Palo Alto, CA (Hybrid) |  | 2d |
+| **Guardant Health** | [Clinical Education Intern](https://gh.wd1.myworkdayjobs.com/gh/job/redwood-city-ca/clinical-education-intern_r-101672-1) | Redwood City, CA (Hybrid) |  | 2d |
+| **WILLIS RE (UK) LIMITED** | [Intern - Catastrophe Analytics & Advisory](https://willisre.wd107.myworkdayjobs.com/careers/job/atlanta-us/intern---catastrophe-analytics---advisory_jr309) | Atlanta, US | $52K | 2d |
+| **City of New York** | [Data Science Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624281-data-science-graduate-intern?oga=true) | New York City, NY, United States | $37K–$56K | 2d |
+| **Kiewit** | [Machine Learning Intern - Kiewit Data Services (Summer 2027)](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=183791) | — (Hybrid) |  | 2d |
+| **Nabors** | [Intern - RigLINE](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002007) | Houston, TX, United States |  | 3d |
+| **Neurocrine** | [R&D IT Analyst & Applied AI Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) | US CA San Diego | $44K–$58K | 3d |
+| **Neurocrine** | [Omnichannel Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) | US CA San Diego One Paseo | $44K–$58K | 3d |
+| **Neurocrine** | [Pipeline Commercial Insights and Analytics Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Pipeline-Commercial-Insights-and-Analytics-Intern_R7531) | US CA San Diego One Paseo | $44K–$58K | 3d |
+| **Neurocrine** | [Statistical Programming and Data Standards Intern](https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Statistical-Programming-and-Data-Standards-Intern_R7568) | US CA San Diego | $50K–$68K | 3d |
+| **Dalio Family Office** | [Data & AI Intern](https://boards.greenhouse.io/dforeferrals/jobs/6301296004) | New York City, NY (Hybrid) | $42K | 3d |
+| **Moss** | [Data Analytics Spring Internship](https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/fort-lauderdale-fl/data-analytics-spring-internship_r-3305) | Cypress Office (FL) |  | 3d |
+| **Vallourec North America** | [Business Development Data & Analytics Intern](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=5cea6a83-65fd-415d-b9da-adfb5867aaca) | Houston, Texas, 77042, United States |  | 3d |
+| **Port Authority of NY & NJ** | [Summer Intern, Roadside Tolling and Data Analytics](https://jobs.jobvite.com/panynj/job/oaMeBfwv) | New York, New York (Hybrid) | $38K–$63K | 3d |
+| **CCU** | [Enterprise Data Solutions Intern- Summer 2027](https://recruiting2.ultipro.com/con1054conco/jobboard/a658f01c-f89f-4b34-9b92-d0362df70fb4/opportunitydetail?opportunityid=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) | Lake Forest, Illinois, 60045, United States | $45K–$49K | 3d |
+| **Motorola Solutions** | [Data Scientist (Summer 2027 Internship)](https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/schaumburg-il/data-scientist--summer-2027-internship-_r71914) | Schaumburg, IL | $50K–$54K | 3d |
+| **Plymouth Rock** | [Data Science Intern](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) | 695 Atlantic Avenue | $62K–$73K | 3d |
+| **Metropolitan Transportation Aut…** | [Ridership Analysis Modeling, Emerging Talent Intern (Summer)](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT) | New York, NY | $44K | 3d |
+| **Vallourec North America** | [Data Analyst Intern](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=eeef7438-8630-4a18-a189-c8309848149b) | Houston, Texas, 77042, United States |  | 3d |
+| **Kipp Dc** | [Data Analysis Intern (Summer 2027)](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) | Washington, DC (Hybrid) | $37K | 3d |
+| **Midwest Heritage Services** | [Financial Data Analyst Internship Summer 2027](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/midwest-heritage-ep-true-parkway-west-des-moines-ia/financial-data-analyst-internship-summer-2027_r266755) | Midwest Heritage, Ep True Parkway, West Des… |  | 3d |
+| **ASICS** | [2027 Summer Internship - Sales AI and Analytics Intern](https://career5.successfactors.eu/career?career_ns=job_listing&company=S003910448P&career_job_req_id=76910) | Irvine, CA Corporate Office (AAC-IRV-RHQ) |  | 3d |
+| **Penta Group** | [Media Intelligence Internship](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a) | Remote (Washington, D.C, New York City, and Rem…) | $42K | 3d |
+| **Dalio Family Office** | [Ocean Data Applications Intern](https://boards.greenhouse.io/dforeferrals/jobs/6301907004) | New York City, NY (Hybrid) | $42K | 3d |
+| **OceanFirst Bank** | [Department Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) | 110 W Front Street | $44K | 3d |
+| **Linde** | [Generative Artificial Intelligence & Machine Learning Intern](https://linde.csod.com/ux/ats/careersite/22/home/requisition/35599?c=linde) | NY0815-Tonawanda NY |  | 3d |
+| **Herc Rentals** | [Information Technology Intern - Business Intelligence](https://career4.successfactors.com/careers?company=hercrental&career_ns=job_listing&career_job_req_id=72796) | — |  | 3d |
+| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Quality Systems & Data Analytics Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710) | USA - MA - Hayden - 45-55 (Hybrid) | $44K–$96K | 3d |
+| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Business Excellence Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739) | USA - IL - Round Lake Innovation Park (Hybrid) | $44K–$96K | 3d |
+| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Deviation Data Analysis and Continuous …](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) | Brooklyn Park, MN | $44K–$96K | 3d |
+| **Takeda Pharmaceutical** | [2027 Summer Internship Program: Manufacturing Science AI/ML Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740) | USA - IL - Round Lake - Drug Delivery | $44K–$96K | 3d |
+| **Northern Tier Retail** | [Development Analyst Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Development-Analyst-Intern_R26_6319) | SSC Irving TX |  | 3d |
+| **Northern Tier Retail** | [Fuel Pricing Data Scientist Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Fuel-Pricing-Data-Scientist-Intern_R26_6022) | SSC Irving TX |  | 3d |
+| **Oceanx** | [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) | New York City, NY (Hybrid) | $42K | 4d |
+| **Oceanx** | [Ocean Data Applications Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301906004) | New York City, NY (Hybrid) | $42K | 4d |
+| **NHA** | [Data Analytics Intern](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/66357) | Grand Rapids, MI, United States | $42K | 4d |
+| **Wavestone** | [Internship Summer 2027 - Undergraduate Level (Data & AI)](https://jobs.smartrecruiters.com/Wavestone1/744000168801429-internship-summer-2027-undergraduate-level-data-ai-?oga=true) | Pittsburgh, PA, United States (Hybrid) |  | 4d |
+| **PharmaEssentia U.** | [Summer MBA Intern, Commercial Analytics and Operations](https://pharmaessentiausa.applytojob.com/apply/5llKZdafpx/Summer-MBA-Intern-Commercial-Analytics-And-Operations) | Burlington, MA (Hybrid) |  | 4d |
+| **Faithtechnologies** | [Data Engineering Internships -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/data-engineering-internships--summer-2027_r13513) | WI - Menasha (Hybrid) |  | 4d |
+| **Copart** | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/dallas-tx---headquarters/strategic-analyst-intern---remote_jr111446) | Remote (Dallas, TX - Headquarters) |  | 4d |
+| **GD Information Technology** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate I…](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/usa-va-falls-church/gdit-summer-internship-program---summer-2027-data-analytics-associate-internship_rq233985-1) | USA VA Falls Church - 3150 Fairview Park Dr… (Hybrid) | $47K–$56K | 4d |
+| **Sealing Devices** | [Intern - Data Analytics & AI](https://secure6.saashr.com/ta/6182592.careers?ShowJob=654826987) | Lancaster, NY, 14086-9716, USA | $35K–$40K | 4d |
+| **Superior Essex** | [Customer Experience Data Analytics Intern](https://myjobs.adp.com/essex-brownell/cx/job-details?reqId=5001244723406) | 3405 Meyer Road |  | 4d |
+| **University of North Dakota** | [Data Analyst Intern](https://careers.pageuppeople.com/1132/cw/en-us/job/500040/data-analyst-intern) | Grand Forks (Hybrid) |  | 4d |
+| **National Heritage Academies** | [Data Analytics Intern](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/66357) | Grand Rapids, MI, United States |  | 4d |
+| **Komatsu** | [Data Science Intern](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=37511) | — |  | 4d |
+| **Weave** | [Data Engineer Intern](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8) | Weave - Headquarters (Lehi, UT) (Hybrid) |  | 4d |
+| **Alliance** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) | Franklin, Tennessee - United States of Amer… |  | 5d |
+| **WSP** | [Data Science Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/TRCR_2026-27074) | Exton, PA, United States |  | 5d |
+| **General Dynamics Information Te…** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate I…](https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/usa-va-falls-church/gdit-summer-internship-program---summer-2027-data-analytics-associate-internship_rq233985) | USA VA Falls Church - 3150 Fairview Park Dr… (Hybrid) | $47K–$56K | 5d |
+| **Acuity** | [Intern - Data & Business Analyst](https://career4.successfactors.com/career?career_ns=job_listing&company=AcuityBrands&career_job_req_id=16615) | Atlanta, GA |  | 5d |
+| **Aspirus Health** | [NON-CLINICAL HEALTHCARE INTERN I - BUSINESS INTELLIGENCE](https://css-aspirus-prd.inforcloudsuite.com/hcm/CandidateSelfService/controller.servlet?context.dataarea=hcm&webappname=CandidateSelfService&context.session.key.HROrganization=10&context.session.key.JobBoard=EXTERNAL&_saveKeys=true&JobPost=2&JobReq=138259&context.session.key.noheader=true) | WI, Wausau |  | 5d |
+| **Insulet** | [Intern, Product Analytics: June-August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/us---massachusetts/intern--product-analytics--june-august-2027--hybrid-_req-2026-18171) | Lisbon, Estremadura (Hybrid) | $52K–$71K | 5d |
+| **Samsung** | [Sales Data Analyst Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-excellence-way-plano-tx-usa/sales-data-analyst-intern_r122815) | 6625 Excellence Way, Plano, TX, USA |  | 5d |
+| **Banco Santander** | [2027 Risk Model Development Summer Intern](https://santander.wd3.myworkdayjobs.com/santandercareers/job/boston/xmlname-2027-risk-model-development-summer-intern_req1643055) | State Street-Corp |  | 5d |
+| **ARA Career** | [Data Science Intern](https://recruiting.ultipro.com/app1010arai/jobboard/07442cec-d18e-4589-ab15-8342edc29af7/opportunitydetail?opportunityid=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) | Alexandria, Virginia, 22314, United States | $54K–$62K | 5d |
+| **Entergy** | [Summer 2027, Student Intern (Data Scientist/Engineering)](https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=ENTHCM20&career_job_req_id=126039) | Louisiana |  | 5d |
+| **MSIG Holdings** | [Underwriting Internship (Surety)](https://msigna.wd5.myworkdayjobs.com/gbl/job/ga-atlanta/underwriting-internship--surety-_jr-001181) | GA-Atlanta (Hybrid) | $52K | 5d |
+| **Hidden** | [Summer 2027 Data Analytics Intern](https://boards.greenhouse.io/attainpartnershidden/jobs/5485427008) | McLean, VA | $35K | 5d |
+| **Nissan** | [Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/franklin-tennessee---united-states-of-america/customer-loyalty-data-analytics-intern---franklin--tn---summer-2027_r00217433) | Franklin, Tennessee - United States of Amer… |  | 5d |
+| **Port Authority of NY & NJ** | [Summer Intern, Business & Data Analytics](https://jobs.jobvite.com/panynj/job/on9dBfw4) | New York, New York (Hybrid) | $38K–$63K | 5d |
+| **Corewell Health** | [Biostatistician Intern](https://spectrumhealth.wd5.myworkdayjobs.com/corewellhealthcareers/job/grand-rapids-mi/biostatistician-intern_r236555) | SITE - Secchia Center - 15 Michigan St NE -… (Hybrid) |  | 5d |
+| **Freeman** | [2027 TFC Summer Internship Program - Strategic Analytics](https://career8.successfactors.com/careers?company=freemanP1&career_ns=job_listing&career_job_req_id=94685) | Texas - Dallas, United States | $52K | 5d |
+| **Seagate Technology** | [R&D Data Analytics, AI and Production Systems - Summer 2027 Internship …](https://career41.sapsf.com/careers?company=seagatetec&career_ns=job_listing&career_job_req_id=15405) | — | $73K–$94K | 5d |
+| **Phoenixcontact** | [Business Intelligence Intern - Summer 2027](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) | Middletown, Pennsylvania |  | 5d |
+| **Roche** | [2027 Summer Intern - North America Data Support](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) | Branchburg | $58K–$94K | 6d |
+| **Copart** | [Strategic Analyst Intern - Remote](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Remote (Dallas, TX - Headquarters) |  | 6d |
+| **Insulet** | [Intern, Product Analytics: June-August 2027 (Hybrid)](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | US - Massachusetts; ES - Spain; Lisbon, Est… (Hybrid) | $52K–$71K | 6d |
+| **SportsMed Physical Therapy** | [Internship \| Data & Reporting Analyst (On-Site)](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d) | Glen Rock, NJ | $56K–$62K | 6d |
+| **The Wonderful Company** | [Wonderful CSR Internship, Health and Wellness Data and Analytics](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968-wonderful-csr-internship-health-and-wellness-data-and-analytics?oga=true) | Los Angeles, CA, United States | $40K | 6d |
+| **BUNGE** | [Economic Analysis Intern](https://career5.successfactors.eu/careers?company=Bunge&career_ns=job_listing&career_job_req_id=50067) | — |  | 6d |
+| **Moody's** | [Data Services & Economics Summer Intern](https://career8.successfactors.com/careers?company=MoodysProd&career_ns=job_listing&career_job_req_id=14608) | — | $73K | 6d |
+| **Colgate** | [CX Measurement Analyst Intern](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176299) | Overland Park, Hybrid, Kansas, United States (Hybrid) | $50K–$52K | 6d |
+| **Colgate** | [Data Analyst & Visualization Intern](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=177593) | New York, Hybrid, United States (Hybrid) | $73K–$79K | 6d |
+| **CRH** | [Intern - IT](https://career2.successfactors.eu/careers?company=CRH&career_ns=job_listing&career_job_req_id=529912) | — |  | 6d |
+| **CRH** | [Business Intelligence Data Analytics Intern](https://career2.successfactors.eu/careers?company=CRH&career_ns=job_listing&career_job_req_id=531653) | — (Hybrid) |  | 6d |
+| **sephora.com** | [Intern-AI Analyst, Merchandising](https://career55.sapsf.eu/careers?company=SephoraUS&career_ns=job_listing&career_job_req_id=298055) | San Francisco, CA-FSC SF Off (0174), United… (Hybrid) | $62K | 6d |
+| **Paccar Inc** | [Pricing & Sales Analytics Intern - Summer 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74344) | Bellevue, Washington, United States | $52K–$62K | 6d |
+| **Paccar Inc** | [Data Analyst Intern - Summer 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74224) | McKinney, Texas, United States |  | 6d |
+| **Paccar Inc** | [Data Analyst Intern](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=73956) | Chillicothe, Ohio, United States |  | 6d |
+| **Gallo** | [Geospatial Data Science Internship 2027](https://career4.successfactors.com/careers?company=Gallo&career_ns=job_listing&career_job_req_id=107579) | — | $55K–$57K | 6d |
+| **Gdit** | [GDIT Summer Internship Program – Summer 2027 Data Analytics Associate I…](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) | USA VA Falls Church (Hybrid) | $47K–$56K | 7d |
+| **Airbnb** | [Data Science Intern, Guest & Host (PhD)](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | San Francisco, CA (Hybrid) | $234K | 7d |
+| **Galderma** | [Galderma Summer 2027 Intern: Sales Capabilities Data Analyst](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) | Boston | $73K | 9d |
+| **Tanium** | [AI Data Scientist Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8176472) | Durham, NC (Hybrid); Emeryville, CA (Hybrid) (Hybrid) | $114K | 9d |
+| **Elementbiosciences** | [AI Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) | San Diego - Headquarters | $52K–$83K | 9d |
+| **Corsair** | [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [HR Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) | Milpitas, CA, United States (Hybrid) | $52K | 9d |
+| **Corsair** | [E-commerce Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Corsair** | [Systems Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) | Miami, FL, United States (Hybrid) | $62K | 9d |
+| **Santander** | [2027 Data & Analytics Summer Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Boston; New York |  | 9d |
+| **Barracuda Networks** | [Marketing Data Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW) | Campbell, California (Hybrid) | $75K | 9d |
+| **Lee Enterprises** | [Data Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31639) | St. Louis, MO, USA |  | 9d |
+| **Schonfeld** | [2027 Quantitative Research Intern](https://boards.greenhouse.io/schonfeld/jobs/8498386) | Greenwich, Connecticut, United States | $90K–$120K | 9d |
+| **Guardian Credit Union External** | [INTERN Business Intelligence](https://recruiting2.ultipro.com/gua1001gdcu/jobboard/8db303aa-1a95-4cf2-a2ca-130e16d6bd3e/opportunitydetail?opportunityid=58c946c4-2bba-463e-9cf7-fd2a46649483) | Prattville, Alabama, 36066, United States |  | 9d |
+| **Roblox** | [\[2027\] Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States | $129K | 9d |
+| **Pika** | [Growth Analytics Intern, Applied AI](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Palo Alto HQ |  | 10d |
+| **The Wonderful Company** | [Wonderful CSR Internship, Health and Wellness Data and Analytics](https://jobs.smartrecruiters.com/thewonderfulcompany/744000167501518) | Los Angeles, CA, USA | $40K | 10d |
+| **Port Authority of NY & NJ** | [Summer Intern, Data Analytics & Digital Products](https://jobs.jobvite.com/panynj/job/ok3dBfwV) | New York, New York (Hybrid) | $38K–$63K | 10d |
+| **Red Bull** | [2027 Internship, Summer - RBII Team Analysis](https://jobs.smartrecruiters.com/redbull/744000167520410) | Morristown, NJ, USA |  | 10d |
+| **Imerys Talc Australia** | [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/johns-creek-georgia-usa/engineering-intern_req-12379) | Johns Creek, Georgia, USA | $46K–$72K | 10d |
+| **Connelly Partners** | [Data & Analytics Intern](https://connellypartners.bamboohr.com/careers/223) | Boston, Massachusetts, 02118, United States | $31K | 10d |
+| **Takeda** | [2027 Summer Internship Program: Quality Systems & Data Analytics Intern](https://takeda.wd502.myworkdayjobs.com/external/job/usa---ma---hayden---45-55/xmlname-2027-summer-internship-program--quality-systems---data-analytics-intern_r0193710) | USA - MA - Hayden - 45-55 (Hybrid) | $94K–$114K | 10d |
+| **Port Authority of NY & NJ** | [Summer Intern, Strategic Analysis & Forecasting](https://jobs.jobvite.com/panynj/job/o5gdBfwT) | New York, New York (Hybrid) | $38K–$63K | 10d |
+| **Port Authority of NY & NJ** | [Summer Intern, Data Analytics & Business Intelligence](https://jobs.jobvite.com/panynj/job/o8gdBfwW) | New York, New York (Hybrid) | $38K–$63K | 10d |
+| **Corporate Center** | [Data & AI Governance Analyst Intern- Summer 2027](https://recruiting2.ultipro.com/wis1003/jobboard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/opportunitydetail?opportunityid=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) | Madison, Wisconsin, 53713, United States (Hybrid) | $42K–$46K | 10d |
+| **Instacart** | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | Remote (United States - Remote) | $37K–$41K | 11d |
+| **Corcepttherapeutics** | [Oncology Data Strategy, Digital & Infrastructure Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States | $56K–$69K | 11d |
+| **Corcepttherapeutics** | [Data Science & Engineering Intern (Market Planning & Operations)](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Redwood City, California, United States | $56K–$69K | 11d |
+| **Red Bull** | [2027 Internship, Summer - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000167524309-2027-internship-summer-data-analytics-crm?oga=true) | Remote (Harrison, NJ, United States) |  | 11d |
+| **ATSG** | [Atg Intern Enterprise Data Analytics](https://recruiting.ultipro.com/air1013atsg/jobboard/19b24670-858f-4e9c-83fe-19af689cc30f/opportunitydetail?opportunityid=0598548c-a614-4b32-befe-a6f60d726f65) | Wilmington, Ohio, 45177, United States |  | 11d |
+| **Corporate Center** | [Data Analyst Intern- Summer 2027](https://recruiting2.ultipro.com/wis1003/jobboard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/opportunitydetail?opportunityid=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) | Madison, Wisconsin, 53713, United States (Hybrid) | $48K | 11d |
+| **Catalent** | [Analytics Intern](https://catalent.wd1.myworkdayjobs.com/External/job/Kansas-City-MO/Analytics-Intern_0097801) | Kansas City, MO |  | 11d |
+| **Airbus** | [Short-term Internship - Support & Services Data Analyst](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) | Grand Prairie, TX |  | 11d |
+| **The Church of Jesus Christ of L…** | [Data Scientist - Paid Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/379723) | Salt Lake City, UT, United States (Hybrid) |  | 11d |
+| **Cibc** | [2027 Summer Intern Data Science and Reporting](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1) | Chicago, IL (Hybrid) | $62K | 12d |
+| **Smartsheet** | [Revenue Operations Analytics Internship](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8486422) | Bellevue, WA, USA | $62K | 12d |
+| **Red Bull** | [2027 Internship, Summer - Data Science](https://jobs.smartrecruiters.com/RedBull/744000167090889-2027-internship-summer-data-science?oga=true) | Morristown, NJ, United States |  | 12d |
+| **Lockheed Martin** | [Data Engineer- Intern](https://lockheedmartin.eightfold.ai/careers/job/996478360115) | Remote (Colorado Springs, CO) | $38K–$53K | 12d |
+| **Instacart** | [Machine Learning PhD Intern, Economics](https://instacart.careers/job/?gh_jid=8487972) | Remote (United States - Remote) | $83K–$94K | 12d |
+| **Roche** | [2027 Summer Intern - AI Biology & Translation, Data Science & Statistics](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986) | South San Francisco | $98K–$108K | 13d |
+| **Global** | [Data Science Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) | Newton Office | $37K | 13d |
+| **Bloomenergy** | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | San Jose, California | $75K–$81K | 13d |
+| **Atlas Copco** | [Data Analytics Intern - Rock Hill, SC](https://career5.successfactors.eu/careers?company=atlascopcoP&career_ns=job_listing&career_job_req_id=176232) | United States (Hybrid) |  | 14d |
+| **Port Authority of NY & NJ** | [Summer Intern, Data Analysis & Performance Reporting](https://jobs.jobvite.com/panynj/job/oNWdBfwh) | Jersey City, New Jersey (Hybrid) | $38K–$63K | 15d |
+| **Witf** | [Data Analytics Intern - Summer 2027](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683) | Remote (Harrisburg, PA) | $25K | 15d |
+| **Indianapolis Colts** | [Business Analytics Intern (2027-2028 Season)](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2221) | Indiana Farm Bureau Football Center, 7001 W… |  | 16d |
+| **Richmond National** | [IT Data Internship](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) | Glen Allen, VA | $37K | 16d |
+| **Barrywehmiller** | [Marketing Analytics Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |  | 16d |
+| **Emerson Collective** | [Summer Intern, Chicago CRED: Data](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5) | Chicago, IL | $52K | 16d |
+| **Bristolmyerssquibb** | [PhD Co-op, Spatial and Multimodal Biomarker AI](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609310) | Cambridge Crossing - MA - US |  | 17d |
+| **Bristolmyerssquibb** | [Summer Intern – Scientific Data Platforms (Oncology Omics)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing/Summer-Intern---Scientific-Data-Platforms--Oncology-Omics-_R1609477) | Cambridge Crossing; Remote - United States |  | 17d |
+| **Rivian** | [UIUC Research Park Intern - Data Analytics Intern](https://careers.rivian.com/jobs/41266?lang=en-us) | Champaign, Illinois, United States | $52K–$83K | 17d |
+| **Lucid Motors** | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Newark, CA | $110K–$150K | 17d |
+| **Landmark Credit Union** | [Intern, Data Analytics](https://jobs.dayforcehcm.com/landmarkcu/candidateportal/jobs/19382) | 555 S Executive Dr, Brookfield, WI 53005, U… |  | 17d |
+| **Astrazeneca** | [Process Development AI & Data Science Engineering Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) | US – Santa Monica Colorado Avenue – CA | $100K | 17d |
+| **Legendcareers** | [Data Science, Omics Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) | Somerset, New Jersey, United States |  | 17d |
+| **Legendcareers** | [Process Data Analyst Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | Somerset, New Jersey, United States |  | 17d |
+| **Legendcareers** | [Translational Data Science Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) | Somerset, New Jersey, United States |  | 17d |
+| **Quinstreet** | [Performance Marketing & Analytics Internship Program (Undergraduate - S…](https://www.quinstreet.com/careers/?gh_jid=8471771) | Remote (United States) | $62K | 18d |
+| **KBRA** | [2027 Summer Intern - Quantitative Modeling (NY)](https://boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | New York, New York | $78K | 18d |
+| **Viking Forest Products.** | [Business Analytics Intern](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Eden Prairie, MN |  | 18d |
+| **Lowesfoods** | [Internship - Data Analytics & Analytics](https://careers-lowesfoods.icims.com/jobs/144326/internship---data-analytics-%26-analytics/job) | Winston Salem, NC, US |  | 18d |
+| **Lowesfoods** | [Internship - Merchandising (Data Analytics & Trend Development)](https://careers-lowesfoods.icims.com/jobs/144324/internship---merchandising-%28data-analytics-%26-trend-development%29/job) | Winston Salem, NC, US |  | 18d |
+| **Bayesianhealth** | [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269) | Remote | $62K | 19d |
+| **Keysight** | [AI and Business Analytics Intern](https://jobs.keysight.com/jobs/58523?lang=en-us) | Santa Rosa, California, United States | $72K–$77K | 19d |
+| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) | Albuquerque, NM | $37K–$96K | 19d |
+| **AeroVironment** | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) | Simi Valley, CA | $37K–$96K | 19d |
+| **iCapital** | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://boards.greenhouse.io/icapitalnetwork/jobs/8958773002) | New York, New York, United States |  | 19d |
+| **Marmon** | [ERP Data Reporting Intern](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) | Chicago, IL (Hybrid) |  | 19d |
+| **Booz Allen Hamilton** | [Corporate Growth AI & Data Intelligence Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | McLean, VA (Hybrid) | $48K–$98K | 20d |
+| **Bristolmyerssquibb** | [Summer Intern, Data Science – Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) | Cambridge Crossing - MA - US; Tampa - FL - … | $62K–$77K | 20d |
+| **NC Careers** | [Commercial Fisheries Characterization Analyst Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742) | Carteret County, NC |  | 21d |
+| **NC Careers** | [Groundwater Quality Data & Visualization Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) | Raleigh Wake (Hybrid) |  | 21d |
+| **NC Careers** | [WNC Recovery Grants Program Data Analysis & Program Evaluation Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/WNC-Recovery-Grants-Program-Data-Analysis---Program-Evaluation-Intern_JR-129872) | Wake County, NC (Hybrid) |  | 21d |
+| **RTX (Raytheon)** | [Statistics & Data Analytics Intern - Summer 2027](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) | US-CT-EAST HARTFORD-ETC ~ 400 Main St ~ BLD… (Hybrid) | $37K–$82K | 21d |
+| **BMW AG** | [Quality & Data Analytics Co-Op (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=194972) | — |  | 21d |
+| **USAFacts** | [Graduate Research & Data Analyst Intern](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) | Bellevue, WA (Hybrid) | $69K | 21d |
+| **Marmon Holdings** | [Data Scientist Intern](https://marmon.wd501.myworkdayjobs.com/marmon_internships/job/hartselle-al/data-scientist-intern_jr0000047387) | Remote (USA_AL_Hartselle_1099 Thompson Road Se_…) | $46K–$54K | 22d |
+| **Tactile Medical** | [Data Analytics & Enablement Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) | Minneapolis, Minnesota (Hybrid) | $50K | 23d |
+| **Parsons Corporation** | [Data Science Intern (Summer 2027)](https://parsons.wd5.myworkdayjobs.com/Search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) | US - AL, Huntsville | $48K–$83K | 23d |
+| **Bloomenergy** | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) | San Jose, California (Hybrid) | $96K–$127K | 23d |
+| **Jll** | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) | Atlanta, GA |  | 24d |
+| **Motorola Solutions** | [Data Scientist Intern (Summer 2027 Internship Program)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) | Schaumburg, IL | $43K–$50K | 24d |
+| **Tapestry** | [Data Analyst Intern](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Jacksonville, Florida, USA (Jacksonville) | $42K | 24d |
+| **Oshkosh Corporation** | [Supply Chain Data Analytics Intern (Year Round)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907) | Greenville, Wisconsin, United States | $37K–$77K | 25d |
+| **Berkley** | [Data Science Intern](https://careers-berkley.icims.com/jobs/15835/data-science-intern/job) | Chesterfield, MO, US |  | 25d |
+| **General Dynamics Mission Systems** | [Data Engineering and Analytics Intern](https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job) | Scottsdale, AZ, US | $61K | 25d |
+| **Westfield** | [Data Science Intern (Summer 2027)](https://fa-exdv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12079) | Westfield Center, OH, United States (Hybrid) |  | 25d |
+| **Veradigm** | [Client Success Analytics Intern](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Raleigh, NC (Hybrid) |  | 25d |
+| **GoFundMe** | [Data Science Intern, Masters or PHD Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | San Francisco, CA (Hybrid) | $156K | 26d |
+| **General Dynamics Mission Systems** | [Enterprise Software Asset Management Data Quality - Intern](https://careers-gdms.icims.com/jobs/76212/enterprise-software-asset-management-data-quality---intern/job) | Scottsdale, AZ, US (Hybrid) | $55K–$61K | 26d |
+| **Sharkninjaoperatingllc** | [Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA, United States | $56K–$71K | 26d |
+| **Racetrac** | [Enterprise Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 26d |
+| **Racetrac** | [Fuels and Energy Data and AI Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 26d |
+| **Racetrac** | [Data Science Intern](https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) | 200 Galleria Parkway SE Suite 900 Atlanta, … |  | 26d |
+| **Zoox** | [PhD Data Scientist Intern \[Summer 2027\]](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Foster City, CA | $102K–$126K | 26d |
+| **Thehartford** | [Intern, Model & AI Risk Management](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) | Hartford, CT (Hybrid) | $52K–$54K | 26d |
+| **Crane Company** | [Intern Data Analytics - IT programs](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) | Lynnwood, Washington | $52K–$62K | 27d |
+| **Cvshealth** | [Analytics Consulting Services Corporate Internship – Summer 2027 (Under…](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Northbrook/Analytics-Consulting-Services-Corporate-Internship---Summer-2027--Undergraduate-_R1110959) | IL - Northbrook (Hybrid) | $52K–$54K | 27d |
+| **Patientpoint** | [Data Governance Engineer Intern](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) | Cincinnati, Ohio, United States (Hybrid) |  | 27d |
+| **Travelers** | [Data Science Leadership Development Program (DSLDP) Intern](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) | CT - Hartford; MN - St. Paul (Hybrid) | $75K–$96K | 27d |
+| **Live Nation Entertainment** | [Strategy and Analytics Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) | Beverly Hills, CA, USA | $35K–$42K | 28d |
 | **Lucid Motors** | [Business Analyst Intern](https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007) | Amsterdam, NH |  | 1mo |
 | **Resultant** | [Data & Analytics Consultant Intern - Summer 2027 (Hybrid in Indianapoli…](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-?oga=true) | Indianapolis, IN, United States (Hybrid) |  | 1mo |
 | **RESPEC** | [Student Engineering Intern - Data Science](https://jobs.smartrecruiters.com/RESPECInc/744000107100902-student-engineering-intern-data-science?oga=true) | Rapid City, SD, United States |  | 1mo |
@@ -1162,9 +1152,9 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Molina** | [Data Analytics Internship (Remote) – Summer 2027 (Undergraduate)](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160) | Remote (United States) |  | 1mo |
 | **Umiami** | [Data Science & AI Intern](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102549) | Miami, FL (Hybrid) |  | 1mo |
 | **Divergent** | [Summer 2027 Business Intelligence Intern](https://job-boards.greenhouse.io/divergent/jobs/5393519008) | Torrance, California, United States | $81K–$94K | 1mo |
-| **Walmart** | [R-2690844 (USA) Corporate Intern: Market Strategy Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | (USA) Always AR Bentonville Home Office | $44K–$83K | 1mo |
-| **Sagesure** | [Data Science Product Analyst Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719503006) | Fairfield, California, United States | $62K | 1mo |
-| **Applied Materials** | [Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) | Santa Clara,CA |  | 1mo |
+| **Walmart** | [R-2690844 (USA) Corporate Intern: Market Strategy Data Science Intern](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690844--USA--Corporate-Intern---Market-Strategy-Data-Science-Intern_R-2690844) | (USA) Always AR Bentonville Home Office | $44K–$83K | 2mo |
+| **Sagesure** | [Data Science Product Analyst Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719503006) | Fairfield, California, United States | $62K | 2mo |
+| **Applied Materials** | [Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) | Santa Clara,CA |  | 2mo |
 | **Alliance** | [AI Intern - Summer 2027 - Dallas, TX or Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Irving-Texas---United-States-of-America/AI-Intern---Summer-2027---Dallas--TX-or-Franklin--TN_R00214219) | Irving, Texas - United States of America; F… |  | 2mo |
 | **Danaher** | [Computer Science/Data AI Co-op Supply Chain](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Indianapolis---Multiple-OpCo/Computer-Science-Data-AI-Co-op-Supply-Chain_R1320599) | Remote (USA - Indianapolis - Multiple OpCo) | $62K | 2mo |
 | **Bertelsmann-Jobs** | [Data Science Intern](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634-data-science-intern?oga=true) | New York, New York (NY), United States | $40K | 2mo |
@@ -1206,13 +1196,12 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Novelis** | [Analytics & Data Consumption Co-op](https://careers-novelis.icims.com/jobs/54350/analytics-%26-data-consumption-co-op/job) | Kennesaw, GA, US |  | 2mo |
 | **Pinterest** | [PhD Data Science Internship 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) | San Francisco, CA, US; Palo Alto, CA, US; S… (Hybrid) | $145K | 2mo |
 | **Pinterest** | [Master's Data Science Internship 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8138097) | San Francisco, CA, US; Palo Alto, CA, US; S… (Hybrid) | $132K | 2mo |
-| **SAS** | [Data Science Research Internship](https://globalcareers-sas.icims.com/jobs/42645/data-science-research-internship/job) | Bloomington, MN, US (Hybrid) |  | 2mo |
 | **Ramp** | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | New York, NY (HQ) (Hybrid) | $150K | 2mo |
 | **LLNL** | [Data Science Institute Graduate Student Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990015737586-data-science-institute-graduate-student-intern-summer-2027?oga=true) | Livermore, CA, United States (Hybrid) | $123K | 2mo |
 | **Stantec** | [Data Science Intern - Infrastructure (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008052) | Orlando, FL, United States |  | 2mo |
 | **Q2ebanking** | [2027 Summer Internship - Data Science](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12799) | Cary, North Carolina |  | 2mo |
-| **Ibotta** | [Business Intelligence Intern](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899) | Hybrid - Denver (Hybrid) | $57K | 2mo |
-| **Domestic** | [Summer 2027 FOX News Media Internship Program - Data Analytics - New Yo…](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-News-Media-Internship-Program---Data-Analytics---New-York_R50033981) | New York, New York, USA | $42K | 2mo |
+| **Ibotta** | [Business Intelligence Intern](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899) | Hybrid - Denver (Hybrid) | $57K | 3mo |
+| **Domestic** | [Summer 2027 FOX News Media Internship Program - Data Analytics - New Yo…](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-News-Media-Internship-Program---Data-Analytics---New-York_R50033981) | New York, New York, USA | $42K | 3mo |
 | **Redventures** | [2027 Launch Program: Data Science Intern](https://www.redventures.com/careers/positions/open?gh_jid=8233284) | Charlotte, NC (Hybrid) | $200K | 3mo |
 | **Clearwater Analytics** | [Data Management & Reporting Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Data-Management---Reporting-Intern_R12095) | Office - New York |  | 3mo |
 | **Upstart** | [Applied Scientist Intern](https://careers.upstart.com/jobs?gh_jid=8213476) | Remote (United States \| Remote) | $141K–$150K | 3mo |
@@ -1252,7 +1241,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **HP Inc.** | [Business Intelligence and Infrastructure Analysts Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Vancouver-Washington-United-States-of-America/Business-Intelligence-and-Infrastructure-Analysts--Intern_UNI4669) | Vancouver, Washington, United States of Ame… | $60K–$69K | 3mo |
 | **Schonfeld** | [2027 Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | New York, New York, United States | $100K–$115K | 3mo |
 | **Springswindowfashions** | [Information Technology - AI Internship - summer 2027](https://careers-springswindowfashions.icims.com/jobs/12945/information-technology---ai-internship---summer-2027/job) | MIDDLETON, WI, US |  | 3mo |
-| **Shure** | [Web Analytics Intern](https://careersus-shure.icims.com/jobs/5027/web-analytics-intern/job) | Niles, IL, US (Hybrid) | $48K–$89K | 3mo |
 | **Perpay** | [Analytics Internship, Summer 2027](https://job-boards.greenhouse.io/perpay/jobs/4076934007) | Philadelphia, Pennsylvania, United States |  | 3mo |
 | **Travelers** | [Business Insights & Analytics Leadership Development Program (BI&A LDP)…](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Intern_R-52304) | CT - Hartford; MN - St. Paul (Hybrid) | $58K–$62K | 3mo |
 | **Travelers** | [Business Insights & Analytics Leadership Development Program (BI&A LDP)…](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Geospatial-Intern_R-52305) | CT - Hartford; MN - St. Paul (Hybrid) | $58K–$62K | 3mo |
@@ -1290,201 +1278,199 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Ekimetrics** | [6 months Internship in Strategy & Data Science \| New York](https://jobs.lever.co/ekimetrics/d8f0b664-ad5b-4111-a1dc-a8143934bf24) | New York |  | 7mo |
 | **Firstquality** | [INTERN OR CO-OP - Analytics Engineer](https://firstquality.wd5.myworkdayjobs.com/FIRSTQUALITY/job/US-SC-Anderson/INTERN-OR-CO-OP---Analytics-Engineer_R9813) | US SC Anderson |  | 7mo |
 
-### Design (272)
+### Design (269)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **TKDA** | [2027 Summer Intern - Architecture](https://jobs.lever.co/tkda/04fde366-f913-40cb-bc85-8233ee6a90b6) | Bloomington, Minnesota (Hybrid) | $42K–$50K | 0d |
-| **Reekon Tools** | [Design Intern](https://jobs.lever.co/reekon-tools/0c5b8ec8-0ee0-41aa-84e1-8749d8c7e117) | Boston, MA |  | 1d |
-| **The Wonderful Company** | [Wonderful CSR Internship, Graphic Design](https://jobs.smartrecruiters.com/thewonderfulcompany/744000168919388) | Los Angeles, CA, USA | $40K | 1d |
-| **Kiewit** | [Electrical Design Intern - Kiewit Industrial & Water Engineering (Summe…](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=181541) | — |  | 1d |
-| **Wpromote** | [Experiential Design Intern](https://jobs.lever.co/wpromote/2d73718e-cd82-46f7-b2c0-a295880542b7) | New York City, New York (Hybrid) | $42K–$52K | 1d |
-| **Dynamiccatholic** | [Internship - Videographer](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2) | Erlanger, Kentucky | $31K | 2d |
-| **tarte cosmetics** | [Summer 2027 Creative - Digital Internship](https://apply.workable.com/tarte-inc/j/790B8DF70A) | New York, United States | $44K | 2d |
-| **tarte cosmetics** | [Summer 2027 Creative - Visual Merchandising Internship](https://apply.workable.com/tarte-inc/j/9D309C60E3) | New York, United States | $44K | 2d |
-| **tarte cosmetics** | [Summer 2027 Creative - Print Internship](https://apply.workable.com/tarte-inc/j/31DC7F7564) | New York, United States | $44K | 2d |
-| **Be curious. Get involved. Build…** | [Intern - (1B.6)](https://cmbaarchitects.hua.hrsmart.com/hr/ats/Posting/view/29) | Cedar Falls - Cedar Falls, IA 50613 US Des … |  | 2d |
-| **tarte cosmetics** | [Summer 2027 Graphic Design Internship to Founder & CEO](https://apply.workable.com/tarte-inc/j/2C513D160E) | New York, United States | $44K | 2d |
-| **YAZAKI** | [Intern, Video Production & Digital Design](https://career55.sapsf.eu/careers?company=yazaki&career_ns=job_listing&career_job_req_id=165400) | Canton, MI, United States |  | 2d |
-| **Northern Tier Retail** | [Architectural Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Architectural-Intern_R26_5984) | SSC Irving TX |  | 2d |
-| **Contemporary American Theater F…** | [Props Intern](https://catf.bamboohr.com/careers/119) | Shepherdstown, West Virginia, United States | $21K | 2d |
-| **Contemporary American Theater F…** | [Scenic Art Intern](https://catf.bamboohr.com/careers/118) | Shepherdstown, West Virginia, United States | $21K | 2d |
-| **Contemporary American Theater F…** | [Projections/Media Intern](https://catf.bamboohr.com/careers/120) | Shepherdstown, West Virginia, United States | $21K | 2d |
-| **Contemporary American Theater F…** | [Costumes Intern](https://catf.bamboohr.com/careers/121) | Shepherdstown, West Virginia, United States | $21K | 2d |
-| **CYLNDR Studios** | [CYLNDR Studios Internship - Jr. Designer](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099) | Durham, NC, New York, NY (Hybrid) |  | 2d |
-| **Attain Sports** | [Summer 2027 Photography Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519816008) | Frederick, MD |  | 3d |
-| **Taleo Social Sourcing** | [Lighting Designer Co-op](https://hdr.referrals.selectminds.com/jobs/lighting-designer-co-op-47960) | United States, Pennsylvania, Philadelphia |  | 3d |
-| **LJC** | [Landscape Architect Intern](https://jobs.crelate.com/portal/clayco/job/xc78qhxdd78m168531k95x5eiy) | St. Louis, Missouri, 63101, United States | $44K–$52K | 3d |
-| **Jacobs Pillow Dance Festival** | [Video Documentation Intern](https://paycomonline.net/v4/ats/web.php/portal/40e656ccfd95385492e24a1c17094a1b/jobs/251864) | 358 George Carter Road Becket, Massachusett… |  | 3d |
-| **Phoenixcontact** | [Creative Media Intern - Summer 2027](https://boards.greenhouse.io/phoenixcontact/jobs/8241714003) | Middletown, Pennsylvania |  | 3d |
-| **National Heritage Academies** | [Design Marketing Intern](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/66355) | Grand Rapids, MI, United States | $32K | 3d |
-| **LJC** | [Interior Design Intern](https://jobs.crelate.com/portal/clayco/job/eucsm77oi8ucgm8xmywkdr4b5a) | St. Louis, Missouri, 63101, United States | $44K–$52K | 3d |
-| **All Job's Default Page** | [Design Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750853) | Indianapolis, IN (Hybrid) |  | 3d |
-| **John Michael Kohler Arts Center** | [Arts/Industry – Foundry Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=61e3233e-a26b-44fd-81a4-3a24b992b2c9&jobId=600844) | Sheboygan, WI, US | $37K | 3d |
-| **POOLHOUSE** | [Intern, Design](https://apply.workable.com/poolhouse/j/5BDEC7DFD8) | Washington, District of Columbia, United St… | $29K | 3d |
-| **Des Moines Performing Arts** | [Musical Theater Camp - Costume Internship (Summer 2027)](https://recruiting2.ultipro.com/des1003dmp/jobboard/74cef888-774f-4e26-b6de-6cf18b01d7ea/opportunitydetail?opportunityid=ef674ba6-49ae-46d2-bdf0-46fa68f622b8) | Des Moines, Iowa, 50309, United States | $35K | 3d |
-| **Jacobs Pillow Dance Festival** | [Editing/Photography Intern](https://paycomonline.net/v4/ats/web.php/portal/40e656ccfd95385492e24a1c17094a1b/jobs/251833) | 358 George Carter Road Becket, Massachusett… |  | 3d |
-| **POOLHOUSE** | [Intern, Video Editor](https://apply.workable.com/poolhouse/j/85FA1076A0) | Washington, District of Columbia, United St… | $29K | 3d |
-| **Vse Aviation** | [UI/UX intern (3576)](https://paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104465) | 12840 Southwest 84th Avenue Road Miami, Flo… |  | 3d |
-| **Kontoor Brands** | [Summer Intern - Wrangler Women's Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/greensboro-nc/summer-intern---wrangler-women-s-design_r-20261218-0008) | USCA > USA > North Carolina > Greensboro Ch… |  | 3d |
-| **FatCat Strategies** | [Graphic Design Intern](https://apply.workable.com/fatcat-strategies/j/28E7DC2F45) | Raleigh, North Carolina, United States |  | 3d |
-| **Grimshaw Architects** | [2027 Graphic Design Intern](https://careers.jobscore.com/careers/grimshawarchitects/jobs/2027-graphic-design-intern-c9FaszabvofRNivC1ug_yy) | 60 Madison Avenue New York, New York, 10010… |  | 3d |
-| **Premier Brands Group Holdings** | [Design Intern, Wholesale Apparel](https://recruiting.myapps.paychex.com/appone/maininforeq.asp?r_id=7235411) | New York, United States | $33K | 3d |
-| **Rundell Ernstberger Associates** | [Summer 2027 Intern: Landscape Architecture](https://rundell-ernstberger-associates-inc.prismhr-hire.com/job/1084528) | Indianapolis, IN | $48K | 3d |
-| **Texell Credit Union** | [UI/Graphic Design Intern](https://paycomonline.net/v4/ats/web.php/portal/09f85366a20303e08fcbf1450ece35a8/jobs/501858) | 7083 Members Parkway Temple, Texas, 76502 U… | $42K | 3d |
-| **The Children's Museum Houston** | [Graphic Design Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13c9c05f-e7e3-4b5c-893d-d9f7211ad113&jobId=637516) | Houston, TX, US |  | 3d |
-| **LJC** | [Architecture Intern](https://jobs.crelate.com/portal/clayco/job/bah9wh8oapnwsrsntbbrqu81yr) | St. Louis, Missouri, 63102, United States | $44K–$52K | 3d |
-| **Indianapolis Colts** | [Production Intern](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2267) | Indiana Farm Bureau Football Center, 7001 W… |  | 3d |
-| **Vse Aviation** | [UI/UX intern](https://paycomonline.net/v4/ats/web.php/portal/7a7d8cb1b4a3834f3944111beba64821/jobs/104465) | 12840 Southwest 84th Avenue Road Miami, Flo… |  | 3d |
-| **Music @ Menlo** | [Merchandising and Design Intern](https://jobs.jobvite.com/musicatmenlo/job/odefBfw1) | Atherton, California | $37K | 3d |
-| **Pella Mid-Atlantic** | [Graphic Design Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253721) | Urbandale, IA, United States | $48K | 3d |
-| **Crocs** | [Personalization Design Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18859) | — (Hybrid) | $42K–$52K | 3d |
-| **Crocs** | [CMG & Trend Footwear Design Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=19062) | — (Hybrid) | $42K–$52K | 3d |
-| **Crocs** | [Footwear Design Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18861) | — (Hybrid) | $42K–$52K | 3d |
-| **SmithGroup** | [Branded Experience Intern](https://career4.successfactors.com/careers?company=smithgroupP&career_ns=job_listing&career_job_req_id=12740) | — (Hybrid) | $43K–$54K | 3d |
-| **SmithGroup** | [Interior Design Intern](https://career4.successfactors.com/careers?company=smithgroupP&career_ns=job_listing&career_job_req_id=12738) | — (Hybrid) | $43K–$49K | 3d |
-| **Dana-Co** | [Intimate Apparel Design Internship](https://danaco.bamboohr.com/careers/456) | New York, New York, United States |  | 3d |
-| **Microsoft** | [UX Engineer: Intern Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557078228?l=en_us) | Redmond, Washington, United States |  | 4d |
-| **Microsoft** | [Product Design: Internship Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557004807?l=en_us) | Redmond, Washington, United States |  | 4d |
-| **Joopiter** | [Graphic Design Intern](https://boards.greenhouse.io/joopiter/jobs/4560046009) | New York City | $52K | 4d |
-| **Niles Bolton Associates** | [Summer Intern, Architecture](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/22) | Atlanta, GA - , US (Primary) |  | 4d |
-| **BCRA** | [Summer 2027 Internship – Architecture & Interior Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0934bc7b001936eb9191f0c9d&id=8a78839ea2397fdc01a28508d29b7b63) | Tacoma, WA | $46K | 4d |
-| **Lionakis** | [Student Intern Summer 2027 - Architecture](https://lionakis.applytojob.com/apply/g6AtcfvYrH/Student-Intern-Summer-2027-Architecture) | Irvine, CA | $52K | 4d |
-| **Niles Bolton Associates** | [Summer Intern, Landscape Architecture](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/25) | Atlanta, GA - , US (Primary) |  | 4d |
-| **Gresham Smith** | [Industrial Student Intern - Architecture](https://recruiting2.ultipro.com/gre1051greh/jobboard/827abb5a-367c-4531-b7b4-340d8f501459/opportunitydetail?opportunityid=03a74e5d-3362-436e-b501-dc0737a1edc7) | Chicago, Illinois, 60603, United States | $37K–$67K | 4d |
-| **Texas Rangers** | [Photography Intern](https://rangersmlb.wd5.myworkdayjobs.com/rangers/job/arlington-tx/photography-intern_r2461) | Arlington (GLF) |  | 4d |
-| **Maricich Health** | [Graphic Design Marketing Intern](https://jobs.smartrecruiters.com/maricichhealth/744000167508129) | 18201 W McDurmott, Irvine, CA 92614, USA (Hybrid) | $42K | 4d |
-| **This description** | [Graphic Design, Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c693dc38f10193f3d11bba0774&id=8a78839fa2397dff01a29ad9625614c2) | Denver, CO (Hybrid) | $41K | 4d |
-| **Lionakis** | [Student Intern Summer 2027 - Architecture](https://lionakis.applytojob.com/apply/UrkVCxDLKJ/Student-Intern-Summer-2027-Architecture) | Sacramento, CA | $52K | 4d |
-| **The Westervelt Company** | [Environmental Designer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=01f352bf-b0bd-404a-becf-185385a62d22&jobId=574492) | Westervelt Ecological California, Sacrament… | $46K | 4d |
-| **Realityworks** | [Industrial Design Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d503d7b6-8c3e-4c6d-9d17-38c54012881f&jobId=606929) | Eau Claire, WI, US |  | 4d |
-| **GlobalFoundries** | [Site Design / Space Planning Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/external/job/usa---new-york---malta/site-design---space-planning-intern--summer-2027-_jr-2604653) | USA - New York - Malta | $42K–$83K | 4d |
-| **PBK Architects** | [Collegiate Architectural Intern](https://pbk.wd5.myworkdayjobs.com/pbk/job/west-palm-beach-fl/collegiate-architectural-intern_r101978) | West Palm Beach FL |  | 4d |
-| **Ross** | [Summer 2027 Men's Design Intern - New York Buying Office](https://career8.successfactors.com/career?career_ns=job_listing&company=rossstores&career_job_req_id=13044) | New York | $46K | 4d |
-| **Oscar Health** | [Product Design Intern](https://boards.greenhouse.io/oscar/jobs/8484120) | New York, New York, United States (Hybrid) | $108K | 4d |
-| **Kontoor Brands** | [Summer Intern - Wrangler Technical Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/greensboro-nc/summer-intern---wrangler-technical-design_r-20261218-0011) | USCA > USA > North Carolina > Greensboro Ch… |  | 4d |
-| **The Church of Jesus Christ of L…** | [Design Assistant Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/379802) | Salt Lake City, UT, United States |  | 4d |
-| **Ace Hardware** | [Consumer Marketing – Graphic Designer Internship - Summer 2027 (Full Ti…](https://acehardware.wd1.myworkdayjobs.com/external/job/il---oak-brook/consumer-marketing---graphic-designer-internship---summer-2027--full-time-paid-12-weeks-_req-35455) | IL - Oak Brook | $46K | 4d |
-| **BGE** | [HOUSTON - Planning & Landscape Architecture, Internship](https://boards.greenhouse.io/bgeinc/jobs/5517272008) | 10777 Westheimer Road, Suite 400, Houston, … |  | 4d |
-| **King Technology** | [Graphic Design Intern](https://secure6.saashr.com/ta/6201797.careers?ShowJob=654827724) | Minnetonka, MN, 55343-7842, USA | $40K–$52K | 4d |
-| **United Methodist Communities** | [Summer Internship - Artist in Residence](https://unitedmethodistcommunities.applytojob.com/apply/90OibD8eHt/Summer-Internship-Artist-In-Residence) | Ocean City, NJ |  | 4d |
-| **Niles Bolton Associates** | [Summer Intern, Architecture](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/23) | Washington DC - , US (Primary) |  | 4d |
-| **The High Companies** | [Architectural Intern](https://recruiting.ultipro.com/hig1003high/jobboard/36e34ed6-1416-4779-a66e-16418fbb23d7/opportunitydetail?opportunityid=2fd61c5c-8056-47d0-9a30-a18c6a7a48a1) | Lancaster, Pennsylvania, 17605, United Stat… |  | 4d |
-| **Niles Bolton Associates** | [Summer Intern, Interior Design](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/24) | Atlanta, GA - , US (Primary) |  | 4d |
-| **Lionakis** | [Student Intern Summer 2027 - Interiors](https://lionakis.applytojob.com/apply/mpzcpEnHN3/Student-Intern-Summer-2027-Interiors) | Sacramento, CA | $52K | 4d |
-| **Kontoor Brands** | [Summer Intern - Wrangler Special Projects & Collabs Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/greensboro-nc/summer-intern---wrangler-special-projects---collabs-design_r-20261218-0007) | USCA > USA > North Carolina > Greensboro Ch… |  | 4d |
-| **BTL Engage** | [Visual Merchandising Intern (Spring 2027) - Carolina Herrera (Fashion)](https://career2.successfactors.eu/careers?company=Puig&career_ns=job_listing&career_job_req_id=32228) | — | $35K | 4d |
-| **BTL Engage** | [Knitwear Intern (Spring 2027) - Carolina Herrera (Fashion)](https://career2.successfactors.eu/careers?company=Puig&career_ns=job_listing&career_job_req_id=26912) | United States of America | $35K | 4d |
-| **BTL Engage** | [Fabrics Intern, Spring 2027 - Carolina Herrera (Fashion)](https://career2.successfactors.eu/careers?company=Puig&career_ns=job_listing&career_job_req_id=27377) | United States of America | $35K | 4d |
-| **Armstrong International** | [AS CAD Intern (Summer)](https://career4.successfactors.com/careers?company=Armstrong&career_ns=job_listing&career_job_req_id=45898) | Lancaster, Pennsylvania, United States |  | 4d |
-| **Viega Group** | [Creative Design & Multimedia Marketing Intern - Summer 2027](https://career2.successfactors.eu/careers?company=viegaholdi&career_ns=job_listing&career_job_req_id=18089) | Broomfield CO, United States, Colorado | $44K–$52K | 4d |
-| **Gentherm** | [Designer Intern](https://career17.sapsf.com/careers?company=genthermP2&career_ns=job_listing&career_job_req_id=10262) | USA |  | 4d |
-| **Timberline Construction** | [Design Co-op](https://timberlineconstruction.isolvedhire.com/jobs/1925300) | Mercantile Street, Worcester, MA, USA | $46K | 5d |
-| **All Career** | [Herschend Creative Studios - Graphic Design Co-op Summer 2027](https://recruiting2.ultipro.com/her1021hefe/jobboard/d687235c-cb19-4675-b75c-7c6a0b525916/opportunitydetail?opportunityid=59a53844-0bc8-48b2-815a-a15cf8e08475) | Orlando, Florida, 32803, United States |  | 5d |
-| **Wallace Roberts & Todd** | [Architectural Intern - Full-Time](https://recruit.hirebridge.com/v3/jobs/jobdetails.aspx?cid=6205&jid=657353) | US-PA-Philadelphia | $48K–$56K | 5d |
-| **Herschend Corporate Career** | [Herschend Creative Studios - Graphic Design Co-op Summer 2027](https://recruiting2.ultipro.com/her1021hefe/jobboard/f7369480-c9e2-469f-a3fe-945a7f6877fe/opportunitydetail?opportunityid=59a53844-0bc8-48b2-815a-a15cf8e08475) | Orlando, Florida, 32803, United States |  | 5d |
-| **Moody's** | [Video Production & Editing Summer Intern](https://career8.successfactors.com/careers?company=MoodysProd&career_ns=job_listing&career_job_req_id=14548) | — (Hybrid) | $73K | 5d |
-| **Nucor** | [Drafter/Modeler Summer Internship](https://career4.successfactors.com/careers?company=nucorcorpo&career_ns=job_listing&career_job_req_id=156689) | Norfolk, NE, United States |  | 5d |
-| **Colgate** | [Product Design Co-Op](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176254) | Topeka, Hybrid, Kansas, United States (Hybrid) | $52K–$83K | 5d |
-| **Colgate** | [Design Execution Intern / Co-Op](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176251) | Topeka, Hybrid, Kansas, United States (Hybrid) | $54K–$79K | 5d |
-| **Paccar Inc** | [Digital Marketing Design Intern - Summer 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74341) | Lewisville, Texas, United States | $52K–$62K | 5d |
-| **Intuitive** | [Brand and Creative Studio Editor Intern](https://jobs.smartrecruiters.com/intuitive/744000168004689) | Sunnyvale, CA |  | 6d |
-| **Learfield** | [Graphic Design Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/atlanta-ga/graphic-design-intern_r101703) | Regional Office Atlanta |  | 7d |
-| **University of Kansas** | [Communications and Advancement Graphic Design Intern - Student Hourly](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25752&siteid=5542&pagetype=jobdetails&jobid=5241241) | Lawrence, Kansas, United States (Hybrid) | $25K | 7d |
-| **Diablo Tools** | [Video Production Intern - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/boschgroup/744000167960469) | 251 Armour Dr NE, Atlanta, GA 30324, USA |  | 7d |
-| **United Methodist Communities** | [Summer Internship-Artist in Residence](https://unitedmethodistcommunities.applytojob.com/apply/90OibD8eHt/Summer-InternshipArtist-In-Residence) | Ocean City, NJ |  | 7d |
-| **Corsair** | [UI Visual Designer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9041) | Milpitas, CA, United States (Hybrid) | $62K | 8d |
-| **Lee Enterprises** | [Visual Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31643) | St. Louis, MO, USA |  | 8d |
-| **Fairfield, Connecticut** | [Graphic Design Intern](https://recruiting.ultipro.com/rcb1000bglw/jobboard/830fae57-0e54-21ed-8c62-6b9e4ff555ae/opportunitydetail?opportunityid=7edd51e2-eeba-4b7a-938f-1336aa48867d) | Fairfield, Connecticut, 06825, United States | $46K | 8d |
-| **Wpromote X Giant Spoon** | [Experiential Design Intern](https://jobs.lever.co/wpromote/2d73718e-cd82-46f7-b2c0-a295880542b7) | New York City, New York (Hybrid) | $42K–$52K | 8d |
-| **United Way Of San Antonio & Bex…** | [Graphic Design Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744673) | San Antonio, TX (Hybrid) | $33K | 8d |
-| **Berners Schober** | [Summer 2027 Architectural Intern](https://bsagb.bamboohr.com/careers/63) | Green Bay, Wisconsin, 54301, United States |  | 8d |
-| **ICS** | [Lighting Design Engineer Internship - Summer 2027](https://jobs.dayforcehcm.com/legence/studentportal/jobs/36007) | Long Beach, CA, USA | $50K | 8d |
-| **Helenoftroy** | [Digital Design Intern - OXO](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Digital-Design-Intern---OXO_R0006327) | USA - New York, New York (Hybrid) | $48K–$52K | 8d |
-| **Bosch** | [Video Production Intern - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000167960469-video-production-intern-summer-2027-diablo-tools?oga=true) | Atlanta, GA, United States |  | 8d |
-| **M Booth** | [Summer 2027 Intern, Creative](https://job-boards.greenhouse.io/mbooth/jobs/8987757002) | New York, NY | $42K | 8d |
-| **Vulcanelements** | [Instructional Design Intern](https://boards.greenhouse.io/vulcanelements/jobs/5500266008) | Benson, NC |  | 9d |
-| **Port Authority of NY & NJ** | [Summer Intern, Architecture](https://jobs.jobvite.com/panynj/job/o9FcBfwl) | New York, New York (Hybrid) | $38K–$63K | 9d |
-| **Port Authority of NY & NJ** | [Summer Intern, Planning & Design](https://jobs.jobvite.com/panynj/job/oNqdBfwL) | New York, New York (Hybrid) | $38K–$63K | 9d |
-| **LoveShackFancy** | [Paid Fashion Design Internship (Spring 2027)](https://loveshackfancy.bamboohr.com/careers/284) | New York, 10003-1005, United States | $35K | 9d |
-| **FieldPulse** | [Graphic Design Internship](https://ats.rippling.com/fieldpulse/jobs/ae0561e4-3ac6-4acf-bf13-958f819e3963) | Dallas, TX |  | 10d |
-| **Lee Enterprises** | [2027 SUMMER PHOTO INTERNSHIP - OMAHA WORLD-HERALD](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31611) | Omaha, NE, USA | $42K | 10d |
-| **Rag & Bone** | [Spring 2027 Internship - Design, Men’s Ready to Wear](https://ragbone.applytojob.com/apply/Rrk80oiCfL/Spring-2027-Internship-Design-Mens-Ready-To-Wear) | New York, NY |  | 10d |
-| **Pure Fishing** | [Intern - Product Photography](https://jobs.dayforcehcm.com/purefishing/candidateportalmain/jobs/5029) | Columbia, SC, USA |  | 10d |
-| **AECOM** | [Design Intern – CalPoly LA-Metro](https://jobs.smartrecruiters.com/aecom2/744000166978565) | Los Angeles, CA | $56K–$62K | 10d |
-| **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4544856009) | Tampa, Florida, United States |  | 11d |
-| **GoFundMe** | [Product Design Intern (2027)](https://job-boards.greenhouse.io/gofundme/jobs/8380503) | San Francisco, CA (Hybrid) | $73K–$104K | 11d |
-| **Eightsleep** | [Design Intern (New York)](https://jobs.ashbyhq.com/eightsleep/7a4e9c54-8d46-4577-922a-8f7398b711aa) | New York City | $35K | 11d |
-| **GAI Consultants** | [Landscape Designer Intern](https://recruiting.ultipro.com/gai1001gaii/jobboard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/opportunitydetail?opportunityid=72d2ce15-14e0-489b-9094-5aabfe81105d) | Charleston, West Virginia, 25301, United St… (Hybrid) |  | 11d |
-| **CO Architects** | [Summer Internship](https://jobs.jobvite.com/co-careers/job/oaHdBfwp) | Los Angeles, California | $56K | 11d |
-| **Schumacher** | [Design Intern](https://boards.greenhouse.io/fschumacherco/jobs/5509951008) | New York, New York | $37K–$42K | 11d |
-| **Rag & Bone** | [Spring 2027 Internship - Footwear Design](https://ragbone.applytojob.com/apply/NoMT9PYwDP/Spring-2027-Internship-Footwear-Design) | New York, NY |  | 11d |
-| **University of Kansas** | [Student Hourly-Digital and Photography Graduate Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25752&siteid=5542&pagetype=jobdetails&jobid=5240752) | Remote (Lawrence, Kansas, United States) | $43K | 13d |
-| **Kendra Scott** | [Visual Merchandising Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445779) | Corporate Office Employees (Hybrid) |  | 13d |
-| **Kendra Scott** | [Design Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445782) | Corporate Office Employees (Hybrid) |  | 13d |
-| **Towne Family of Companies** | [Creative Media & Graphic Design Summer Intern](https://recruiting.ultipro.com/tow1004/jobboard/34f1c2d6-3076-1bf2-bd11-f311094865bd/opportunitydetail?opportunityid=3d12b840-006f-4855-a176-dd4230234103) | Norfolk, Virginia, 23510, United States | $33K | 14d |
-| **NBBJ** | [Summer Internship](https://jobs.jobvite.com/nbbj/job/o4odBfw0) | Seattle, Washington, United States | $52K | 14d |
-| **The Frick Collection** | [Media Production & Audio-Visual Services Internship](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726251) | New York, NY |  | 14d |
-| **The Frick Collection** | [Graphic Design Internship (Undergraduate level)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729131) | New York, NY |  | 14d |
-| **Indianapolis Colts** | [Photographic Services Intern (2027-2028 Season)](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2244) | Indiana Farm Bureau Football Center, 7001 W… |  | 14d |
-| **Activision Blizzard** | [Activision 2027 Summer Internships - UI/UX Tech Design](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) | Middleton | $42K–$104K | 14d |
-| **Smartsheet** | [Product Designer Internship - UX Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477474) | Bellevue, WA, USA | $94K | 14d |
-| **SHM Architects** | [Landscape Architectural Intern (Summer 2027)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4725230) | Dallas, TX |  | 15d |
-| **Oil Dri** | [Graphic Design Intern](https://jobs.dayforcehcm.com/odc/jobboards/jobs/12834) | Oil-Dri Corporation of America, 410 N Michi… (Hybrid) | $37K–$46K | 15d |
-| **HP Inc.** | [Intern - Personal Systems Trends & CMF](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770-1) | Palo Alto, California, United States of Ame… | $60K–$67K | 15d |
-| **Indianapolis Colts** | [Graphic Design Intern (2027-2028 Season)](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2189) | Indiana Farm Bureau Football Center, 7001 W… |  | 15d |
-| **Emerson Collective** | [Summer Intern, XQ Institute: Design](https://jobs.lever.co/emersoncollective/f5aa3273-1454-4521-a0dc-cede08dabc48) | Oakland, CA | $52K | 15d |
-| **External Canoncareers** | [Photo & Video Intern - Part Time](https://external-canoncareers.icims.com/jobs/37406/photo-%26-video-intern---part-time/job) | New York, NY, US | $42K | 15d |
-| **Whitney Museum of American Art** | [\[Summer 2027\] Exhibition Design Internship](https://20171113183725_5zfojxmn1icqn3oq.applytojob.com/apply/o2DzlYDf8z/Summer-2027-Exhibition-Design-Internship) | New York City, NY |  | 16d |
-| **Whitney Museum of American Art** | [\[Summer 2027\] Graphic Design Intern](https://whitneymuseumofamericanart.applytojob.com/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern) | New York, NY |  | 16d |
-| **Whitney Museum of American Art** | [\[Summer 2027\] Education - Interpretation and Educational Content Inte…](https://20171113183725_5zfojxmn1icqn3oq.applytojob.com/apply/VSYPFK6NeO/Summer-2027-Education-Interpretation-And-Educational-Content-Intern) | New York, NY |  | 16d |
-| **Long-Lewis Career** | [Corporate - Graphic Design Intern](https://recruiting2.ultipro.com/oai1000oand/jobboard/d6079860-21a1-4f94-97c6-f6905dec5056/opportunitydetail?opportunityid=2512c085-50ae-4ee6-a49a-0c292f22bded) | Florence, Alabama, 35630, United States |  | 16d |
-| **Riot Games** | [Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) | Remote (Los Angeles, USA) | $84K | 17d |
-| **Samsung Research America Intern…** | [2027 Summer Intern, Computational Designer](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) | 201 Spear Street, San Francisco, CA, USA | $75K–$131K | 17d |
-| **BRPH** | [Interior Design Intern](https://boards.greenhouse.io/brph/jobs/4540467009) | Atlanta, Georgia, United States |  | 17d |
-| **BRPH** | [Interior Design Intern](https://boards.greenhouse.io/brph/jobs/4540440009) | Orlando, Florida, United States |  | 17d |
-| **Sourcebooks** | [Summer Intern – Children’s Design, Sourcebooks Kids (Naperville, IL)](https://sourcebooks.applytojob.com/apply/adNqDP2X8e/Summer-Intern-Childrens-Design-Sourcebooks-Kids-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 17d |
-| **Hut8** | [Videographer & Editor, Intern](https://boards.greenhouse.io/hut8/jobs/5505566008) | Miami, FL |  | 17d |
-| **Atwell** | [Summer 2027 Internship - RVi](https://job-boards.greenhouse.io/atwellinternships/jobs/5233813007) | RVi | $40K–$56K | 17d |
-| **Samsung** | [2027 Summer Intern, Computational Designer](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) | 201 Spear Street, San Francisco, CA, USA | $75K–$131K | 18d |
-| **Duolingo** | [Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) | Pittsburgh, PA | $71K–$75K | 18d |
-| **Duolingo** | [Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) | Detroit, MI | $71K–$75K | 18d |
-| **Duolingo** | [Creative Technology, Thrive Intern](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) | Pittsburgh, PA | $71K–$75K | 18d |
-| **Langan Engineering & Environmen…** | [Intern/Co-op - Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532000009) | Philadelphia, PA |  | 18d |
-| **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532273009) | Doylestown, PA |  | 18d |
-| **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009) | Arlington, VA | $48K–$67K | 18d |
-| **Blue Cross Blue Shield of Massa…** | [Student Intern- Graphic Design](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Student-Intern--Graphic-Design_R09114) | Boston (Hybrid) |  | 18d |
-| **Paradigm Design** | [Architectural Intern](https://paradigmae.bamboohr.com/careers/2) | Grand Rapids, Michigan, 49504, United States | $42K | 18d |
-| **Obsidian Entertainment** | [Character Animator - 2027 Summer Internship](https://obsidian.applytojob.com/apply/ORpi233XSd/Character-Animator-2027-Summer-Internship) | Irvine, CA | $46K–$62K | 18d |
-| **Sourcebooks** | [Summer Intern - Adult Editorial, Poisoned Pen Press (Naperville, IL)](https://sourcebooks.applytojob.com/apply/t0N12NcW4E/Summer-Intern-Adult-Editorial-Poisoned-Pen-Press-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 18d |
-| **AECOM** | [Design Intern – Hiring Event with AECOM – Coral Gables, FL](https://jobs.smartrecruiters.com/aecom2/744000165842749) | Coral Gables, FL (Hybrid) | $38K–$56K | 18d |
-| **Sourcebooks** | [Summer Intern – Children’s Editorial, Illustration & Art Services (Nape…](https://sourcebooks.applytojob.com/apply/zhlHhLhkEc/Summer-Intern-Childrens-Editorial-Illustration-Art-Services-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 18d |
-| **Sourcebooks** | [Summer Intern – Stonefruit/Kwame Alexander Editorial](https://sourcebooks.applytojob.com/apply/4wgm93JAy7/Summer-Intern-StonefruitKwame-Alexander-Editorial) | New York, NY (Hybrid) | $42K | 18d |
-| **NC Careers** | [River Basin Plan StoryMaps (ESRI/AGOL) Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/River-Basin-Plan-StoryMaps--ESRI-AGOL-_JR-129781) | Raleigh Wake (Hybrid) |  | 20d |
-| **NC Careers** | [Curriculum Development for Wastewater Operators Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) | Raleigh Wake (Hybrid) |  | 20d |
-| **NC Careers** | [Horticulture Design and Education Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Horticulture-Design-and-Education-Intern_JR-129867) | Johnston County, NC (Hybrid) |  | 20d |
-| **NC Careers** | [A/V Production Technology Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/McDowell-County-NC/A-V-Production-Technology-Intern_JR-129840) | McDowell County, NC (Hybrid) |  | 20d |
-| **BMW AG** | [IT Communications and Graphics Design Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200283) | — |  | 20d |
-| **Sourcebooks** | [Summer Intern – Children’s Editorial, Illustration & Art Services](https://sourcebooks.applytojob.com/apply/zhlHhLhkEc/Summer-Intern-Childrens-Editorial-Illustration-Art-Services) | Naperville, IL (Hybrid) | $35K | 21d |
-| **Sourcebooks** | [Summer Intern – Children’s Editorial -Stonefruit Studio](https://sourcebooks.applytojob.com/apply/4wgm93JAy7/Summer-Intern-Childrens-Editorial-Stonefruit-Studio) | New York, NY (Hybrid) | $42K | 21d |
-| **Gentex** | [UI/UX Design Summer Intern 2027](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809) | Zeeland, MI |  | 21d |
-| **Meta** | [Product Design Intern, Human Interface](https://www.metacareers.com/profile/job_details/975658808735541) | Seattle, WA | $86K–$108K | 22d |
-| **Sagesure** | [UX Research Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4728685006) | Jersey City, New Jersey, United States | $62K | 22d |
-| **OCLC Careers** | [UX Accessibility Intern](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/UX-Accessibility-Intern_R0003981) | Dublin, OH / Hybrid (Hybrid) |  | 22d |
-| **Complex** | [Design Intern 2027 - College Credit](https://jobs.lever.co/Complex/5847fdbd-0863-4bd7-8e71-9e959405bf15) | New York |  | 23d |
-| **Sony Music** | [Summer 2027 Design and Production Internship, New York - Onsite](https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966979002) | United States, New York, New York | $35K | 23d |
-| **Sony Music** | [Summer 2027 Design and Production Internship, Los Angeles - Onsite](https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966991002) | United States, California, Los Angeles | $36K | 23d |
-| **Homeoffice Na Urbn** | [Anthropologie Visual Display Intern (Spring 2027)](https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job) | Philadelphia, PA, US |  | 23d |
-| **Atalanta** | [Design Intern](https://jobs.ashbyhq.com/atalanta/10f3431f-ca35-45ef-a0f1-57f2eb4a5a97) | Washington D.C. | $80K–$120K | 24d |
-| **Robinhood** | [Product Design Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | New York, NY (Hybrid) | $87K | 25d |
-| **Minitab** | [Graphic Design Intern](https://boards.greenhouse.io/minitab/jobs/8200393003) | Chicago, Illinois, United States (Hybrid) |  | 25d |
-| **J/PR** | [Content Production Intern Spring 2027](https://jpr.applytojob.com/apply/U46vDRapqW/Content-Production-Intern-Spring-2027) | San Diego or Los Angeles, CA; New York, NY;… (Hybrid) |  | 25d |
-| **Coloplast** | [Instructional Design Intern](https://career5.successfactors.eu/careers?company=Coloplast&career_ns=job_listing&career_job_req_id=62537) | United States |  | 25d |
-| **Adobe** | [2027 Intern – Product Designer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804) | San Francisco; San Jose | $62K–$75K | 26d |
-| **Iheartmedia** | [UX Design Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2) | New York, NY (55th St) | $35K | 26d |
-| **Iheartmedia** | [UX Research Team Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3) | New York, NY (55th St) | $35K | 26d |
-| **Bosch** | [Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164349935-digital-design-intern-ai-automation-summer-2027-diablo-tools?oga=true) | Atlanta, GA, United States |  | 26d |
-| **Ogilvy Early** | [2027 Ogilvy Creative Summer Internship](https://job-boards.greenhouse.io/ogilvyearlycareers/jobs/4757352005) | Chicago, Illinois; New York, New York (Hybrid) | $42K–$52K | 27d |
+| **Fortive** | [Industrial Design Intern](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496) | Everett, WA, United States |  | 0d |
+| **TKDA** | [2027 Summer Intern - Architecture](https://jobs.lever.co/tkda/04fde366-f913-40cb-bc85-8233ee6a90b6) | Bloomington, Minnesota (Hybrid) | $42K–$50K | 1d |
+| **Reekon Tools** | [Design Intern](https://jobs.lever.co/reekon-tools/0c5b8ec8-0ee0-41aa-84e1-8749d8c7e117) | Boston, MA |  | 2d |
+| **The Wonderful Company** | [Wonderful CSR Internship, Graphic Design](https://jobs.smartrecruiters.com/thewonderfulcompany/744000168919388) | Los Angeles, CA, USA | $40K | 2d |
+| **Kiewit** | [Electrical Design Intern - Kiewit Industrial & Water Engineering (Summe…](https://career4.successfactors.com/careers?company=Kiewit&career_ns=job_listing&career_job_req_id=181541) | — |  | 2d |
+| **Wpromote** | [Experiential Design Intern](https://jobs.lever.co/wpromote/2d73718e-cd82-46f7-b2c0-a295880542b7) | New York City, New York (Hybrid) | $42K–$52K | 2d |
+| **Dynamiccatholic** | [Internship - Videographer](https://jobs.lever.co/dynamiccatholic/ccbc8f9a-ea32-477a-ab54-6901c7ad7ca2) | Erlanger, Kentucky | $31K | 3d |
+| **tarte cosmetics** | [Summer 2027 Creative - Digital Internship](https://apply.workable.com/tarte-inc/j/790B8DF70A) | New York, United States | $44K | 3d |
+| **tarte cosmetics** | [Summer 2027 Creative - Visual Merchandising Internship](https://apply.workable.com/tarte-inc/j/9D309C60E3) | New York, United States | $44K | 3d |
+| **tarte cosmetics** | [Summer 2027 Creative - Print Internship](https://apply.workable.com/tarte-inc/j/31DC7F7564) | New York, United States | $44K | 3d |
+| **Be curious. Get involved. Build…** | [Intern - (1B.6)](https://cmbaarchitects.hua.hrsmart.com/hr/ats/Posting/view/29) | Cedar Falls - Cedar Falls, IA 50613 US Des … |  | 3d |
+| **tarte cosmetics** | [Summer 2027 Graphic Design Internship to Founder & CEO](https://apply.workable.com/tarte-inc/j/2C513D160E) | New York, United States | $44K | 3d |
+| **YAZAKI** | [Intern, Video Production & Digital Design](https://career55.sapsf.eu/careers?company=yazaki&career_ns=job_listing&career_job_req_id=165400) | Canton, MI, United States |  | 3d |
+| **Northern Tier Retail** | [Architectural Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Architectural-Intern_R26_5984) | SSC Irving TX |  | 3d |
+| **Contemporary American Theater F…** | [Props Intern](https://catf.bamboohr.com/careers/119) | Shepherdstown, West Virginia, United States | $21K | 3d |
+| **Contemporary American Theater F…** | [Scenic Art Intern](https://catf.bamboohr.com/careers/118) | Shepherdstown, West Virginia, United States | $21K | 3d |
+| **Contemporary American Theater F…** | [Projections/Media Intern](https://catf.bamboohr.com/careers/120) | Shepherdstown, West Virginia, United States | $21K | 3d |
+| **Contemporary American Theater F…** | [Costumes Intern](https://catf.bamboohr.com/careers/121) | Shepherdstown, West Virginia, United States | $21K | 3d |
+| **CYLNDR Studios** | [CYLNDR Studios Internship - Jr. Designer](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099) | Durham, NC, New York, NY (Hybrid) |  | 3d |
+| **Attain Sports** | [Summer 2027 Photography Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519816008) | Frederick, MD |  | 4d |
+| **Taleo Social Sourcing** | [Lighting Designer Co-op](https://hdr.referrals.selectminds.com/jobs/lighting-designer-co-op-47960) | United States, Pennsylvania, Philadelphia |  | 4d |
+| **LJC** | [Landscape Architect Intern](https://jobs.crelate.com/portal/clayco/job/xc78qhxdd78m168531k95x5eiy) | St. Louis, Missouri, 63101, United States | $44K–$52K | 4d |
+| **Jacobs Pillow Dance Festival** | [Video Documentation Intern](https://paycomonline.net/v4/ats/web.php/portal/40e656ccfd95385492e24a1c17094a1b/jobs/251864) | 358 George Carter Road Becket, Massachusett… |  | 4d |
+| **Phoenixcontact** | [Creative Media Intern - Summer 2027](https://boards.greenhouse.io/phoenixcontact/jobs/8241714003) | Middletown, Pennsylvania |  | 4d |
+| **National Heritage Academies** | [Design Marketing Intern](https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/66355) | Grand Rapids, MI, United States | $32K | 4d |
+| **LJC** | [Interior Design Intern](https://jobs.crelate.com/portal/clayco/job/eucsm77oi8ucgm8xmywkdr4b5a) | St. Louis, Missouri, 63101, United States | $44K–$52K | 4d |
+| **All Job's Default Page** | [Design Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750853) | Indianapolis, IN (Hybrid) |  | 4d |
+| **John Michael Kohler Arts Center** | [Arts/Industry – Foundry Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=61e3233e-a26b-44fd-81a4-3a24b992b2c9&jobId=600844) | Sheboygan, WI, US | $37K | 4d |
+| **POOLHOUSE** | [Intern, Design](https://apply.workable.com/poolhouse/j/5BDEC7DFD8) | Washington, District of Columbia, United St… | $29K | 4d |
+| **Des Moines Performing Arts** | [Musical Theater Camp - Costume Internship (Summer 2027)](https://recruiting2.ultipro.com/des1003dmp/jobboard/74cef888-774f-4e26-b6de-6cf18b01d7ea/opportunitydetail?opportunityid=ef674ba6-49ae-46d2-bdf0-46fa68f622b8) | Des Moines, Iowa, 50309, United States | $35K | 4d |
+| **Jacobs Pillow Dance Festival** | [Editing/Photography Intern](https://paycomonline.net/v4/ats/web.php/portal/40e656ccfd95385492e24a1c17094a1b/jobs/251833) | 358 George Carter Road Becket, Massachusett… |  | 4d |
+| **POOLHOUSE** | [Intern, Video Editor](https://apply.workable.com/poolhouse/j/85FA1076A0) | Washington, District of Columbia, United St… | $29K | 4d |
+| **Vse Aviation** | [UI/UX intern (3576)](https://paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104465) | 12840 Southwest 84th Avenue Road Miami, Flo… |  | 4d |
+| **Kontoor Brands** | [Summer Intern - Wrangler Women's Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/greensboro-nc/summer-intern---wrangler-women-s-design_r-20261218-0008) | USCA > USA > North Carolina > Greensboro Ch… |  | 4d |
+| **FatCat Strategies** | [Graphic Design Intern](https://apply.workable.com/fatcat-strategies/j/28E7DC2F45) | Raleigh, North Carolina, United States |  | 4d |
+| **Grimshaw Architects** | [2027 Graphic Design Intern](https://careers.jobscore.com/careers/grimshawarchitects/jobs/2027-graphic-design-intern-c9FaszabvofRNivC1ug_yy) | 60 Madison Avenue New York, New York, 10010… |  | 4d |
+| **Premier Brands Group Holdings** | [Design Intern, Wholesale Apparel](https://recruiting.myapps.paychex.com/appone/maininforeq.asp?r_id=7235411) | New York, United States | $33K | 4d |
+| **Rundell Ernstberger Associates** | [Summer 2027 Intern: Landscape Architecture](https://rundell-ernstberger-associates-inc.prismhr-hire.com/job/1084528) | Indianapolis, IN | $48K | 4d |
+| **Texell Credit Union** | [UI/Graphic Design Intern](https://paycomonline.net/v4/ats/web.php/portal/09f85366a20303e08fcbf1450ece35a8/jobs/501858) | 7083 Members Parkway Temple, Texas, 76502 U… | $42K | 4d |
+| **The Children's Museum Houston** | [Graphic Design Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13c9c05f-e7e3-4b5c-893d-d9f7211ad113&jobId=637516) | Houston, TX, US |  | 4d |
+| **LJC** | [Architecture Intern](https://jobs.crelate.com/portal/clayco/job/bah9wh8oapnwsrsntbbrqu81yr) | St. Louis, Missouri, 63102, United States | $44K–$52K | 4d |
+| **Indianapolis Colts** | [Production Intern](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2267) | Indiana Farm Bureau Football Center, 7001 W… |  | 4d |
+| **Vse Aviation** | [UI/UX intern](https://paycomonline.net/v4/ats/web.php/portal/7a7d8cb1b4a3834f3944111beba64821/jobs/104465) | 12840 Southwest 84th Avenue Road Miami, Flo… |  | 4d |
+| **Music @ Menlo** | [Merchandising and Design Intern](https://jobs.jobvite.com/musicatmenlo/job/odefBfw1) | Atherton, California | $37K | 4d |
+| **Pella Mid-Atlantic** | [Graphic Design Intern - Summer 2027](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253721) | Urbandale, IA, United States | $48K | 4d |
+| **Crocs** | [Personalization Design Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18859) | — (Hybrid) | $42K–$52K | 4d |
+| **Crocs** | [CMG & Trend Footwear Design Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=19062) | — (Hybrid) | $42K–$52K | 4d |
+| **Crocs** | [Footwear Design Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18861) | — (Hybrid) | $42K–$52K | 4d |
+| **SmithGroup** | [Branded Experience Intern](https://career4.successfactors.com/careers?company=smithgroupP&career_ns=job_listing&career_job_req_id=12740) | — (Hybrid) | $43K–$54K | 4d |
+| **SmithGroup** | [Interior Design Intern](https://career4.successfactors.com/careers?company=smithgroupP&career_ns=job_listing&career_job_req_id=12738) | — (Hybrid) | $43K–$49K | 4d |
+| **Dana-Co** | [Intimate Apparel Design Internship](https://danaco.bamboohr.com/careers/456) | New York, New York, United States |  | 4d |
+| **Microsoft** | [UX Engineer: Intern Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557078228?l=en_us) | Redmond, Washington, United States |  | 5d |
+| **Microsoft** | [Product Design: Internship Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557004807?l=en_us) | Redmond, Washington, United States |  | 5d |
+| **Joopiter** | [Graphic Design Intern](https://boards.greenhouse.io/joopiter/jobs/4560046009) | New York City | $52K | 5d |
+| **Niles Bolton Associates** | [Summer Intern, Architecture](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/22) | Atlanta, GA - , US (Primary) |  | 5d |
+| **BCRA** | [Summer 2027 Internship – Architecture & Interior Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0934bc7b001936eb9191f0c9d&id=8a78839ea2397fdc01a28508d29b7b63) | Tacoma, WA | $46K | 5d |
+| **Lionakis** | [Student Intern Summer 2027 - Architecture](https://lionakis.applytojob.com/apply/g6AtcfvYrH/Student-Intern-Summer-2027-Architecture) | Irvine, CA | $52K | 5d |
+| **Niles Bolton Associates** | [Summer Intern, Landscape Architecture](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/25) | Atlanta, GA - , US (Primary) |  | 5d |
+| **Gresham Smith** | [Industrial Student Intern - Architecture](https://recruiting2.ultipro.com/gre1051greh/jobboard/827abb5a-367c-4531-b7b4-340d8f501459/opportunitydetail?opportunityid=03a74e5d-3362-436e-b501-dc0737a1edc7) | Chicago, Illinois, 60603, United States | $37K–$67K | 5d |
+| **Texas Rangers** | [Photography Intern](https://rangersmlb.wd5.myworkdayjobs.com/rangers/job/arlington-tx/photography-intern_r2461) | Arlington (GLF) |  | 5d |
+| **Maricich Health** | [Graphic Design Marketing Intern](https://jobs.smartrecruiters.com/maricichhealth/744000167508129) | 18201 W McDurmott, Irvine, CA 92614, USA (Hybrid) | $42K | 5d |
+| **This description** | [Graphic Design, Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c693dc38f10193f3d11bba0774&id=8a78839fa2397dff01a29ad9625614c2) | Denver, CO (Hybrid) | $41K | 5d |
+| **Lionakis** | [Student Intern Summer 2027 - Architecture](https://lionakis.applytojob.com/apply/UrkVCxDLKJ/Student-Intern-Summer-2027-Architecture) | Sacramento, CA | $52K | 5d |
+| **The Westervelt Company** | [Environmental Designer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=01f352bf-b0bd-404a-becf-185385a62d22&jobId=574492) | Westervelt Ecological California, Sacrament… | $46K | 5d |
+| **Realityworks** | [Industrial Design Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d503d7b6-8c3e-4c6d-9d17-38c54012881f&jobId=606929) | Eau Claire, WI, US |  | 5d |
+| **GlobalFoundries** | [Site Design / Space Planning Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/external/job/usa---new-york---malta/site-design---space-planning-intern--summer-2027-_jr-2604653) | USA - New York - Malta | $42K–$83K | 5d |
+| **PBK Architects** | [Collegiate Architectural Intern](https://pbk.wd5.myworkdayjobs.com/pbk/job/west-palm-beach-fl/collegiate-architectural-intern_r101978) | West Palm Beach FL |  | 5d |
+| **Ross** | [Summer 2027 Men's Design Intern - New York Buying Office](https://career8.successfactors.com/career?career_ns=job_listing&company=rossstores&career_job_req_id=13044) | New York | $46K | 5d |
+| **Oscar Health** | [Product Design Intern](https://boards.greenhouse.io/oscar/jobs/8484120) | New York, New York, United States (Hybrid) | $108K | 5d |
+| **Kontoor Brands** | [Summer Intern - Wrangler Technical Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/greensboro-nc/summer-intern---wrangler-technical-design_r-20261218-0011) | USCA > USA > North Carolina > Greensboro Ch… |  | 5d |
+| **The Church of Jesus Christ of L…** | [Design Assistant Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/379802) | Salt Lake City, UT, United States |  | 5d |
+| **Ace Hardware** | [Consumer Marketing – Graphic Designer Internship - Summer 2027 (Full Ti…](https://acehardware.wd1.myworkdayjobs.com/external/job/il---oak-brook/consumer-marketing---graphic-designer-internship---summer-2027--full-time-paid-12-weeks-_req-35455) | IL - Oak Brook | $46K | 5d |
+| **BGE** | [HOUSTON - Planning & Landscape Architecture, Internship](https://boards.greenhouse.io/bgeinc/jobs/5517272008) | 10777 Westheimer Road, Suite 400, Houston, … |  | 5d |
+| **King Technology** | [Graphic Design Intern](https://secure6.saashr.com/ta/6201797.careers?ShowJob=654827724) | Minnetonka, MN, 55343-7842, USA | $40K–$52K | 5d |
+| **United Methodist Communities** | [Summer Internship - Artist in Residence](https://unitedmethodistcommunities.applytojob.com/apply/90OibD8eHt/Summer-Internship-Artist-In-Residence) | Ocean City, NJ |  | 5d |
+| **Niles Bolton Associates** | [Summer Intern, Architecture](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/23) | Washington DC - , US (Primary) |  | 5d |
+| **The High Companies** | [Architectural Intern](https://recruiting.ultipro.com/hig1003high/jobboard/36e34ed6-1416-4779-a66e-16418fbb23d7/opportunitydetail?opportunityid=2fd61c5c-8056-47d0-9a30-a18c6a7a48a1) | Lancaster, Pennsylvania, 17605, United Stat… |  | 5d |
+| **Niles Bolton Associates** | [Summer Intern, Interior Design](https://nilesbolton.hua.hrsmart.com/hr/ats/Posting/view/24) | Atlanta, GA - , US (Primary) |  | 5d |
+| **Lionakis** | [Student Intern Summer 2027 - Interiors](https://lionakis.applytojob.com/apply/mpzcpEnHN3/Student-Intern-Summer-2027-Interiors) | Sacramento, CA | $52K | 5d |
+| **Kontoor Brands** | [Summer Intern - Wrangler Special Projects & Collabs Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/greensboro-nc/summer-intern---wrangler-special-projects---collabs-design_r-20261218-0007) | USCA > USA > North Carolina > Greensboro Ch… |  | 5d |
+| **BTL Engage** | [Visual Merchandising Intern (Spring 2027) - Carolina Herrera (Fashion)](https://career2.successfactors.eu/careers?company=Puig&career_ns=job_listing&career_job_req_id=32228) | — | $35K | 5d |
+| **BTL Engage** | [Knitwear Intern (Spring 2027) - Carolina Herrera (Fashion)](https://career2.successfactors.eu/careers?company=Puig&career_ns=job_listing&career_job_req_id=26912) | United States of America | $35K | 5d |
+| **BTL Engage** | [Fabrics Intern, Spring 2027 - Carolina Herrera (Fashion)](https://career2.successfactors.eu/careers?company=Puig&career_ns=job_listing&career_job_req_id=27377) | United States of America | $35K | 5d |
+| **Armstrong International** | [AS CAD Intern (Summer)](https://career4.successfactors.com/careers?company=Armstrong&career_ns=job_listing&career_job_req_id=45898) | Lancaster, Pennsylvania, United States |  | 5d |
+| **Viega Group** | [Creative Design & Multimedia Marketing Intern - Summer 2027](https://career2.successfactors.eu/careers?company=viegaholdi&career_ns=job_listing&career_job_req_id=18089) | Broomfield CO, United States, Colorado | $44K–$52K | 5d |
+| **Gentherm** | [Designer Intern](https://career17.sapsf.com/careers?company=genthermP2&career_ns=job_listing&career_job_req_id=10262) | USA |  | 5d |
+| **All Career** | [Herschend Creative Studios - Graphic Design Co-op Summer 2027](https://recruiting2.ultipro.com/her1021hefe/jobboard/d687235c-cb19-4675-b75c-7c6a0b525916/opportunitydetail?opportunityid=59a53844-0bc8-48b2-815a-a15cf8e08475) | Orlando, Florida, 32803, United States |  | 6d |
+| **Herschend Corporate Career** | [Herschend Creative Studios - Graphic Design Co-op Summer 2027](https://recruiting2.ultipro.com/her1021hefe/jobboard/f7369480-c9e2-469f-a3fe-945a7f6877fe/opportunitydetail?opportunityid=59a53844-0bc8-48b2-815a-a15cf8e08475) | Orlando, Florida, 32803, United States |  | 6d |
+| **Moody's** | [Video Production & Editing Summer Intern](https://career8.successfactors.com/careers?company=MoodysProd&career_ns=job_listing&career_job_req_id=14548) | — (Hybrid) | $73K | 6d |
+| **Nucor** | [Drafter/Modeler Summer Internship](https://career4.successfactors.com/careers?company=nucorcorpo&career_ns=job_listing&career_job_req_id=156689) | Norfolk, NE, United States |  | 6d |
+| **Colgate** | [Product Design Co-Op](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176254) | Topeka, Hybrid, Kansas, United States (Hybrid) | $52K–$83K | 6d |
+| **Colgate** | [Design Execution Intern / Co-Op](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176251) | Topeka, Hybrid, Kansas, United States (Hybrid) | $54K–$79K | 6d |
+| **Paccar Inc** | [Digital Marketing Design Intern - Summer 2027](https://career5.successfactors.eu/careers?company=paccarinc&career_ns=job_listing&career_job_req_id=74341) | Lewisville, Texas, United States | $52K–$62K | 6d |
+| **Intuitive** | [Brand and Creative Studio Editor Intern](https://jobs.smartrecruiters.com/intuitive/744000168004689) | Sunnyvale, CA |  | 7d |
+| **University of Kansas** | [Communications and Advancement Graphic Design Intern - Student Hourly](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25752&siteid=5542&pagetype=jobdetails&jobid=5241241) | Lawrence, Kansas, United States (Hybrid) | $25K | 8d |
+| **Diablo Tools** | [Video Production Intern - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/boschgroup/744000167960469) | 251 Armour Dr NE, Atlanta, GA 30324, USA |  | 8d |
+| **United Methodist Communities** | [Summer Internship-Artist in Residence](https://unitedmethodistcommunities.applytojob.com/apply/90OibD8eHt/Summer-InternshipArtist-In-Residence) | Ocean City, NJ |  | 8d |
+| **Corsair** | [UI Visual Designer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9041) | Milpitas, CA, United States (Hybrid) | $62K | 9d |
+| **Lee Enterprises** | [Visual Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31643) | St. Louis, MO, USA |  | 9d |
+| **Fairfield, Connecticut** | [Graphic Design Intern](https://recruiting.ultipro.com/rcb1000bglw/jobboard/830fae57-0e54-21ed-8c62-6b9e4ff555ae/opportunitydetail?opportunityid=7edd51e2-eeba-4b7a-938f-1336aa48867d) | Fairfield, Connecticut, 06825, United States | $46K | 9d |
+| **Wpromote X Giant Spoon** | [Experiential Design Intern](https://jobs.lever.co/wpromote/2d73718e-cd82-46f7-b2c0-a295880542b7) | New York City, New York (Hybrid) | $42K–$52K | 9d |
+| **United Way Of San Antonio & Bex…** | [Graphic Design Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744673) | San Antonio, TX (Hybrid) | $33K | 9d |
+| **Berners Schober** | [Summer 2027 Architectural Intern](https://bsagb.bamboohr.com/careers/63) | Green Bay, Wisconsin, 54301, United States |  | 9d |
+| **ICS** | [Lighting Design Engineer Internship - Summer 2027](https://jobs.dayforcehcm.com/legence/studentportal/jobs/36007) | Long Beach, CA, USA | $50K | 9d |
+| **Helenoftroy** | [Digital Design Intern - OXO](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Digital-Design-Intern---OXO_R0006327) | USA - New York, New York (Hybrid) | $48K–$52K | 9d |
+| **Bosch** | [Video Production Intern - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000167960469-video-production-intern-summer-2027-diablo-tools?oga=true) | Atlanta, GA, United States |  | 10d |
+| **M Booth** | [Summer 2027 Intern, Creative](https://job-boards.greenhouse.io/mbooth/jobs/8987757002) | New York, NY | $42K | 10d |
+| **Vulcanelements** | [Instructional Design Intern](https://boards.greenhouse.io/vulcanelements/jobs/5500266008) | Benson, NC |  | 10d |
+| **Port Authority of NY & NJ** | [Summer Intern, Architecture](https://jobs.jobvite.com/panynj/job/o9FcBfwl) | New York, New York (Hybrid) | $38K–$63K | 10d |
+| **Port Authority of NY & NJ** | [Summer Intern, Planning & Design](https://jobs.jobvite.com/panynj/job/oNqdBfwL) | New York, New York (Hybrid) | $38K–$63K | 10d |
+| **LoveShackFancy** | [Paid Fashion Design Internship (Spring 2027)](https://loveshackfancy.bamboohr.com/careers/284) | New York, 10003-1005, United States | $35K | 10d |
+| **FieldPulse** | [Graphic Design Internship](https://ats.rippling.com/fieldpulse/jobs/ae0561e4-3ac6-4acf-bf13-958f819e3963) | Dallas, TX |  | 11d |
+| **Lee Enterprises** | [2027 SUMMER PHOTO INTERNSHIP - OMAHA WORLD-HERALD](https://jobs.dayforcehcm.com/leeenterprises/candidateportal/jobs/31611) | Omaha, NE, USA | $42K | 11d |
+| **Rag & Bone** | [Spring 2027 Internship - Design, Men’s Ready to Wear](https://ragbone.applytojob.com/apply/Rrk80oiCfL/Spring-2027-Internship-Design-Mens-Ready-To-Wear) | New York, NY |  | 11d |
+| **Pure Fishing** | [Intern - Product Photography](https://jobs.dayforcehcm.com/purefishing/candidateportalmain/jobs/5029) | Columbia, SC, USA |  | 11d |
+| **AECOM** | [Design Intern – CalPoly LA-Metro](https://jobs.smartrecruiters.com/aecom2/744000166978565) | Los Angeles, CA | $56K–$62K | 11d |
+| **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4544856009) | Tampa, Florida, United States |  | 12d |
+| **GoFundMe** | [Product Design Intern (2027)](https://job-boards.greenhouse.io/gofundme/jobs/8380503) | San Francisco, CA (Hybrid) | $73K–$104K | 12d |
+| **Eightsleep** | [Design Intern (New York)](https://jobs.ashbyhq.com/eightsleep/7a4e9c54-8d46-4577-922a-8f7398b711aa) | New York City | $35K | 12d |
+| **GAI Consultants** | [Landscape Designer Intern](https://recruiting.ultipro.com/gai1001gaii/jobboard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/opportunitydetail?opportunityid=72d2ce15-14e0-489b-9094-5aabfe81105d) | Charleston, West Virginia, 25301, United St… (Hybrid) |  | 12d |
+| **CO Architects** | [Summer Internship](https://jobs.jobvite.com/co-careers/job/oaHdBfwp) | Los Angeles, California | $56K | 12d |
+| **Schumacher** | [Design Intern](https://boards.greenhouse.io/fschumacherco/jobs/5509951008) | New York, New York | $37K–$42K | 12d |
+| **Rag & Bone** | [Spring 2027 Internship - Footwear Design](https://ragbone.applytojob.com/apply/NoMT9PYwDP/Spring-2027-Internship-Footwear-Design) | New York, NY |  | 12d |
+| **University of Kansas** | [Student Hourly-Digital and Photography Graduate Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25752&siteid=5542&pagetype=jobdetails&jobid=5240752) | Remote (Lawrence, Kansas, United States) | $43K | 14d |
+| **Kendra Scott** | [Visual Merchandising Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445779) | Corporate Office Employees (Hybrid) |  | 14d |
+| **Kendra Scott** | [Design Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445782) | Corporate Office Employees (Hybrid) |  | 14d |
+| **Towne Family of Companies** | [Creative Media & Graphic Design Summer Intern](https://recruiting.ultipro.com/tow1004/jobboard/34f1c2d6-3076-1bf2-bd11-f311094865bd/opportunitydetail?opportunityid=3d12b840-006f-4855-a176-dd4230234103) | Norfolk, Virginia, 23510, United States | $33K | 15d |
+| **NBBJ** | [Summer Internship](https://jobs.jobvite.com/nbbj/job/o4odBfw0) | Seattle, Washington, United States | $52K | 15d |
+| **The Frick Collection** | [Media Production & Audio-Visual Services Internship](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726251) | New York, NY |  | 15d |
+| **The Frick Collection** | [Graphic Design Internship (Undergraduate level)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729131) | New York, NY |  | 15d |
+| **Indianapolis Colts** | [Photographic Services Intern (2027-2028 Season)](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2244) | Indiana Farm Bureau Football Center, 7001 W… |  | 15d |
+| **Activision Blizzard** | [Activision 2027 Summer Internships - UI/UX Tech Design](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) | Middleton | $42K–$104K | 15d |
+| **Smartsheet** | [Product Designer Internship - UX Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477474) | Bellevue, WA, USA | $94K | 15d |
+| **SHM Architects** | [Landscape Architectural Intern (Summer 2027)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4725230) | Dallas, TX |  | 16d |
+| **Oil Dri** | [Graphic Design Intern](https://jobs.dayforcehcm.com/odc/jobboards/jobs/12834) | Oil-Dri Corporation of America, 410 N Michi… (Hybrid) | $37K–$46K | 16d |
+| **HP Inc.** | [Intern - Personal Systems Trends & CMF](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770-1) | Palo Alto, California, United States of Ame… | $60K–$67K | 16d |
+| **Indianapolis Colts** | [Graphic Design Intern (2027-2028 Season)](https://jobs.dayforcehcm.com/indianapoliscolts/candidateportal/jobs/2189) | Indiana Farm Bureau Football Center, 7001 W… |  | 16d |
+| **Emerson Collective** | [Summer Intern, XQ Institute: Design](https://jobs.lever.co/emersoncollective/f5aa3273-1454-4521-a0dc-cede08dabc48) | Oakland, CA | $52K | 16d |
+| **External Canoncareers** | [Photo & Video Intern - Part Time](https://external-canoncareers.icims.com/jobs/37406/photo-%26-video-intern---part-time/job) | New York, NY, US | $42K | 17d |
+| **Whitney Museum of American Art** | [\[Summer 2027\] Exhibition Design Internship](https://20171113183725_5zfojxmn1icqn3oq.applytojob.com/apply/o2DzlYDf8z/Summer-2027-Exhibition-Design-Internship) | New York City, NY |  | 17d |
+| **Whitney Museum of American Art** | [\[Summer 2027\] Graphic Design Intern](https://whitneymuseumofamericanart.applytojob.com/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern) | New York, NY |  | 17d |
+| **Whitney Museum of American Art** | [\[Summer 2027\] Education - Interpretation and Educational Content Inte…](https://20171113183725_5zfojxmn1icqn3oq.applytojob.com/apply/VSYPFK6NeO/Summer-2027-Education-Interpretation-And-Educational-Content-Intern) | New York, NY |  | 17d |
+| **Long-Lewis Career** | [Corporate - Graphic Design Intern](https://recruiting2.ultipro.com/oai1000oand/jobboard/d6079860-21a1-4f94-97c6-f6905dec5056/opportunitydetail?opportunityid=2512c085-50ae-4ee6-a49a-0c292f22bded) | Florence, Alabama, 35630, United States |  | 17d |
+| **Riot Games** | [Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873) | Remote (Los Angeles, USA) | $84K | 18d |
+| **Samsung Research America Intern…** | [2027 Summer Intern, Computational Designer](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) | 201 Spear Street, San Francisco, CA, USA | $75K–$131K | 18d |
+| **BRPH** | [Interior Design Intern](https://boards.greenhouse.io/brph/jobs/4540467009) | Atlanta, Georgia, United States |  | 18d |
+| **BRPH** | [Interior Design Intern](https://boards.greenhouse.io/brph/jobs/4540440009) | Orlando, Florida, United States |  | 18d |
+| **Sourcebooks** | [Summer Intern – Children’s Design, Sourcebooks Kids (Naperville, IL)](https://sourcebooks.applytojob.com/apply/adNqDP2X8e/Summer-Intern-Childrens-Design-Sourcebooks-Kids-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 18d |
+| **Hut8** | [Videographer & Editor, Intern](https://boards.greenhouse.io/hut8/jobs/5505566008) | Miami, FL |  | 18d |
+| **Atwell** | [Summer 2027 Internship - RVi](https://job-boards.greenhouse.io/atwellinternships/jobs/5233813007) | RVi | $40K–$56K | 18d |
+| **Samsung** | [2027 Summer Intern, Computational Designer](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) | 201 Spear Street, San Francisco, CA, USA | $75K–$131K | 19d |
+| **Duolingo** | [Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) | Pittsburgh, PA | $71K–$75K | 19d |
+| **Duolingo** | [Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) | Detroit, MI | $71K–$75K | 19d |
+| **Duolingo** | [Creative Technology, Thrive Intern](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) | Pittsburgh, PA | $71K–$75K | 19d |
+| **Langan Engineering & Environmen…** | [Intern/Co-op - Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532000009) | Philadelphia, PA |  | 19d |
+| **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532273009) | Doylestown, PA |  | 19d |
+| **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009) | Arlington, VA | $48K–$67K | 19d |
+| **Blue Cross Blue Shield of Massa…** | [Student Intern- Graphic Design](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Student-Intern--Graphic-Design_R09114) | Boston (Hybrid) |  | 19d |
+| **Paradigm Design** | [Architectural Intern](https://paradigmae.bamboohr.com/careers/2) | Grand Rapids, Michigan, 49504, United States | $42K | 19d |
+| **Obsidian Entertainment** | [Character Animator - 2027 Summer Internship](https://obsidian.applytojob.com/apply/ORpi233XSd/Character-Animator-2027-Summer-Internship) | Irvine, CA | $46K–$62K | 19d |
+| **Sourcebooks** | [Summer Intern - Adult Editorial, Poisoned Pen Press (Naperville, IL)](https://sourcebooks.applytojob.com/apply/t0N12NcW4E/Summer-Intern-Adult-Editorial-Poisoned-Pen-Press-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 19d |
+| **AECOM** | [Design Intern – Hiring Event with AECOM – Coral Gables, FL](https://jobs.smartrecruiters.com/aecom2/744000165842749) | Coral Gables, FL (Hybrid) | $38K–$56K | 19d |
+| **Sourcebooks** | [Summer Intern – Children’s Editorial, Illustration & Art Services (Nape…](https://sourcebooks.applytojob.com/apply/zhlHhLhkEc/Summer-Intern-Childrens-Editorial-Illustration-Art-Services-Naperville-IL) | Naperville, IL (Hybrid) | $35K | 19d |
+| **Sourcebooks** | [Summer Intern – Stonefruit/Kwame Alexander Editorial](https://sourcebooks.applytojob.com/apply/4wgm93JAy7/Summer-Intern-StonefruitKwame-Alexander-Editorial) | New York, NY (Hybrid) | $42K | 19d |
+| **NC Careers** | [River Basin Plan StoryMaps (ESRI/AGOL) Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/River-Basin-Plan-StoryMaps--ESRI-AGOL-_JR-129781) | Raleigh Wake (Hybrid) |  | 21d |
+| **NC Careers** | [Curriculum Development for Wastewater Operators Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) | Raleigh Wake (Hybrid) |  | 21d |
+| **NC Careers** | [Horticulture Design and Education Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Johnston-County-NC/Horticulture-Design-and-Education-Intern_JR-129867) | Johnston County, NC (Hybrid) |  | 21d |
+| **NC Careers** | [A/V Production Technology Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/McDowell-County-NC/A-V-Production-Technology-Intern_JR-129840) | McDowell County, NC (Hybrid) |  | 21d |
+| **BMW AG** | [IT Communications and Graphics Design Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200283) | — |  | 21d |
+| **Sourcebooks** | [Summer Intern – Children’s Editorial, Illustration & Art Services](https://sourcebooks.applytojob.com/apply/zhlHhLhkEc/Summer-Intern-Childrens-Editorial-Illustration-Art-Services) | Naperville, IL (Hybrid) | $35K | 22d |
+| **Sourcebooks** | [Summer Intern – Children’s Editorial -Stonefruit Studio](https://sourcebooks.applytojob.com/apply/4wgm93JAy7/Summer-Intern-Childrens-Editorial-Stonefruit-Studio) | New York, NY (Hybrid) | $42K | 22d |
+| **Gentex** | [UI/UX Design Summer Intern 2027](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809) | Zeeland, MI |  | 23d |
+| **Meta** | [Product Design Intern, Human Interface](https://www.metacareers.com/profile/job_details/975658808735541) | Seattle, WA | $86K–$108K | 23d |
+| **Sagesure** | [UX Research Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4728685006) | Jersey City, New Jersey, United States | $62K | 23d |
+| **OCLC Careers** | [UX Accessibility Intern](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/UX-Accessibility-Intern_R0003981) | Dublin, OH / Hybrid (Hybrid) |  | 23d |
+| **Complex** | [Design Intern 2027 - College Credit](https://jobs.lever.co/Complex/5847fdbd-0863-4bd7-8e71-9e959405bf15) | New York |  | 24d |
+| **Sony Music** | [Summer 2027 Design and Production Internship, New York - Onsite](https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966979002) | United States, New York, New York | $35K | 24d |
+| **Sony Music** | [Summer 2027 Design and Production Internship, Los Angeles - Onsite](https://job-boards.greenhouse.io/sonymusicinternshipsus/jobs/8966991002) | United States, California, Los Angeles | $36K | 24d |
+| **Homeoffice Na Urbn** | [Anthropologie Visual Display Intern (Spring 2027)](https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job) | Philadelphia, PA, US |  | 25d |
+| **Atalanta** | [Design Intern](https://jobs.ashbyhq.com/atalanta/10f3431f-ca35-45ef-a0f1-57f2eb4a5a97) | Washington D.C. | $80K–$120K | 25d |
+| **Robinhood** | [Product Design Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | New York, NY (Hybrid) | $87K | 26d |
+| **Minitab** | [Graphic Design Intern](https://boards.greenhouse.io/minitab/jobs/8200393003) | Chicago, Illinois, United States (Hybrid) |  | 26d |
+| **J/PR** | [Content Production Intern Spring 2027](https://jpr.applytojob.com/apply/U46vDRapqW/Content-Production-Intern-Spring-2027) | San Diego or Los Angeles, CA; New York, NY;… (Hybrid) |  | 26d |
+| **Coloplast** | [Instructional Design Intern](https://career5.successfactors.eu/careers?company=Coloplast&career_ns=job_listing&career_job_req_id=62537) | United States |  | 27d |
+| **Adobe** | [2027 Intern – Product Designer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804) | San Francisco; San Jose | $62K–$75K | 27d |
+| **Iheartmedia** | [UX Design Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2) | New York, NY (55th St) | $35K | 27d |
+| **Iheartmedia** | [UX Research Team Intern](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Research-Team-Intern_Req39748-3) | New York, NY (55th St) | $35K | 27d |
+| **Bosch** | [Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools](https://jobs.smartrecruiters.com/BoschGroup/744000164349935-digital-design-intern-ai-automation-summer-2027-diablo-tools?oga=true) | Atlanta, GA, United States |  | 27d |
+| **Ogilvy Early** | [2027 Ogilvy Creative Summer Internship](https://job-boards.greenhouse.io/ogilvyearlycareers/jobs/4757352005) | Chicago, Illinois; New York, New York (Hybrid) | $42K–$52K | 28d |
 | **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386081009) | Bellevue, WA | $52K–$67K | 1mo |
 | **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4438858009) | Parsippany, NJ | $50K–$64K | 1mo |
 | **Langan Engineering & Environmen…** | [Intern/Co-op – Landscape Architecture + Planning (Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402948009) | San Jose, California, United States | $52K–$67K | 1mo |
@@ -1505,7 +1491,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Amazon** | [Design Technologist Intern FY2027 (Summer)](https://www.amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer) | US, WA, Seattle | $85K | 1mo |
 | **Tri** | [Robotics Intern, UX Design](https://jobs.lever.co/tri/2d9833d5-a940-4862-b13b-a1ecc9378fea) | Los Altos, CA (Hybrid) | $94K–$135K | 1mo |
 | **Adobe** | [2027 Intern - Video Production](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Video-Production_R173409) | San Francisco (Hybrid) | $52K–$62K | 1mo |
-| **Target** | [Target Creative Intern-Minneapolis, MN (Starting Summer 2027)](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617) | 1000 Nicollet Mall, Minneapolis,MN 55403-25… | $54K | 1mo |
 | **State Street** | [UX/UI Design Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Burlington-Massachusetts/UX-UI-Design-Intern---Full-time-Internship--Jan---June-2027-_R-801275-1) | Burlington Massachusetts; Quincy, Massachus… | $42K–$65K | 1mo |
 | **Zoox** | [UX Designer Intern \[Summer 2027\]](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93) | Foster City, CA | $66K–$90K | 1mo |
 | **Zoox** | [Service Designer Intern \[Summer 2027\]](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) | Foster City, CA | $66K–$90K | 1mo |
@@ -1520,7 +1505,7 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Riot Games** | [Rendering Technical Art Intern (Lighting), League of Legends - Summer 2…](https://www.riotgames.com/en/work-with-us/job/8356807?gh_jid=8356807) | Remote (Los Angeles, USA) | $84K | 1mo |
 | **Riot Games** | [Animation Art Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356855?gh_jid=8356855) | Remote (Los Angeles, USA) | $74K | 1mo |
 | **Riot Games** | [Concept Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356866?gh_jid=8356866) | Remote (Los Angeles, USA) | $76K | 1mo |
-| **SAS** | [Summer 2027 - EVAAS Instructional Design e-Learning Developer Intern](https://globalcareers-sas.icims.com/jobs/42765/summer-2027---evaas-instructional-design-e-learning-developer-intern/job) | Cary HQ, NC, US (Hybrid) | $31K–$102K | 1mo |
+| **SAS** | [Summer 2027 - EVAAS Instructional Design e-Learning Developer Intern](https://careers-sas.icims.com/jobs/42765/summer-2027---evaas-instructional-design-e-learning-developer-intern/job) | Cary HQ, NC, US (Hybrid) | $31K–$102K | 1mo |
 | **Notion** | [Product Design Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9) | New York, New York (Hybrid) | $119K–$127K | 1mo |
 | **Skydio** | [UX Product Design Intern](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) | San Mateo, California, United States (Hybrid) | $98K–$146K | 1mo |
 | **Qtsdatacenters** | [Summer 2027 Internship: Interior Design Projects](https://qtsdatacenters.wd5.myworkdayjobs.com/QTS/job/Duluth-GA/Summer-2027-Internship--Interior-Design-Projects_R2026-2431) | Duluth, GA |  | 1mo |
@@ -1530,13 +1515,13 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **CapTech Consulting** | [Consulting Internship: UX/Product Design (Summer 2027)](https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656-consulting-internship-ux-product-design-summer-2027-?oga=true) | Richmond, VA, United States | $62K | 1mo |
 | **Sharkninjaoperatingllc** | [Spring 2027: HW UX/UI Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006) | Needham, MA, United States | $54K–$73K | 1mo |
 | **PTC** | [UI/UX Design Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956) | USA-San Mateo, CA | $67K–$75K | 1mo |
-| **Uline** | [UX Design Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/UX-Internship---Summer-2027_R268775) | Pleasant Prairie, WI; Milwaukee, WI; Waukeg… |  | 1mo |
-| **Amazon** | [UX Designer Intern – Summer 2027](https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027) | US, WA, Seattle | $85K | 1mo |
-| **Trimble** | [Video Production Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Video-Production-Intern_R58174) | US - OH, Dayton | $39K–$58K | 1mo |
+| **Uline** | [UX Design Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/UX-Internship---Summer-2027_R268775) | Pleasant Prairie, WI; Milwaukee, WI; Waukeg… |  | 2mo |
+| **Amazon** | [UX Designer Intern – Summer 2027](https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027) | US, WA, Seattle | $85K | 2mo |
+| **Trimble** | [Video Production Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Video-Production-Intern_R58174) | US - OH, Dayton | $39K–$58K | 2mo |
 | **Nex** | [Summer 2027 \| UI Motion Artist Intern](https://job-boards.greenhouse.io/nex/jobs/5461373008) | Remote (San Jose, California) | $52K–$73K | 2mo |
 | **Target** | [Designer Intern, Owned Brands- Minneapolis, MN (Starting Summer, 2027)](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Designer-Intern--Owned-Brands--Minneapolis--MN--Starting-Summer--2027-_R0000478536-1) | 1000 Nicollet Mall, Minneapolis,MN 55403-25… | $56K | 2mo |
 | **Amazon** | [PDE Intern (Summer), Summer 2027](https://www.amazon.jobs/en/jobs/10584152/pde-intern-summer-summer-2027) | US, CA, Sunnyvale | $123K | 2mo |
-| **uwyo.edu** | [Work Study Posn Student - Editorial, Design, and Production Internship …](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262916) | Laramie, WY, United States (Hybrid) | $26K | 2mo |
+| **University of Wyoming** | [Work Study Posn Student - Editorial, Design, and Production Internship …](https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262916) | Laramie, WY, United States (Hybrid) | $26K | 2mo |
 | **Rivian** | [Technical Intern - Vehicle Design Studio, Interiors](https://careers.rivian.com/jobs/34241?lang=en-us) | Irvine, California, United States | $52K–$69K | 2mo |
 | **Rivian** | [Technical Intern - CMF Designer, Vehicle Studio](https://careers.rivian.com/jobs/34293?lang=en-us) | Irvine, California, United States | $50K–$106K | 2mo |
 | **Sharkninjaoperatingllc** | [Spring 2027: Product Design Engineering Co-op, Shark (January to June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720273006) | Needham, MA, United States (Hybrid) | $56K–$83K | 2mo |
@@ -1567,90 +1552,90 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Apple** | [Product Design PhD Internships](https://jobs.apple.com/en-us/details/200663969/product-design-phd-internships?team=STDNT) | United States |  | 7mo |
 | **Apple** | [Product Design Undergrad Internships](https://jobs.apple.com/en-us/details/200664000/product-design-undergrad-internships?team=STDNT) | United States |  | 7mo |
 
-### Security (174)
+### Security (170)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Oceaneering** | [IT/OT CyberSecurity Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11623) | Houston, TX, United States (Hybrid) |  | 0d |
-| **Clear** | [Brand Protection & Security Intelligence Intern](https://job-boards.greenhouse.io/clear/jobs/8506274) | New York, New York, United States | $94K | 0d |
-| **Fanniemae** | [Enterprise - Cybersecurity Program - Intern](https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/reston-va/enterprise---cybersecurity-program---intern_jr2812-1) | Reston Town Center | $86K | 1d |
-| **Nabors** | [Intern - IT Cybersecurity](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002017) | Houston, TX, United States |  | 2d |
-| **Tevora** | [Cybersecurity Internship Summer 2027 - Payments](https://jobs.lever.co/tevora/7b1010a9-9379-459a-89f8-222af2fe7721) | Fairfax, VA | $56K | 2d |
-| **Tevora** | [Cybersecurity Internship Summer2027 - Federal](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) | Fairfax, VA | $56K | 2d |
-| **Tevora** | [Cybersecurity Internship Summer 2027 - Enterprise Risk Management](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) | Irvine, CA | $56K | 2d |
-| **Tevora** | [Cybersecurity Internship Summer 2027 - Solutions](https://jobs.lever.co/tevora/facb1a9a-67b3-42ca-90f1-65d934d9b68d) | Irvine, CA | $56K | 2d |
-| **Tevora** | [Cybersecurity Internship Summer 2027 - Threat](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) | Irvine, CA | $56K | 2d |
-| **Tevora** | [Cybersecurity Internship Summer 2027 - Healthcare](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0) | Irvine, CA | $56K | 2d |
-| **Trinity** | [Information Risk Management Intern](https://trinity.referrals.selectminds.com/jobs/information-risk-management-intern-14100) | Dallas, Texas, United States |  | 2d |
-| **Samsung Research America Intern…** | [2027 Summer Intern, Security Research Engineer (KNOX)](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) | 665 Clyde Avenue, Mountain View, CA, USA | $92K–$131K | 2d |
-| **Advance Stores Company** | [Cybersecurity Intern](https://advanceauto.wd5.myworkdayjobs.com/advanceexternalcareers/job/raleigh-nc/cybersecurity-intern_r-0624727) | Raleigh, NC |  | 2d |
-| **Bravera Careers** | [Security & Vendor Risk Intern](https://recruiting2.ultipro.com/ame1103abnc/jobboard/d6a66289-5ee2-44e5-ab58-e4422cce2c47/opportunitydetail?opportunityid=74d39ae2-f243-49de-b791-287eda00c90b) | Bismarck, North Dakota, 58701, United States |  | 2d |
-| **Wavestone** | [Internship Summer 2027 - Undergraduate Level (Cybersecurity)](https://jobs.smartrecruiters.com/wavestone1/744000168797987) | Nova Tower 1, Suite 502, Pittsburgh, Pennsy… (Hybrid) |  | 2d |
-| **OceanFirst Bank** | [Department Intern - Information Security](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244935700) | 110 W Front Street | $44K | 2d |
-| **YAZAKI** | [Cyber Security Intern](https://career55.sapsf.eu/careers?company=yazaki&career_ns=job_listing&career_job_req_id=165216) | Canton, MI, United States |  | 2d |
-| **Koniag Cyber Solutions** | [Cybersecurity Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09e6b0b48019ea87932341fc1&id=8a78839ea2397fdc01a29f9074f17f5b) | Grand Rapids, MI (Hybrid) |  | 3d |
-| **T-Mobile** | [Summer 2027 CyberSecurity Engineer Internship](https://tmobile.wd1.myworkdayjobs.com/external/job/atlanta-georgia/summer-2027-cybersecurity-engineer-internship_req386505) | GA-Atlanta Ravinia | $56K–$104K | 3d |
-| **Faithtechnologies** | [Cybersecurity Internship -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/cybersecurity-internship---summer-2027_r13508-1) | WI - Menasha (Hybrid) |  | 3d |
-| **Booz Allen Hamilton** | [Hardware Test Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/rome-ny/hardware-test-engineer-intern_r0255869) | USA, NY, Rome (99 Otis St) (Hybrid) | $55K–$126K | 3d |
-| **Booz Allen Hamilton** | [Hardware Test Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869) | Rome, NY (Hybrid) | $55K–$126K | 3d |
-| **Crocs** | [Cybersecurity Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18927) | — (Hybrid) | $56K | 3d |
-| **Samsung** | [2027 Summer Intern, Security Research Engineer (KNOX)](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) | 665 Clyde Avenue, Mountain View, CA, USA | $92K–$131K | 3d |
-| **Advanceauto** | [Cybersecurity Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Cybersecurity-Intern_R-0624727) | Raleigh, NC |  | 3d |
-| **Microsoft** | [Security Research: PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557074642?l=en_us) | Redmond, Washington, United States |  | 4d |
-| **Intelligent Discovery Sol** | [Intern Digital Forensics (DC)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=50ac4c67-2c78-459b-a738-47facf01bf93&jobId=956941) | Washington, DC, US (Hybrid) | $42K | 4d |
-| **Intelligent Discovery Sol** | [Intern Digital Forensics (CM)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=50ac4c67-2c78-459b-a738-47facf01bf93&jobId=956943) | Costa Mesa, CA, US (Hybrid) | $42K | 4d |
-| **UGI Corporation** | [Intern](https://career4.successfactors.com/careers?company=ugicorpo&career_ns=job_listing&career_job_req_id=31224) | Remote (King Of Prussia, Pennsylvania) |  | 4d |
-| **Office Furniture** | [Corporate Security Intern](https://career4.successfactors.com/careers?company=haworthinc&career_ns=job_listing&career_job_req_id=22396) | Michigan, United States |  | 4d |
-| **T-Mobile** | [Summer 2027 CyberSecurity Engineer Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505) | Atlanta, Georgia | $56K–$104K | 5d |
-| **BNSF Railway** | [Corporate Audit Services (IT Audit) Summer Intern 2027](https://career8.successfactors.com/careers?company=BNSF&career_ns=job_listing&career_job_req_id=95784) | Fort Worth, TX (Hybrid) |  | 5d |
-| **HII** | [SIGINT Analyst (Ops Support Team) (SkillBridge Intern) - 29468](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=29468) | — |  | 5d |
-| **T-Mobile** | [Summer 2027 CSOC Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277) | Bellevue, Washington; Overland Park, Kansas… | $56K–$104K | 7d |
-| **Thenewyorktimes** | [Cybersecurity Intern](https://boards.greenhouse.io/thenewyorktimes/jobs/4765079005) | New York, NY | $42K | 8d |
-| **PKFOD Careers** | [Cybersecurity Intern (Summer 2027)](https://recruiting.ultipro.com/pkf1000pkfod/jobboard/10d2af85-af4a-4113-a44f-d3b75c23eccb/opportunitydetail?opportunityid=4e255ce5-f22a-4a35-994b-a62e2e1ebc01) | New York, 10167, United States |  | 8d |
-| **CACI** | [Cyber Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283) | Aberdeen Proving Ground, MD, US | $44K–$88K | 8d |
-| **Ambiqmicroinc** | [MCU Software Security Summer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | Austin, Texas, United States |  | 8d |
-| **Braze** | [Application Security Intern](https://job-boards.greenhouse.io/braze/jobs/8494675) | New York City (Hybrid) |  | 8d |
-| **GoFundMe** | [Infrastructure Security Intern (2027)](https://job-boards.greenhouse.io/gofundme/jobs/8380612) | San Francisco, CA (Hybrid) | $73K | 9d |
-| **Allegiant Air** | [Intern, Safety and Security - Summer 2027](https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de) | Las Vegas, NV | $31K–$42K | 10d |
-| **General Dynamics Mission Systems** | [Cybersecurity Intern Engineer](https://careers-gdms.icims.com/jobs/91272/cybersecurity-intern-engineer/job) | Huntsville, AL, US | $55K | 10d |
-| **Versiti** | [Summer 2027 Student Internship - IS/Cyber Security](https://careers-versiti.icims.com/jobs/14877/summer-2027-student-internship---is-cyber-security/job) | Indianapolis, IN, US |  | 10d |
-| **EP Wealth Advisors** | [Cybersecurity Intern](https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9) | Torrance CA | $52K | 10d |
-| **Clarity Innovations** | [VR/RE Engineer Intern](https://boards.greenhouse.io/clarityinnovates/jobs/5327575007) | Herndon, VA | $58K–$73K | 10d |
-| **Microsoft** | [Security Research: Internship Opportunities, SPEAR Team](https://apply.careers.microsoft.com/careers/job/1970393557114594?l=en_us) | Redmond, Washington, United States |  | 10d |
-| **PTC** | [Onshape Security Engineering Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303) | Boston, MA, USA | $67K–$75K | 10d |
-| **Invesco** | [Early Career Intern – Offensive Security](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1) | Houston, Texas (Hybrid) |  | 10d |
-| **Clarityinnovates** | [VR/RE Engineer Intern](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007) | Herndon, VA | $58K–$73K | 11d |
-| **CrowdStrike** | [Threat Intelligence Launch Intern (Summer 2027)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616) | USA - Arlington, VA (Hybrid) | $46K–$62K | 11d |
-| **General Dynamics Mission Systems** | [Cybersecurity Engineering Intern](https://careers-gdms.icims.com/jobs/88665/cybersecurity-engineering-intern/job) | Scottsdale, AZ, US (Hybrid) | $61K | 11d |
-| **Sixflags** | [Security Internships](https://careers-sixflags.icims.com/jobs/40551/security-internships/job) | Sandusky, OH, US |  | 12d |
-| **North Carolina's Electric Coope…** | [Cybersecurity Intern - Edgecombe-Martin County EMC](https://recruiting.ultipro.com/nce1000ncem/jobboard/43e4a9c7-9321-42e7-8795-035a140772d9/opportunitydetail?opportunityid=9cd6e506-c469-4e27-b433-04fa77c6664e) | Raleigh, North Carolina, 27616, United Stat… |  | 14d |
-| **Blueskyinnovators** | [DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible](https://boards.greenhouse.io/blueskyinnovators/jobs/5509134008) | Reston, VA |  | 14d |
-| **Landmark Credit Union** | [Intern, IT Security](https://jobs.dayforcehcm.com/landmarkcu/candidateportal/jobs/19440) | 555 S Executive Dr, Brookfield, WI 53005, U… |  | 14d |
-| **M3 Insurance** | [2027 M3 Summer Cybersecurity Intern](https://recruiting2.ultipro.com/min1009mins/jobboard/988f7abe-8568-44bf-9697-2f6833fadf07/opportunitydetail?opportunityid=f55b276f-971c-4c4e-bb73-9fd07195dcf0) | Remote (Wauwatosa, Wisconsin, 53226, United Sta…) | $37K | 14d |
-| **Medical Associates** | [IT Cybersecurity Summer Intern](https://jobs.jobvite.com/mahealthcare/job/ok9dBfw1) | Dubuque, Iowa |  | 14d |
-| **Richmond National** | [Cyber Security Intern (Summer 2027)](https://richmondnationalservices.applytojob.com/apply/JSuB24Aasv/Cyber-Security-Intern-Summer-2027) | Glen Allen, VA | $37K | 14d |
-| **Port Authority of NY & NJ** | [Summer Intern, Security Technology & Programs](https://jobs.jobvite.com/panynj/job/oMDcBfwW) | Jersey City, New Jersey (Hybrid) | $38K–$63K | 15d |
-| **Port Authority of NY & NJ** | [Intern, Technology Audit](https://jobs.jobvite.com/panynj/job/o8z2Afw3) | Jersey City, New Jersey (Hybrid) |  | 15d |
-| **Emerson Collective** | [Summer Intern, Technology: Cyber Operations](https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27) | Washington, D.C. | $52K | 15d |
-| **Octaura** | [Intern, Security Engineering](https://job-boards.greenhouse.io/octaura/jobs/4960463007) | New York |  | 16d |
-| **Zotec Partners** | [Information Security Intern](https://zotecpartners.applytojob.com/apply/3FEQLtuiQk/Information-Security-Intern) | Carmel, IN |  | 16d |
-| **Legendcareers** | [Security Operations Center (SOC) Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762587005) | Somerset, New Jersey, United States |  | 16d |
-| **Colpipe** | [Cyber Intern](https://colpipe.wd1.myworkdayjobs.com/Search/job/Alpharetta-GA/Cyber-Intern_R0002102) | Alpharetta, GA |  | 16d |
-| **Uscareers Lennox** | [EHS & Security Technology Analyst - Co-Op](https://uscareers-lennox.icims.com/jobs/61029/ehs-%26-security-technology-analyst---co-op/job) | Richardson, TX, US | $41K–$52K | 18d |
-| **LinkedIn** | [Information Security Engineering Intern (Detection & Response), Summer …](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249-information-security-engineering-intern-detection-response-summer-2027?oga=true) | Sunnyvale, CA, United States (Hybrid) | $94K–$125K | 18d |
-| **OCLC Careers** | [Security Engineer Intern](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992) | Dublin, OH / Hybrid (Hybrid) |  | 18d |
-| **Heartflowinc** | [Information Security Analyst Intern (Summer 2027)](https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004) | San Francisco, California | $94K–$125K | 19d |
-| **BMW AG** | [Security, Emergency Services, and Investigations Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=191206) | — |  | 19d |
-| **Modmed** | [Security Operations Intern-1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359) | Boca Raton, FL (Hybrid) |  | 19d |
-| **BMW AG** | [IT Security Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200084) | — |  | 20d |
-| **EPE Consulting** | [Cybersecurity Intern](https://careers-epeconsulting.icims.com/jobs/2544/cybersecurity-intern/job) | Remote (Austin, TX, US) |  | 22d |
-| **Gdit** | [Security Technical Intern](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1) | USA MD Windsor Mill - 2270 Rolling Run Dr (… (Hybrid) | $42K–$53K | 23d |
-| **Hubinternational** | [Security Vulnerability Intern](https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/Security-Vulnerability-Intern_R0039811) | Chicago, IL | $46K | 24d |
-| **Ericsson** | [Cybersecurity Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=795522) | Texas, United States |  | 24d |
-| **Sierra Space** | [2027 Summer Internship - Cybersecurity](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Cybersecurity_R26617-1) | Louisville, CO | $64K | 24d |
-| **Motorola Solutions** | [Cyber Security - 2027 Summer Internship (Chicago Hybrid)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344) | Chicago, IL, More... (Hybrid) |  | 24d |
-| **General Dynamics Mission Systems** | [Cybersecurity Defense and Resilience Intern](https://careers-gdms.icims.com/jobs/77136/cybersecurity-defense-and-resilience-intern/job) | Scottsdale, AZ, US | $55K | 25d |
-| **Robinhood** | [Enterprise Security Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) | Menlo Park, CA (Hybrid) | $94K | 25d |
+| **Oceaneering** | [IT/OT CyberSecurity Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11623) | Houston, TX, United States (Hybrid) |  | 1d |
+| **Clear** | [Brand Protection & Security Intelligence Intern](https://job-boards.greenhouse.io/clear/jobs/8506274) | New York, New York, United States | $94K | 1d |
+| **Fanniemae** | [Enterprise - Cybersecurity Program - Intern](https://fanniemae.wd1.myworkdayjobs.com/fanniemaecareers/job/reston-va/enterprise---cybersecurity-program---intern_jr2812-1) | Reston Town Center | $86K | 2d |
+| **Nabors** | [Intern - IT Cybersecurity](https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1002017) | Houston, TX, United States |  | 3d |
+| **Tevora** | [Cybersecurity Internship Summer 2027 - Payments](https://jobs.lever.co/tevora/7b1010a9-9379-459a-89f8-222af2fe7721) | Fairfax, VA | $56K | 3d |
+| **Tevora** | [Cybersecurity Internship Summer2027 - Federal](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) | Fairfax, VA | $56K | 3d |
+| **Tevora** | [Cybersecurity Internship Summer 2027 - Enterprise Risk Management](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) | Irvine, CA | $56K | 3d |
+| **Tevora** | [Cybersecurity Internship Summer 2027 - Solutions](https://jobs.lever.co/tevora/facb1a9a-67b3-42ca-90f1-65d934d9b68d) | Irvine, CA | $56K | 3d |
+| **Tevora** | [Cybersecurity Internship Summer 2027 - Threat](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) | Irvine, CA | $56K | 3d |
+| **Tevora** | [Cybersecurity Internship Summer 2027 - Healthcare](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0) | Irvine, CA | $56K | 3d |
+| **Trinity** | [Information Risk Management Intern](https://trinity.referrals.selectminds.com/jobs/information-risk-management-intern-14100) | Dallas, Texas, United States |  | 3d |
+| **Samsung Research America Intern…** | [2027 Summer Intern, Security Research Engineer (KNOX)](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) | 665 Clyde Avenue, Mountain View, CA, USA | $92K–$131K | 3d |
+| **Advance Stores Company** | [Cybersecurity Intern](https://advanceauto.wd5.myworkdayjobs.com/advanceexternalcareers/job/raleigh-nc/cybersecurity-intern_r-0624727) | Raleigh, NC |  | 3d |
+| **Bravera Careers** | [Security & Vendor Risk Intern](https://recruiting2.ultipro.com/ame1103abnc/jobboard/d6a66289-5ee2-44e5-ab58-e4422cce2c47/opportunitydetail?opportunityid=74d39ae2-f243-49de-b791-287eda00c90b) | Bismarck, North Dakota, 58701, United States |  | 3d |
+| **Wavestone** | [Internship Summer 2027 - Undergraduate Level (Cybersecurity)](https://jobs.smartrecruiters.com/wavestone1/744000168797987) | Nova Tower 1, Suite 502, Pittsburgh, Pennsy… (Hybrid) |  | 3d |
+| **OceanFirst Bank** | [Department Intern - Information Security](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244935700) | 110 W Front Street | $44K | 3d |
+| **YAZAKI** | [Cyber Security Intern](https://career55.sapsf.eu/careers?company=yazaki&career_ns=job_listing&career_job_req_id=165216) | Canton, MI, United States |  | 3d |
+| **Koniag Cyber Solutions** | [Cybersecurity Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09e6b0b48019ea87932341fc1&id=8a78839ea2397fdc01a29f9074f17f5b) | Grand Rapids, MI (Hybrid) |  | 4d |
+| **T-Mobile** | [Summer 2027 CyberSecurity Engineer Internship](https://tmobile.wd1.myworkdayjobs.com/external/job/atlanta-georgia/summer-2027-cybersecurity-engineer-internship_req386505) | GA-Atlanta Ravinia | $56K–$104K | 4d |
+| **Faithtechnologies** | [Cybersecurity Internship -Summer 2027](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/wi---menasha/cybersecurity-internship---summer-2027_r13508-1) | WI - Menasha (Hybrid) |  | 4d |
+| **Booz Allen Hamilton** | [Hardware Test Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/rome-ny/hardware-test-engineer-intern_r0255869) | USA, NY, Rome (99 Otis St) (Hybrid) | $55K–$126K | 4d |
+| **Booz Allen Hamilton** | [Hardware Test Engineer Intern](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869) | Rome, NY (Hybrid) | $55K–$126K | 4d |
+| **Crocs** | [Cybersecurity Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18927) | — (Hybrid) | $56K | 4d |
+| **Samsung** | [2027 Summer Intern, Security Research Engineer (KNOX)](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) | 665 Clyde Avenue, Mountain View, CA, USA | $92K–$131K | 4d |
+| **Advanceauto** | [Cybersecurity Intern](https://advanceauto.wd5.myworkdayjobs.com/AdvanceExternalCareers/job/Raleigh-NC/Cybersecurity-Intern_R-0624727) | Raleigh, NC |  | 5d |
+| **Microsoft** | [Security Research: PhD Internship Opportunities](https://apply.careers.microsoft.com/careers/job/1970393557074642?l=en_us) | Redmond, Washington, United States |  | 5d |
+| **Intelligent Discovery Sol** | [Intern Digital Forensics (DC)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=50ac4c67-2c78-459b-a738-47facf01bf93&jobId=956941) | Washington, DC, US (Hybrid) | $42K | 5d |
+| **Intelligent Discovery Sol** | [Intern Digital Forensics (CM)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=50ac4c67-2c78-459b-a738-47facf01bf93&jobId=956943) | Costa Mesa, CA, US (Hybrid) | $42K | 5d |
+| **UGI Corporation** | [Intern](https://career4.successfactors.com/careers?company=ugicorpo&career_ns=job_listing&career_job_req_id=31224) | Remote (King Of Prussia, Pennsylvania) |  | 5d |
+| **Office Furniture** | [Corporate Security Intern](https://career4.successfactors.com/careers?company=haworthinc&career_ns=job_listing&career_job_req_id=22396) | Michigan, United States |  | 5d |
+| **T-Mobile** | [Summer 2027 CyberSecurity Engineer Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505) | Atlanta, Georgia | $56K–$104K | 6d |
+| **BNSF Railway** | [Corporate Audit Services (IT Audit) Summer Intern 2027](https://career8.successfactors.com/careers?company=BNSF&career_ns=job_listing&career_job_req_id=95784) | Fort Worth, TX (Hybrid) |  | 6d |
+| **HII** | [SIGINT Analyst (Ops Support Team) (SkillBridge Intern) - 29468](https://career4.successfactors.com/careers?company=hiitechnic&career_ns=job_listing&career_job_req_id=29468) | — |  | 6d |
+| **T-Mobile** | [Summer 2027 CSOC Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277) | Bellevue, Washington; Overland Park, Kansas… | $56K–$104K | 9d |
+| **Thenewyorktimes** | [Cybersecurity Intern](https://boards.greenhouse.io/thenewyorktimes/jobs/4765079005) | New York, NY | $42K | 9d |
+| **PKFOD Careers** | [Cybersecurity Intern (Summer 2027)](https://recruiting.ultipro.com/pkf1000pkfod/jobboard/10d2af85-af4a-4113-a44f-d3b75c23eccb/opportunitydetail?opportunityid=4e255ce5-f22a-4a35-994b-a62e2e1ebc01) | New York, 10167, United States |  | 9d |
+| **CACI** | [Cyber Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283) | Aberdeen Proving Ground, MD, US | $44K–$88K | 9d |
+| **Ambiqmicroinc** | [MCU Software Security Summer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | Austin, Texas, United States |  | 10d |
+| **Braze** | [Application Security Intern](https://job-boards.greenhouse.io/braze/jobs/8494675) | New York City (Hybrid) |  | 10d |
+| **GoFundMe** | [Infrastructure Security Intern (2027)](https://job-boards.greenhouse.io/gofundme/jobs/8380612) | San Francisco, CA (Hybrid) | $73K | 10d |
+| **Allegiant Air** | [Intern, Safety and Security - Summer 2027](https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de) | Las Vegas, NV | $31K–$42K | 11d |
+| **General Dynamics Mission Systems** | [Cybersecurity Intern Engineer](https://careers-gdms.icims.com/jobs/91272/cybersecurity-intern-engineer/job) | Huntsville, AL, US | $55K | 11d |
+| **Versiti** | [Summer 2027 Student Internship - IS/Cyber Security](https://careers-versiti.icims.com/jobs/14877/summer-2027-student-internship---is-cyber-security/job) | Indianapolis, IN, US |  | 11d |
+| **EP Wealth Advisors** | [Cybersecurity Intern](https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9) | Torrance CA | $52K | 11d |
+| **Clarity Innovations** | [VR/RE Engineer Intern](https://boards.greenhouse.io/clarityinnovates/jobs/5327575007) | Herndon, VA | $58K–$73K | 11d |
+| **Microsoft** | [Security Research: Internship Opportunities, SPEAR Team](https://apply.careers.microsoft.com/careers/job/1970393557114594?l=en_us) | Redmond, Washington, United States |  | 11d |
+| **PTC** | [Onshape Security Engineering Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303) | Boston, MA, USA | $67K–$75K | 11d |
+| **Invesco** | [Early Career Intern – Offensive Security](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1) | Houston, Texas (Hybrid) |  | 12d |
+| **Clarityinnovates** | [VR/RE Engineer Intern](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007) | Herndon, VA | $58K–$73K | 12d |
+| **CrowdStrike** | [Threat Intelligence Launch Intern (Summer 2027)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616) | USA - Arlington, VA (Hybrid) | $46K–$62K | 12d |
+| **General Dynamics Mission Systems** | [Cybersecurity Engineering Intern](https://careers-gdms.icims.com/jobs/88665/cybersecurity-engineering-intern/job) | Scottsdale, AZ, US (Hybrid) | $61K | 13d |
+| **Sixflags** | [Security Internships](https://careers-sixflags.icims.com/jobs/40551/security-internships/job) | Sandusky, OH, US |  | 13d |
+| **North Carolina's Electric Coope…** | [Cybersecurity Intern - Edgecombe-Martin County EMC](https://recruiting.ultipro.com/nce1000ncem/jobboard/43e4a9c7-9321-42e7-8795-035a140772d9/opportunitydetail?opportunityid=9cd6e506-c469-4e27-b433-04fa77c6664e) | Raleigh, North Carolina, 27616, United Stat… |  | 15d |
+| **Blueskyinnovators** | [DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible](https://boards.greenhouse.io/blueskyinnovators/jobs/5509134008) | Reston, VA |  | 15d |
+| **Landmark Credit Union** | [Intern, IT Security](https://jobs.dayforcehcm.com/landmarkcu/candidateportal/jobs/19440) | 555 S Executive Dr, Brookfield, WI 53005, U… |  | 15d |
+| **M3 Insurance** | [2027 M3 Summer Cybersecurity Intern](https://recruiting2.ultipro.com/min1009mins/jobboard/988f7abe-8568-44bf-9697-2f6833fadf07/opportunitydetail?opportunityid=f55b276f-971c-4c4e-bb73-9fd07195dcf0) | Remote (Wauwatosa, Wisconsin, 53226, United Sta…) | $37K | 15d |
+| **Medical Associates** | [IT Cybersecurity Summer Intern](https://jobs.jobvite.com/mahealthcare/job/ok9dBfw1) | Dubuque, Iowa |  | 15d |
+| **Richmond National** | [Cyber Security Intern (Summer 2027)](https://richmondnationalservices.applytojob.com/apply/JSuB24Aasv/Cyber-Security-Intern-Summer-2027) | Glen Allen, VA | $37K | 15d |
+| **Port Authority of NY & NJ** | [Summer Intern, Security Technology & Programs](https://jobs.jobvite.com/panynj/job/oMDcBfwW) | Jersey City, New Jersey (Hybrid) | $38K–$63K | 16d |
+| **Port Authority of NY & NJ** | [Intern, Technology Audit](https://jobs.jobvite.com/panynj/job/o8z2Afw3) | Jersey City, New Jersey (Hybrid) |  | 16d |
+| **Emerson Collective** | [Summer Intern, Technology: Cyber Operations](https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27) | Washington, D.C. | $52K | 16d |
+| **Octaura** | [Intern, Security Engineering](https://job-boards.greenhouse.io/octaura/jobs/4960463007) | New York |  | 17d |
+| **Zotec Partners** | [Information Security Intern](https://zotecpartners.applytojob.com/apply/3FEQLtuiQk/Information-Security-Intern) | Carmel, IN |  | 17d |
+| **Legendcareers** | [Security Operations Center (SOC) Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762587005) | Somerset, New Jersey, United States |  | 17d |
+| **Colpipe** | [Cyber Intern](https://colpipe.wd1.myworkdayjobs.com/Search/job/Alpharetta-GA/Cyber-Intern_R0002102) | Alpharetta, GA |  | 18d |
+| **Uscareers Lennox** | [EHS & Security Technology Analyst - Co-Op](https://uscareers-lennox.icims.com/jobs/61029/ehs-%26-security-technology-analyst---co-op/job) | Richardson, TX, US | $41K–$52K | 19d |
+| **LinkedIn** | [Information Security Engineering Intern (Detection & Response), Summer …](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249-information-security-engineering-intern-detection-response-summer-2027?oga=true) | Sunnyvale, CA, United States (Hybrid) | $94K–$125K | 19d |
+| **OCLC Careers** | [Security Engineer Intern](https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992) | Dublin, OH / Hybrid (Hybrid) |  | 20d |
+| **Heartflowinc** | [Information Security Analyst Intern (Summer 2027)](https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004) | San Francisco, California | $94K–$125K | 20d |
+| **BMW AG** | [Security, Emergency Services, and Investigations Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=191206) | — |  | 20d |
+| **Modmed** | [Security Operations Intern-1](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359) | Boca Raton, FL (Hybrid) |  | 21d |
+| **BMW AG** | [IT Security Intern (Summer 2027)](https://career5.successfactors.eu/careers?company=bmwag&career_ns=job_listing&career_job_req_id=200084) | — |  | 21d |
+| **EPE Consulting** | [Cybersecurity Intern](https://careers-epeconsulting.icims.com/jobs/2544/cybersecurity-intern/job) | Remote (Austin, TX, US) |  | 23d |
+| **Gdit** | [Security Technical Intern](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1) | USA MD Windsor Mill - 2270 Rolling Run Dr (… (Hybrid) | $42K–$53K | 25d |
+| **Hubinternational** | [Security Vulnerability Intern](https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/Security-Vulnerability-Intern_R0039811) | Chicago, IL | $46K | 25d |
+| **Ericsson** | [Cybersecurity Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=795522) | Texas, United States |  | 25d |
+| **Sierra Space** | [2027 Summer Internship - Cybersecurity](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Cybersecurity_R26617-1) | Louisville, CO | $64K | 25d |
+| **Motorola Solutions** | [Cyber Security - 2027 Summer Internship (Chicago Hybrid)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R71344) | Chicago, IL, More... (Hybrid) |  | 25d |
+| **General Dynamics Mission Systems** | [Cybersecurity Defense and Resilience Intern](https://careers-gdms.icims.com/jobs/77136/cybersecurity-defense-and-resilience-intern/job) | Scottsdale, AZ, US | $55K | 26d |
+| **Robinhood** | [Enterprise Security Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) | Menlo Park, CA (Hybrid) | $94K | 26d |
 | **German American Bank** | [Information Security Intern](https://jobs.lever.co/germanamerican/5e0925f5-66df-4641-960b-4d85d0cf9642) | Jasper, IN |  | 1mo |
 | **German American Bank** | [Information Security Intern](https://jobs.lever.co/germanamerican/7f0fd853-ea4f-44f8-a885-bdd208858bbf) | Whitehall, OH |  | 1mo |
 | **Langan Engineering & Environmen…** | [Intern/Co-op - Cyber Security (Spring & Summer 2027)](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451342009) | Parsippany, NJ | $52K–$67K | 1mo |
@@ -1664,7 +1649,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Illumio** | [Security and Compliance Analyst Intern](https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c) | Sunnyvale, California - HQ | $77K | 1mo |
 | **Amentum** | [DoD SkillBridge Internship - Cybersecurity Software and Systems Engineer](https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/DoD-SkillBridge-Internship---Cybersecurity-Software-and-Systems-Engineer_R0175558-1) | US-TX-Houston |  | 1mo |
 | **Tapestry** | [Summer IT, Digital & Data Analytics Internship](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-IT--Digital---Data-Analytics-Internship_JR20965) | New York, New York, USA (Corporate Headquar… (Hybrid) | $42K | 1mo |
-| **i3 Corps** | [Cybersecurity Internship](https://careers-i3-corps.icims.com/jobs/5489/cybersecurity-internship/job) | Huntsville, AL, US |  | 1mo |
 | **Bloomberg** | [Engineering Intern](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145704) | Arlington, VA - 1801 S Bell (INDG) |  | 1mo |
 | **Trace3** | [Security Intern](https://job-boards.greenhouse.io/trace3/jobs/8274792?gh_jid=8274792) | Irvine, CA, United States | $37K–$58K | 1mo |
 | **State Street** | [Cyber Security Operations Center Analyst, Full-time Internship (Jan - J…](https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091) | Quincy, Massachusetts | $42K–$65K | 1mo |
@@ -1677,9 +1661,9 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Two Six Technologies** | [Security Operations Intern](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6142957004) | Arlington, Virginia | $42K–$83K | 1mo |
 | **Tevora** | [Cybersecurity Internship Summer 2027 - Systems and Organizations Contro…](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c) | Irvine, CA | $56K | 1mo |
 | **Nintendo** | [Intern - Software Engineer, Platform Security (NTD)](https://careers.nintendo.com/?gh_jid=4469778009) | Redmond, WA | $94K | 1mo |
-| **Stratolaunch** | [Security Intern- Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5466978008) | Mojave, California, United States | $42K | 1mo |
-| **Figma** | [PhD Intern, Security Engineer (2027)](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | San Francisco, CA • New York, NY | $154K | 1mo |
-| **HP Inc.** | [Software Product Security Intern - HP IQ](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-1) | San Francisco, California, United States of… | $83K–$104K | 1mo |
+| **Stratolaunch** | [Security Intern- Summer 2027](https://job-boards.greenhouse.io/stratolaunch/jobs/5466978008) | Mojave, California, United States | $42K | 2mo |
+| **Figma** | [PhD Intern, Security Engineer (2027)](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | San Francisco, CA • New York, NY | $154K | 2mo |
+| **HP Inc.** | [Software Product Security Intern - HP IQ](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-1) | San Francisco, California, United States of… | $83K–$104K | 2mo |
 | **Highmark Health** | [Summer 2027 Cyber Risk Management Analyst Undergraduate Intern](https://highmarkhealth.wd1.myworkdayjobs.com/Highmark/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841) | Camp Hill PA, 17011, Center Street Building… |  | 2mo |
 | **Alliance** | [Cyber Security Intern - Summer 2027 - Smyrna, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Cyber-Security-Intern---Summer-2027---Smyrna--TN_R00214879) | Smyrna, Tennessee - United States of America |  | 2mo |
 | **Meta** | [Security Engineer Posture Management, Intern (Summer 2027)](https://www.metacareers.com/profile/job_details/1359570553913180) | New York, NY | $88K–$136K | 2mo |
@@ -1691,21 +1675,18 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Adobe** | [2027 Intern - Security Engineer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000) | Lehi (Hybrid) | $79K–$106K | 2mo |
 | **Generalmatter** | [Summer 2027 Internship - Information Security Engineer](https://job-boards.greenhouse.io/generalmatter/jobs/5448019008) | Los Angeles, CA | $67K–$96K | 2mo |
 | **General Dynamics Mission Systems** | [Cyber Engineering Intern (Summer 2027)](https://careers-gdms.icims.com/jobs/75514/cyber-engineering-intern-%28summer-2027%29/job) | Middletown, RI, US | $57K–$64K | 2mo |
-| **Ericsson** | [Security Analyst Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=792213) | Texas, United States |  | 2mo |
 | **Allison Transmission** | [IT Security Analyst Internship - Summer 2027](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/IT-Security-Analyst-Internship---Summer-2027_R008295) | Indianapolis, IN |  | 2mo |
 | **Rivian** | [Cybersecurity - Summer 2027 Internships](https://careers.rivian.com/jobs/34316?lang=en-us) | Palo Alto, California, United States | $52K–$106K | 2mo |
 | **Air Products** | [Summer Intern- IT & Cyber Audit (2027)](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern--IT---Cyber-Audit--2027-_JR-2026-21954) | Allentown, Pennsylvania |  | 2mo |
 | **Sentinel Technologies** | [Cybersecurity Intern](https://careers-sentinel.icims.com/jobs/5130/cybersecurity-intern/job) | Downers Grove, IL, US | $48K | 2mo |
-| **Ericsson** | [Cybersecurity Analyst Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=792202) | Texas, United States |  | 2mo |
 | **Peraton** | [IT Cybersecurity Intern - Fort Huachuca, AZ](https://careers-peraton.icims.com/jobs/171602/it-cybersecurity-intern---fort-huachuca%2c-az/job) | Home, AZ, US | $50K | 2mo |
 | **Vanguard** | [College to Corporate IT Internship-Risk & Security Engineer (PA)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Risk---Security-Engineer--PA-_182784) | Malvern, PA (Hybrid) |  | 2mo |
 | **Vanguard** | [College to Corporate IT Internship-Risk & Security-Engineer (NC)](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship-Risk---Security-Engineer--NC-_182785) | Charlotte, NC (Hybrid) |  | 2mo |
 | **Rb** | [Summer 2027 Intern-Cybersecurity and Information Security](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cybersecurity-and-Information-Security_R-0000033612-1) | Chicago, IL | $42K–$69K | 2mo |
 | **Varda Space** | [Cybersecurity Internship - Summer 2027](https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003) | El Segundo, California, United States | $69K | 2mo |
 | **Oceaneering** | [IT Security Architecture Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11613) | Houston, TX, United States (Hybrid) |  | 2mo |
-| **Oceaneering** | [CyberSecurity SOC Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11594) | Houston, TX, United States (Hybrid) |  | 2mo |
-| **Ericsson** | [Technology and AI Intern](https://career2.successfactors.eu/careers?company=Ericsson&career_ns=job_listing&career_job_req_id=790346) | Texas, United States |  | 2mo |
-| **RTX (Raytheon)** | [Cyber Research Internship (Summer 2027) - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Cyber-Research-Internship--Summer-2027----Onsite_01872177) | US-IA-CEDAR RAPIDS-166 ~ 855 35Th St NE ~ B… | $37K–$82K | 2mo |
+| **Oceaneering** | [CyberSecurity SOC Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11594) | Houston, TX, United States (Hybrid) |  | 3mo |
+| **RTX (Raytheon)** | [Cyber Research Internship (Summer 2027) - Onsite](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Cyber-Research-Internship--Summer-2027----Onsite_01872177) | US-IA-CEDAR RAPIDS-166 ~ 855 35Th St NE ~ B… | $37K–$82K | 3mo |
 | **Peraton** | [Summer 2027 Cybersecurity Engineering Intern](https://careers-peraton.icims.com/jobs/171326/summer-2027-cybersecurity-engineering-intern/job) | Herndon, VA, US | $50K | 3mo |
 | **Ibotta** | [Information Security Intern](https://jobs.ashbyhq.com/ibotta/bc7c532d-931a-40fb-8c6c-b6939dd98582) | Hybrid - Denver (Hybrid) | $56K | 3mo |
 | **Marvell Technology** | [Security Verification/Validation Engineer Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148-1) | Chandler, AZ | $62K–$123K | 3mo |
@@ -1740,83 +1721,82 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Student Employment** | [Student Worker - Information Security Intern - BC](https://ejof.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21006) | Waco, TX, United States | $21K | 5mo |
 | **Labelbox** | [Cyber Security Intern (contract)](https://job-boards.greenhouse.io/labelbox/jobs/5177341007) | Remote (Remote, United States) |  | 5mo |
 | **Bocusa** | [ADC/RSD Information/Cybersecurity Intern](https://careers-bocusa.icims.com/jobs/1941/adc-rsd-information-cybersecurity-intern/job) | New York, NY, US (Hybrid) |  | 6mo |
-| **Palo Alto Networks** | [Intern - GRC Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---GRC-Engineer_JR-013678) | Office - USA - CA - Headquarters |  | 6mo |
+| **Palo Alto Networks** | [Intern - GRC Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---GRC-Engineer_JR-013678) | Office - USA - CA - Headquarters |  | 7mo |
 | **Palo Alto Networks** | [Intern - Security Researcher - PhD Pipline](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Security-Researcher---PhD-Pipline_JR-010192) | Office - USA - CA - Headquarters | $129K–$209K | 7mo |
 | **Certik** | [Security Research Internship](https://jobs.lever.co/certik/148afcf8-106b-42fa-a516-6bb8f1184e33) | Remote (New York, NY / Seattle, WA / San Franci…) | $36K–$96K | 7mo |
 | **Certik** | [Blockchain Security Expert Intern - AI Track](https://jobs.lever.co/certik/1f446b66-1fae-4c31-9352-cde86e254754) | Remote (New York, New York / Remote) | $72K–$96K | 7mo |
 | **American Systems** | [SkillBridge Cybersecurity Intern (Transitioning Military)](https://careers-americansystems.icims.com/jobs/4387/skillbridge-cybersecurity-intern-%28transitioning-military%29/job) | Middletown, RI, US |  | 7mo |
 
-### Product (142)
+### Product (138)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **BNY** | [2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/82782) | Pittsburgh, PA, United States |  | 0d |
-| **BNY** | [2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/82784) | Lake Mary, FL, United States |  | 0d |
-| **Duetti** | [2027 Summer Internship (MBA) - Product](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2) | New York, NY (Hybrid) | $109K–$111K | 0d |
-| **CCU** | [Digital Platforms Intern - Summer 2027](https://recruiting2.ultipro.com/con1054conco/jobboard/a658f01c-f89f-4b34-9b92-d0362df70fb4/opportunitydetail?opportunityid=a1e6fd72-2a71-4c5d-8920-562d85dd54fa) | Lake Forest, Illinois, 60045, United States | $43K–$47K | 1d |
-| **SprintRay** | [Product Development & Systems Engineering Intern](https://careers.sprintray.com/jobs/541430-product-development-systems-engineering-intern) | — | $67K–$73K | 1d |
-| **Adobe** | [2027 Intern - GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-intern---gtm-ai-product-management-intern_r173510) | San Jose (Hybrid) | $79K–$106K | 2d |
-| **INNIO** | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0) | Waukesha, Wisconsin |  | 2d |
-| **CCU** | [Product Management Intern - Summer 2027](https://recruiting2.ultipro.com/con1054conco/jobboard/a658f01c-f89f-4b34-9b92-d0362df70fb4/opportunitydetail?opportunityid=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, Illinois, 60045, United States | $41K–$45K | 2d |
-| **tarte cosmetics** | [Summer 2027 Product Development Internship](https://apply.workable.com/tarte-inc/j/5A398C1AC3) | New York, United States | $44K | 2d |
-| **Great American Insurance Company** | [Product Management Intern (Summer 2027)](https://gaig.wd1.myworkdayjobs.com/gaig_external/job/cincinnati-oh-usa/product-management-intern--summer-2027-_r10018) | Cincinnati, OH (USA) (Hybrid) |  | 3d |
-| **Intermetro Industries Corp** | [Intern - Product Management](https://paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173) | 651 N Washington St Wilkes Barre, Pennsylva… |  | 3d |
-| **Twelve NYC** | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York, United States | $46K | 3d |
-| **Crocs** | [Product Development Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18865) | — (Hybrid) | $42K–$52K | 3d |
-| **Crocs** | [Category Management Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18862) | — (Hybrid) | $42K–$52K | 3d |
-| **Crocs** | [Global Merchandising Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18858) | — (Hybrid) | $42K–$52K | 3d |
-| **Crocs** | [Category Management & Merchandising Footwear Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=19085) | — (Hybrid) | $42K–$52K | 3d |
-| **TE Connectivity** | [Product Management Intern](https://career8.successfactors.com/careers?company=TEConnect&career_ns=job_listing&career_job_req_id=157167) | United States | $42K–$57K | 3d |
-| **Pega** | [Intern](https://career8.successfactors.com/careers?company=pegasystem&career_ns=job_listing&career_job_req_id=24267) | Massachusetts, United States | $73K | 3d |
-| **Vallourec North America** | [Technical Product & Market Intelligence Intern](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=f063b45f-2876-445e-a45a-e62410a4a3b3) | Houston, Texas, 77042, United States |  | 4d |
-| **Banco Santander** | [2027 Digital Product Management Summer Intern](https://santander.wd3.myworkdayjobs.com/santandercareers/job/boston/xmlname-2027-digital-product-management-summer-intern_req1643005) | State Street-Corp |  | 4d |
-| **The IT Summer Intern** | [Intern - Customer Experience](https://riddell.rec.pro.ukg.net/rid1500ridd/jobboard/3b55870f-22d3-4912-8882-1f10958c70f8/opportunitydetail?opportunityid=2dc8f960-cfc0-4ac3-8ce0-55f813d08d42) | Irving, Texas, 75038, United States |  | 4d |
-| **T-Mobile** | [Summer 2027 Product Manager, AI Consumer Services Internship](https://tmobile.wd1.myworkdayjobs.com/external/job/bellevue-washington/summer-2027-product-manager--ai-consumer-services-internship_req385137) | WA-Headquarters, Building 5 | $56K–$104K | 4d |
-| **Sharkninjaoperatingllc** | [Summer 2027: Product Development Intern, Ninja (May to August)](https://boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA, United States | $56K–$69K | 4d |
-| **Margaux** | [Product Development Intern](https://job-boards.greenhouse.io/margaux/jobs/5519013008) | New York, New York | $37K–$42K | 4d |
-| **Kimray** | [Product Management Intern](https://secure6.saashr.com/ta/6120308.careers?ShowJob=738864516) | Oklahoma City, OK, 73118, USA |  | 5d |
-| **McCormick UK Limited** | [Product Development \| Food BU Intern](https://career4.successfactors.com/careers?company=McCormick&career_ns=job_listing&career_job_req_id=115156) | Geneva, Illinois, United States |  | 5d |
-| **Colgate** | [Digital Product Management Intern](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176330) | Overland Park, Hybrid, Kansas, United States (Hybrid) | $50K–$52K | 5d |
-| **T-Mobile** | [Summer 2027 Product Manager, AI Consumer Services Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Bellevue, Washington | $56K–$104K | 5d |
-| **Henry Ford Health** | [College Intern Product Operations (Hybrid in Troy, MI) - Health Allianc…](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436-college-intern-product-operations-hybrid-in-troy-mi-health-alliance-plan?oga=true) | Troy, MI, United States (Hybrid) |  | 5d |
-| **Niterra North America** | [Product Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=23354965-305e-4328-8f00-d2192aa6b2d5&jobId=579050) | MI, Wixom, MI, US (Hybrid) | $35K–$50K | 6d |
-| **CodeHS** | [Summer Curriculum Development Intern](https://ats.rippling.com/codehs/jobs/66c1aa1e-1c6a-4074-8206-8b2659246ff6) | Chicago, IL |  | 7d |
-| **Eulerity** | [AI-First Product Manager Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | New York, New York | $37K–$42K | 8d |
-| **Opusclip** | [AI Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View | $52K–$58K | 8d |
-| **WEG Electric Corp** | [Product Management Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Duluth, GA | $48K | 8d |
-| **Salesforce** | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) | California - San Francisco; New York - New … | $119K | 8d |
-| **Rubrik** | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Palo Alto, CA | $125K–$139K | 8d |
-| **Rubrik** | [Product Management Strategy Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Palo Alto, CA | $125K–$139K | 8d |
-| **Rubrik** | [Product Management Operations Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) | Palo Alto, CA | $125K–$139K | 8d |
-| **Samsung Research America Intern…** | [2027 Summer Intern, Tech Incubation & Acceleration](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 9d |
-| **Roche** | [2027 Summer Intern - Data and Digital Catalysts](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043) | South San Francisco | $75K–$96K | 10d |
-| **State Street** | [State Street Product Team - Data Intelligence - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, Massachusetts | $42K–$65K | 10d |
-| **Samsung** | [2027 Summer Intern, Tech Incubation & Acceleration](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 10d |
-| **Samsung** | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 10d |
-| **FieldPulse** | [AI Product Manager Internship](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | Dallas, TX |  | 10d |
-| **Samsung Research America Intern…** | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 10d |
-| **Helenoftroy** | [Product Development Intern - OXO](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Product-Development-Intern---OXO_R0006320-1) | USA - New York, New York (Hybrid) | $56K–$62K | 10d |
-| **Oscar Health** | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States (Hybrid) | $108K | 11d |
-| **Pultegroup** | [Product Strategy Intern Summer 2027 (PGP Title)](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900) | Coppell, TX (Hybrid) | $44K | 11d |
-| **Nvidia** | [Industrial Automation and Simulation Intern, Omniverse Product Manageme…](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | US, CA, Santa Clara | $42K–$148K | 11d |
-| **Qtsdatacenters** | [Summer 2027 Internship: Associate Product Owner](https://qtsdatacenters.wd5.myworkdayjobs.com/QTS/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | US GA Duluth |  | 11d |
-| **Kendra Scott** | [Product Development Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445794) | Corporate Office Employees (Hybrid) |  | 13d |
-| **Pinterest** | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US | $90K–$120K | 15d |
-| **RTX (Raytheon)** | [Advanced Integrated Surface Sensors - Product Management Intern (Summer…](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) | US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SU… (Hybrid) | $37K–$82K | 15d |
-| **Wgu** | [Technical Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Salt Lake City, UT | $61K–$91K | 15d |
-| **Businessolver** | [Product Manager Internship, Accounting Majors (Remote)](https://www.businessolver.com/careers/openings/?gh_jid=8360510) | Remote (Remote - United States) | $49K | 16d |
-| **UMBExternal** | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Kansas City MO (Hybrid) | $34K–$50K | 16d |
-| **Lowesfoods** | [Internship - Digital Customer Experience](https://careers-lowesfoods.icims.com/jobs/144322/internship---digital-customer-experience/job) | Winston Salem, NC, US |  | 17d |
-| **Analog Devices** | [Garage Business Discovery Intern - Robotics Solution Development](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) | US, MA, Boston | $46K–$85K | 17d |
-| **Nvidia** | [Product Management MBA Intern, Gaming, Content Creation, and PC AI - Su…](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) | US, CA, Santa Clara | $79K–$196K | 18d |
-| **Nvidia** | [Product Management MBA Intern, Nemotron - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | US, CA, Santa Clara | $79K–$196K | 19d |
-| **Copart** | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116) | Dallas, TX - Headquarters |  | 20d |
-| **USAFacts** | [AI Product Intern](https://job-boards.greenhouse.io/usafacts/jobs/4478239009) | Bellevue, WA (Hybrid) | $69K | 20d |
-| **USAFacts** | [Technical Product Manager Intern](https://job-boards.greenhouse.io/usafacts/jobs/4478253009) | Bellevue, WA (Hybrid) | $69K | 20d |
-| **Regent** | [Product Strategy Intern](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1) | North Kingstown, Rhode Island, USA |  | 22d |
-| **Applied Materials** | [Summer 2027 Product Line Management Intern- Bachelor's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) | Santa Clara,CA |  | 22d |
-| **Tanium** | [Product Management Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Addison, TX (Hybrid); Bellevue, WA (Hybrid)… (Hybrid) | $94K–$125K | 22d |
-| **Trimble** | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) | US - CO, Westminster | $47K–$71K | 26d |
+| **ASML** | [Internship-Optical Imaging Product Engineer](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Optical-Imaging-Product-Engineer_J-00355188) | San Jose, CA, USA | $37K–$119K | 0d |
+| **BNY** | [2027 BNY Summer Internship Program - Product Management (Pittsburgh, PA)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/82782) | Pittsburgh, PA, United States |  | 1d |
+| **BNY** | [2027 BNY Summer Internship Program - Product Management (Lake Mary, FL)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/82784) | Lake Mary, FL, United States |  | 1d |
+| **Duetti** | [2027 Summer Internship (MBA) - Product](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2) | New York, NY (Hybrid) | $109K–$111K | 1d |
+| **CCU** | [Digital Platforms Intern - Summer 2027](https://recruiting2.ultipro.com/con1054conco/jobboard/a658f01c-f89f-4b34-9b92-d0362df70fb4/opportunitydetail?opportunityid=a1e6fd72-2a71-4c5d-8920-562d85dd54fa) | Lake Forest, Illinois, 60045, United States | $43K–$47K | 2d |
+| **SprintRay** | [Product Development & Systems Engineering Intern](https://careers.sprintray.com/jobs/541430-product-development-systems-engineering-intern) | — | $67K–$73K | 2d |
+| **Adobe** | [2027 Intern - GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/san-jose/xmlname-2027-intern---gtm-ai-product-management-intern_r173510) | San Jose (Hybrid) | $79K–$106K | 3d |
+| **INNIO** | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0) | Waukesha, Wisconsin |  | 3d |
+| **CCU** | [Product Management Intern - Summer 2027](https://recruiting2.ultipro.com/con1054conco/jobboard/a658f01c-f89f-4b34-9b92-d0362df70fb4/opportunitydetail?opportunityid=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, Illinois, 60045, United States | $41K–$45K | 3d |
+| **tarte cosmetics** | [Summer 2027 Product Development Internship](https://apply.workable.com/tarte-inc/j/5A398C1AC3) | New York, United States | $44K | 3d |
+| **Great American Insurance Company** | [Product Management Intern (Summer 2027)](https://gaig.wd1.myworkdayjobs.com/gaig_external/job/cincinnati-oh-usa/product-management-intern--summer-2027-_r10018) | Cincinnati, OH (USA) (Hybrid) |  | 4d |
+| **Intermetro Industries Corp** | [Intern - Product Management](https://paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173) | 651 N Washington St Wilkes Barre, Pennsylva… |  | 4d |
+| **Twelve NYC** | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York, United States | $46K | 4d |
+| **Crocs** | [Product Development Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18865) | — (Hybrid) | $42K–$52K | 4d |
+| **Crocs** | [Category Management Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18862) | — (Hybrid) | $42K–$52K | 4d |
+| **Crocs** | [Global Merchandising Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=18858) | — (Hybrid) | $42K–$52K | 4d |
+| **Crocs** | [Category Management & Merchandising Footwear Intern](https://career4.successfactors.com/careers?company=crocs&career_ns=job_listing&career_job_req_id=19085) | — (Hybrid) | $42K–$52K | 4d |
+| **TE Connectivity** | [Product Management Intern](https://career8.successfactors.com/careers?company=TEConnect&career_ns=job_listing&career_job_req_id=157167) | United States | $42K–$57K | 4d |
+| **Pega** | [Intern](https://career8.successfactors.com/careers?company=pegasystem&career_ns=job_listing&career_job_req_id=24267) | Massachusetts, United States | $73K | 5d |
+| **Vallourec North America** | [Technical Product & Market Intelligence Intern](https://recruiting.ultipro.com/vms1001vms/jobboard/9388a390-4cce-4189-9528-ced5c42967a6/opportunitydetail?opportunityid=f063b45f-2876-445e-a45a-e62410a4a3b3) | Houston, Texas, 77042, United States |  | 5d |
+| **Banco Santander** | [2027 Digital Product Management Summer Intern](https://santander.wd3.myworkdayjobs.com/santandercareers/job/boston/xmlname-2027-digital-product-management-summer-intern_req1643005) | State Street-Corp |  | 5d |
+| **The IT Summer Intern** | [Intern - Customer Experience](https://riddell.rec.pro.ukg.net/rid1500ridd/jobboard/3b55870f-22d3-4912-8882-1f10958c70f8/opportunitydetail?opportunityid=2dc8f960-cfc0-4ac3-8ce0-55f813d08d42) | Irving, Texas, 75038, United States |  | 5d |
+| **T-Mobile** | [Summer 2027 Product Manager, AI Consumer Services Internship](https://tmobile.wd1.myworkdayjobs.com/external/job/bellevue-washington/summer-2027-product-manager--ai-consumer-services-internship_req385137) | WA-Headquarters, Building 5 | $56K–$104K | 5d |
+| **Sharkninjaoperatingllc** | [Summer 2027: Product Development Intern, Ninja (May to August)](https://boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA, United States | $56K–$69K | 5d |
+| **Margaux** | [Product Development Intern](https://job-boards.greenhouse.io/margaux/jobs/5519013008) | New York, New York | $37K–$42K | 5d |
+| **McCormick UK Limited** | [Product Development \| Food BU Intern](https://career4.successfactors.com/careers?company=McCormick&career_ns=job_listing&career_job_req_id=115156) | Geneva, Illinois, United States |  | 6d |
+| **Colgate** | [Digital Product Management Intern](https://career4.successfactors.com/careers?company=colgate&career_ns=job_listing&career_job_req_id=176330) | Overland Park, Hybrid, Kansas, United States (Hybrid) | $50K–$52K | 6d |
+| **T-Mobile** | [Summer 2027 Product Manager, AI Consumer Services Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Bellevue, Washington | $56K–$104K | 6d |
+| **Henry Ford Health** | [College Intern Product Operations (Hybrid in Troy, MI) - Health Allianc…](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436-college-intern-product-operations-hybrid-in-troy-mi-health-alliance-plan?oga=true) | Troy, MI, United States (Hybrid) |  | 7d |
+| **CodeHS** | [Summer Curriculum Development Intern](https://ats.rippling.com/codehs/jobs/66c1aa1e-1c6a-4074-8206-8b2659246ff6) | Chicago, IL |  | 8d |
+| **Eulerity** | [AI-First Product Manager Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | New York, New York | $37K–$42K | 9d |
+| **Opusclip** | [AI Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View | $52K–$58K | 9d |
+| **WEG Electric Corp** | [Product Management Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Duluth, GA | $48K | 9d |
+| **Salesforce** | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) | California - San Francisco; New York - New … | $119K | 9d |
+| **Rubrik** | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Palo Alto, CA | $125K–$139K | 9d |
+| **Rubrik** | [Product Management Strategy Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Palo Alto, CA | $125K–$139K | 10d |
+| **Rubrik** | [Product Management Operations Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451) | Palo Alto, CA | $125K–$139K | 10d |
+| **Samsung Research America Intern…** | [2027 Summer Intern, Tech Incubation & Acceleration](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 10d |
+| **Roche** | [2027 Summer Intern - Data and Digital Catalysts](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043) | South San Francisco | $75K–$96K | 11d |
+| **State Street** | [State Street Product Team - Data Intelligence - Summer Internship 2027](https://statestreet.wd1.myworkdayjobs.com/global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, Massachusetts | $42K–$65K | 11d |
+| **Samsung** | [2027 Summer Intern, Tech Incubation & Acceleration](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 11d |
+| **Samsung** | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 11d |
+| **FieldPulse** | [AI Product Manager Internship](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | Dallas, TX |  | 11d |
+| **Samsung Research America Intern…** | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View, CA, USA | $79K–$131K | 11d |
+| **Helenoftroy** | [Product Development Intern - OXO](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Product-Development-Intern---OXO_R0006320-1) | USA - New York, New York (Hybrid) | $56K–$62K | 12d |
+| **Oscar Health** | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States (Hybrid) | $108K | 12d |
+| **Pultegroup** | [Product Strategy Intern Summer 2027 (PGP Title)](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900) | Coppell, TX (Hybrid) | $44K | 12d |
+| **Nvidia** | [Industrial Automation and Simulation Intern, Omniverse Product Manageme…](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | US, CA, Santa Clara | $42K–$148K | 12d |
+| **Qtsdatacenters** | [Summer 2027 Internship: Associate Product Owner](https://qtsdatacenters.wd5.myworkdayjobs.com/QTS/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | US GA Duluth |  | 12d |
+| **Kendra Scott** | [Product Development Intern](https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=26224&siteid=5251&pagetype=jobdetails&jobid=1445794) | Corporate Office Employees (Hybrid) |  | 14d |
+| **Pinterest** | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US | $90K–$120K | 16d |
+| **RTX (Raytheon)** | [Advanced Integrated Surface Sensors - Product Management Intern (Summer…](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) | US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SU… (Hybrid) | $37K–$82K | 16d |
+| **Wgu** | [Technical Intern](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Salt Lake City, UT | $61K–$91K | 16d |
+| **Businessolver** | [Product Manager Internship, Accounting Majors (Remote)](https://www.businessolver.com/careers/openings/?gh_jid=8360510) | Remote (Remote - United States) | $49K | 17d |
+| **UMBExternal** | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Kansas City MO (Hybrid) | $34K–$50K | 18d |
+| **Lowesfoods** | [Internship - Digital Customer Experience](https://careers-lowesfoods.icims.com/jobs/144322/internship---digital-customer-experience/job) | Winston Salem, NC, US |  | 18d |
+| **Analog Devices** | [Garage Business Discovery Intern - Robotics Solution Development](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) | US, MA, Boston | $46K–$85K | 19d |
+| **Nvidia** | [Product Management MBA Intern, Gaming, Content Creation, and PC AI - Su…](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) | US, CA, Santa Clara | $79K–$196K | 20d |
+| **Nvidia** | [Product Management MBA Intern, Nemotron - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | US, CA, Santa Clara | $79K–$196K | 20d |
+| **Copart** | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116) | Dallas, TX - Headquarters |  | 21d |
+| **USAFacts** | [AI Product Intern](https://job-boards.greenhouse.io/usafacts/jobs/4478239009) | Bellevue, WA (Hybrid) | $69K | 21d |
+| **USAFacts** | [Technical Product Manager Intern](https://job-boards.greenhouse.io/usafacts/jobs/4478253009) | Bellevue, WA (Hybrid) | $69K | 21d |
+| **Regent** | [Product Strategy Intern](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1) | North Kingstown, Rhode Island, USA |  | 23d |
+| **Applied Materials** | [Summer 2027 Product Line Management Intern- Bachelor's (Santa Clara, CA)](https://amat.wd1.myworkdayjobs.com/external/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) | Santa Clara,CA |  | 23d |
+| **Tanium** | [Product Management Intern – Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Addison, TX (Hybrid); Bellevue, WA (Hybrid)… (Hybrid) | $94K–$125K | 24d |
+| **Trimble** | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) | US - CO, Westminster | $47K–$71K | 27d |
 | **DocuSign** | [Product Manager Intern - Innovation](https://careers.docusign.com/jobs/32541?lang=en-us) | San Francisco, California, United States (Hybrid) | $79K–$92K | 1mo |
 | **DocuSign** | [Product Manager Intern - Abuse Protection](https://careers.docusign.com/jobs/32212?lang=en-us) | San Francisco, California, United States (Hybrid) | $100K–$123K | 1mo |
 | **Queracomputinginc** | [Internship – Technical Product Management](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) | Boston, MA, USA |  | 1mo |
@@ -1830,7 +1810,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Illumio** | [Technical Product Management Intern](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af) | Sunnyvale, California - HQ | $77K | 1mo |
 | **Illumio** | [Product Manager Intern](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3) | Sunnyvale, California - HQ | $98K | 1mo |
 | **Fanatics Collectibles** | [Summer 2027 Internship - Product Management Intern, Card Tech](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | New York, NY, United States | $56K | 1mo |
-| **Walmart** | [Summer 2027 MBA Intern: APD Product Manager - MBA](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) | (USA) Together Building AR Bentonville Home… | $54K–$106K | 1mo |
 | **HPE** | [Product Line Manager Intern – Photonics & Optical Networking](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207) | Westford, Massachusetts, United States of A… (Hybrid) | $73K–$85K | 1mo |
 | **Nvidia** | [Product Management MBA Intern, GenAI Data Strategy - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) | US, CA, Santa Clara | $79K–$196K | 1mo |
 | **Hubinternational** | [AI Product Analyst Intern](https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542) | Chicago, IL | $46K | 1mo |
@@ -1842,7 +1821,7 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **FieldPulse** | [Product Intern](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) | Dallas, TX |  | 1mo |
 | **PTC** | [Documentation Content Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Documentation-Content-Intern--Summer-2027-_JR112948) | Boston, MA, USA | $58K–$67K | 1mo |
 | **Sharkninjaoperatingllc** | [Spring 2027: Product Test Engineering Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006) | Needham, MA, United States | $58K–$71K | 1mo |
-| **SAS** | [Summer 2027 - IoT Product Strategy Intern (Master's)](https://globalcareers-sas.icims.com/jobs/43309/summer-2027---iot-product-strategy-intern-%28master%27s%29/job) | Cary HQ, NC, US (Hybrid) | $60K–$102K | 1mo |
+| **SAS** | [Summer 2027 - IoT Product Strategy Intern (Master's)](https://careers-sas.icims.com/jobs/43309/summer-2027---iot-product-strategy-intern-%28master%27s%29/job) | Cary HQ, NC, US (Hybrid) | $60K–$102K | 1mo |
 | **Parspec** | [Product Management Intern, Agentic AI](https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56) | Hybrid - San Mateo, California (Hybrid) |  | 1mo |
 | **Entegris** | [Associate Product Manager Intern](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844) | Chaska, MN | $42K–$62K | 1mo |
 | **Nvidia** | [Product Management Space Compute MBA Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) | US, CA, Santa Clara | $79K–$196K | 1mo |
@@ -1850,7 +1829,7 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Cvshealth** | [Pharmacy Growth and Innovation Corporate Internship – Summer 2027 (Grad…](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Pharmacy-Growth-and-Innovation-Corporate-Internship---Summer-2027--Graduate-_R1058711-1) | RI - Woonsocket (Hybrid) | $114K | 1mo |
 | **Paretocaptiveservicesllc** | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Philadelphia, Pennsylvania, United States |  | 1mo |
 | **Snowflake** | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) | US-CA-Menlo Park | $125K–$146K | 1mo |
-| **Cloudflare** | [Product Manager Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) | In-Office |  | 1mo |
+| **Cloudflare** | [Product Manager Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8274790?gh_jid=8274790) | In-Office |  | 2mo |
 | **Micron** | [Intern - NAND Storage Strategic Roadmap Planning](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---NAND-Storage-Strategic-Roadmap-Planning_JR115838) | Boise, ID - Main Site (Hybrid) |  | 2mo |
 | **GoFundMe** | [MBA Product Management Internship, Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8304644) | San Francisco, CA (Hybrid) | $156K | 2mo |
 | **Aptiv** | [AI Product Analyst Intern](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/USA-San-Diego-CA---WR/Product-Analyst-Intern_J000704400) | USA San Diego, CA - WR | $54K–$66K | 2mo |
@@ -1864,13 +1843,12 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Sagesure** | [Software Product Management Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719520006) | Remote (Chicago, Illinois, United States; Jerse…) | $62K | 2mo |
 | **Alliance** | [Digital Products & AI Strategy Intern - Summer 2027 - Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Digital-Products---AI-Strategy-Intern---Summer-2027---Franklin--TN_R00214215) | Franklin, Tennessee - United States of Amer… |  | 2mo |
 | **Alliance** | [Product Planning Intern - Summer 2027 - Franklin, TN](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Product-Planning---Summer-2027---Franklin--TN_R00214298) | Franklin, Tennessee - United States of Amer… |  | 2mo |
-| **SAS** | [Product Management Intern](https://globalcareers-sas.icims.com/jobs/42648/product-management-intern/job) | Bloomington, MN, US (Hybrid) |  | 2mo |
 | **C3iot** | [AI Product Manager - MBA Intern (Summer 2027)](https://c3.ai/job-description/8860563002?gh_jid=8860563002) | Redwood City, California, United States | $96K–$120K | 2mo |
 | **GlobalFoundries** | [End Markets Intern, Communications Infrastructure and Datacenter (Summe…](https://gf.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/End-Markets-Intern--Communications-Infrastructure-and-Datacenter--Summer-2027-_JR-2604224) | USA - Texas - Austin | $42K–$83K | 2mo |
 | **Rubrik** | [Product Growth Intern (MBA), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) | Palo Alto, CA |  | 2mo |
 | **Adobe** | [2027 MBA Intern – Product Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Manager_R172261) | San Jose; San Francisco | $77K–$104K | 2mo |
 | **Myhrabc** | [Intern, Business Analyst](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/Intern--Business-Analyst_R2613712) | Conshohocken, PA (Hybrid) |  | 2mo |
-| **SAP** | [SAP iXp Intern - Product Management, Agile Delivery & PI Planning \[New…](https://career5.successfactors.eu/careers?company=SAP&career_ns=job_listing&career_job_req_id=458160) | Newtown Square, USA (Hybrid) | $54K–$98K | 2mo |
+| **SAP** | [SAP iXp Intern - Product Management, Agile Delivery & PI Planning \[New…](https://career5.successfactors.eu/careers?company=SAP&career_ns=job_listing&career_job_req_id=458160) | Newtown Square, USA (Hybrid) | $54K–$98K | 3mo |
 | **Myhrabc** | [Intern,Technical Business Analyst / Product Owner](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Carrollton-TX/Intern-Technical-Business-Analyst---Product-Owner_R2613660) | Carrollton, TX |  | 3mo |
 | **Clearwater Analytics** | [Product Management Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Product-Management-Intern_R12287) | Office - New York |  | 3mo |
 | **Uscareers Lennox** | [AI & Analytics 2027 Intern](https://uscareers-lennox.icims.com/jobs/54804/ai-%26-analytics-2027-intern/job) | Richardson, TX, US | $47K–$52K | 3mo |
@@ -1879,7 +1857,6 @@ Interested in crypto? Browse [Crypto internships](CRYPTO.md) across blockchain, 
 | **Waymo** | [2027 Summer Intern, MBA, Salesforce Product Owner](https://careers.withwaymo.com/jobs?gh_jid=8198582) | Los Angeles, California, United States (Hybrid) | $104K | 3mo |
 | **Ingredion** | [AI Solutions & Value MBA Intern](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Westchester-IL/AI-Solutions---Value-MBA-Intern_Req-40221-1) | Westchester, IL; Bridgewater, NJ (Hybrid) | $64K–$71K | 3mo |
 | **SAP** | [SAP iXp Intern - Product Management, Event Technology & Digital Platfor…](https://career5.successfactors.eu/careers?company=SAP&career_ns=job_listing&career_job_req_id=456819) | Newtown Square, USA (Hybrid) |  | 3mo |
-| **Shure** | [Global Product Management Data Intern](https://careersus-shure.icims.com/jobs/5024/global-product-management-data-intern/job) | Niles, IL, US (Hybrid) | $48K–$89K | 3mo |
 | **Clearwater Analytics** | [Technical Product Management Intern](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Technical-Product-Management-Intern_R12198) | Office - New York |  | 3mo |
 | **Tencent** | [Tencent Cloud CPaaS Product Management Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Los-Angeles/Tencent-Cloud-CPaaS-Product-Management-Intern_R108020) | US-California-Los Angeles | $56K–$108K | 3mo |
 | **Vanguard** | [College to Corporate IT Internship - Technical Product Manager](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) | Malvern, PA; Charlotte, NC; Dallas/Ft. Wort… (Hybrid) |  | 3mo |
