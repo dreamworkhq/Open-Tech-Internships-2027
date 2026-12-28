@@ -2,14 +2,14 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**51 currently open roles** · Updated **2026-12-27**
+**50 currently open roles** · Updated **2026-12-28**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
 - [Engineering](#engineering-35) · 35 roles
 - [Data Science](#data-science-9) · 9 roles
 - [Security](#security-5) · 5 roles
-- [Other](#other-2) · 2 roles
+- [Other](#other-1) · 1 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
@@ -17,10 +17,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Four Seasons Hotels** | [IT Intern](https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/IT-Intern_REQ10396765) | Four Seasons Milan |  | 0d |
-| **KPMG** | [Software Engineer Intern - Digital Assurance Team](https://career5.successfactors.eu/careers?company=KPMGHITPRD&career_ns=job_listing&career_job_req_id=24600) | — (Hybrid) |  | 2d |
-| **KPMG** | [Junior Consultant (Intern) \| Microsoft Business Applications, Low Code…](https://career5.successfactors.eu/careers?company=KPMGHITPRD&career_ns=job_listing&career_job_req_id=24433) | — (Hybrid) |  | 2d |
-| **Cerved** | [AI Software Developer Intern](https://cerved.wd3.myworkdayjobs.com/Cerved/job/San-Donato-Milanese-Italy/AI-Software-Developer-Intern_R-0000003702) | San Donato Milanese, Italy (Hybrid) |  | 10d |
+| **Four Seasons Hotels** | [IT Intern](https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/IT-Intern_REQ10396765) | Four Seasons Milan |  | 1d |
+| **KPMG** | [Software Engineer Intern - Digital Assurance Team](https://career5.successfactors.eu/careers?company=KPMGHITPRD&career_ns=job_listing&career_job_req_id=24600) | — (Hybrid) |  | 3d |
+| **KPMG** | [Junior Consultant (Intern) \| Microsoft Business Applications, Low Code…](https://career5.successfactors.eu/careers?company=KPMGHITPRD&career_ns=job_listing&career_job_req_id=24433) | — (Hybrid) |  | 3d |
+| **Cerved** | [AI Software Developer Intern](https://cerved.wd3.myworkdayjobs.com/Cerved/job/San-Donato-Milanese-Italy/AI-Software-Developer-Intern_R-0000003702) | San Donato Milanese, Italy (Hybrid) |  | 11d |
 | **Pirelli** | [Internship - Modeling Tools & Support Developer](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23717) | Italy |  | 1mo |
 | **Ardian** | [Infrastructure Intern-January 2027\|Milan (M/F)](https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Infrastructure-Intern-January-2027-Milan--M-F-_JR1002358) | Milan |  | 1mo |
 | **Agilent** | [Global Engineering Intern – Manufacturing Automation (Full-Time)](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Italy-Torino/Global-Engineering-Intern---Manufacturing-Automation_4041011) | Italy-Torino; Germany-Waldbronn |  | 1mo |
@@ -38,8 +38,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Micron** | [INTERN- DESIGN ENGINEER](https://micron.wd1.myworkdayjobs.com/External/job/Avezzano-AQ-Italy/INTERN--DESIGN-ENGINEER_JR117316) | Avezzano (AQ), Italy |  | 1mo |
 | **HPE** | [DevOps Intern (Undergraduate)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/DevOps-Intern--Undergraduate-_1213976) | Bolzano Vicentino, Vicenza, Italy (Hybrid) |  | 1mo |
 | **Axelera** | [Hardware Lab Engineer - Internship](https://jobs.ashbyhq.com/axelera/cac5f1c7-2eb7-4bfe-b67f-dfc23dc59c16) | Florence (on-site) (Hybrid) |  | 1mo |
-| **Pirelli** | [Internship - Maintenance, Automation & Robotics Engineer Settimo T.se P…](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23670) | Italy |  | 1mo |
-| **HPE** | [Telecommunications Software Engineering Intern (5G/6G Networks)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977) | Bolzano Vicentino, Vicenza, Italy (Hybrid) |  | 1mo |
+| **Pirelli** | [Internship - Maintenance, Automation & Robotics Engineer Settimo T.se P…](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23670) | Italy |  | 2mo |
+| **HPE** | [Telecommunications Software Engineering Intern (5G/6G Networks)](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977) | Bolzano Vicentino, Vicenza, Italy (Hybrid) |  | 2mo |
 | **Apple** | [PMU Design Verification Intern](https://jobs.apple.com/en-us/details/200691915/pmu-design-verification-intern?team=HRDWR) | Livorno | $43K–$65K | 2mo |
 | **Bosch** | [AI Manufacturing Engineer – CURRICULAR INTERNSHIP (m/f/d)](https://jobs.smartrecruiters.com/BoschGroup/744000157442289-ai-manufacturing-engineer-curricular-internship-m-f-d-?oga=true) | Nonantola, Emilia-Romagna, Italy |  | 2mo |
 | **Analog Devices** | [AMS Design Verification Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/AMS-Design-Verification-Intern_R267539) | Italy, Milan, Assago |  | 2mo |
@@ -57,12 +57,12 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **KPMG** | [Junior Consultant SAP BTP Data & Analytics (Intern)](https://career5.successfactors.eu/careers?company=KPMGHITPRD&career_ns=job_listing&career_job_req_id=24049) | — (Hybrid) |  | 2d |
-| **External Career Page** | [Internship - AI Specialist](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Frosinone-Frosinone-Italy/Internship---AI-Specialist_JR00055011) | Frosinone, Frosinone, Italy (Hybrid) |  | 12d |
-| **Cerved** | [Product Data Analyst Intern](https://cerved.wd3.myworkdayjobs.com/Cerved/job/San-Donato-Milanese-Italy/Product-Data-Analyst-Intern_R-0000003697) | San Donato Milanese, Italy (Hybrid) |  | 15d |
-| **1000** | [Analytics & Insights Internship - Cat. Protette (L. 68/99)](https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship---Cat-Protette--L-68-99-_R000164542) | ROME GENERAL OFFICE |  | 17d |
-| **1000** | [Analytics & Insights Internship](https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship_R000164536) | ROME GENERAL OFFICE |  | 17d |
-| **Pirelli** | [Internship - Quality Data Analytics](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23735) | Italy |  | 22d |
+| **KPMG** | [Junior Consultant SAP BTP Data & Analytics (Intern)](https://career5.successfactors.eu/careers?company=KPMGHITPRD&career_ns=job_listing&career_job_req_id=24049) | — (Hybrid) |  | 3d |
+| **External Career Page** | [Internship - AI Specialist](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Frosinone-Frosinone-Italy/Internship---AI-Specialist_JR00055011) | Frosinone, Frosinone, Italy (Hybrid) |  | 13d |
+| **Cerved** | [Product Data Analyst Intern](https://cerved.wd3.myworkdayjobs.com/Cerved/job/San-Donato-Milanese-Italy/Product-Data-Analyst-Intern_R-0000003697) | San Donato Milanese, Italy (Hybrid) |  | 16d |
+| **1000** | [Analytics & Insights Internship - Cat. Protette (L. 68/99)](https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship---Cat-Protette--L-68-99-_R000164542) | ROME GENERAL OFFICE |  | 18d |
+| **1000** | [Analytics & Insights Internship](https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship_R000164536) | ROME GENERAL OFFICE |  | 18d |
+| **Pirelli** | [Internship - Quality Data Analytics](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23735) | Italy |  | 24d |
 | **Amazon** | [Business Intelligence Intern Italy](https://www.amazon.jobs/en/jobs/10579728/business-intelligence-intern-italy) | IT, Milan | $24K | 2mo |
 | **Pirelli** | [Internship Data Scientist](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23497) | Italy |  | 5mo |
 | **Global Campus** | [Data & AI Consultant - INTERNSHIP - Milano](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Data---AI-Consultant---INTERNSHIP---Milano_604836WD) | Milan |  | 5mo |
@@ -71,17 +71,16 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **External Career Page** | [Internship - Process Cyber Security Specialist](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Frosinone-Frosinone-Italy/Internship---Process-Cyber-Security-Specialist_JR00055012) | Frosinone, Frosinone, Italy (Hybrid) |  | 12d |
-| **Global Campus** | [SAP Security Intern - Brescia \[OTS\]](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD) | Brescia |  | 24d |
+| **External Career Page** | [Internship - Process Cyber Security Specialist](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Frosinone-Frosinone-Italy/Internship---Process-Cyber-Security-Specialist_JR00055012) | Frosinone, Frosinone, Italy (Hybrid) |  | 13d |
+| **Global Campus** | [SAP Security Intern - Brescia \[OTS\]](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/SAP-Security-Intern---Brescia--OTS-_777879WD) | Brescia |  | 25d |
 | **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10573018/physical-security-specialist-intern-2027-internship) | IT, Milan |  | 2mo |
-| **Reply** | [Internship: Secure AI Innovation Engineer](https://career5.successfactors.eu/careers?company=C0004534147P&career_ns=job_listing&career_job_req_id=11228) | Italy |  | 5mo |
+| **Reply** | [Internship: Secure AI Innovation Engineer](https://career5.successfactors.eu/careers?company=C0004534147P&career_ns=job_listing&career_job_req_id=11228) | Italy |  | 6mo |
 | **Avanade** | [Secure Cloud Platform Intern](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Assago-Via-del-Mulino-11a/Secure-Cloud-Platform-Intern_R00297409) | Assago, Via del Mulino 11a; Roma |  | 7mo |
 
-### Other (2)
+### Other (1)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Pirelli** | [Internship Product Tread Designer - Moto](https://career5.successfactors.eu/careers?company=Pirelli&career_ns=job_listing&career_job_req_id=23491) | Italy |  | 5mo |
 | **Accenture** | [Business Analyst - Intern](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Milano/Stage-in-area-Consulting_R00279776) | Milano; Roma, Via Sciangai 53; Turin (Hybrid) |  | 7mo |
 
 <!-- TABLE_END -->
