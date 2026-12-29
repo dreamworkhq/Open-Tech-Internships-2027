@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**1 currently open roles** · Updated **2026-12-28**
+**1 currently open roles** · Updated **2026-12-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,6 +14,6 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Plan International** | [Communications and Graphic design Graduate Intern](https://career5.successfactors.eu/careers?company=PlanInt&career_ns=job_listing&career_job_req_id=55528) | Zimbabwe |  | 2d |
+| **Plan International** | [Communications and Graphic design Graduate Intern](https://career5.successfactors.eu/careers?company=PlanInt&career_ns=job_listing&career_job_req_id=55528) | Zimbabwe |  | 3d |
 
 <!-- TABLE_END -->

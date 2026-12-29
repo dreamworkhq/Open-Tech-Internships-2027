@@ -2,38 +2,37 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**66 currently open roles** · Updated **2026-12-28**
+**62 currently open roles** · Updated **2026-12-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-34) · 34 roles
-- [Design](#design-17) · 17 roles
-- [Security](#security-6) · 6 roles
-- [Product](#product-5) · 5 roles
-- [Other](#other-4) · 4 roles
+- [Engineering](#engineering-33) · 33 roles
+- [Design](#design-16) · 16 roles
+- [Security](#security-5) · 5 roles
+- [Other](#other-8) · 8 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (34)
+### Engineering (33)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Mindtickle** | [Software Development Engineer -Intern](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb) | Pune, Maharashtra |  | 0d |
-| **ReOrbit** | [Software Intern](https://careers.reorbit.space/jobs/8944419-software-intern) | Bengaluru, India |  | 1d |
-| **Jll** | [Intern - Tech & AI Automation](https://jll.wd1.myworkdayjobs.com/jllcareers/job/gurugram-hr/intern---tech---ai-automation_req557251) | IND-CLIENT Gurugram-DEL24 |  | 2d |
-| **Find** | [Software Engineer-Intern](https://recruiting.ultipro.com/exo1000exo/jobboard/a74089e3-a720-eb42-08c6-31c7d206b3ea/opportunitydetail?opportunityid=252a34e9-2593-4b2c-9033-c27b5487f28d) | Bangalore, 560010, India |  | 2d |
-| **Jll** | [Intern - Tech & AI Automation](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251) | Gurugram, HR |  | 3d |
-| **Universal Electronics** | [Intern-IT](https://jobs.lever.co/uei/37d207e9-6b48-41bf-8ee5-68f9caeb4c9c) | Bangalore, India |  | 3d |
-| **GE Aerospace** | [PhD Intern - Thermal System Design Engineer](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/bengaluru/phd-intern---thermal-system-design-engineer_r5044897-1) | Bengaluru |  | 3d |
-| **Botmakers** | [Flutter Developer Intern (Android Developer)](https://botmakerstech.zohorecruit.in/jobs/careers/179463000004536042) | Pune City, Maharashtra, 411001, India |  | 4d |
-| **Honeywell** | [Intern Masters Embedded Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/163128) | Bengaluru, Karnataka, India |  | 4d |
-| **KLA** | [AI/ML Software Engineer - Intern](https://kla.wd1.myworkdayjobs.com/ur/job/chennai-india/ai-ml-software-engineer---intern_2639579) | IND-Tamil Nadu-Chennai-KLA |  | 5d |
-| **Interviewkickstart** | [Intern - Agentic AI](https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916) | Remote (Remote - India) |  | 12d |
+| **Trask** | [Java Developer Intern](https://trask.openings.co/trask/jobview/java-developer-intern-new-delhi-delhi-india-java-web-services-intern-202612281933382?id=1231771) | New Delhi, Delhi, India |  | 0d |
+| **Mindtickle** | [Software Development Engineer -Intern](https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb) | Pune, Maharashtra |  | 1d |
+| **ReOrbit** | [Software Intern](https://careers.reorbit.space/jobs/8944419-software-intern) | Bengaluru, India |  | 2d |
+| **Jll** | [Intern - Tech & AI Automation](https://jll.wd1.myworkdayjobs.com/jllcareers/job/gurugram-hr/intern---tech---ai-automation_req557251) | IND-CLIENT Gurugram-DEL24 |  | 3d |
+| **Find** | [Software Engineer-Intern](https://recruiting.ultipro.com/exo1000exo/jobboard/a74089e3-a720-eb42-08c6-31c7d206b3ea/opportunitydetail?opportunityid=252a34e9-2593-4b2c-9033-c27b5487f28d) | Bangalore, 560010, India |  | 3d |
+| **Jll** | [Intern - Tech & AI Automation](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251) | Gurugram, HR |  | 4d |
+| **Universal Electronics** | [Intern-IT](https://jobs.lever.co/uei/37d207e9-6b48-41bf-8ee5-68f9caeb4c9c) | Bangalore, India |  | 4d |
+| **GE Aerospace** | [PhD Intern - Thermal System Design Engineer](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/bengaluru/phd-intern---thermal-system-design-engineer_r5044897-1) | Bengaluru |  | 4d |
+| **Botmakers** | [Flutter Developer Intern (Android Developer)](https://botmakerstech.zohorecruit.in/jobs/careers/179463000004536042) | Pune City, Maharashtra, 411001, India |  | 5d |
+| **Honeywell** | [Intern Masters Embedded Eng](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/163128) | Bengaluru, Karnataka, India |  | 5d |
+| **KLA** | [AI/ML Software Engineer - Intern](https://kla.wd1.myworkdayjobs.com/ur/job/chennai-india/ai-ml-software-engineer---intern_2639579) | IND-Tamil Nadu-Chennai-KLA |  | 6d |
+| **Interviewkickstart** | [Intern - Agentic AI](https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916) | Remote (Remote - India) |  | 13d |
 | **SAS** | [Technical Intern- AI & Industrial Analytics Engineering \| CareerStart …](https://global-sas.icims.com/jobs/43481/technical-intern--ai-%26-industrial-analytics-engineering-%7c-careerstart-internship-program--%c2%a0/job) | New Delhi, IN (Hybrid) |  | 18d |
-| **Sambanovasystems** | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India |  | 24d |
-| **Greenland Investment Management** | [Software Development Engineer- Intern](https://job-boards.greenhouse.io/greenlandinvestmentmanagement/jobs/5498797008) | Mumbai, Maharashtra, India |  | 25d |
-| **Wayground** | [Software Engineer, Intern](https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18) | Bangalore (Hybrid) |  | 26d |
-| **Certa** | [Frontend Engineer - Internship](https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e) | Remote (India) |  | 1mo |
+| **Sambanovasystems** | [Cloud Platform Engineer Intern (India)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | Bengaluru, Karnataka, India |  | 25d |
+| **Greenland Investment Management** | [Software Development Engineer- Intern](https://job-boards.greenhouse.io/greenlandinvestmentmanagement/jobs/5498797008) | Mumbai, Maharashtra, India |  | 26d |
+| **Wayground** | [Software Engineer, Intern](https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18) | Bangalore (Hybrid) |  | 27d |
 | **Thales** | [Software Intern](https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Software-Intern_R0347867) | Bangalore |  | 1mo |
 | **Thales** | [Embedded Software Intern](https://thales.wd3.myworkdayjobs.com/Careers/job/Bangalore/Embedded-Software-Intern_R0347902) | Bangalore |  | 1mo |
 | **Revvity** | [Intern - Software Developer](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) | Mumbai |  | 1mo |
@@ -47,26 +46,24 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **Galaxeye Space Solutions** | [AR/VR Developer Intern](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000004130931) | Bengaluru, India |  | 3mo |
 | **Galaxeye Space Solutions** | [Embedded Hardware Intern](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000000360243) | Bangalore North, India |  | 3mo |
 | **Rubrik** | [Software Engineer (CPD) - Winter Intern](https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537) | Bangalore |  | 3mo |
-| **Nvidia** | [PhD Intern, AI ML in Wireless L1/L2 - Fall 2026](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423) | India, Bengaluru |  | 3mo |
-| **Instawork** | [Hardware Intern — Robotics & AI](https://job-boards.greenhouse.io/instawork/jobs/4706444006) | Bengaluru, Karnataka, India |  | 4mo |
+| **Nvidia** | [PhD Intern, AI ML in Wireless L1/L2 - Fall 2026](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/India-Bengaluru/PhD-Intern--AI-ML-in-Wireless-L1-L2---Fall-2026_JR2024423) | India, Bengaluru |  | 4mo |
 | **Enterpret** | [\[Backend, Onsite\] Software Engineering Intern](https://job-boards.greenhouse.io/enterpret/jobs/7847134003) | Bengaluru, Onsite |  | 4mo |
 | **Valeo** | [Intern - AI](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---AI_REQ2025061319) | Chennai |  | 5mo |
 | **Drivetrain** | [Engineering Intern – Gen AI for FP&A Platform](https://jobs.lever.co/drivetrain/bc1c17bc-86ac-4f00-a1e3-0eb85aae4fdc) | India (Hybrid) |  | 7mo |
 
-### Design (17)
+### Design (16)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Puma** | [Intern Accessories Design](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Accessories-Design_R44890) | Local Office Bangalore |  | 0d |
-| **Marsh McLennan** | [Intern - Digital Media & Graphic Design](https://mmc.wd1.myworkdayjobs.com/careers/job/noida---sector-135/intern---digital-media---graphic-design_r_374035) | Noida - Sector 135 (Hybrid) |  | 2d |
-| **Ulipsu** | [Visual Media Design Intern](https://kidvento.keka.com/careers/jobdetails/175489) | Bangalore, India |  | 2d |
-| **Broadway** | [App UI Creative Intern](https://think9.keka.com/careers/jobdetails/150952) | Gurugram, India |  | 4d |
-| **eazygrad** | [Graphic Design Internship](https://app.pyjamahr.com/careers?company=EazyGrad&job_id=445567&company_uuid=8E54303783) | New Delhi, Delhi, India |  | 5d |
-| **DR. REDDYS** | [design intern](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000167594998-design-intern?oga=true) | Hyderabad, TS, India |  | 6d |
-| **Dr Reddy's Laboratories Limited** | [design intern](https://jobs.smartrecruiters.com/drreddyslaboratorieslimited/744000167594998) | Hyderabad, Telangana, India |  | 9d |
-| **Motorola Solutions** | [Industrial Design Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | Bangalore, India |  | 14d |
-| **Scopely** | [Intern - Art](https://boards.greenhouse.io/scopely/jobs/5495176008) | IN - Bangalore, India (Hybrid) |  | 16d |
-| **Djeholdings** | [Studio Intern](https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Mumbai-India/Studio-Intern_JR103927) | Mumbai, India |  | 27d |
+| **Puma** | [Intern Accessories Design](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Accessories-Design_R44890) | Local Office Bangalore |  | 1d |
+| **Marsh McLennan** | [Intern - Digital Media & Graphic Design](https://mmc.wd1.myworkdayjobs.com/careers/job/noida---sector-135/intern---digital-media---graphic-design_r_374035) | Noida - Sector 135 (Hybrid) |  | 3d |
+| **Ulipsu** | [Visual Media Design Intern](https://kidvento.keka.com/careers/jobdetails/175489) | Bangalore, India |  | 3d |
+| **Broadway** | [App UI Creative Intern](https://think9.keka.com/careers/jobdetails/150952) | Gurugram, India |  | 5d |
+| **DR. REDDYS** | [design intern](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000167594998-design-intern?oga=true) | Hyderabad, TS, India |  | 7d |
+| **Dr Reddy's Laboratories Limited** | [design intern](https://jobs.smartrecruiters.com/drreddyslaboratorieslimited/744000167594998) | Hyderabad, Telangana, India |  | 10d |
+| **Motorola Solutions** | [Industrial Design Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | Bangalore, India |  | 15d |
+| **Scopely** | [Intern - Art](https://boards.greenhouse.io/scopely/jobs/5495176008) | IN - Bangalore, India (Hybrid) |  | 17d |
+| **Djeholdings** | [Studio Intern](https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Mumbai-India/Studio-Intern_JR103927) | Mumbai, India |  | 28d |
 | **Exponent Energy** | [Graphic Design Intern](https://apply.workable.com/exponent-energy/j/D3B2175999/) | Bengaluru, Karnataka, India |  | 1mo |
 | **VROUTES** | [Creative Intern – Video Editing](https://jobs.smartrecruiters.com/Vroutes/744000137808379-creative-intern-video-editing?oga=true) | Kokapet, TS, India |  | 1mo |
 | **Landor** | [Springboard Internship - Creative 2D](https://job-boards.greenhouse.io/landor/jobs/8398450) | Delhi (Hybrid) |  | 1mo |
@@ -75,34 +72,27 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **GalaxEye Space** | [UI/UX Design Intern — Product Design](https://galaxeye-pranitgalaxeyespace.zohorecruit.in/jobs/Careers/214465000006183057) | bangalore, India |  | 1mo |
 | **Council on Energy, Environment …** | [Editorial Design Intern](https://ceew.zohorecruit.in/jobs/Careers/12115000013401117) | New Delhi, India (Hybrid) |  | 3mo |
 
-### Security (6)
+### Security (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Cloudsek** | [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | Bengaluru, Karnataka, India |  | 5d |
-| **BDO EDGE India** | [Technology Risk - Intern](https://bdoedge.zohorecruit.in/jobs/careers/177181000007564103) | Gurgaon, Haryana, 122101, India |  | 5d |
-| **PayPal** | [Cyber Security Engineer – Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) | Bangalore, Karnataka, India (Hybrid) |  | 6d |
-| **Arete Incident Response** | [Cyber Threat Intelligence Intern](https://areteir.wd1.myworkdayjobs.com/arete-careers/job/hyderabad-india/cyber-threat-intelligence-intern_req-2026-1412) | Hyderabad, India |  | 11d |
-| **Amazon** | [Data Center Security Intern, Data Center Security](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | IN, MH, Mumbai |  | 14d |
+| **Cloudsek** | [Security Researcher - Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | Bengaluru, Karnataka, India |  | 6d |
+| **PayPal** | [Cyber Security Engineer – Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912) | Bangalore, Karnataka, India (Hybrid) |  | 7d |
+| **Arete Incident Response** | [Cyber Threat Intelligence Intern](https://areteir.wd1.myworkdayjobs.com/arete-careers/job/hyderabad-india/cyber-threat-intelligence-intern_req-2026-1412) | Hyderabad, India |  | 12d |
+| **Amazon** | [Data Center Security Intern, Data Center Security](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | IN, MH, Mumbai |  | 15d |
 | **Cloudsek** | [Security Consultant Intern](https://job-boards.greenhouse.io/cloudsek/jobs/6115382004) | Bengaluru, Karnataka, India |  | 5mo |
 
-### Product (5)
+### Other (8)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Rubrik** | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) | Bangalore |  | 4d |
-| **Microsoft** | [Product Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393556978896?l=en_us) | India |  | 5d |
-| **Miko** | [Product Management Intern](https://rnc.keka.com/careers/jobdetails/150846) | Mumbai, India |  | 5d |
-| **DR. REDDYS** | [Management Intern - DPEx RA](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165190659-management-intern-dpex-ra?oga=true) | Hyderabad, TS, India |  | 6d |
+| **Arete Incident Response** | [Data Validation Intern](https://areteir.wd1.myworkdayjobs.com/arete-careers/job/hyderabad-india/data-validation-intern_req-2026-1415) | Hyderabad, India |  | 2d |
+| **Rubrik** | [Product Management Intern](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) | Bangalore |  | 5d |
+| **Microsoft** | [Product Management INTERN](https://apply.careers.microsoft.com/careers/job/1970393556978896?l=en_us) | India |  | 6d |
+| **DR. REDDYS** | [Intern – DPEx](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165201968-intern-dpex?oga=true) | Bachupalle, TS, India |  | 7d |
+| **DR. REDDYS** | [Management Intern - DPEx RA](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165190659-management-intern-dpex-ra?oga=true) | Hyderabad, TS, India |  | 7d |
+| **PayPal** | [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) | Chennai, Tamil Nadu, India (Hybrid) |  | 14d |
+| **Dr Reddy's Laboratories Limited** | [Intern – DPEx](https://jobs.smartrecruiters.com/drreddyslaboratorieslimited/744000165201968) | Bachupalle, Telangana 500113, India |  | 23d |
 | **Stable Money** | [Business Intern - CC](https://jobs.lever.co/stable-money1/0ad30e4b-eed9-4a48-9bfd-80479ad86771) | Bengaluru |  | 1mo |
-
-### Other (4)
-
-| Company | Role | Location | Pay | Added |
-| --- | --- | --- | --- | --- |
-| **Arete Incident Response** | [Data Validation Intern](https://areteir.wd1.myworkdayjobs.com/arete-careers/job/hyderabad-india/data-validation-intern_req-2026-1415) | Hyderabad, India |  | 1d |
-| **DR. REDDYS** | [Intern – DPEx](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000165201968-intern-dpex?oga=true) | Bachupalle, TS, India |  | 6d |
-| **PayPal** | [Data Science Intern](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639) | Chennai, Tamil Nadu, India (Hybrid) |  | 13d |
-| **Dr Reddy's Laboratories Limited** | [Intern – DPEx](https://jobs.smartrecruiters.com/drreddyslaboratorieslimited/744000165201968) | Bachupalle, Telangana 500113, India |  | 22d |
 
 <!-- TABLE_END -->

@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**24 currently open roles** · Updated **2026-12-28**
+**24 currently open roles** · Updated **2026-12-29**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -16,8 +16,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **GE Aerospace** | [Intern for Mechanical design](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/Intern-for-Mechanical-design_R5044784-2) | Queretaro |  | 0d |
-| **GE Vernova** | [Intern Electrical & Instrumentation Design Engineering Systems and Proc…](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Queretaro/Intern-Electrical---Instrumentation-Design-Engineering-Systems-and--Process-Automation---Improvement_R5062694-1) | Queretaro |  | 5d |
+| **GE Aerospace** | [Intern for Mechanical design](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/Intern-for-Mechanical-design_R5044784-2) | Queretaro |  | 1d |
+| **GE Vernova** | [Intern Electrical & Instrumentation Design Engineering Systems and Proc…](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Queretaro/Intern-Electrical---Instrumentation-Design-Engineering-Systems-and--Process-Automation---Improvement_R5062694-1) | Queretaro |  | 6d |
 | **Micron** | [Design Engineer - HBM Layout INTERN](https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527) | Jalisco, Mexico |  | 28d |
 | **Honeywell** | [Intern (Bachelors) Automation Engineer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159964) | Juarez, CHH, Mexico (Hybrid) |  | 2mo |
 | **Honeywell** | [Automation Engineering Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159960) | Juarez, CHH, Mexico |  | 2mo |
@@ -38,8 +38,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **AUTOLIV MÉXICO S.A. DE C.V.** | [Launch Intern (Data and AI)](https://careermexico.autoliv.com/jobs/7889710-launch-intern-data-and-ai) | Aguascalientes, Autoliv Americas - AAM, Mex… |  | 4d |
-| **GE Aerospace** | [R5041604 Data Science and AI Digital Technology Intern](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2) | Queretaro |  | 12d |
+| **AUTOLIV MÉXICO S.A. DE C.V.** | [Launch Intern (Data and AI)](https://careermexico.autoliv.com/jobs/7889710-launch-intern-data-and-ai) | Aguascalientes, Autoliv Americas - AAM, Mex… |  | 5d |
+| **GE Aerospace** | [R5041604 Data Science and AI Digital Technology Intern](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2) | Queretaro |  | 13d |
 | **Amazon** | [Business Intel Eng Intern](https://www.amazon.jobs/en/jobs/10621454/business-intel-eng-intern) | MX, NLE, Apodaca |  | 24d |
 | **1000** | [Business Intelligence & Data Analysis Internship - Interlomas](https://pg.wd5.myworkdayjobs.com/1000/job/MEXICO-CITY-GENERAL-OFFICE/Business-Intelligence---Data-Analysis-Internship---Interlomas_R000157317) | MEXICO CITY GENERAL OFFICE |  | 4mo |
 | **Ingredion** | [SCH Data Analytics Intern](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Guadalajara-JAL/SCH-Data-Analytics-Intern_Req-20946) | Guadalajara, JAL |  | 7mo |
@@ -48,7 +48,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **GE Aerospace** | [Communications Intern (Student)](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/Communications-Intern--Student-_R5044996) | Queretaro |  | 5d |
+| **GE Aerospace** | [Communications Intern (Student)](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Queretaro/Communications-Intern--Student-_R5044996) | Queretaro |  | 6d |
 | **Sezzle** | [Graphic Design Intern](https://job-boards.greenhouse.io/sezzle/jobs/8195952003) | Remote (Mexico) |  | 1mo |
 
 <!-- TABLE_END -->
