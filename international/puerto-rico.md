@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**7 currently open roles** · Updated **2026-12-29**
+**7 currently open roles** · Updated **2026-12-30**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -20,7 +20,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 | **HPE** | [Software development - internship](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-development---internship_1213413) | Aguadilla, Puerto Rico, Puerto Rico (Hybrid) |  | 2mo |
 | **HPE** | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Cloud-Developer-Intern_1215274) | Aguadilla, Puerto Rico, Puerto Rico; San Ju… (Hybrid) |  | 3mo |
 | **HPE** | [Software Intern](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Software-Intern_1215275) | Aguadilla, Puerto Rico, Puerto Rico; San Ju… (Hybrid) |  | 3mo |
-| **Aerospace** | [Puerto Rico - Software Engineering Intern - Summer 2027 (U.S. Person Re…](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/121413) | Puerto Rico | $49K–$51K | 3mo |
+| **Aerospace** | [Puerto Rico - Software Engineering Intern - Summer 2027 (U.S. Person Re…](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/121413) | Puerto Rico | $49K–$51K | 4mo |
 
 ### Other (1)
 
