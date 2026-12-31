@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**4 currently open roles** · Updated **2026-12-30**
+**4 currently open roles** · Updated **2026-12-31**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Lesaffre Group** | [Electromechanical Engineering Intern - Equipment Data Management](https://jobs.smartrecruiters.com/Lesaffre/744000133184393-electromechanical-engineering-intern-equipment-data-management?oga=true) | An Nubariyah, Beheira Governorate, Egypt |  | 3d |
-| **Amazon** | [2027 Software Dev Engineer Intern - Cairo, Egypt](https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt) | EG, Cairo |  | 13d |
+| **Lesaffre Group** | [Electromechanical Engineering Intern - Equipment Data Management](https://jobs.smartrecruiters.com/Lesaffre/744000133184393-electromechanical-engineering-intern-equipment-data-management?oga=true) | An Nubariyah, Beheira Governorate, Egypt |  | 4d |
+| **Amazon** | [2027 Software Dev Engineer Intern - Cairo, Egypt](https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt) | EG, Cairo |  | 14d |
 | **PwC** | [ETIC, Cyber Security Summer Internship](https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Cyber-Security-Summer-Internship_738819WD) | Cairo - ETIC |  | 6mo |
 | **PwC** | [ETIC, Summer Internship - Applied AI](https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Applied-AI_735623WD) | Cairo - ETIC |  | 6mo |
 

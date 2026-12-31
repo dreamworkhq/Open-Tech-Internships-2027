@@ -2,41 +2,54 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**45 currently open roles** · Updated **2026-12-30**
+**57 currently open roles** · Updated **2026-12-31**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-34) · 34 roles
+- [Engineering](#engineering-47) · 47 roles
 - [Security](#security-5) · 5 roles
-- [Other](#other-6) · 6 roles
+- [Other](#other-5) · 5 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (34)
+### Engineering (47)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Nvidia** | [Deep Learning Algorithms Engineer Intern, ACOT - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Deep-Learning-Algorithms-Engineer-Intern--ACOT---2027_JR2031561) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 0d |
-| **Nvidia** | [Software Engineering Intern, Agentic Log Analysis - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 0d |
-| **Nvidia** | [AI ML Engineering Intern, Agentic Log Analysis - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-ML-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031746) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 0d |
-| **Bosch** | [\[SX/EIT-MM\] Data & AI / AI Agent Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000169357939--sx-eit-mm-data-ai-ai-agent-engineer-intern?oga=true) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |  | 0d |
-| **Hitachi** | [AI-Driven Full Stack Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148655) | (DEAI DS) VN Ho Chi Minh City - Helios Buil… |  | 1d |
-| **Geocomply 2** | [QA Intern (Anti-Spoofing Testing)](https://jobs.lever.co/geocomply-2/1f8eab30-b4c4-4db1-8d8e-df35a928ab6f) | Ho Chi Minh, Vietnam (Hybrid) |  | 3d |
-| **Endava** | [Software Developer Intern (C++)](https://jobs.smartrecruiters.com/Endava/744000168170694-software-developer-intern-c-?oga=true) | Ho Chi Minh City, , Vietnam |  | 8d |
-| **Bosch** | [\[EMN\] Hardware Internship for High-Performance Computing Platform (3–…](https://jobs.smartrecruiters.com/BoschGroup/744000168457169--emn-hardware-internship-for-high-performance-computing-platform-3-6-months-?oga=true) | Ho Chi Minh, , Vietnam |  | 8d |
-| **Bosch** | [\[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain)](https://jobs.smartrecruiters.com/BoschGroup/744000168450649--sx-bsv-vn-android-engineer-intern-embedded-automotive-domain-?oga=true) | Ho Chi Minh, , Vietnam |  | 8d |
-| **Bosch** | [\[Bosch R&D - Internship\] Product Development Intern (Mechanical)](https://jobs.smartrecruiters.com/BoschGroup/744000168172389--bosch-r-d-internship-product-development-intern-mechanical-?oga=true) | Ho Chi Minh City, , Vietnam |  | 9d |
-| **Bosch** | [\[Bosch R&D – Internship\] Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419--bosch-r-d-internship-product-development-engineering-intern?oga=true) | Ho Chi Minh City, , Vietnam |  | 9d |
-| **Bosch** | [\[Bosch HcP - Internship\] AI Deployment & Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164--bosch-hcp-internship-ai-deployment-quality-digitalization-intern?oga=true) | An Phuoc Commune, Dong Nai, Vietnam |  | 9d |
-| **Bosch** | [\[Bosch R&D – Internship\] Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541--bosch-r-d-internship-mechanical-design-engineering-intern?oga=true) | Ho Chi Minh City, , Vietnam |  | 12d |
-| **Hitachi** | [AI-Driven Full Stack Intern (C#/.NET)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148645) | (DEAI DS) VN Ho Chi Minh City - Helios Buil… |  | 14d |
-| **Nvidia** | [AI Acceleration and Optimization Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426) | Vietnam, Hanoi; Vietnam, Ho Chi Minh City |  | 14d |
-| **Nvidia** | [Software Engineering Intern, Cosmos Engineering - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549) | Vietnam, Hanoi; Vietnam, Ho Chi Minh City |  | 14d |
-| **Nvidia** | [KHAI Agentic AI Platform Intern-2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448) | Vietnam, Hanoi; Vietnam, Ho Chi Minh City |  | 16d |
-| **Nvidia** | [AI Engineering Intern, Speech Recognition](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1) | Vietnam, Ho Chi Minh City |  | 18d |
-| **Nvidia** | [Software Engineer Intern, AI Agent Platform - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 18d |
-| **Bosch** | [\[Internship\] AI & Automation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900459--internship-ai-automation-intern?oga=true) | Thu Duc City, , Vietnam |  | 22d |
-| **Bosch** | [DevOps Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164987409-devops-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 27d |
+| **Marvell Technology** | [Digital IC Design Intern (Connectivity)](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Digital-IC-Design-Intern--Connectivity-_2604500) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Software/Firmware Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Software-Firmware-Intern_2604634) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Analog IC Design Intern (COMPHY)](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Analog-IC-Design-Intern--COMPHY-_2604585) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Design Verification Intern (Connectivity)](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Design-Verification-Intern--Connectivity-_2604501) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [System Design and Validation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/System-Design-and-Validation-Intern_2604638) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Design For Test Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Design-For-Test-Intern_2604609) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Hardware Validation Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Hardware-Validation-Intern_2604502) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [AMS CAD - ML/AI Developer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/AMS-CAD---ML-AI-Developer-Intern_2604463) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Hardware Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Hardware-Design-Intern_2604578) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Analog-Design-Intern_2604469) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Design Verification Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Design-Verification-Intern_2604917) | Ho Chi Minh |  | 0d |
+| **Marvell Technology** | [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Analog-Design-Intern_2604583) | VN - Da Nang |  | 0d |
+| **Marvell Technology** | [Physical Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Physical-Design-Intern_2604563) | Ho Chi Minh |  | 0d |
+| **Gorh** | [Automation Engineer Internship](https://michelinhr.wd3.myworkdayjobs.com/michelin/job/Tan-Uyen/Automation-Engineer-Internship_R-2026038912) | Tan Uyen |  | 0d |
+| **Nvidia** | [Deep Learning Algorithms Engineer Intern, ACOT - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Deep-Learning-Algorithms-Engineer-Intern--ACOT---2027_JR2031561) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 1d |
+| **Nvidia** | [Software Engineering Intern, Agentic Log Analysis - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 1d |
+| **Nvidia** | [AI ML Engineering Intern, Agentic Log Analysis - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-ML-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031746) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 1d |
+| **Bosch** | [\[SX/EIT-MM\] Data & AI / AI Agent Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000169357939--sx-eit-mm-data-ai-ai-agent-engineer-intern?oga=true) | Thành phố Hồ Chí Minh, Hồ Chí Minh, Vietnam |  | 1d |
+| **Hitachi** | [AI-Driven Full Stack Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148655) | (DEAI DS) VN Ho Chi Minh City - Helios Buil… |  | 2d |
+| **Endava** | [Software Developer Intern (C++)](https://jobs.smartrecruiters.com/Endava/744000168170694-software-developer-intern-c-?oga=true) | Ho Chi Minh City, , Vietnam |  | 9d |
+| **Bosch** | [\[EMN\] Hardware Internship for High-Performance Computing Platform (3–…](https://jobs.smartrecruiters.com/BoschGroup/744000168457169--emn-hardware-internship-for-high-performance-computing-platform-3-6-months-?oga=true) | Ho Chi Minh, , Vietnam |  | 9d |
+| **Bosch** | [\[SX/BSV-VN\] Android Engineer Intern (Embedded/Automotive domain)](https://jobs.smartrecruiters.com/BoschGroup/744000168450649--sx-bsv-vn-android-engineer-intern-embedded-automotive-domain-?oga=true) | Ho Chi Minh, , Vietnam |  | 9d |
+| **Bosch** | [\[Bosch R&D - Internship\] Product Development Intern (Mechanical)](https://jobs.smartrecruiters.com/BoschGroup/744000168172389--bosch-r-d-internship-product-development-intern-mechanical-?oga=true) | Ho Chi Minh City, , Vietnam |  | 10d |
+| **Bosch** | [\[Bosch R&D – Internship\] Product Development Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168134419--bosch-r-d-internship-product-development-engineering-intern?oga=true) | Ho Chi Minh City, , Vietnam |  | 10d |
+| **Bosch** | [\[Bosch HcP - Internship\] AI Deployment & Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164--bosch-hcp-internship-ai-deployment-quality-digitalization-intern?oga=true) | An Phuoc Commune, Dong Nai, Vietnam |  | 10d |
+| **Bosch** | [\[Bosch R&D – Internship\] Mechanical Design Engineering Intern](https://jobs.smartrecruiters.com/BoschGroup/744000167816541--bosch-r-d-internship-mechanical-design-engineering-intern?oga=true) | Ho Chi Minh City, , Vietnam |  | 13d |
+| **Hitachi** | [AI-Driven Full Stack Intern (C#/.NET)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/DEAI-DS-VN-Ho-Chi-Minh-City---Helios-Building/AI-Driven-Full-Stack-Intern_R0148645) | (DEAI DS) VN Ho Chi Minh City - Helios Buil… |  | 15d |
+| **Nvidia** | [AI Acceleration and Optimization Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426) | Vietnam, Hanoi; Vietnam, Ho Chi Minh City |  | 15d |
+| **Nvidia** | [Software Engineering Intern, Cosmos Engineering - 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549) | Vietnam, Hanoi; Vietnam, Ho Chi Minh City |  | 15d |
+| **Nvidia** | [KHAI Agentic AI Platform Intern-2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448) | Vietnam, Hanoi; Vietnam, Ho Chi Minh City |  | 17d |
+| **Nvidia** | [AI Engineering Intern, Speech Recognition](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1) | Vietnam, Ho Chi Minh City |  | 20d |
+| **Nvidia** | [Software Engineer Intern, AI Agent Platform - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453) | Vietnam, Ho Chi Minh City; Vietnam, Hanoi |  | 20d |
+| **Bosch** | [\[Internship\] AI & Automation Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165900459--internship-ai-automation-intern?oga=true) | Thu Duc City, , Vietnam |  | 23d |
+| **Bosch** | [DevOps Engineer Intern](https://jobs.smartrecruiters.com/BoschGroup/744000164987409-devops-engineer-intern?oga=true) | Ho Chi Minh, , Vietnam |  | 28d |
 | **Carousell Group** | [Fullstack Engineer Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000160442269-fullstack-engineer-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 1mo |
 | **Motorola Solutions** | [Firmware Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ho-Chi-Minh-Vietnam/Firmware-Engineer-Intern_R71016) | Ho Chi Minh, Vietnam |  | 1mo |
 | **Bosch** | [\[Internship Program Q1 2027\] Embedded Software Intern (C/C++)](https://jobs.smartrecruiters.com/BoschGroup/744000162666349--internship-program-q1-2027-embedded-software-intern-c-c-?oga=true) | Hanoi, , Vietnam |  | 1mo |
@@ -55,20 +68,19 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Opswat** | [Information Security Awareness Intern](https://www.opswat.com/jobs/4767327005?gh_jid=4767327005) | Ho Chi Minh City, Ho Chi Minh City, Vietnam |  | 1d |
-| **Opswat** | [Security Operations Intern](https://www.opswat.com/jobs/4767326005?gh_jid=4767326005) | Ho Chi Minh City, Ho Chi Minh City, Vietnam |  | 1d |
-| **Opswat** | [Cloud Security Engineering Intern](https://www.opswat.com/jobs/4767323005?gh_jid=4767323005) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 1d |
+| **Opswat** | [Information Security Awareness Intern](https://www.opswat.com/jobs/4767327005?gh_jid=4767327005) | Ho Chi Minh City, Ho Chi Minh City, Vietnam |  | 2d |
+| **Opswat** | [Security Operations Intern](https://www.opswat.com/jobs/4767326005?gh_jid=4767326005) | Ho Chi Minh City, Ho Chi Minh City, Vietnam |  | 2d |
+| **Opswat** | [Cloud Security Engineering Intern](https://www.opswat.com/jobs/4767323005?gh_jid=4767323005) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 2d |
 | **Geocomply 2** | [Android Engineer Intern](https://jobs.lever.co/geocomply-2/247051e6-340d-475e-bf45-a710f339dcf4) | Ho Chi Minh, Vietnam (Hybrid) |  | 1mo |
 | **Bosch** | [\[EMN\] Internship – Automotive Hardware Penetration Testing](https://jobs.smartrecruiters.com/BoschGroup/744000144233170--emn-internship-automotive-hardware-penetration-testing?oga=true) | Ho Chi Minh, , Vietnam |  | 4mo |
 
-### Other (6)
+### Other (5)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Carousell Group** | [Product Management Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000169367119-product-management-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 0d |
-| **Carousell Group** | [Product Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000168688366-product-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 7d |
-| **Djeholdings** | [Graphic Design Intern](https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Ho-Chi-Minh-City-Vietnam/Graphic-Design-Intern_JR103976-1) | Ho Chi Minh City, Vietnam (Hybrid) |  | 28d |
-| **Geocomply 2** | [Data Analyst Intern](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) | Ho Chi Minh, Vietnam (Hybrid) |  | 1mo |
+| **Carousell Group** | [Product Management Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000169367119-product-management-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 1d |
+| **Carousell Group** | [Product Intern](https://jobs.smartrecruiters.com/CarousellGroup/744000168688366-product-intern?oga=true) | Ho Chi Minh City, Ho Chi Minh, Vietnam |  | 8d |
+| **Djeholdings** | [Graphic Design Intern](https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200/job/Ho-Chi-Minh-City-Vietnam/Graphic-Design-Intern_JR103976-1) | Ho Chi Minh City, Vietnam (Hybrid) |  | 29d |
 | **Corsair** | [Data Analyst Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8978) | Viet Nam |  | 2mo |
 | **Procter & Gamble** | [P&G LEAD GEN - Data & Automation Intern](https://pg.wd5.myworkdayjobs.com/1000/job/HO-CHI-MINH-CITY-OFFICE/P-G-LEAD-GEN---Data---Automation-Intern_R000160369) | HO CHI MINH CITY OFFICE |  | 2mo |
 

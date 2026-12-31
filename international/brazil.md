@@ -2,23 +2,24 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**18 currently open roles** · Updated **2026-12-30**
+**19 currently open roles** · Updated **2026-12-31**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
-- [Engineering](#engineering-12) · 12 roles
+- [Engineering](#engineering-13) · 13 roles
 - [Other](#other-6) · 6 roles
 
 <!-- TABLE_START (auto-generated: do not edit by hand; edits are overwritten daily) -->
 
-### Engineering (12)
+### Engineering (13)
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Komatsu** | [Software Engineer Intern MTS BR](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=37294) | — |  | 6d |
-| **Pronto** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/pronto/jobs/8982039002) | Nova Lima, Brazil |  | 18d |
-| **Cssmerge** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) | Nova Lima, BRA |  | 18d |
-| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia - MSO |  | 29d |
+| **Komatsu** | [Software Engineer Intern MTS BR](https://career8.successfactors.com/careers?company=KomatsuLive&career_ns=job_listing&career_job_req_id=37294) | — |  | 7d |
+| **Pronto** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/pronto/jobs/8982039002) | Nova Lima, Brazil |  | 19d |
+| **Cssmerge** | [Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) | Nova Lima, BRA |  | 19d |
+| **Cssmerge** | [Mechanical Engineering & Technical Documentation Intern - Hardware Syst…](https://job-boards.greenhouse.io/cssmerge/jobs/8982043002) | Nova Lima, Brazil |  | 19d |
+| **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Brasilia---MSO/Cloud-Services-Intern_R-059111) | Brasilia - MSO |  | 1mo |
 | **Red Hat** | [Cloud Services Intern](https://redhat.wd5.myworkdayjobs.com/Jobs/job/Sao-Paulo/Cloud-Services-Intern_R-059109) | Sao Paulo |  | 1mo |
 | **Brex** | [Software Engineer, Internship - 2027](https://www.brex.com/careers/8935242002?gh_jid=8935242002) | São Paulo, São Paulo, Brazil (Hybrid) |  | 1mo |
 | **Amazon** | [Software Development Engineer Intern, Amazon University Talent Acquisit…](https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition) | BR, SP, Sao Paulo |  | 1mo |
@@ -32,7 +33,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Braze** | [Marketing Data & Analytics Intern, LATAM](https://job-boards.greenhouse.io/braze/jobs/8506837) | São Paulo (Hybrid) |  | 0d |
+| **Braze** | [Marketing Data & Analytics Intern, LATAM](https://job-boards.greenhouse.io/braze/jobs/8506837) | São Paulo (Hybrid) |  | 1d |
 | **Enter** | [Product Intern](https://jobs.ashbyhq.com/enter-ai/4d5b7f7e-5c19-469f-a259-ec95cd72f756) | São Paulo |  | 1mo |
 | **Shifttechnology** | [Data Science internship (english speaker)](https://job-boards.greenhouse.io/shifttechnology/jobs/7984415003) | Brazil - Sao Paulo (Hybrid) |  | 1mo |
 | **Sezzle** | [Graphic Design Intern](https://job-boards.greenhouse.io/sezzle/jobs/8195951003) | Remote (Brazil) |  | 1mo |

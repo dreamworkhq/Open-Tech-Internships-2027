@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**8 currently open roles** · Updated **2026-12-30**
+**8 currently open roles** · Updated **2026-12-31**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,8 +14,8 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Parsons Corporation** | [Data Science Intern](https://parsons.wd5.myworkdayjobs.com/Search/job/AE---Dubai/Data-Science-Intern_R189180) | AE - Dubai |  | 1d |
-| **Amazon** | [2027 Business Analyst Intern - UAE National](https://www.amazon.jobs/en/jobs/10637244/2027-business-analyst-intern-uae-national) | AE, Dubai |  | 6d |
+| **Parsons Corporation** | [Data Science Intern](https://parsons.wd5.myworkdayjobs.com/Search/job/AE---Dubai/Data-Science-Intern_R189180) | AE - Dubai |  | 2d |
+| **Amazon** | [2027 Business Analyst Intern - UAE National](https://www.amazon.jobs/en/jobs/10637244/2027-business-analyst-intern-uae-national) | AE, Dubai |  | 7d |
 | **Amazon** | [Data Center Infra Engineer - 2027 Internship](https://www.amazon.jobs/en/jobs/10612531/data-center-infra-engineer-2027-internship) | AE, Dubai |  | 1mo |
 | **Amazon** | [Data Center Technician - 2027 Internship](https://www.amazon.jobs/en/jobs/10574530/data-center-technician-2027-internship) | AE, Dubai |  | 2mo |
 | **Mastercard** | [Global Markets Summer Internship 2027 - Product Management intern & Sal…](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Dubai-United-Arab-Emirates/Global-Markets-Summer-Internship-2027---Product-Management-intern---Sales-Analyst-Intern---Dubai--UAE--UAE-Nationals-Preferred-_R-287598-2) | Dubai, United Arab Emirates |  | 2mo |
