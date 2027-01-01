@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**5 currently open roles** · Updated **2026-12-31**
+**5 currently open roles** · Updated **2027-01-01**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,10 +14,10 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Sysco** | [Intern - Software Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Software-Engineering_R278807) | Sysco LABS - Sri Lanka |  | 2d |
-| **Codimite Pvt Ltd** | [Intern - Business Analyst](https://codimitepvt.bamboohr.com/careers/26) | Nugegoda, Western, Sri Lanka (Hybrid) |  | 8d |
-| **Sysco** | [Intern - DevOps](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---DevOps_R277563) | Sysco LABS - Sri Lanka |  | 14d |
+| **Sysco** | [Intern - Software Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Software-Engineering_R278807) | Sysco LABS - Sri Lanka |  | 3d |
+| **Codimite Pvt Ltd** | [Intern - Business Analyst](https://codimitepvt.bamboohr.com/careers/26) | Nugegoda, Western, Sri Lanka (Hybrid) |  | 9d |
+| **Sysco** | [Intern - DevOps](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---DevOps_R277563) | Sysco LABS - Sri Lanka |  | 15d |
 | **MAS Holdings** | [Intern - Data Science & Analytics](https://egmh.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22178) | Sri Lanka |  | 1mo |
-| **Sysco** | [Intern - Site Reliability Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Site-Reliability-Engineering_R273165) | Sysco LABS - Sri Lanka |  | 1mo |
+| **Sysco** | [Intern - Site Reliability Engineering](https://sysco.wd5.myworkdayjobs.com/syscocareers/job/Sysco-LABS-----Sri-Lanka/Intern---Site-Reliability-Engineering_R273165) | Sysco LABS - Sri Lanka |  | 2mo |
 
 <!-- TABLE_END -->

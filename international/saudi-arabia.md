@@ -2,7 +2,7 @@
 
 [← International index](../INTERNATIONAL.md) · [US internships](../README.md) · [Business internships](../BUSINESS.md) · [Crypto internships](../CRYPTO.md)
 
-**5 currently open roles** · Updated **2026-12-31**
+**5 currently open roles** · Updated **2027-01-01**
 
 These roles are grouped by their posted work location. Check each listing for work authorization, visa, and relocation requirements.
 
@@ -14,7 +14,7 @@ These roles are grouped by their posted work location. Check each listing for wo
 
 | Company | Role | Location | Pay | Added |
 | --- | --- | --- | --- | --- |
-| **Aspentech** | [Computer Science Engineering Intern](https://aspentech.wd5.myworkdayjobs.com/AspenTech/job/Saudi-Arabia/Computer-Science-Engineering-Intern_R10061) | Saudi Arabia |  | 8d |
+| **Aspentech** | [Computer Science Engineering Intern](https://aspentech.wd5.myworkdayjobs.com/AspenTech/job/Saudi-Arabia/Computer-Science-Engineering-Intern_R10061) | Saudi Arabia |  | 9d |
 | **Mastercard** | [Summer internship 2027 - Sales Analyst Intern– Riyadh, Saudi Arabia](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Riyadh-Saudi-Arabia/Product-Management-Intern--Summer-2027---Saudi-Arabia_R-287595-1) | Riyadh, Saudi Arabia |  | 2mo |
 | **Amazon** | [(Physical) Security Specialist Intern - 2027 Internship](https://www.amazon.jobs/en/jobs/10574402/physical-security-specialist-intern-2027-internship) | SA, Riyadh |  | 2mo |
 | **Amazon** | [Data Center Technician - 2027 Internship](https://www.amazon.jobs/en/jobs/10573268/data-center-technician-2027-internship) | SA, Riyadh |  | 2mo |
