@@ -1,10 +1,26 @@
 {
-  "generatedAt": "2026-12-31T00:14:34.139Z",
+  "generatedAt": "2027-01-01T00:14:00.163Z",
   "source": "dreamwork-public-job-index",
   "list": "Open-Tech-Internships-2027",
   "scope": "crypto",
   "count": 62,
   "listings": [
+    {
+      "id": "674be505-eee6-42d4-92f2-a39a56e46590",
+      "title": "Binance Accelerator Program - Compliance",
+      "company": "Binance",
+      "companyDomain": "binance.com",
+      "location": "United Arab Emirates",
+      "locationCountryCode": "AE",
+      "functionPrimary": "Legal",
+      "remoteType": "remote",
+      "salaryMin": null,
+      "salaryMax": null,
+      "salaryPeriod": null,
+      "postedAt": "2026-12-31T02:53:50.000Z",
+      "firstIndexedAt": "2026-12-31T07:30:42.368Z",
+      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5090264101"
+    },
     {
       "id": "1430ece7-2f93-41af-b34d-23e4dbd58369",
       "title": "Binance Accelerator Program - VIP & Institutional Sales Intern",
@@ -628,22 +644,6 @@
       "postedAt": "2026-11-10T05:20:51.000Z",
       "firstIndexedAt": "2026-11-25T23:16:27.406Z",
       "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5026804101"
-    },
-    {
-      "id": "dc23b43c-1355-4a76-b00e-52b7c092a0a4",
-      "title": "Binance Accelerator Program - Growth Marketing (Vietnam)",
-      "company": "Binance",
-      "companyDomain": "binance.com",
-      "location": "Vietnam",
-      "locationCountryCode": "VN",
-      "functionPrimary": "Marketing",
-      "remoteType": "remote",
-      "salaryMin": null,
-      "salaryMax": null,
-      "salaryPeriod": null,
-      "postedAt": "2026-11-09T04:30:23.000Z",
-      "firstIndexedAt": "2026-11-25T23:16:27.406Z",
-      "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5020869101"
     },
     {
       "id": "f4225662-28e2-41a7-9c01-4f5568315d96",
